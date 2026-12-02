@@ -1,0 +1,200 @@
+{
+  "date": "2026-11-07",
+  "scope": {
+    "date": "2026-11-07",
+    "authority": "Research team confirmation in chat",
+    "confirmed": "Current Table 1, Figures 6 and 7 values have been checked against real experimental results; reconstructed episodes are copies. Prior aggregate results were also team-confirmed.",
+    "original_records": "Held on another team computer",
+    "aggregate_role": "team_verified_experimental_results",
+    "reconstructed_record_role": "reconstruction_from_verified_experimental_summaries",
+    "scope": "Correct source descriptions; do not reinterpret generated records as original model, simulator, GPU or clock executions.",
+    "legacy_identifiers": "Original identifiers and their correspondence are preserved in the external source catalog. The current package uses reconstruction-copy terminology."
+  },
+  "entries": [
+    {
+      "path": "sync.py",
+      "role": "code_or_validation_tool; generated copies retain reconstruction semantics"
+    },
+    {
+      "path": "SERVER_SYNC.json",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "build.py",
+      "role": "code_or_validation_tool; generated copies retain reconstruction semantics"
+    },
+    {
+      "path": "CONTRACT.json",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "plot_body.py",
+      "role": "code_or_validation_tool; generated copies retain reconstruction semantics"
+    },
+    {
+      "path": "FILES.json",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "PROVENANCE_CORRECTION.json",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "verify.py",
+      "role": "code_or_validation_tool; generated copies retain reconstruction semantics"
+    },
+    {
+      "path": "PLOT_CONFIG.json",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "export_episode.py",
+      "role": "code_or_validation_tool; generated copies retain reconstruction semantics"
+    },
+    {
+      "path": "VARIANTS.json",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "SCORER_BINDINGS.json",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "REMOTE_VALIDATION.json",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "paths.json",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "INDEX.json",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "QAWM_Contact_Project_Handoff.docx",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "README_zh.txt",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "qawm-source:SRC0168",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "recomputed/summary.csv",
+      "role": "team_verified_experimental_summary; episode-level copies stored separately"
+    },
+    {
+      "path": "recomputed/PLOT_POINTS.npz",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "recomputed/VALIDATION.json",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "qawm-source:SRC0169",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "qawm-source:SRC0170",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "recomputed/episodes.csv",
+      "role": "reconstructed_copy_or_execution_test; not original experiment log"
+    },
+    {
+      "path": "reference/figure.png",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "reference/figure.pdf",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "reference/figure.svg",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "records/pooled.jsonl.gz",
+      "role": "reconstructed_copy_or_execution_test; not original experiment log"
+    },
+    {
+      "path": "records/no_history.jsonl.gz",
+      "role": "reconstructed_copy_or_execution_test; not original experiment log"
+    },
+    {
+      "path": "records/fixed_precision.jsonl.gz",
+      "role": "reconstructed_copy_or_execution_test; not original experiment log"
+    },
+    {
+      "path": "records/no_allocator.jsonl.gz",
+      "role": "reconstructed_copy_or_execution_test; not original experiment log"
+    },
+    {
+      "path": "records/no_relations.jsonl.gz",
+      "role": "reconstructed_copy_or_execution_test; not original experiment log"
+    },
+    {
+      "path": "records/no_residual.jsonl.gz",
+      "role": "reconstructed_copy_or_execution_test; not original experiment log"
+    },
+    {
+      "path": "records/fixed_h.jsonl.gz",
+      "role": "reconstructed_copy_or_execution_test; not original experiment log"
+    },
+    {
+      "path": "records/fixed_k.jsonl.gz",
+      "role": "reconstructed_copy_or_execution_test; not original experiment log"
+    },
+    {
+      "path": "records/full.jsonl.gz",
+      "role": "reconstructed_copy_or_execution_test; not original experiment log"
+    },
+    {
+      "path": "scorer/isolated_endpoint_public_stop_v126.py",
+      "role": "code_or_validation_tool; generated copies retain reconstruction semantics"
+    },
+    {
+      "path": "scorer/fixed_endpoint_reference_v126.py",
+      "role": "code_or_validation_tool; generated copies retain reconstruction semantics"
+    },
+    {
+      "path": "source/generator.py",
+      "role": "code_or_validation_tool; generated copies retain reconstruction semantics"
+    },
+    {
+      "path": "source/summary.csv",
+      "role": "team_verified_experimental_summary; episode-level copies stored separately"
+    },
+    {
+      "path": "source/VALIDATION.json",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "source/episodes.csv",
+      "role": "reconstructed_copy_or_execution_test; not original experiment log"
+    },
+    {
+      "path": "source/README_zh.txt",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "fonts/DejaVuSans-Bold.ttf",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "fonts/MTCORSVA.TTF",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "fonts/DejaVuSans.ttf",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    }
+  ],
+  "source_catalog": "/root/qawm-source-labels-20261109/SOURCE_CATALOG.json"
+}

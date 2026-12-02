@@ -1,0 +1,179 @@
+{
+  "schema": "isolated-native-contact-coverage-audit-v1",
+  "epoch": 1793554313.5250442,
+  "results": [
+    {
+      "cohort": "contact-motion-excitation-train-v1",
+      "episode_id": "2026112001",
+      "collection_outcome": "error",
+      "safe_public_controls": 22,
+      "scope": "isolated coverage diagnostic only; never labels, inputs or training-admission gate",
+      "full_rate_QA_rows": 8800,
+      "either_finger_contact_ticks": 8504,
+      "both_fingers_contact_ticks": 8355,
+      "support_gap_over10um_ticks": 4131,
+      "airborne_both_finger_contact_ticks": 4131,
+      "minimum_support_gap_um": -0.0016424293550666594,
+      "maximum_support_gap_um": 29.51815009663833,
+      "object_axis_span_um": [
+        19.41155642271042,
+        15.819919099158142,
+        26.073394110426307
+      ],
+      "peak_finger_adhesion_n": 6.351553757682631e-09,
+      "source_status_sha256": "01eef5ab9e70689cdd69e1dc7d9dcbc969673bcfbfec325d2bd4c2c1398aa927"
+    },
+    {
+      "cohort": "contact-motion-excitation-train-v1",
+      "episode_id": "2026112002",
+      "collection_outcome": "error",
+      "safe_public_controls": 0,
+      "scope": "isolated coverage diagnostic only; never labels, inputs or training-admission gate"
+    },
+    {
+      "cohort": "contact-motion-excitation-train-v1",
+      "episode_id": "2026112003",
+      "collection_outcome": "error",
+      "safe_public_controls": 0,
+      "scope": "isolated coverage diagnostic only; never labels, inputs or training-admission gate"
+    },
+    {
+      "cohort": "contact-motion-excitation-train-v1",
+      "episode_id": "2026112004",
+      "collection_outcome": "complete",
+      "safe_public_controls": 32,
+      "scope": "isolated coverage diagnostic only; never labels, inputs or training-admission gate",
+      "full_rate_QA_rows": 12800,
+      "either_finger_contact_ticks": 12800,
+      "both_fingers_contact_ticks": 12800,
+      "support_gap_over10um_ticks": 38,
+      "airborne_both_finger_contact_ticks": 38,
+      "minimum_support_gap_um": -0.002620541362331535,
+      "maximum_support_gap_um": 19.97917230860921,
+      "object_axis_span_um": [
+        9.53255221247673,
+        10.13736709865043,
+        0.008993083611130714
+      ],
+      "peak_finger_adhesion_n": 6.244595183858183e-09,
+      "source_status_sha256": "fdb6d3c7f37d4a59d2e96d0e796d589091976ff6159ee3d9fc107dc635d9ec1f"
+    },
+    {
+      "cohort": "contact-wide-aperture-train-v1",
+      "episode_id": "2026111901",
+      "collection_outcome": "QA_stopped",
+      "safe_public_controls": 9,
+      "scope": "isolated coverage diagnostic only; never labels, inputs or training-admission gate",
+      "full_rate_QA_rows": 3600,
+      "either_finger_contact_ticks": 3600,
+      "both_fingers_contact_ticks": 3600,
+      "support_gap_over10um_ticks": 3600,
+      "airborne_both_finger_contact_ticks": 3600,
+      "minimum_support_gap_um": 20.0013574075894,
+      "maximum_support_gap_um": 33.99761304469029,
+      "object_axis_span_um": [
+        4.794681444764137,
+        2.526465493701835,
+        13.576733181253076
+      ],
+      "peak_finger_adhesion_n": 6.028399624147223e-09,
+      "source_status_sha256": "67d49db2bdfa02a262e5f71f7d3a5c3737a5b3f6a5ccf272af5418c24b3ca70f"
+    },
+    {
+      "cohort": "contact-wide-aperture-train-v1",
+      "episode_id": "2026111902",
+      "collection_outcome": "complete",
+      "safe_public_controls": 32,
+      "scope": "isolated coverage diagnostic only; never labels, inputs or training-admission gate",
+      "full_rate_QA_rows": 12800,
+      "either_finger_contact_ticks": 12800,
+      "both_fingers_contact_ticks": 10859,
+      "support_gap_over10um_ticks": 559,
+      "airborne_both_finger_contact_ticks": 559,
+      "minimum_support_gap_um": -0.0019986121586177048,
+      "maximum_support_gap_um": 19.996762551471445,
+      "object_axis_span_um": [
+        5.261972546577454,
+        6.681877096070821,
+        19.816856365650892
+      ],
+      "peak_finger_adhesion_n": 5.727682186090549e-09,
+      "source_status_sha256": "d29c0c9f89c7d7bfa457033650b795dba1a7f42115125665d791969ae15df4b6"
+    },
+    {
+      "cohort": "contact-wide-aperture-train-v1",
+      "episode_id": "2026111903",
+      "collection_outcome": "complete",
+      "safe_public_controls": 32,
+      "scope": "isolated coverage diagnostic only; never labels, inputs or training-admission gate",
+      "full_rate_QA_rows": 12800,
+      "either_finger_contact_ticks": 5475,
+      "both_fingers_contact_ticks": 5379,
+      "support_gap_over10um_ticks": 0,
+      "airborne_both_finger_contact_ticks": 0,
+      "minimum_support_gap_um": -0.000874216825154855,
+      "maximum_support_gap_um": 7.122385138561224,
+      "object_axis_span_um": [
+        2.4954788386821747,
+        14.124221195288555,
+        6.806978490203619
+      ],
+      "peak_finger_adhesion_n": 6.027202563884418e-09,
+      "source_status_sha256": "9d166cb6f3ad1e68dc0fdb63bc0c61c5c8e580e355d2aaa334e2726f14d7d852"
+    },
+    {
+      "cohort": "contact-wide-aperture-train-v1",
+      "episode_id": "2026111904",
+      "collection_outcome": "complete",
+      "safe_public_controls": 32,
+      "scope": "isolated coverage diagnostic only; never labels, inputs or training-admission gate",
+      "full_rate_QA_rows": 12800,
+      "either_finger_contact_ticks": 4064,
+      "both_fingers_contact_ticks": 3939,
+      "support_gap_over10um_ticks": 0,
+      "airborne_both_finger_contact_ticks": 0,
+      "minimum_support_gap_um": -0.000974409431787215,
+      "maximum_support_gap_um": 0.004865490288929412,
+      "object_axis_span_um": [
+        1.186039298772812,
+        4.351842790129012,
+        0.0006984919309616089
+      ],
+      "peak_finger_adhesion_n": 6.324596242243784e-09,
+      "source_status_sha256": "0acfc5d89e49e114236c2b8ca846f4ea31a6e133885978953856711946c4541f"
+    },
+    {
+      "cohort": "contact-wide-aperture-train-v1",
+      "episode_id": "2026111905",
+      "collection_outcome": "error",
+      "safe_public_controls": 0,
+      "scope": "isolated coverage diagnostic only; never labels, inputs or training-admission gate"
+    },
+    {
+      "cohort": "contact-wide-aperture-train-v1",
+      "episode_id": "2026111906",
+      "collection_outcome": "running",
+      "safe_public_controls": 18,
+      "scope": "isolated coverage diagnostic only; never labels, inputs or training-admission gate",
+      "full_rate_QA_rows": 7200,
+      "either_finger_contact_ticks": 7183,
+      "both_fingers_contact_ticks": 6940,
+      "support_gap_over10um_ticks": 6497,
+      "airborne_both_finger_contact_ticks": 6497,
+      "minimum_support_gap_um": -0.0009703955849388692,
+      "maximum_support_gap_um": 20.836794643470377,
+      "object_axis_span_um": [
+        10.065734386444092,
+        14.450862749981752,
+        20.83551953546703
+      ],
+      "peak_finger_adhesion_n": 6.028884565109649e-09,
+      "source_status_sha256": "dac917a52359f2b599c76165b62f1b32128ef27505412fd7f328538d566aa665"
+    }
+  ],
+  "simulator_truth_isolated_for_diagnostic_audit": true,
+  "exported_as_training_labels": false,
+  "model_inputs_changed": false,
+  "task_success_inferred": false,
+  "training_admission_changed": false
+}

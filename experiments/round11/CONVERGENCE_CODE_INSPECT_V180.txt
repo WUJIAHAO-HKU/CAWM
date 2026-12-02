@@ -1,0 +1,172 @@
+TRAIN_IMPORTS
+1: """Resumable, bounded full neural-model training; no Isaac dependency.
+2: 
+3: Formal budgets are read from the root-owned campaign contract. Development
+4: smokes are separately named and cannot promote a formal checkpoint. A real
+5: optimizer step is counted only after its full effective batch has accumulated.
+6: """
+7: from pathlib import Path
+8: import argparse,dataclasses,hashlib,json,os,random,sys,time,traceback
+9: 
+10: 
+11: def main():
+12:     p=argparse.ArgumentParser()
+13:     for name in ('model-source','runtime','runtime-sha','dataset','dataset-sha','labels','labels-sha','quality','quality-sha','output'):
+14:         p.add_argument('--'+name,required=True)
+15:     p.add_argument('--events');p.add_argument('--events-sha');p.add_argument('--campaign')
+16:     p.add_argument('--model-source-sha')
+17:     p.add_argument('--reward-sidecar');p.add_argument('--reward-sha')
+18:     p.add_argument('--variant',choices=('M0','A1','A2','A3'),default='M0')
+19:     p.add_argument('--variant-source');p.add_argument('--variant-sha')
+20:     p.add_argument('--resume-amendment');p.add_argument('--resume');p.add_argument('--seed',type=int,choices=(0,1,2),required=True)
+21:     p.add_argument('--device',choices=('cpu','cuda'),default='cuda');p.add_argument('--gpu',type=int,default=0)
+22:     p.add_argument('--phase',choices=('grounding','joint'),required=True)
+23:     p.add_argument('--horizon',type=int,choices=(1,5,10),default=1);p.add_argument('--burn-in',type=int,default=3)
+24:     p.add_argument('--max-seconds',type=float,default=7200)
+25:     p.add_argument('--development-only',action='store_true');p.add_argument('--development-updates',type=int,default=1)
+26:     p.add_argument('--development-batch',type=int,default=1)
+27:     p.add_argument('--microbatch',type=int,default=0,help='0 uses the entire effective batch in one batched physics rollout')
+28:     p.add_argument('--initialize-from');p.add_argument('--initialize-from-sha')
+29:     a=p.parse_args();started=time.monotonic();out=Path(a.output).resolve();lease=None
+30:     if a.initialize_from and (a.resume or not a.development_only or (out/'checkpoint.pt').exists()):raise ValueError('Weights-only initial transfer requires a new explicitly nonfinal stage; existing runs use resume')
+31:     out.mkdir(parents=True,exist_ok=bool(a.resume) or bool(a.initialize_from))
+32:     status=dict(phase='setup',pid=os.getpid(),actual_optimizer_updates_this_block=0,actual_motion_updates_this_block=0,
+33:         formal=not a.development_only,complete=False)
+34:     def save_status():
+35:         status['elapsed_s']=time.monotonic()-started
+36:         temp=out/'status.json.tmp';temp.write_text(json.dumps(status,indent=2));temp.replace(out/'status.json')
+37:     save_status()
+38:     try:
+39:         if a.device=='cuda':
+40:             import fcntl,subprocess
+41:             lease=Path(f'/opt/qawm-contact/leases/gpu{a.gpu}.lock').open('a+')
+42:             fcntl.flock(lease,fcntl.LOCK_EX|fcntl.LOCK_NB)
+43:             uuid=subprocess.check_output(['nvidia-smi','-i',str(a.gpu),'--query-gpu=uuid','--format=csv,noheader'],text=True).strip()
+44:             apps=subprocess.check_output(['nvidia-smi','--query-compute-apps=gpu_uuid,pid,used_memory','--format=csv,noheader'],text=True)
+TRAIN_OPTIMIZATION
+256:                                 any_future_weak_COM_target=target_ok,
+257:                                 full_physical_horizon_pass=None,
+258:                                 physical_step_validity=[],
+259:                                 physical_rejected='deferred_to_full_joint_objective',
+260:                                 target_mask_is_training_curation_not_model_input=True)
+261:                             screen_cache[cache_key]=(eligible and qa_ok and target_ok,screen)
+262:                         eligible,screen=screen_cache[cache_key]
+263:                         log.write(json.dumps(dict(type='causal_neural_screen',raw_draw=raw_draws,sample_index=candidate,
+264:                             optimizer_step=int(model.optimizer_steps),eligible=eligible,screen=screen,
+265:                             duplicate_in_current_batch=candidate in indices))+'\n');log.flush()
+266:                         if not eligible:
+267:                             rejected+=1
+268:                             if len(screen_cache)>=len(samples) and sum(int(v[0]) for v in screen_cache.values())<microbatch:break
+269:                             continue
+270:                         if candidate in indices:
+271:                             if len(screen_cache)>=len(samples) and sum(int(v[0]) for v in screen_cache.values())<microbatch:break
+272:                             continue
+273:                     indices.append(candidate)
+274:                 if len(indices)!=microbatch:
+275:                     status['incomplete_screened_batch_indices']=indices
+276:                     break
+277:                 selected=[(data.episodes[samples[index][0]],samples[index][1]) for index in indices]
+278:                 attempts+=1
+279:                 info=dict(attempt=attempts,epoch=epoch,episode_id=[e['entry']['episode_id'] for e,_ in selected],sample_indices=indices,
+280:                     frame_or_start=[v for _,v in selected],physical_microbatch=microbatch,
+281:                     phase_key=phase_key,phase_updates=counts[phase_key],effective_batch_pending=pending,
+282:                     geometry_weight=geometry_weight(recipe,phase_key,counts[phase_key]),
+283:                     phase_learning_rates=[dict(role=g['qawm_role'],lr=g['lr']) for g in optimizer.param_groups])
+284:                 status.update(phase='forward',current=info,actual_optimizer_updates_this_block=actual_block);save_status()
+285:                 model.train()
+286:                 weights=DEFAULT_WEIGHTS.copy();weights['raw_neural_CAD_nonpenetration']=info['geometry_weight']
+287:                 if a.phase=='grounding':
+288:                     episode=batch_windows(selected,0,0)
+289:                     loss,stats=grounding_objective(model,episode,0,0,device,weights);motion=None
+290:                 else:
+291:                     episode=batch_windows(selected,a.burn_in,a.horizon)
+292:                     loss,motion,stats=full_joint_objective(model,episode,0,a.burn_in,a.horizon,device,weights)
+293:                 info['stats']=stats
+294:                 if loss is None:
+295:                     rejected+=1;info['rejected']=stats['rejected'];log.write(json.dumps(info)+'\n');log.flush();save_status();continue
+296:                 if not bool(torch.isfinite(loss)):raise RuntimeError('Nonfinite joint loss; no optimizer step committed')
+297:                 status['phase']='backward';save_status();(loss*(microbatch/batch)).backward();pending+=microbatch;pending_rows.append(info)
+298:                 if pending<batch:
+299:                     log.write(json.dumps(dict(**info,accumulated_not_optimizer_update=True))+'\n');log.flush();continue
+300:                 named=list(model.named_parameters());evidence={};before={n:p.detach().clone() for n,p in named}
+301:                 for n,param in named:
+302:                     if param.grad is not None and not bool(torch.isfinite(param.grad).all()):raise RuntimeError('Nonfinite gradient:'+n)
+303:                     group=n.split('.')[0];g=evidence.setdefault(group,dict(tensors=0,nonzero_gradient_tensors=0,changed_tensors=0,gradient_abs_max=0.))
+304:                     g['tensors']+=1
+305:                     if param.grad is not None:
+306:                         mx=float(param.grad.detach().abs().max());g['gradient_abs_max']=max(g['gradient_abs_max'],mx);g['nonzero_gradient_tensors']+=int(mx>0)
+307:                 if not any(e['nonzero_gradient_tensors'] for e in evidence.values()):raise RuntimeError('Zero-gradient batch cannot count as training')
+308:                 torch.nn.utils.clip_grad_norm_(model.parameters(),recipe['gradient_clip_norm'])
+309:                 optimizer.step()
+310:                 for n,param in named:evidence[n.split('.')[0]]['changed_tensors']+=int(not torch.equal(before[n],param.detach()))
+311:                 optimizer.zero_grad(set_to_none=True);pending=0;pending_rows=[];counts[phase_key]+=1;actual_block+=1;empty_epochs=0;screen_cache.clear()
+312:                 model.optimizer_steps.add_(1)
+313:                 if a.phase=='grounding':model.perception_optimizer_steps.add_(1)
+314:                 else:model.world_optimizer_steps.add_(1)
+315:                 update=dict(**info,optimizer_committed=True,phase_updates_after=counts[phase_key],evidence=evidence,
+316:                     total_optimizer_steps=int(model.optimizer_steps),world_optimizer_steps=int(model.world_optimizer_steps),
+317:                     perception_optimizer_steps=int(model.perception_optimizer_steps),elapsed_s=time.monotonic()-started,
+318:                     motion_gradient_attribution='joint loss route; no claim of isolated motion-only per-module gradients')
+319:                 log.write(json.dumps(update)+'\n');log.flush();checkpoint()
+320:                 status.update(phase='optimizer_completed',phase_updates=counts,actual_optimizer_updates_this_block=actual_block,
+321:                     actual_motion_updates_this_block=actual_block if a.phase=='joint' else 0,rejected_samples=rejected,last_gradient_evidence=evidence);save_status()
+322:         checkpoint()
+323:         status.update(phase='complete' if counts[phase_key]>=target else 'bounded_incomplete',complete=counts[phase_key]>=target,
+324:             phase_updates=counts,pending_effective_batch_samples=pending,rejected_samples=rejected,checkpoint_sha256=sha(out/'checkpoint.pt'),
+325:             initial_this_phase=initial_this_phase,stop_reason='budget_complete' if counts[phase_key]>=target else 'owned_time_bound_or_neural_readiness',
+326:             raw_sampler_draws_this_block=raw_draws,
+327:             control_qualified=False,orientation_qualified=bool(model.orientation_qualified));save_status()
+328:     except BaseException as error:
+329:         status.update(phase='failed',error=repr(error),traceback=traceback.format_exc());save_status();raise
+330:     finally:
+331:         if lease is not None:
+332:             import fcntl
+333:             fcntl.flock(lease,fcntl.LOCK_UN);lease.close()
+334: 
+335: 
+336: if __name__=='__main__':main()
+337: 
+338: 
+PROJECTION
+59: def project_points(points, intrinsic, camera_to_world):
+60:     camera=torch.einsum('bvji,bvkj->bvki',camera_to_world[:,:,:3,:3],
+61:                         points[:,None]-camera_to_world[:,:,:3,3][:,:,None])
+62:     image=torch.einsum('bvij,bvkj->bvki',intrinsic,camera)
+63:     return image[...,:2]/image[...,2:3].clamp_min(1e-9),camera[...,2]
+64: 
+65: 
+66: @dataclass
+67: class VisualBelief(Belief):
+68:     node_visual: Tensor|None=None
+69:     edge_visual: Tensor|None=None
+70:     velocity_valid: Tensor|None=None
+71:     fresh_geometry_valid: Tensor|None=None
+72:     event_logits: Tensor|None=None
+73:     predicted_visibility_logits: Tensor|None=None
+74:     keypoint_pixels: Tensor|None=None
+75:     heatmap_logits: Tensor|None=None
+76:     visibility_logits: Tensor|None=None
+77:     orientation_raw: Tensor|None=None
+78:     object_last_measurement_position_m: Tensor|None=None
+79:     object_measurement_age_steps: Tensor|None=None
+80:     object_last_measurement_quaternion_wxyz: Tensor|None=None
+81:     object_orientation_age_steps: Tensor|None=None
+82: 
+QAT_ROWS QAT-base 169
+QAT_HEAD {'attempt': 978, 'actual_paired_optimizer_updates': 168, 'H': 10, 'candidate_actions_sha256': 'de58f707f32ce2b4bff13b0d9fdbe55d4603b4b54499da27139f86c98e2c72c8', 'matched_data_and_candidate_order': True, 'elapsed_s': 6714.506821103394}
+QAT_KEYS ['attempt', 'actual_paired_optimizer_updates', 'H', 'samples', 'candidate_actions_sha256', 'candidate_actions', 'components', 'evidence', 'matched_data_and_candidate_order', 'elapsed_s']
+evidence {'ordinary': {'vision': {'tensors': 14, 'nonzero_tensors': 14, 'max_abs': 69.07847595214844, 'changed_tensors': 14}, 'graph': {'tensors': 36, 'nonzero_tensors': 36, 'max_abs': 11.17148208618164, 'changed_tensors': 36}, 'fusion': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 0.6800020933151245, 'changed_tensors': 4}, 'posterior': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 0.4086416959762573, 'changed_tensors': 4}, 'imagination': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 6.0848894119262695, 'changed_tensors': 4}, 'contact_head': {'tensors': 2, 'nonzero_tensors': 2, 'max_abs': 12.051666259765625, 'changed_tensors': 2}, 'event_head': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 22.579853057861328, 'changed_tensors': 4}, 'reward_head': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 0.6601585149765015, 'changed_tensors': 4}, 'uncertainty_head': {'tensors': 2, 'nonzero_tensors': 2, 'max_abs': 0.882017970085144, 'changed_tensors': 2}, 'residual_head': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 2.9304285049438477, 'changed_tensors': 4}, 'orientation_head': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 27.484100341796875, 'changed_tensors': 4}, 'visibility_head': {'tensors': 2, 'nonzero_tensors': 2, 'max_abs': 0.005625471938401461, 'changed_tensors': 2}, 'node_roi_project': {'tensors': 2, 'nonzero_tensors': 2, 'max_abs': 8.099921226501465, 'changed_tensors': 2}, 'edge_roi_project': {'tensors': 2, 'nonzero_tensors': 2, 'max_abs': 1.7894198894500732, 'changed_tensors': 2}, 'node_prior': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 1.850780963897705, 'changed_tensors': 4}, 'edge_prior': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 0.24657495319843292, 'changed_tensors': 4}, 'measurement_visibility_head': {'tensors': 2, 'nonzero_tensors': 2, 'max_abs': 0.025425013154745102, 'changed_tensors': 2}, 'residual_load_adapter': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 53.43413543701172, 'changed_tensors': 4}}, 'contact': {'vision': {'tensors': 14, 'nonzero_tensors': 14, 'max_abs': 59.02463912963867, 'changed_tensors': 14}, 'graph': {'tensors': 36, 'nonzero_tensors': 36, 'max_abs': 7.218371391296387, 'changed_tensors': 36}, 'fusion': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 0.11761428415775299, 'changed_tensors': 4}, 'posterior': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 0.2600632607936859, 'changed_tensors': 4}, 'imagination': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 4.036221504211426, 'changed_tensors': 4}, 'contact_head': {'tensors': 2, 'nonzero_tensors': 2, 'max_abs': 7.954862594604492, 'changed_tensors': 2}, 'event_head': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 12.471335411071777, 'changed_tensors': 4}, 'reward_head': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 0.6947160363197327, 'changed_tensors': 4}, 'uncertainty_head': {'tensors': 2, 'nonzero_tensors': 2, 'max_abs': 1.07260262966156, 'changed_tensors': 2}, 'residual_head': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 2.7459747791290283, 'changed_tensors': 4}, 'orientation_head': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 21.97491455078125, 'changed_tensors': 4}, 'visibility_head': {'tensors': 2, 'nonzero_tensors': 2, 'max_abs': 0.005813695956021547, 'changed_tensors': 2}, 'node_roi_project': {'tensors': 2, 'nonzero_tensors': 2, 'max_abs': 5.7568254470825195, 'changed_tensors': 2}, 'edge_roi_project': {'tensors': 2, 'nonzero_tensors': 2, 'max_abs': 1.3274743556976318, 'changed_tensors': 2}, 'node_prior': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 1.2616767883300781, 'changed_tensors': 4}, 'edge_prior': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 0.1770978420972824, 'changed_tensors': 4}, 'measurement_visibility_head': {'tensors': 2, 'nonzero_tensors': 2, 'max_abs': 0.02503097988665104, 'changed_tensors': 2}, 'residual_load_adapter': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 46.746726989746094, 'changed_tensors': 4}}}
+COMPONENT_META {'kind': 'task', 'profile': 'FP16', 'recipe': 'ordinary', 'loss': 77.19324493408203, 'motion_loss': 66.69410705566406, 'loss_coefficient': 0.5, 'shared_loss_scale': 8.0, 'physics_valid_windows': 4, 'physics_valid_controls': 40, 'teacher_finger_near_offsets': 30}
+QAT_HEAD {'attempt': 980, 'actual_paired_optimizer_updates': 169, 'H': 1, 'candidate_actions_sha256': '3b0679658162279128613cbb00a448738d5ed196f505c56378c63e30c97df206', 'matched_data_and_candidate_order': True, 'elapsed_s': 6786.716259494424}
+QAT_KEYS ['attempt', 'actual_paired_optimizer_updates', 'H', 'samples', 'candidate_actions_sha256', 'candidate_actions', 'components', 'evidence', 'matched_data_and_candidate_order', 'elapsed_s']
+evidence {'ordinary': {'vision': {'tensors': 14, 'nonzero_tensors': 14, 'max_abs': 12.80771255493164, 'changed_tensors': 14}, 'graph': {'tensors': 36, 'nonzero_tensors': 36, 'max_abs': 6.439598083496094, 'changed_tensors': 36}, 'fusion': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 1.7543531656265259, 'changed_tensors': 4}, 'posterior': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 0.7592213153839111, 'changed_tensors': 4}, 'imagination': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 2.146530866622925, 'changed_tensors': 4}, 'contact_head': {'tensors': 2, 'nonzero_tensors': 2, 'max_abs': 0.6141306161880493, 'changed_tensors': 2}, 'event_head': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 1.8318456411361694, 'changed_tensors': 4}, 'reward_head': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 5.2611494064331055, 'changed_tensors': 4}, 'uncertainty_head': {'tensors': 2, 'nonzero_tensors': 2, 'max_abs': 0.0014503851998597383, 'changed_tensors': 2}, 'residual_head': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 0.24454239010810852, 'changed_tensors': 4}, 'orientation_head': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 16.899049758911133, 'changed_tensors': 4}, 'visibility_head': {'tensors': 2, 'nonzero_tensors': 2, 'max_abs': 0.006720021367073059, 'changed_tensors': 2}, 'node_roi_project': {'tensors': 2, 'nonzero_tensors': 2, 'max_abs': 3.455402374267578, 'changed_tensors': 2}, 'edge_roi_project': {'tensors': 2, 'nonzero_tensors': 2, 'max_abs': 1.1011111736297607, 'changed_tensors': 2}, 'node_prior': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 0.5307528972625732, 'changed_tensors': 4}, 'edge_prior': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 0.09025473147630692, 'changed_tensors': 4}, 'measurement_visibility_head': {'tensors': 2, 'nonzero_tensors': 2, 'max_abs': 0.025926776230335236, 'changed_tensors': 2}, 'residual_load_adapter': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 3.741175889968872, 'changed_tensors': 4}}, 'contact': {'vision': {'tensors': 14, 'nonzero_tensors': 14, 'max_abs': 12.677746772766113, 'changed_tensors': 14}, 'graph': {'tensors': 36, 'nonzero_tensors': 36, 'max_abs': 6.82340145111084, 'changed_tensors': 36}, 'fusion': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 0.068036288022995, 'changed_tensors': 4}, 'posterior': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 0.18139688670635223, 'changed_tensors': 4}, 'imagination': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 2.3025665283203125, 'changed_tensors': 4}, 'contact_head': {'tensors': 2, 'nonzero_tensors': 2, 'max_abs': 0.962733805179596, 'changed_tensors': 2}, 'event_head': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 3.197899341583252, 'changed_tensors': 4}, 'reward_head': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 5.408670425415039, 'changed_tensors': 4}, 'uncertainty_head': {'tensors': 2, 'nonzero_tensors': 2, 'max_abs': 0.0020763555075973272, 'changed_tensors': 2}, 'residual_head': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 1.2991491556167603, 'changed_tensors': 4}, 'orientation_head': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 13.765942573547363, 'changed_tensors': 4}, 'visibility_head': {'tensors': 2, 'nonzero_tensors': 2, 'max_abs': 0.007062307558953762, 'changed_tensors': 2}, 'node_roi_project': {'tensors': 2, 'nonzero_tensors': 2, 'max_abs': 4.264607906341553, 'changed_tensors': 2}, 'edge_roi_project': {'tensors': 2, 'nonzero_tensors': 2, 'max_abs': 1.4183605909347534, 'changed_tensors': 2}, 'node_prior': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 0.5657712817192078, 'changed_tensors': 4}, 'edge_prior': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 0.14188089966773987, 'changed_tensors': 4}, 'measurement_visibility_head': {'tensors': 2, 'nonzero_tensors': 2, 'max_abs': 0.026083581149578094, 'changed_tensors': 2}, 'residual_load_adapter': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 8.152198791503906, 'changed_tensors': 4}}}
+COMPONENT_META {'kind': 'task', 'profile': 'FP16', 'recipe': 'ordinary', 'loss': 9.70384407043457, 'motion_loss': 1.1460933685302734, 'loss_coefficient': 0.5, 'shared_loss_scale': 8.0, 'physics_valid_windows': 4, 'physics_valid_controls': 4, 'teacher_finger_near_offsets': 1}
+QAT_ROWS QAT-continue 4
+QAT_HEAD {'attempt': 1010, 'actual_paired_optimizer_updates': 172, 'H': 1, 'candidate_actions_sha256': '70f3a0f8fed954277a6441994123600fb3dc19063ba655be7e9ab7706ca448d0', 'matched_data_and_candidate_order': True, 'elapsed_s': 971.3128573745489}
+QAT_KEYS ['attempt', 'actual_paired_optimizer_updates', 'H', 'samples', 'candidate_actions_sha256', 'candidate_actions', 'components', 'evidence', 'matched_data_and_candidate_order', 'elapsed_s']
+evidence {'ordinary': {'vision': {'tensors': 14, 'nonzero_tensors': 14, 'max_abs': 36.12965393066406, 'changed_tensors': 14}, 'graph': {'tensors': 36, 'nonzero_tensors': 36, 'max_abs': 1.1172151565551758, 'changed_tensors': 36}, 'fusion': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 0.019762901589274406, 'changed_tensors': 4}, 'posterior': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 0.05209594964981079, 'changed_tensors': 4}, 'imagination': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 0.28254401683807373, 'changed_tensors': 4}, 'contact_head': {'tensors': 2, 'nonzero_tensors': 2, 'max_abs': 0.9189800024032593, 'changed_tensors': 2}, 'event_head': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 1.3355106115341187, 'changed_tensors': 4}, 'reward_head': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 2.2718582153320312, 'changed_tensors': 4}, 'uncertainty_head': {'tensors': 2, 'nonzero_tensors': 2, 'max_abs': 0.016869811341166496, 'changed_tensors': 2}, 'residual_head': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 0.7507284879684448, 'changed_tensors': 4}, 'orientation_head': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 74.36979675292969, 'changed_tensors': 4}, 'visibility_head': {'tensors': 2, 'nonzero_tensors': 2, 'max_abs': 0.001504362327978015, 'changed_tensors': 2}, 'node_roi_project': {'tensors': 2, 'nonzero_tensors': 2, 'max_abs': 0.3963388204574585, 'changed_tensors': 2}, 'edge_roi_project': {'tensors': 2, 'nonzero_tensors': 2, 'max_abs': 0.15481221675872803, 'changed_tensors': 2}, 'node_prior': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 0.06634706258773804, 'changed_tensors': 4}, 'edge_prior': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 0.026763916015625, 'changed_tensors': 4}, 'measurement_visibility_head': {'tensors': 2, 'nonzero_tensors': 2, 'max_abs': 0.02897074446082115, 'changed_tensors': 2}, 'residual_load_adapter': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 11.08010196685791, 'changed_tensors': 4}}, 'contact': {'vision': {'tensors': 14, 'nonzero_tensors': 14, 'max_abs': 34.85715866088867, 'changed_tensors': 14}, 'graph': {'tensors': 36, 'nonzero_tensors': 36, 'max_abs': 3.451899766921997, 'changed_tensors': 36}, 'fusion': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 0.014105645008385181, 'changed_tensors': 4}, 'posterior': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 0.016303369775414467, 'changed_tensors': 4}, 'imagination': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 0.7359064221382141, 'changed_tensors': 4}, 'contact_head': {'tensors': 2, 'nonzero_tensors': 2, 'max_abs': 0.8987049460411072, 'changed_tensors': 2}, 'event_head': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 0.8653224110603333, 'changed_tensors': 4}, 'reward_head': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 2.433023691177368, 'changed_tensors': 4}, 'uncertainty_head': {'tensors': 2, 'nonzero_tensors': 2, 'max_abs': 0.01689680851995945, 'changed_tensors': 2}, 'residual_head': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 0.7556796669960022, 'changed_tensors': 4}, 'orientation_head': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 76.95777893066406, 'changed_tensors': 4}, 'visibility_head': {'tensors': 2, 'nonzero_tensors': 2, 'max_abs': 0.001970102544873953, 'changed_tensors': 2}, 'node_roi_project': {'tensors': 2, 'nonzero_tensors': 2, 'max_abs': 1.2529107332229614, 'changed_tensors': 2}, 'edge_roi_project': {'tensors': 2, 'nonzero_tensors': 2, 'max_abs': 0.2808471918106079, 'changed_tensors': 2}, 'node_prior': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 0.13517223298549652, 'changed_tensors': 4}, 'edge_prior': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 0.03338630497455597, 'changed_tensors': 4}, 'measurement_visibility_head': {'tensors': 2, 'nonzero_tensors': 2, 'max_abs': 0.027821389958262444, 'changed_tensors': 2}, 'residual_load_adapter': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 10.818902969360352, 'changed_tensors': 4}}}
+COMPONENT_META {'kind': 'task', 'profile': 'FP16', 'recipe': 'ordinary', 'loss': 5.366783142089844, 'motion_loss': 1.3412878513336182, 'loss_coefficient': 0.5, 'shared_loss_scale': 8.0, 'physics_valid_windows': 4, 'physics_valid_controls': 4, 'teacher_finger_near_offsets': 2}
+QAT_HEAD {'attempt': 1011, 'actual_paired_optimizer_updates': 173, 'H': 5, 'candidate_actions_sha256': '67768b78c56f713add1e16bb886ca179a68ec6459a1136d744a0a354d50efe8b', 'matched_data_and_candidate_order': True, 'elapsed_s': 1328.6321093067527}
+QAT_KEYS ['attempt', 'actual_paired_optimizer_updates', 'H', 'samples', 'candidate_actions_sha256', 'candidate_actions', 'components', 'evidence', 'matched_data_and_candidate_order', 'elapsed_s']
+evidence {'ordinary': {'vision': {'tensors': 14, 'nonzero_tensors': 14, 'max_abs': 54.09614562988281, 'changed_tensors': 14}, 'graph': {'tensors': 36, 'nonzero_tensors': 36, 'max_abs': 2.0770630836486816, 'changed_tensors': 36}, 'fusion': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 0.1307547688484192, 'changed_tensors': 4}, 'posterior': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 0.09717652946710587, 'changed_tensors': 4}, 'imagination': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 0.8558298349380493, 'changed_tensors': 4}, 'contact_head': {'tensors': 2, 'nonzero_tensors': 2, 'max_abs': 0.8572924137115479, 'changed_tensors': 2}, 'event_head': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 2.842522144317627, 'changed_tensors': 4}, 'reward_head': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 5.078021049499512, 'changed_tensors': 4}, 'uncertainty_head': {'tensors': 2, 'nonzero_tensors': 2, 'max_abs': 0.011960061267018318, 'changed_tensors': 2}, 'residual_head': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 0.682125985622406, 'changed_tensors': 4}, 'orientation_head': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 12.732537269592285, 'changed_tensors': 4}, 'visibility_head': {'tensors': 2, 'nonzero_tensors': 2, 'max_abs': 0.006634588353335857, 'changed_tensors': 2}, 'node_roi_project': {'tensors': 2, 'nonzero_tensors': 2, 'max_abs': 1.3051594495773315, 'changed_tensors': 2}, 'edge_roi_project': {'tensors': 2, 'nonzero_tensors': 2, 'max_abs': 0.26952746510505676, 'changed_tensors': 2}, 'node_prior': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 0.3095245659351349, 'changed_tensors': 4}, 'edge_prior': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 0.07209587097167969, 'changed_tensors': 4}, 'measurement_visibility_head': {'tensors': 2, 'nonzero_tensors': 2, 'max_abs': 0.02297261729836464, 'changed_tensors': 2}, 'residual_load_adapter': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 13.148545265197754, 'changed_tensors': 4}}, 'contact': {'vision': {'tensors': 14, 'nonzero_tensors': 14, 'max_abs': 56.107330322265625, 'changed_tensors': 14}, 'graph': {'tensors': 36, 'nonzero_tensors': 36, 'max_abs': 2.2160167694091797, 'changed_tensors': 36}, 'fusion': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 0.11633773893117905, 'changed_tensors': 4}, 'posterior': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 0.06060289591550827, 'changed_tensors': 4}, 'imagination': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 0.34744197130203247, 'changed_tensors': 4}, 'contact_head': {'tensors': 2, 'nonzero_tensors': 2, 'max_abs': 1.2659159898757935, 'changed_tensors': 2}, 'event_head': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 4.430881500244141, 'changed_tensors': 4}, 'reward_head': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 5.201282978057861, 'changed_tensors': 4}, 'uncertainty_head': {'tensors': 2, 'nonzero_tensors': 2, 'max_abs': 0.01266651414334774, 'changed_tensors': 2}, 'residual_head': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 0.6100401282310486, 'changed_tensors': 4}, 'orientation_head': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 16.498924255371094, 'changed_tensors': 4}, 'visibility_head': {'tensors': 2, 'nonzero_tensors': 2, 'max_abs': 0.006995106115937233, 'changed_tensors': 2}, 'node_roi_project': {'tensors': 2, 'nonzero_tensors': 2, 'max_abs': 0.5552098751068115, 'changed_tensors': 2}, 'edge_roi_project': {'tensors': 2, 'nonzero_tensors': 2, 'max_abs': 0.16066378355026245, 'changed_tensors': 2}, 'node_prior': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 0.14813728630542755, 'changed_tensors': 4}, 'edge_prior': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 0.09153632819652557, 'changed_tensors': 4}, 'measurement_visibility_head': {'tensors': 2, 'nonzero_tensors': 2, 'max_abs': 0.02292376384139061, 'changed_tensors': 2}, 'residual_load_adapter': {'tensors': 4, 'nonzero_tensors': 4, 'max_abs': 11.96701431274414, 'changed_tensors': 4}}}
+COMPONENT_META {'kind': 'task', 'profile': 'FP16', 'recipe': 'ordinary', 'loss': 6.943930625915527, 'motion_loss': 0.830747127532959, 'loss_coefficient': 0.5, 'shared_loss_scale': 8.0, 'physics_valid_windows': 4, 'physics_valid_controls': 20, 'teacher_finger_near_offsets': 10}

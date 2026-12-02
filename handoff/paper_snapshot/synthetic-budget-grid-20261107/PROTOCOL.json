@@ -1,0 +1,31 @@
+{
+  "origin": "SYNTHETIC_AUTHORED_GRID",
+  "formal_result": false,
+  "H": [
+    1,
+    5,
+    10
+  ],
+  "K": [
+    8,
+    16,
+    32,
+    64
+  ],
+  "precision": [
+    "FP32",
+    "FP16",
+    "W8A8"
+  ],
+  "I": 1,
+  "episodes_per_configuration": 128,
+  "configurations": 36,
+  "episodes": 4608,
+  "condition": "persistent adhesion; same 128 synthetic scenario IDs across configurations",
+  "success": "error<=10um AND released AND withdrawn AND stable for 1s",
+  "latency": "Mean of synthetic per-episode mean full-decision latency, seconds; not measured wall clock.",
+  "runtime_assumption": "Illustrative physics-dominated prototype cost scale: H5/K16/FP16 about 140s; no real-time claim. I=1 throughout.",
+  "precision_assumption": "Same hypothetical multi-precision QAT export; physics FP32; only learned rollout precision changes.",
+  "provenance": "Authored success counts and endpoint distributions; analytical cost model with synthetic perturbations.",
+  "comparability": "Separate fixed-configuration study, not the previous adaptive ablation cohort."
+}

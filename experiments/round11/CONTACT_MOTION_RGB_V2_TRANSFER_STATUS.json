@@ -1,0 +1,76 @@
+{
+  "phase": "all_outcomes_staged",
+  "pending": [],
+  "transferred": [
+    {
+      "phase": "public_RGB_TRAIN_shard_transferred",
+      "episode_id": "2026112001",
+      "hashes": {
+        "dataset/manifest.json": "01c3212b86e8a1ead1997f11e5c577029a3e8421580f733d39f605c59d9d4768",
+        "dataset/episode-2026112001.pt": "3b7674743922ade233127168520811879999939790ac05a2349d17ad39831f87",
+        "targets/manifest.json": "40d81937410dae451d9c9177d4d883117d9ef3635c58d5a7b69ce2dfb64cad0b",
+        "targets/episode-2026112001-labels.pt": "0118a664d3164312ac12eef585b428990ec78b1556914e7ec41d340545a51349",
+        "targets/episode-2026112001-sensor.json": "863a1baee3ae673a098e0a28718c1abd8acf4612de2b21cf363d01ce8cd0c324",
+        "targets/episode-2026112001-fit-report.json": "25a5fc77dac5aaf1025e77708cb799280d5b04d7a763d6c4b9672cff2d59c02c",
+        "targets/visual-attachment.pt": "4b57f8e75d221fc161c65e7304fa95c083996ba85bebe834140b12b2b98a2c62",
+        "targets/scalar-rewards.pt": "86d20c0fa291b6ee86e602370aa32025704ef398a01950635bac803a3b618029",
+        "targets/TARGETS_READY.json": "788c4f8b43dde092450dc82c2989cc17eecab5e57e0d4559872b12f1fed2a715"
+      },
+      "safe_transitions": 22,
+      "fitted_frames": 14,
+      "visual_attachment": {
+        "positive_windows": 2,
+        "semantics": "weak temporal visual co-motion with ANY finger; no physical contact/adhesion coefficient truth",
+        "uncertainty_rule": "four causal RGB fits; displacement>6sigma, relative drift<=3sigma; ambiguous finger identity retained"
+      },
+      "source": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/contact-motion-excitation-train-v1",
+      "allowed": "Separate world-model dynamics staging; not a successful-action demonstration",
+      "private_data_copied": false,
+      "current_training_dataset_modified": false,
+      "epoch": 1793552561.842759
+    },
+    {
+      "phase": "public_RGB_TRAIN_shard_transferred",
+      "episode_id": "2026112004",
+      "hashes": {
+        "dataset/manifest.json": "1c8e09c9f1fff8f5445f7a82799dda7027ca18c8c004bc566ab393a603892305",
+        "dataset/episode-2026112004.pt": "8d0aa590694adf51a1d512b2d6bdc462765e1e65505d1684c8821e3aa94ec88d",
+        "targets/manifest.json": "a8777cca4ea7ca075e3ca129138b88e3da8be69140d1c646cbfbb3a34810a3f9",
+        "targets/episode-2026112004-labels.pt": "7d0c8223b52f2eda542702ab4ba8fc7f4319cc5bc3f74a857eac7d1e0c1eed4a",
+        "targets/episode-2026112004-sensor.json": "3057e9860073d7df4791b74c0e93ea8a8e6cb2c5388eb150cbb827ce5a65a3a2",
+        "targets/episode-2026112004-fit-report.json": "09850e72838e5b6399617d53788ed1ad034660d2ddca3b765578693cc0d1d90d",
+        "targets/visual-attachment.pt": "ffaf50339d7dfc5d279fccf4bedea5c8e18929d9db232f14c458effeeb2187df",
+        "targets/scalar-rewards.pt": "ce7c049ca5983e95daee18655bcd483e2ed5f87ff243461e38bc842059df5708",
+        "targets/TARGETS_READY.json": "918e59a6afa3b4aeab72d41151560cd852b78371261bea45e7367a8637a52545"
+      },
+      "safe_transitions": 32,
+      "fitted_frames": 25,
+      "visual_attachment": {
+        "positive_windows": 0,
+        "semantics": "weak temporal visual co-motion with ANY finger; no physical contact/adhesion coefficient truth",
+        "uncertainty_rule": "four causal RGB fits; displacement>6sigma, relative drift<=3sigma; ambiguous finger identity retained"
+      },
+      "source": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/contact-motion-excitation-train-v1",
+      "allowed": "Separate world-model dynamics staging; not a successful-action demonstration",
+      "private_data_copied": false,
+      "current_training_dataset_modified": false,
+      "epoch": 1793553916.4345918
+    }
+  ],
+  "preserved_failures": [
+    {
+      "seed": 2026112002,
+      "phase": "collection_failed_preserved"
+    },
+    {
+      "seed": 2026112003,
+      "phase": "collection_failed_preserved"
+    }
+  ],
+  "current_training_dataset_modified": false,
+  "admitted_to_training": false,
+  "final_census_and_matched_recipe_amendment_required": true,
+  "epoch": 1793553916.454436,
+  "pid": 39768,
+  "private_simulator_data_copied": false
+}

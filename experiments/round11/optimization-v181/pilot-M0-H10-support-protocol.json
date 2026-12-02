@@ -1,0 +1,176 @@
+{
+  "schema": "qawm-full-neural-joint-training-v5",
+  "architecture": "qawm-contact-full-neural-visual-graph-state-v5",
+  "variant_id": "M0",
+  "architecture_config": {
+    "type": "shared depthwise-pointwise residual",
+    "channels": 64,
+    "depthwise_kernel": 5,
+    "depthwise_dilation": 2,
+    "depthwise_padding": 4,
+    "depthwise_groups": 64,
+    "pointwise_kernel": 1,
+    "pointwise_zero_initialized": true,
+    "feature_map_size_at_512": 32,
+    "input_feature_stride": 16,
+    "heatmap_receptive_field_px": 221,
+    "raw_feature_ROI_retained": true,
+    "added_parameters": 5824,
+    "observation_estimator": "pixel-reprojection GN triangulation, static planar RGB marker and elapsed-measurement kinematics; v5",
+    "marker_layer_offset_m": 1.5e-07,
+    "goal_XY_source": "neural visible RGB pixels only",
+    "missing_object_velocity": "retained estimate with false current evidence; no fabricated zero",
+    "reacquired_velocity": "difference of actual last fresh measurements over their actual elapsed steps"
+  },
+  "variant_source": null,
+  "variant_helper_sha256": null,
+  "initialization": "Explicit strict full-model weights-only transfer from short-trajectory pretraining; joint training on frozen complete-task snapshot",
+  "seed": 0,
+  "formal": false,
+  "phase": "joint",
+  "H": 10,
+  "burn_in": 3,
+  "effective_batch": 4,
+  "target_phase_updates": 101,
+  "physical_microbatch": 4,
+  "grounding_observed_history_frames": 0,
+  "horizon_completion": "all computed physical steps and QA transitions must pass full H; no truncated-prefix update counted as H5/H10",
+  "cheap_screening": "current/past neural geometry+consecutive velocity only, every raw draw logged; accepted windows recomputed as true batchedB4",
+  "geometry_auxiliary": "raw neural COM/q CAD nonpenetration, original2um normalization; grounding curriculum0x500 then linear to1; joint1; no fitted pose replacement",
+  "training_recipe_sha256": "b3a1e855a3cd78d20e7a8a45740e192095bf668e681390439e949fa64163c5f7",
+  "training_recipe": {
+    "schema": "qawm-full-neural-curriculum-recipe-v1",
+    "initialization": "Declared matched5000-grounding+100H1+100H5 pretraining; weights-only task fine-tuning. A1/A3 controlled removal from M0 parent; A2 own equally pretrained graph replacement.",
+    "optimizer": "AdamW",
+    "weight_decay": 0.0001,
+    "gradient_clip_norm": 10.0,
+    "grounding": {
+      "updates": 5000,
+      "effective_batch": 16,
+      "vision_learning_rate": 0.0003,
+      "other_learning_rate": 0.0001,
+      "geometry_zero_updates": 500,
+      "geometry_ramp_updates": 500,
+      "geometry_final_weight": 1.0
+    },
+    "joint": {
+      "updates_per_horizon": 100,
+      "horizons": [
+        1,
+        5,
+        10
+      ],
+      "effective_batch": 4,
+      "vision_learning_rate": 1e-05,
+      "other_learning_rate": 0.0001,
+      "geometry_weight": 1.0,
+      "all_active_learned_modules_trainable": true,
+      "whole_physical_horizon_required": true
+    },
+    "phase_learning_rate_application": "after optional optimizer.load_state_dict; record restored and effective groups",
+    "geometry_curriculum_counter": "completed grounding optimizer updates; no reset at owned-block resume",
+    "network_architecture_unchanged": true,
+    "other_visual_corner_NLL_event_reward_belief_losses_retained": true,
+    "stereo_reprojection_gate_px": 3.0,
+    "coordinate_loss_weight": 0.00390625,
+    "coordinate_weight_semantics": "Squared16px decoder-cell units; no measurement-NLL or geometric-gate change",
+    "current_stage": "Fixed10 full-task small-data comparison; same100updates perH1/H5/H10 andB4 for all variants"
+  },
+  "optimizer": "AdamW",
+  "learning_rate": 0.0001,
+  "vision_learning_rate": 1e-05,
+  "weight_decay": 0.0001,
+  "loss_weights": {
+    "heatmap": 1.0,
+    "coordinate": 0.00390625,
+    "visibility": 1.0,
+    "current_corners": 1.0,
+    "current_uncertainty_nll": 0.01,
+    "raw_neural_CAD_nonpenetration": 1.0,
+    "motion_COM": 1.0,
+    "motion_corners": 1.0,
+    "public_robot": 1.0,
+    "visible_events": 1.0,
+    "reward": 1.0,
+    "belief_consistency": 1.0,
+    "residual_regularization": 0.01,
+    "future_uncertainty_nll": 0.01,
+    "future_measurement_availability": 1.0
+  },
+  "loss_weights_geometry_schedule": "per actual completed grounding optimizer count; recorded for every attempt; all joint weights1",
+  "model_source": "/opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference/source",
+  "full_source_sha256": "30bbd2311f4bbc3504435ac7707f68c5198ee948de11b02460b90a22e6d2a6b7",
+  "full_source_files": {
+    "training_recipe.py": "fd9dab2ef867c8cc16400e98471ab710bd1b756191b5a4868c0342d37556b15b",
+    "train_full_joint.py": "fc239065e1a40663591449052a5ec26ebef6b0804235265daad0d26400b44214"
+  },
+  "model_source_manifest_sha256": "7bd396b268362556aa4ee292730128de95715b1e2e9a8f60cf77ca8e1cc56021",
+  "runtime": "/opt/qawm-contact/round11/integrated-release-v7-margin2",
+  "runtime_manifest_sha256": "794f46c9485326fcd61e96a3075dbafc6ddafd028435dbef9316431001393624",
+  "dataset_manifest_sha256": "709d58e5bc6ff041223facf1d8eeebd34ece815b47a8aa676f0f86044893e7e3",
+  "weak_image_label_manifest_sha256": "aede0f7f2876c3b4dc3cb0deeaacc4ed3a31745b9dd0f5f96dbc2f2b33f54582",
+  "quality_sha256": "01cfcbe5aa92261adc211cf8142b1142a793d91acab75fcd94c6fe01057510ee",
+  "event_manifest_sha256": "b9e695bb0dc5e8b5b7552fd31178a89c544cb87649acc2743fbf59f1032a7e53",
+  "campaign_manifest_hashes": {},
+  "reward_sidecar_manifest_sha256": null,
+  "reward_feedback": "original environment scalar",
+  "observation": "current/past PublicObservation -> trainable dual RGB COM/6D orientation; no fitted pose input",
+  "weak_targets": "current-frame offline RGB/CAD fit COM projections/corners and masked visible events; no simulator pose/contact",
+  "orientation": "shared24-cube-symmetry image corner loss, no fitted quaternion regression",
+  "residual": "NN(belief,action,actual model-predicted baseline load), FP32 SI output; runtime dt/control once",
+  "future_boundary": "image-free imagined rollout completed before no-grad future posterior targets",
+  "uncertainty": "proper Gaussian weak-COM image NLL,1px measurement floor; calibration concerns RGB weak references",
+  "motion_counter": "optimizer containing effective_batch accepted motion-supervised windows; auxiliary-only steps separate",
+  "logical_parameters": 1098888,
+  "resident_parameters": 1098888,
+  "active_parameters": 1098888,
+  "structurally_inactive_resident_elements": {},
+  "trainable_parameters": 1098888,
+  "all_active_learned_modules_trainable": true,
+  "raw_sample_count": 552,
+  "qualification_promoted": false,
+  "initial_weights_only_transfer": {
+    "path": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/initializers/M0/checkpoint.pt",
+    "sha256": "4e0ff7eafae368bf56dd713f1e3e867dd2268d7cd73ca641e3f8c4fe63dc27a2",
+    "prior_actual_phase_updates": {
+      "grounding": 0,
+      "H1": 100,
+      "H5": 10,
+      "H10": 10
+    },
+    "same_architecture_strict_load": true,
+    "optimizer_transferred": false,
+    "new_phase_update_counts_start_at_zero": true
+  },
+  "current_stage": "Full architecture stage1 joint fine-tuning on10 complete600Hz training trajectories",
+  "final_paper_generalization_or_SR_claim": false,
+  "phase_optimizer_application": {
+    "application": "after optional optimizer.load_state_dict",
+    "optimizer_was_restored": true,
+    "phase_key": "H10",
+    "previous_groups": [
+      {
+        "role": "vision",
+        "learning_rate": 1e-05,
+        "weight_decay": 0.0001
+      },
+      {
+        "role": "other",
+        "learning_rate": 0.0001,
+        "weight_decay": 0.0001
+      }
+    ],
+    "effective_groups": [
+      {
+        "role": "vision",
+        "learning_rate": 1e-05,
+        "weight_decay": 0.0001
+      },
+      {
+        "role": "other",
+        "learning_rate": 0.0001,
+        "weight_decay": 0.0001
+      }
+    ]
+  }
+}

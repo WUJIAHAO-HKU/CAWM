@@ -1,0 +1,461 @@
+{
+  "scope": "actual Isaac PhysX + RTX RGB smoke only",
+  "physics_hz": 1000,
+  "checks": {
+    "public_contract": true,
+    "finite_state": true,
+    "actual_rgb": true,
+    "units": true,
+    "finite_force_limit": true
+  },
+  "diagnostics": {
+    "episode_id": 0,
+    "step": 1,
+    "object_position_m": [
+      -4.8802790843183175e-05,
+      -1.682508923295245e-06,
+      2.499999936844688e-05
+    ],
+    "object_radius_m": 2.5e-05,
+    "table_normal": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "table_offset_m": 0.0,
+    "object_velocity_m_s": [
+      1.054901076713577e-06,
+      2.4069952360150637e-06,
+      -8.588117439423115e-10
+    ],
+    "table_gap_m": -6.315531221091648e-13,
+    "finger_gaps_m": [
+      4.608078597811982e-05,
+      4.42533491877839e-05
+    ],
+    "servo_force_n": [
+      [
+        -3.2187251552323584e-24,
+        0.0,
+        9.80999985959692e-09
+      ],
+      [
+        -4.76456032041683e-24,
+        0.0,
+        9.80999985959692e-09
+      ]
+    ],
+    "external_cohesive_bead_force_n": [
+      -8.924160408319438e-15,
+      -2.0362179078818078e-14,
+      -1.999997722990088e-09
+    ],
+    "legacy_external_cohesive_field_note": "Historical name includes air drag; use applied_force_components for separated terms",
+    "actual_finger_positions_m": [
+      [
+        -0.00011500000255182385,
+        0.0,
+        7.999999797903001e-05
+      ],
+      [
+        1.4999999621068127e-05,
+        0.0,
+        7.999999797903001e-05
+      ]
+    ],
+    "actual_finger_velocities_m_s": [
+      [
+        6.379559658320488e-10,
+        0.0,
+        7.270796187341944e-10
+      ],
+      [
+        9.473295758954947e-11,
+        0.0,
+        7.270796187341944e-10
+      ]
+    ],
+    "actual_finger_center_m": [
+      -5.0000002374872565e-05,
+      0.0,
+      7.999999797903001e-05
+    ],
+    "actual_finger_center_velocity_m_s": [
+      3.6634445477190525e-10,
+      0.0,
+      7.270796187341944e-10
+    ],
+    "commanded_finger_targets_m": [
+      [
+        -0.000115,
+        0.0,
+        8e-05
+      ],
+      [
+        1.5000000000000005e-05,
+        0.0,
+        8e-05
+      ]
+    ],
+    "commanded_carrier_position_m": [
+      -5e-05,
+      0.0,
+      8e-05
+    ],
+    "commanded_aperture_m": 0.0001,
+    "bead_angular_velocity_rad_s": [
+      -0.09643054753541946,
+      0.04225974157452583,
+      -3.139896307402523e-07
+    ],
+    "applied_force_components": {
+      "bead_air_drag_n": [
+        -8.924160408319438e-15,
+        -2.0362179078818078e-14,
+        -3.0605562723273204e-18
+      ],
+      "bead_table_cohesion_n": [
+        -0.0,
+        -0.0,
+        -1.999997625128142e-09
+      ],
+      "bead_finger_cohesion_n": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "bead_gravity_n": [
+        0.0,
+        0.0,
+        -1.6051574964435352e-09
+      ],
+      "bead_applied_external_n": [
+        -8.924160408319438e-15,
+        -2.0362179078818078e-14,
+        -1.999997722990088e-09
+      ],
+      "bead_air_drag_torque_nm": [
+        6.797311705708697e-19,
+        -2.979225909947152e-19,
+        3.0755201782715804e-24
+      ],
+      "finger_servo_including_gravity_compensation_n": [
+        [
+          -3.2187251552323584e-24,
+          0.0,
+          9.80999985959692e-09
+        ],
+        [
+          -4.76456032041683e-24,
+          0.0,
+          9.80999985959692e-09
+        ]
+      ],
+      "finger_cohesion_n": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "finger_gravity_n": [
+        0.0,
+        0.0,
+        -9.810000000000001e-09
+      ]
+    },
+    "estimated_reaction_scope": "Aggregate contact plus numerical integration residual, inferred from momentum; NOT measured individual contact forces",
+    "last_tick_estimated_bead_reaction_n": [
+      9.383796060883406e-15,
+      2.1416909586936816e-14,
+      3.605154997389018e-09
+    ],
+    "last_tick_estimated_finger_reaction_n": [
+      [
+        3.2187251552323584e-24,
+        0.0,
+        1.867363458842849e-16
+      ],
+      [
+        -9.11322587463777e-24,
+        0.0,
+        1.867363458842849e-16
+      ]
+    ],
+    "control_estimated_bead_reaction_impulse_ns": [
+      -4.830452131679606e-16,
+      4.275866561605734e-15,
+      3.6013561192150783e-10
+    ],
+    "control_estimated_finger_reaction_impulse_ns": [
+      [
+        3.462743434140535e-25,
+        0.0,
+        1.0975034346383185e-17
+      ],
+      [
+        -1.6776256871141244e-25,
+        0.0,
+        1.0975034346383185e-17
+      ]
+    ],
+    "control_estimated_bead_mean_reaction_n": [
+      -4.8304521316796054e-15,
+      4.275866561605734e-14,
+      3.601356119215078e-09
+    ],
+    "control_applied_bead_impulse_ns": [
+      6.556529915894009e-16,
+      -3.882022896200543e-15,
+      -3.6013561206203057e-10
+    ],
+    "control_interval_duration_s": 0.1,
+    "control_interval_physics_ticks": 100,
+    "control_table_gap_min_m": -6.315531221091648e-13,
+    "control_table_gap_max_m": 2.000008913455519e-07,
+    "control_bead_peak_speed_m_s": 2.8051856133970432e-05,
+    "lifted": false,
+    "max_table_gap_m": 2.0000000000000147e-07,
+    "airborne_segments": 0,
+    "current_continuous_airborne_duration_s": 0.0,
+    "max_continuous_airborne_duration_s": 0.0,
+    "diagnostic_history_sampling": "every physics tick",
+    "lateral_travel_m": 6.431626905668628e-07,
+    "airborne_travel_m": 0.0,
+    "success": false,
+    "reward": 0.0,
+    "max_penetration_m": 6.315531221091648e-13,
+    "peak_servo_force_n": 9.810000404194014e-09,
+    "physics_ticks": 100,
+    "diagnostics_only": true
+  },
+  "raw_masses": [
+    0.1636246144771576,
+    1.0,
+    1.0
+  ],
+  "SI_masses_kg": [
+    1.6362461447715762e-10,
+    1e-09,
+    1e-09
+  ],
+  "public_keys": [
+    "camera_K",
+    "camera_world_from_camera",
+    "episode_id",
+    "previous_action",
+    "rgb",
+    "robot_aperture",
+    "robot_aperture_velocity",
+    "robot_ee_position",
+    "robot_ee_velocity",
+    "robot_finger_positions",
+    "robot_finger_radius",
+    "robot_finger_targets",
+    "robot_finger_velocities",
+    "robot_yaw",
+    "schema_version",
+    "step",
+    "time_remaining"
+  ],
+  "videos": [
+    {
+      "run_id": "task2-route-smoke-v4",
+      "phase": "smoke-initial",
+      "name": "task2-route-smoke-v4--01--smoke-initial",
+      "video": "/root/blockdata/qawm-contact-task2/Mini/new_data/contact_physics_v1/videos/task2-route-smoke-v4--01--smoke-initial.mp4",
+      "frames_metadata": "/root/blockdata/qawm-contact-task2/Mini/new_data/contact_physics_v1/videos/task2-route-smoke-v4--01--smoke-initial.frames.jsonl",
+      "metadata": "/root/blockdata/qawm-contact-task2/Mini/new_data/contact_physics_v1/videos/task2-route-smoke-v4--01--smoke-initial.json",
+      "frames": 1,
+      "status": "complete",
+      "source": "actual Isaac RTX RGB camera captures; no interpolation",
+      "layout": "left: WRIST; right: FIXED OBLIQUE",
+      "sample_hz": 10.0,
+      "playback_fps": 10.0,
+      "declared_slowdown": 1.0,
+      "source_hashes": {
+        "__init__.py": "2e00117c116194925354a3271d13ce735fc0f7726183b632b729c2f1d7b888dd",
+        "adhesion.py": "f4a73b7de865cedff48bcf175a6f6254887319338706ece7816c4d7b543c0719",
+        "arm_config.py": "851ef1b4868c8fdf6cda7e4c9217beda5bff439b9d760aeba0274ccdd2666d9e",
+        "arm_environment.py": "c98ef2d6b0c642321ace423273f41c86766cfa1b05703e02ff03c8ad91d406fc",
+        "arm_review.py": "e4bc6d378646db61b679208558c8642c0ba09051b330c60c598217dcd5862790",
+        "collect_native.py": "6caf200f176de162cffa3a5ff9f711892f55e89b8d1b38e21631ae37d8467a31",
+        "compare_resolution.py": "b28063ff8133f0a45e3f93b4461e1c94610674b4d925b0d1cbabe9cc389b91cd",
+        "config.py": "f1c8e8c2eb85e2aa9824889aef0bc28858604413cb124c1244b581fff6fdca60",
+        "environment.py": "9ffdc3f651a088ea4b423d3dcaab16d6dff473319b5123327928716ba55732b1",
+        "finger_mass_geometry.py": "f69397d716e8a66199d65dc38c0d99a4345fbdbb5aeb0f810b5e3680ecff9c20",
+        "lifecycle.py": "1dfc497dfa412be448cdd5f87139eca6f26307b98ff2ff3e1499a95fed7c618c",
+        "metal_material.py": "31569cb2e0d16d8166a42689a332ad4175195e1ae7290e71001709295b8cd8b5",
+        "physx_com.py": "b573f8b290a512b1ccceae86de5b2a0ba2c5a2d19459dba403102bc1c0b63778",
+        "profile_native_scene.py": "5d427cab3abd2658bcf6f4a2ad15dbc809e185b9d9f333b8c107cea18436eddb",
+        "qualification.py": "10784f9fb1de78cd648afe78f9e01a766c8e580ab89fbe6e165854c9355a4756",
+        "recorder.py": "9fb3c3f270edd2558981478475cea60ecdd738b3f05b4042cac3350dd49ea509",
+        "review_schedule.py": "ea878562744fdabe97adddeed0467bba3fe96e7d2e4443413673631e593046f6",
+        "run.py": "6a9e56e7d3cfc3760a4f1cf5303ae5b1df823a3dd4a537241501eeaaf59b82f6",
+        "visual_measurements.py": "69c3f64541d20cdc7f786864455bb46806b3457bcb0c53646cbf0be304aa6a4f",
+        "visual_pose_fit.py": "bbe4c387d20f92ef974004f5eafaa60dcd36e9aa9112aa9adcce861368d40fa9"
+      },
+      "scene_manifest": {
+        "schema": "micro-contact-scene-v1",
+        "radius_m": 2.5e-05,
+        "density_kg_m3": 2500.0,
+        "fingertip_radius_m": 1.5e-05,
+        "fingertip_mass_kg": 1e-09,
+        "physics_hz": 1000,
+        "control_hz": 10,
+        "length_unit_m": 0.001,
+        "mass_unit_kg": 1e-09,
+        "max_translation_speed_m_s": 2e-05,
+        "max_yaw_speed_rad_s": 0.1,
+        "max_aperture_speed_m_s": 5e-05,
+        "aperture_min_m": 5e-06,
+        "aperture_max_m": 0.00013,
+        "servo_stiffness_n_m": 0.0002,
+        "servo_damping_n_s_m": 8e-07,
+        "servo_force_limit_n": 2e-07,
+        "adhesion_range_m": 2e-06,
+        "table_adhesion_n": 2e-09,
+        "finger_adhesion_n": 4e-09,
+        "contact_offset_m": 1e-07,
+        "friction": 0.6,
+        "restitution": 0.0,
+        "air_viscosity_pa_s": 1.8e-05,
+        "max_depenetration_velocity_m_s": 0.01,
+        "image_size": 512,
+        "episode_steps": 300,
+        "source_x_m": -5e-05,
+        "target_x_m": 5e-05,
+        "workspace_xy_m": 0.00018,
+        "workspace_z_min_m": 1.7e-05,
+        "workspace_z_max_m": 0.00018,
+        "object_mass_kg": 1.636246173744684e-10,
+        "parameter_provenance": "declared real material/controller assumptions; not measured calibration",
+        "robot": "visual scaled robot-arm proxy with two dynamic finite-force fingertip actors",
+        "robot_arm_visual": "Mini Franka-inspired kinematic links; non-colliding render layer only",
+        "robot_arm_collision_enabled": false,
+        "bead_visual_material": {
+          "style": "steel-like metal",
+          "metallic": 0.96,
+          "roughness": 0.17,
+          "micro_inclusions": 8,
+          "physics_material_unchanged": true
+        }
+      },
+      "started_utc": "2026-10-31T16:37:18.517154+00:00",
+      "width": 1024,
+      "height": 512,
+      "camera_view_shape": [
+        512,
+        512,
+        3
+      ],
+      "error": null,
+      "ended_utc": "2026-10-31T16:37:19.117040+00:00"
+    },
+    {
+      "run_id": "task2-route-smoke-v4",
+      "phase": "smoke-idle",
+      "name": "task2-route-smoke-v4--02--smoke-idle",
+      "video": "/root/blockdata/qawm-contact-task2/Mini/new_data/contact_physics_v1/videos/task2-route-smoke-v4--02--smoke-idle.mp4",
+      "frames_metadata": "/root/blockdata/qawm-contact-task2/Mini/new_data/contact_physics_v1/videos/task2-route-smoke-v4--02--smoke-idle.frames.jsonl",
+      "metadata": "/root/blockdata/qawm-contact-task2/Mini/new_data/contact_physics_v1/videos/task2-route-smoke-v4--02--smoke-idle.json",
+      "frames": 2,
+      "status": "complete",
+      "source": "actual Isaac RTX RGB camera captures; no interpolation",
+      "layout": "left: WRIST; right: FIXED OBLIQUE",
+      "sample_hz": 10.0,
+      "playback_fps": 10.0,
+      "declared_slowdown": 1.0,
+      "source_hashes": {
+        "__init__.py": "2e00117c116194925354a3271d13ce735fc0f7726183b632b729c2f1d7b888dd",
+        "adhesion.py": "f4a73b7de865cedff48bcf175a6f6254887319338706ece7816c4d7b543c0719",
+        "arm_config.py": "851ef1b4868c8fdf6cda7e4c9217beda5bff439b9d760aeba0274ccdd2666d9e",
+        "arm_environment.py": "c98ef2d6b0c642321ace423273f41c86766cfa1b05703e02ff03c8ad91d406fc",
+        "arm_review.py": "e4bc6d378646db61b679208558c8642c0ba09051b330c60c598217dcd5862790",
+        "collect_native.py": "6caf200f176de162cffa3a5ff9f711892f55e89b8d1b38e21631ae37d8467a31",
+        "compare_resolution.py": "b28063ff8133f0a45e3f93b4461e1c94610674b4d925b0d1cbabe9cc389b91cd",
+        "config.py": "f1c8e8c2eb85e2aa9824889aef0bc28858604413cb124c1244b581fff6fdca60",
+        "environment.py": "9ffdc3f651a088ea4b423d3dcaab16d6dff473319b5123327928716ba55732b1",
+        "finger_mass_geometry.py": "f69397d716e8a66199d65dc38c0d99a4345fbdbb5aeb0f810b5e3680ecff9c20",
+        "lifecycle.py": "1dfc497dfa412be448cdd5f87139eca6f26307b98ff2ff3e1499a95fed7c618c",
+        "metal_material.py": "31569cb2e0d16d8166a42689a332ad4175195e1ae7290e71001709295b8cd8b5",
+        "physx_com.py": "b573f8b290a512b1ccceae86de5b2a0ba2c5a2d19459dba403102bc1c0b63778",
+        "profile_native_scene.py": "5d427cab3abd2658bcf6f4a2ad15dbc809e185b9d9f333b8c107cea18436eddb",
+        "qualification.py": "10784f9fb1de78cd648afe78f9e01a766c8e580ab89fbe6e165854c9355a4756",
+        "recorder.py": "9fb3c3f270edd2558981478475cea60ecdd738b3f05b4042cac3350dd49ea509",
+        "review_schedule.py": "ea878562744fdabe97adddeed0467bba3fe96e7d2e4443413673631e593046f6",
+        "run.py": "6a9e56e7d3cfc3760a4f1cf5303ae5b1df823a3dd4a537241501eeaaf59b82f6",
+        "visual_measurements.py": "69c3f64541d20cdc7f786864455bb46806b3457bcb0c53646cbf0be304aa6a4f",
+        "visual_pose_fit.py": "bbe4c387d20f92ef974004f5eafaa60dcd36e9aa9112aa9adcce861368d40fa9"
+      },
+      "scene_manifest": {
+        "schema": "micro-contact-scene-v1",
+        "radius_m": 2.5e-05,
+        "density_kg_m3": 2500.0,
+        "fingertip_radius_m": 1.5e-05,
+        "fingertip_mass_kg": 1e-09,
+        "physics_hz": 1000,
+        "control_hz": 10,
+        "length_unit_m": 0.001,
+        "mass_unit_kg": 1e-09,
+        "max_translation_speed_m_s": 2e-05,
+        "max_yaw_speed_rad_s": 0.1,
+        "max_aperture_speed_m_s": 5e-05,
+        "aperture_min_m": 5e-06,
+        "aperture_max_m": 0.00013,
+        "servo_stiffness_n_m": 0.0002,
+        "servo_damping_n_s_m": 8e-07,
+        "servo_force_limit_n": 2e-07,
+        "adhesion_range_m": 2e-06,
+        "table_adhesion_n": 2e-09,
+        "finger_adhesion_n": 4e-09,
+        "contact_offset_m": 1e-07,
+        "friction": 0.6,
+        "restitution": 0.0,
+        "air_viscosity_pa_s": 1.8e-05,
+        "max_depenetration_velocity_m_s": 0.01,
+        "image_size": 512,
+        "episode_steps": 300,
+        "source_x_m": -5e-05,
+        "target_x_m": 5e-05,
+        "workspace_xy_m": 0.00018,
+        "workspace_z_min_m": 1.7e-05,
+        "workspace_z_max_m": 0.00018,
+        "object_mass_kg": 1.636246173744684e-10,
+        "parameter_provenance": "declared real material/controller assumptions; not measured calibration",
+        "robot": "visual scaled robot-arm proxy with two dynamic finite-force fingertip actors",
+        "robot_arm_visual": "Mini Franka-inspired kinematic links; non-colliding render layer only",
+        "robot_arm_collision_enabled": false,
+        "bead_visual_material": {
+          "style": "steel-like metal",
+          "metallic": 0.96,
+          "roughness": 0.17,
+          "micro_inclusions": 8,
+          "physics_material_unchanged": true
+        }
+      },
+      "started_utc": "2026-10-31T16:37:19.119417+00:00",
+      "width": 1024,
+      "height": 512,
+      "camera_view_shape": [
+        512,
+        512,
+        3
+      ],
+      "error": null,
+      "ended_utc": "2026-10-31T16:37:23.555200+00:00"
+    }
+  ]
+}

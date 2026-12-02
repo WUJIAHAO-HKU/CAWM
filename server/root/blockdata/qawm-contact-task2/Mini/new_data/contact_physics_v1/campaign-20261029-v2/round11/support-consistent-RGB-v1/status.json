@@ -1,0 +1,818 @@
+{
+  "phase": "actual_public_RGB_constraint_replay_complete",
+  "pid": 1106,
+  "optimizer_updates": 0,
+  "executed_actions": 0,
+  "GPU_used": false,
+  "private_simulator_pose_or_contact_labels_used": false,
+  "formal_Task2_SR": null,
+  "rows": [
+    {
+      "frame": 0,
+      "geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "velocity_valid": [
+        [
+          true
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.0038354950957000256,
+          6.311392553470796e-06,
+          0.00035527709405869246
+        ]
+      ],
+      "estimated_velocity_m_s": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "support_lower_bound_margin_m": [
+        -1.2732925824820995e-11
+      ],
+      "tool_object_distance_um": [
+        85.66050720214844
+      ],
+      "audit": {
+        "orientation_independent_cube_lower_bound": true,
+        "known_support_footprint": [
+          true
+        ],
+        "raw_center_height_above_support_m": [
+          2.233448321931064e-05
+        ],
+        "raw_lower_bound_violation_m": [
+          2.665503416210413e-06
+        ],
+        "current_RGB_correction_applied": [
+          true
+        ],
+        "accepted_vertical_correction_m": [
+          2.665503416210413e-06
+        ],
+        "constrained_reprojection_error_px": [
+          [
+            1.8450807332992554,
+            1.1099833250045776
+          ]
+        ],
+        "maximum_reprojection_error_px": 3.0,
+        "contact_or_visibility_truth_used": false,
+        "geometry_valid_flags_promoted": false
+      }
+    },
+    {
+      "frame": 1,
+      "geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "velocity_valid": [
+        [
+          true
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.0038355172146111727,
+          6.08978280070005e-06,
+          0.00035527709405869246
+        ]
+      ],
+      "estimated_velocity_m_s": [
+        [
+          2.2118911147117615e-07,
+          -2.2160975277074613e-06,
+          0.0
+        ]
+      ],
+      "support_lower_bound_margin_m": [
+        -1.2732925824820995e-11
+      ],
+      "tool_object_distance_um": [
+        82.79850769042969
+      ],
+      "audit": {
+        "orientation_independent_cube_lower_bound": true,
+        "known_support_footprint": [
+          true
+        ],
+        "raw_center_height_above_support_m": [
+          2.2470951080322266e-05
+        ],
+        "raw_lower_bound_violation_m": [
+          2.5290355551987886e-06
+        ],
+        "current_RGB_correction_applied": [
+          true
+        ],
+        "accepted_vertical_correction_m": [
+          2.5290355551987886e-06
+        ],
+        "constrained_reprojection_error_px": [
+          [
+            1.763754963874817,
+            1.0510183572769165
+          ]
+        ],
+        "maximum_reprojection_error_px": 3.0,
+        "contact_or_visibility_truth_used": false,
+        "geometry_valid_flags_promoted": false
+      }
+    },
+    {
+      "frame": 2,
+      "geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "velocity_valid": [
+        [
+          true
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.003835691837593913,
+          5.7078091231232975e-06,
+          0.00035527709405869246
+        ]
+      ],
+      "estimated_velocity_m_s": [
+        [
+          1.7462298274040222e-06,
+          -3.819736775767524e-06,
+          0.0
+        ]
+      ],
+      "support_lower_bound_margin_m": [
+        -1.2732925824820995e-11
+      ],
+      "tool_object_distance_um": [
+        87.91567993164062
+      ],
+      "audit": {
+        "orientation_independent_cube_lower_bound": true,
+        "known_support_footprint": [
+          true
+        ],
+        "raw_center_height_above_support_m": [
+          2.2672786144539714e-05
+        ],
+        "raw_lower_bound_violation_m": [
+          2.3272004909813404e-06
+        ],
+        "current_RGB_correction_applied": [
+          true
+        ],
+        "accepted_vertical_correction_m": [
+          2.3272004909813404e-06
+        ],
+        "constrained_reprojection_error_px": [
+          [
+            1.6975805759429932,
+            0.9291510581970215
+          ]
+        ],
+        "maximum_reprojection_error_px": 3.0,
+        "contact_or_visibility_truth_used": false,
+        "geometry_valid_flags_promoted": false
+      }
+    },
+    {
+      "frame": 3,
+      "geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "velocity_valid": [
+        [
+          true
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.0038357789162546396,
+          5.731168585043633e-06,
+          0.00035527709405869246
+        ]
+      ],
+      "estimated_velocity_m_s": [
+        [
+          8.707866072654724e-07,
+          2.335946192033589e-07,
+          0.0
+        ]
+      ],
+      "support_lower_bound_margin_m": [
+        -1.2732925824820995e-11
+      ],
+      "tool_object_distance_um": [
+        84.02417755126953
+      ],
+      "audit": {
+        "orientation_independent_cube_lower_bound": true,
+        "known_support_footprint": [
+          true
+        ],
+        "raw_center_height_above_support_m": [
+          2.2553809685632586e-05
+        ],
+        "raw_lower_bound_violation_m": [
+          2.446176949888468e-06
+        ],
+        "current_RGB_correction_applied": [
+          true
+        ],
+        "accepted_vertical_correction_m": [
+          2.446176949888468e-06
+        ],
+        "constrained_reprojection_error_px": [
+          [
+            2.0446560382843018,
+            0.9277082681655884
+          ]
+        ],
+        "maximum_reprojection_error_px": 3.0,
+        "contact_or_visibility_truth_used": false,
+        "geometry_valid_flags_promoted": false
+      }
+    },
+    {
+      "frame": 4,
+      "geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "velocity_valid": [
+        [
+          true
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.003835543291643262,
+          5.308391791913891e-06,
+          0.00035527709405869246
+        ]
+      ],
+      "estimated_velocity_m_s": [
+        [
+          -2.3562461137771606e-06,
+          -4.2277679312974215e-06,
+          0.0
+        ]
+      ],
+      "support_lower_bound_margin_m": [
+        -1.2732925824820995e-11
+      ],
+      "tool_object_distance_um": [
+        75.52288055419922
+      ],
+      "audit": {
+        "orientation_independent_cube_lower_bound": true,
+        "known_support_footprint": [
+          true
+        ],
+        "raw_center_height_above_support_m": [
+          2.271827543154359e-05
+        ],
+        "raw_lower_bound_violation_m": [
+          2.2817112039774656e-06
+        ],
+        "current_RGB_correction_applied": [
+          true
+        ],
+        "accepted_vertical_correction_m": [
+          2.2817112039774656e-06
+        ],
+        "constrained_reprojection_error_px": [
+          [
+            1.9903709888458252,
+            0.8549919724464417
+          ]
+        ],
+        "maximum_reprojection_error_px": 3.0,
+        "contact_or_visibility_truth_used": false,
+        "geometry_valid_flags_promoted": false
+      }
+    },
+    {
+      "frame": 5,
+      "geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "velocity_valid": [
+        [
+          true
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.003835818963125348,
+          5.860997589479666e-06,
+          0.00035527709405869246
+        ]
+      ],
+      "estimated_velocity_m_s": [
+        [
+          2.7567148208618164e-06,
+          5.52605797565775e-06,
+          0.0
+        ]
+      ],
+      "support_lower_bound_margin_m": [
+        -1.2732925824820995e-11
+      ],
+      "tool_object_distance_um": [
+        75.98566436767578
+      ],
+      "audit": {
+        "orientation_independent_cube_lower_bound": true,
+        "known_support_footprint": [
+          true
+        ],
+        "raw_center_height_above_support_m": [
+          2.2408319637179375e-05
+        ],
+        "raw_lower_bound_violation_m": [
+          2.5916669983416796e-06
+        ],
+        "current_RGB_correction_applied": [
+          true
+        ],
+        "accepted_vertical_correction_m": [
+          2.5916669983416796e-06
+        ],
+        "constrained_reprojection_error_px": [
+          [
+            1.7363358736038208,
+            1.070732831954956
+          ]
+        ],
+        "maximum_reprojection_error_px": 3.0,
+        "contact_or_visibility_truth_used": false,
+        "geometry_valid_flags_promoted": false
+      }
+    },
+    {
+      "frame": 6,
+      "geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "velocity_valid": [
+        [
+          true
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.0038356147706508636,
+          5.849134595337091e-06,
+          0.00035527709405869246
+        ]
+      ],
+      "estimated_velocity_m_s": [
+        [
+          -2.0419247448444366e-06,
+          -1.186299414257519e-07,
+          0.0
+        ]
+      ],
+      "support_lower_bound_margin_m": [
+        -1.2732925824820995e-11
+      ],
+      "tool_object_distance_um": [
+        79.50112915039062
+      ],
+      "audit": {
+        "orientation_independent_cube_lower_bound": true,
+        "known_support_footprint": [
+          true
+        ],
+        "raw_center_height_above_support_m": [
+          2.2473192075267434e-05
+        ],
+        "raw_lower_bound_violation_m": [
+          2.52679456025362e-06
+        ],
+        "current_RGB_correction_applied": [
+          true
+        ],
+        "accepted_vertical_correction_m": [
+          2.52679456025362e-06
+        ],
+        "constrained_reprojection_error_px": [
+          [
+            1.8045828342437744,
+            0.9798387885093689
+          ]
+        ],
+        "maximum_reprojection_error_px": 3.0,
+        "contact_or_visibility_truth_used": false,
+        "geometry_valid_flags_promoted": false
+      }
+    },
+    {
+      "frame": 7,
+      "geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "velocity_valid": [
+        [
+          true
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.00383588345721364,
+          5.817401415697532e-06,
+          0.00035527709405869246
+        ]
+      ],
+      "estimated_velocity_m_s": [
+        [
+          2.6868656277656555e-06,
+          -3.173317963955924e-07,
+          0.0
+        ]
+      ],
+      "support_lower_bound_margin_m": [
+        -1.2732925824820995e-11
+      ],
+      "tool_object_distance_um": [
+        80.66746520996094
+      ],
+      "audit": {
+        "orientation_independent_cube_lower_bound": true,
+        "known_support_footprint": [
+          true
+        ],
+        "raw_center_height_above_support_m": [
+          2.222854527644813e-05
+        ],
+        "raw_lower_bound_violation_m": [
+          2.7714413590729237e-06
+        ],
+        "current_RGB_correction_applied": [
+          true
+        ],
+        "accepted_vertical_correction_m": [
+          2.7714413590729237e-06
+        ],
+        "constrained_reprojection_error_px": [
+          [
+            1.888268232345581,
+            1.0945205688476562
+          ]
+        ],
+        "maximum_reprojection_error_px": 3.0,
+        "contact_or_visibility_truth_used": false,
+        "geometry_valid_flags_promoted": false
+      }
+    },
+    {
+      "frame": 8,
+      "geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "velocity_valid": [
+        [
+          true
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.0038361670449376106,
+          5.871472694707336e-06,
+          0.00035527709405869246
+        ]
+      ],
+      "estimated_velocity_m_s": [
+        [
+          2.835877239704132e-06,
+          5.407127900980413e-07,
+          0.0
+        ]
+      ],
+      "support_lower_bound_margin_m": [
+        -1.2732925824820995e-11
+      ],
+      "tool_object_distance_um": [
+        80.39582061767578
+      ],
+      "audit": {
+        "orientation_independent_cube_lower_bound": true,
+        "known_support_footprint": [
+          true
+        ],
+        "raw_center_height_above_support_m": [
+          2.2059481125324965e-05
+        ],
+        "raw_lower_bound_violation_m": [
+          2.9405055101960897e-06
+        ],
+        "current_RGB_correction_applied": [
+          true
+        ],
+        "accepted_vertical_correction_m": [
+          2.9405055101960897e-06
+        ],
+        "constrained_reprojection_error_px": [
+          [
+            1.8107655048370361,
+            1.270159125328064
+          ]
+        ],
+        "maximum_reprojection_error_px": 3.0,
+        "contact_or_visibility_truth_used": false,
+        "geometry_valid_flags_promoted": false
+      }
+    },
+    {
+      "frame": 9,
+      "geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "velocity_valid": [
+        [
+          true
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.003835114184767008,
+          5.923355729464674e-06,
+          0.00035527709405869246
+        ]
+      ],
+      "estimated_velocity_m_s": [
+        [
+          -1.0528601706027985e-05,
+          5.188303475733846e-07,
+          0.0
+        ]
+      ],
+      "support_lower_bound_margin_m": [
+        -1.2732925824820995e-11
+      ],
+      "tool_object_distance_um": [
+        95.88652801513672
+      ],
+      "audit": {
+        "orientation_independent_cube_lower_bound": true,
+        "known_support_footprint": [
+          true
+        ],
+        "raw_center_height_above_support_m": [
+          2.1983229089528322e-05
+        ],
+        "raw_lower_bound_violation_m": [
+          3.016757545992732e-06
+        ],
+        "current_RGB_correction_applied": [
+          true
+        ],
+        "accepted_vertical_correction_m": [
+          3.016757545992732e-06
+        ],
+        "constrained_reprojection_error_px": [
+          [
+            2.1819121837615967,
+            1.1201316118240356
+          ]
+        ],
+        "maximum_reprojection_error_px": 3.0,
+        "contact_or_visibility_truth_used": false,
+        "geometry_valid_flags_promoted": false
+      }
+    },
+    {
+      "frame": 10,
+      "geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "velocity_valid": [
+        [
+          true
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.0038351293187588453,
+          5.900769792788196e-06,
+          0.00035527709405869246
+        ]
+      ],
+      "estimated_velocity_m_s": [
+        [
+          1.5133991837501526e-07,
+          -2.2585936676478013e-07,
+          0.0
+        ]
+      ],
+      "support_lower_bound_margin_m": [
+        -1.2732925824820995e-11
+      ],
+      "tool_object_distance_um": [
+        94.41557312011719
+      ],
+      "audit": {
+        "orientation_independent_cube_lower_bound": true,
+        "known_support_footprint": [
+          true
+        ],
+        "raw_center_height_above_support_m": [
+          2.199705340899527e-05
+        ],
+        "raw_lower_bound_violation_m": [
+          3.0029332265257835e-06
+        ],
+        "current_RGB_correction_applied": [
+          true
+        ],
+        "accepted_vertical_correction_m": [
+          3.0029332265257835e-06
+        ],
+        "constrained_reprojection_error_px": [
+          [
+            2.156883478164673,
+            1.1187429428100586
+          ]
+        ],
+        "maximum_reprojection_error_px": 3.0,
+        "contact_or_visibility_truth_used": false,
+        "geometry_valid_flags_promoted": false
+      }
+    },
+    {
+      "frame": 11,
+      "geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "velocity_valid": [
+        [
+          true
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.003835438285022974,
+          5.87876957069966e-06,
+          0.00035527709405869246
+        ]
+      ],
+      "estimated_velocity_m_s": [
+        [
+          3.08966264128685e-06,
+          -2.2000222088536248e-07,
+          0.0
+        ]
+      ],
+      "support_lower_bound_margin_m": [
+        -1.2732925824820995e-11
+      ],
+      "tool_object_distance_um": [
+        107.1785659790039
+      ],
+      "audit": {
+        "orientation_independent_cube_lower_bound": true,
+        "known_support_footprint": [
+          true
+        ],
+        "raw_center_height_above_support_m": [
+          2.2356369299814105e-05
+        ],
+        "raw_lower_bound_violation_m": [
+          2.6436173357069492e-06
+        ],
+        "current_RGB_correction_applied": [
+          true
+        ],
+        "accepted_vertical_correction_m": [
+          2.6436173357069492e-06
+        ],
+        "constrained_reprojection_error_px": [
+          [
+            1.9235379695892334,
+            0.9119084477424622
+          ]
+        ],
+        "maximum_reprojection_error_px": 3.0,
+        "contact_or_visibility_truth_used": false,
+        "geometry_valid_flags_promoted": false
+      }
+    },
+    {
+      "frame": 12,
+      "geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "velocity_valid": [
+        [
+          true
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.0038360946346074343,
+          5.790077011624817e-06,
+          0.00035527709405869246
+        ]
+      ],
+      "estimated_velocity_m_s": [
+        [
+          6.563495844602585e-06,
+          -8.86925590748433e-07,
+          0.0
+        ]
+      ],
+      "support_lower_bound_margin_m": [
+        -1.2732925824820995e-11
+      ],
+      "tool_object_distance_um": [
+        117.70463562011719
+      ],
+      "audit": {
+        "orientation_independent_cube_lower_bound": true,
+        "known_support_footprint": [
+          true
+        ],
+        "raw_center_height_above_support_m": [
+          2.227115328423679e-05
+        ],
+        "raw_lower_bound_violation_m": [
+          2.7288333512842655e-06
+        ],
+        "current_RGB_correction_applied": [
+          true
+        ],
+        "accepted_vertical_correction_m": [
+          2.7288333512842655e-06
+        ],
+        "constrained_reprojection_error_px": [
+          [
+            1.712830662727356,
+            1.0105438232421875
+          ]
+        ],
+        "maximum_reprojection_error_px": 3.0,
+        "contact_or_visibility_truth_used": false,
+        "geometry_valid_flags_promoted": false
+      }
+    }
+  ],
+  "epoch": 1793574745.2651076,
+  "frames": 13,
+  "accepted_current_measurements": 13,
+  "checkpoint_sha256": "58056e61b327ba4cab3ccd857dbd6d50a4ccfe1a296ada07d3ea717c163ec2a8",
+  "actual_checkpoint_updates": {
+    "grounding": 5000,
+    "H1": 100,
+    "H5": 100,
+    "H10": 0
+  },
+  "full_neural_parameters": 1098888,
+  "thresholds_or_visibility_flags_overridden": false,
+  "improvement_in_true_pose_accuracy_or_task_success_claimed": false,
+  "source_sha256": "b2422bbca07f6804f14636917793b2759fff18285617b0785147dd7ca93910e5"
+}

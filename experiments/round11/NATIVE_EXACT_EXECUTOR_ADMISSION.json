@@ -1,0 +1,26 @@
+{
+  "schema": "qawm-exact-inference-executor-admission-v2",
+  "source": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/normal-projection-graph-candidate-v6-import-context/source",
+    "manifest_sha256": "7fb3d179a0834d7a7837950377868c0dbf6c2a4b569e568824b8f6c14ba050f5"
+  },
+  "activation_proof": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/normal-projection-graph-candidate-v6-import-context/proof/ACTIVATION_PROOF.json",
+    "sha256": "7da34ee0dd753956fb9c4d11552bc36d1d16b10638471e1d27bdc1093c53b393"
+  },
+  "full_MPPI_proof": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/normal-projection-graph-candidate-v6-import-context/proof/FULL_MPPI_AGREEMENT.json",
+    "sha256": "54406120fc6f350c6995a2104ecc204b609eedb5f1a8d8c3da714574409ff769"
+  },
+  "normal_projection_graph_activated": true,
+  "observed_normal_graph_calls": 2008,
+  "reference_completed_graph_calls": 0,
+  "full_plan_action_difference": 0.0,
+  "proof_hardware": "A100-SXM4-80GB; untimed execution-conversion check",
+  "no_standalone_native_latency_claim": true,
+  "observed_checkpoint_scope": "Fixed H1-complete full architecture development input; not a complete H5/H10 teacher",
+  "each_completed_teacher_requires_new_actual_input_full_MPPI_check": true,
+  "inference_executor_only": true,
+  "no_formal_SR_claim": true,
+  "epoch": 1793551489.8272176
+}

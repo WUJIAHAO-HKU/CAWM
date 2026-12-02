@@ -1,0 +1,41 @@
+{
+  "root": "/opt/qawm-contact/round11/normal-projection-full-joint-v6",
+  "launcher_check": {
+    "phase": "launcher_entry_verified",
+    "pid": 487882,
+    "variant": "reference",
+    "formal": false,
+    "executed_actions": 0,
+    "actual_optimizer_updates": 0,
+    "horizon": 10,
+    "effective_batch": 4,
+    "inference_benchmark": false,
+    "epoch": 1793548219.5020707,
+    "elapsed_s": 0.00015234947204589844,
+    "GPU_jobs_started": 0,
+    "full_model_check_executed": false,
+    "precreated_stack_log_directory_accepted": true
+  },
+  "handoff": {
+    "phase": "repaired_probe_queued_M0_resume_owner_live",
+    "owner_pid": 486281,
+    "worker_pid": 487592,
+    "architecture_changed": false,
+    "epoch": 1793548223.2890577,
+    "queue_pid": 487947,
+    "new_owner_pid": 487948,
+    "interrupted_worker_pid": 487592,
+    "checkpoint_sha256": "ace6853f87b26c09a29502a3b34b3af9bc702b5b188a020745f5f84295771fc9"
+  },
+  "source_files": {
+    "cuda_graph_kernel.py": "0b85dd5b20de6f6416176a1c73c3e2e01579c26b84737959edf313f85ba0daf3",
+    "normal_feasibility.py": "9152f085f7b9dc42d6f2bb3a17183900a28f52e3afcf811d0e5081446cf26d37",
+    "normal_projection_graph_candidate.py": "3106616026ff928963910865b7773a6f1432efca83b060dea8bf2d00784166d1",
+    "normal_projection_history_candidate.py": "0a8be60cacdd68c70e205b5be8ebb37a6eac0d9e684516f9030c4c51ea7978e3",
+    "probe_normal_projection_graph.py": "70bc8a2efdfd1dfd0fdfbef949a5364c8e039710e955c3f853b01767f8db53cc",
+    "raw_graph_ad.py": "96207f84e93386eaeeff525fb5b1ea4b0039fd227df826ab45fcd3dc594b4773",
+    "full_projection_joint_preflight_v5.py": "613a91c1023dcd930f8cd601b3efc879b6bc967ceb532082c5a3159388d1e5b4",
+    "compare_projection_joint_v5.py": "24e187399f895f3b017b8759c20fa397d53b02f50bbbf4a4a3bf7dc5f8f988cf",
+    "../queue_projection_gpu_v5.py": "c25105fe7113f455c331a8e1fd3b30cf1c73027c22a532debbc04c0b41f0d401"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "scope": "development_diagnostic_execution",
+  "phase": "diagnostic_failure",
+  "PID": 11378,
+  "SDK_started": false,
+  "executed_controls": 0,
+  "formal_SR": null,
+  "formal_qualification": false,
+  "optimizer_updates": 0,
+  "plan_sha256": "e1673d8593dcc43c1e24083234ee197a7e212945eada8923775c64aea3f0ee7f",
+  "episode_seed": 202610901,
+  "updated_epoch": 1793470292.5038009,
+  "error": "BlockingIOError(11, 'Resource temporarily unavailable')",
+  "traceback": "Traceback (most recent call last):\n  File \"/root/blockdata/qawm-contact-task2/opt/qawm-contact/round8/diagnostic-native-package-task2-dev-v1/run_diagnostic_native.py\", line 41, in main\n    fcntl.flock(lease,fcntl.LOCK_EX|fcntl.LOCK_NB)\nBlockingIOError: [Errno 11] Resource temporarily unavailable\n"
+}

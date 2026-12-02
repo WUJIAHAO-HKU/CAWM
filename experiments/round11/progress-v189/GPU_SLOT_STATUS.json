@@ -1,0 +1,26 @@
+{
+  "phase": "GPU_QP_qualification_complete",
+  "proof": {
+    "schema": "qawm-exclusive-active-cache-GPU-v189",
+    "cases": 131,
+    "passed": true,
+    "gradient_equal": true,
+    "cache_statistics": {
+      "calls": 132,
+      "rows": 471,
+      "zero_rows": 229,
+      "certified_rows": 98,
+      "fallback_rows": 144,
+      "gradient_calls": 1
+    },
+    "reference_s": 0.9987641796469688,
+    "early_KKT_s": 0.5084805265069008,
+    "cached_s": 0.681189738214016,
+    "native_admitted": false,
+    "device": "NVIDIA A100-SXM4-80GB",
+    "GPU_uuid": "GPU-bd40624f-4248-fb1b-e9b1-000ca511251b",
+    "peak_allocated_bytes": 64320512
+  },
+  "pid": 683970,
+  "epoch": 1793740164.4784653
+}

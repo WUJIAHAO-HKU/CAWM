@@ -1,0 +1,164 @@
+{
+  "A100": {
+    "epoch": 1793651902.9124565,
+    "status": {
+      "pid": 590274,
+      "formal_SR": null,
+      "actual_optimizer_updates": 0,
+      "engineering_only": true,
+      "publication_latency_claimed": false,
+      "inference_admitted_for_native": false,
+      "all_physical_equations_and_checks_retained": true,
+      "phase": "complete_model_reference_prediction",
+      "toolchain": {
+        "path": "/opt/qawm-contact/tools/private-native-compiler-v75/READY.json",
+        "sha256": "6e074a6792b6b9cb339e7b7dcef796e6e2b350ceb010ee2c46bf1d5b0bf742df"
+      },
+      "GPU": "NVIDIA A100-SXM4-80GB",
+      "other_GPU_work": "GPU-bd40624f-4248-fb1b-e9b1-000ca511251b, 3719636\n",
+      "CPU_quota_cores": 2,
+      "torch": "2.7.1+cu128",
+      "epoch": 1793651889.7108052,
+      "compile_options": {
+        "calls": 98,
+        "enable_fp_fusion": false
+      },
+      "actual_reference_executor": "CapturedContactKernel",
+      "NN_weights_sha256": "ac55def19595bc8aada4824a05e1c318d217bc2a1b75abb693d705526ce148c5",
+      "logical_parameters": 1098888,
+      "frame": 0,
+      "source_functions": {
+        "floor_normal_prepared": {
+          "name": "floor_normal_prepared",
+          "code_sha256": "f617e98ece191bfc5c4821fb7cc25364bff3dc5cbfd15e730219505b148115e5"
+        },
+        "finger_normal_prepared": {
+          "name": "finger_normal_prepared",
+          "code_sha256": "03010871bed391f7d6212a046bedf3f8d51450c8b5909aa604c7cd5b234e7b49"
+        }
+      },
+      "batch": 16,
+      "horizon": 5,
+      "rows": [
+        {
+          "frame": 0,
+          "batch": 1,
+          "horizon": 1,
+          "tensors": 111,
+          "all_forward_tensors_bitwise_equal": true,
+          "changed_float_tensors": [],
+          "numerical_comparison_passed": true,
+          "failed": [],
+          "baseline_engineering_s": 4.685079030692577,
+          "fused_engineering_s": 10.926011838018894
+        }
+      ]
+    },
+    "live_cmdline": "/opt/qawm-contact/envs/train/bin/python -u /opt/qawm-contact/round11/fused-tiny-QP-qualification-v81/qualify_fused_tiny_qp_v79.py ",
+    "micro": {
+      "rows": [
+        {
+          "output": 0,
+          "bitwise_equal": true,
+          "roundoff_comparison_passed": true,
+          "dtype": "torch.float32",
+          "max_abs_difference": 0.0
+        },
+        {
+          "output": 1,
+          "bitwise_equal": true,
+          "roundoff_comparison_passed": true,
+          "dtype": "torch.float32",
+          "max_abs_difference": 0.0
+        },
+        {
+          "output": 2,
+          "bitwise_equal": true,
+          "roundoff_comparison_passed": true,
+          "dtype": "torch.float32",
+          "max_abs_difference": 0.0
+        },
+        {
+          "output": 3,
+          "bitwise_equal": true,
+          "roundoff_comparison_passed": true,
+          "dtype": "torch.float32",
+          "max_abs_difference": 0.0
+        },
+        {
+          "output": 4,
+          "bitwise_equal": true,
+          "roundoff_comparison_passed": true,
+          "dtype": "torch.bool",
+          "max_abs_difference": null
+        },
+        {
+          "output": 5,
+          "bitwise_equal": true,
+          "roundoff_comparison_passed": true,
+          "dtype": "torch.float32",
+          "max_abs_difference": 0.0
+        },
+        {
+          "output": 6,
+          "bitwise_equal": true,
+          "roundoff_comparison_passed": true,
+          "dtype": "torch.float32",
+          "max_abs_difference": 0.0
+        },
+        {
+          "output": 7,
+          "bitwise_equal": true,
+          "roundoff_comparison_passed": true,
+          "dtype": "torch.float32",
+          "max_abs_difference": 0.0
+        },
+        {
+          "output": 8,
+          "bitwise_equal": true,
+          "roundoff_comparison_passed": true,
+          "dtype": "torch.bool",
+          "max_abs_difference": null
+        },
+        {
+          "output": 9,
+          "bitwise_equal": true,
+          "roundoff_comparison_passed": true,
+          "dtype": "torch.float32",
+          "max_abs_difference": 0.0
+        },
+        {
+          "output": 10,
+          "bitwise_equal": true,
+          "roundoff_comparison_passed": true,
+          "dtype": "torch.bool",
+          "max_abs_difference": null
+        }
+      ],
+      "compile_options": {
+        "calls": 56,
+        "enable_fp_fusion": false
+      },
+      "source_functions": {
+        "floor_normal_prepared": {
+          "name": "floor_normal_prepared",
+          "code_sha256": "f617e98ece191bfc5c4821fb7cc25364bff3dc5cbfd15e730219505b148115e5"
+        },
+        "finger_normal_prepared": {
+          "name": "finger_normal_prepared",
+          "code_sha256": "03010871bed391f7d6212a046bedf3f8d51450c8b5909aa604c7cd5b234e7b49"
+        }
+      }
+    }
+  },
+  "native": {
+    "epoch": 1793651905.220206,
+    "phase": "learned_model_closed_loop_running",
+    "job": "M0-release-pruning-v42-development-H10",
+    "controls": 170,
+    "worker_pid": 41140,
+    "live_cmdline": "/opt/data/private/qawm_assembly/envs/isaac-glibc235/bin/python -u /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-release-pruning-v42/run_diagnostic_native.py --plan /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-release-pruning-v42-development-H10/plan.json --output /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-release-pruning-v42-development-H10/seed2026112101 --seed 2026112101 --execute ",
+    "old_attempts": {},
+    "new_assignments": []
+  }
+}

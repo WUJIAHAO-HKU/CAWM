@@ -1,0 +1,12 @@
+{
+  "phase": "failed",
+  "pid": 60819,
+  "mode": "smoke",
+  "lease": "/tmp/qawm-mini-modal-runtime/e9294b0962c2e807/queue.lock",
+  "started": 1793464188.235207,
+  "gpu_idle_preflight": true,
+  "error": "Traceback (most recent call last):\n  File \"/root/blockdata/qawm-contact-task2/Mini/contact_physics_v1/run.py\", line 96, in main\n    if args.mode=='smoke':result=smoke(env,out)\n                                 ^^^^^^^^^^^^^^\n  File \"/root/blockdata/qawm-contact-task2/Mini/contact_physics_v1/qualification.py\", line 26, in smoke\n    from qawm_assembly.contact_physics_v1.contracts import validate_observation\nModuleNotFoundError: No module named 'qawm_assembly'\n",
+  "artifacts_finalized": true,
+  "ended": 1793464343.1194685,
+  "cleanup": "app_close_pending"
+}

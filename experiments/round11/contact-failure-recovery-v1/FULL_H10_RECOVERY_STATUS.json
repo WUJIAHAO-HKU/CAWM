@@ -1,0 +1,116 @@
+{
+  "phase": "complete",
+  "pid": 41875,
+  "actual_optimizer_updates": 0,
+  "formal_result": false,
+  "training_only": true,
+  "epoch": 1793533141.4638722,
+  "elapsed_s": 491.5931718349457,
+  "parent_phase_updates": {
+    "grounding": 5000,
+    "H1": 22,
+    "H5": 0,
+    "H10": 0
+  },
+  "window_count": 48,
+  "architecture_parameters": 1098888,
+  "H": 10,
+  "burn_in": 3,
+  "checkpoint_sha256": "88515b47cdf8c765bc45cf8dc724abff8ae214c46656f5b8767b98dbfee7a663",
+  "future_RGB_passed_to_model": false,
+  "last_geometry_signature_check": {
+    "method": "declared_tip",
+    "batch": 48,
+    "dtype": "torch.float32",
+    "device": "cuda:0",
+    "all_outputs_bitwise_identical": true
+  },
+  "eligible_batch": 48,
+  "neural_ready_windows": 48,
+  "complete_H10_valid_windows": 34,
+  "trainable_H10_windows": 34,
+  "trainable_with_weak_comotion": 5,
+  "first_failed_control_counts": {
+    "1": 9,
+    "3": 1,
+    "2": 1,
+    "7": 1,
+    "5": 1,
+    "4": 1
+  },
+  "batched_H10_wall_s": 488.91901322454214,
+  "scope": "Frozen intermediate TRAIN checkpoint. Complete48-window accounting; not final accuracy, single-robot latency, H10 training updates or Task2 SR.",
+  "math_backend": {
+    "backend": "reference_tensor_CUDAgraph_no_algebra_fusion",
+    "repair_identity_exit": {
+      "calls": 869,
+      "first_actual_comparison": {
+        "all_outputs_identical": true
+      },
+      "iteration_upper_bound": 64,
+      "condition": "All rows done; remaining original masked iterations are identities",
+      "constraints_removed": false,
+      "training_math_changed": false,
+      "training_execution_enabled": false,
+      "actual_AD_comparison": null
+    }
+  },
+  "geometry_backend": {
+    "constant_allocations": 17,
+    "constant_hits": 51599,
+    "captured_calls": 35886,
+    "first_signature_checks": [
+      {
+        "method": "full_CAD_SAT",
+        "batch": 48,
+        "dtype": "torch.float32",
+        "device": "cuda:0",
+        "all_outputs_bitwise_identical": true
+      },
+      {
+        "method": "axes_and_q",
+        "batch": 48,
+        "dtype": "torch.float32",
+        "device": "cuda:0",
+        "all_outputs_bitwise_identical": true
+      },
+      {
+        "method": "axes_and_q",
+        "batch": 48,
+        "dtype": "torch.float32",
+        "device": "cuda:0",
+        "all_outputs_bitwise_identical": true
+      },
+      {
+        "method": "declared_tip",
+        "batch": 48,
+        "dtype": "torch.float32",
+        "device": "cuda:0",
+        "all_outputs_bitwise_identical": true
+      }
+    ],
+    "neural_architecture_changed": false,
+    "physical_iterations_changed": false,
+    "CAD_or_constraints_changed": false,
+    "training_uses_original_autograd": true
+  },
+  "development_contact_recovery": {
+    "calls": 255,
+    "attempted_rows": 79,
+    "rescued_rows": 29,
+    "original_valid_rows_retained": 272,
+    "physical_thresholds_changed": false,
+    "training_source_or_architecture_changed": false
+  },
+  "baseline_arithmetic_history": {
+    "calls": 2000,
+    "baseline_arithmetic_history_propagated": true,
+    "physical_force_or_geometry_limits_changed": false
+  },
+  "optimizer_updates": 0,
+  "hardware": {
+    "GPU": "NVIDIA GeForce RTX 4090 D",
+    "torch": "2.7.0+cu128",
+    "CUDA": "12.8"
+  }
+}

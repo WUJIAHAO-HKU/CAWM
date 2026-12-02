@@ -1,0 +1,63 @@
+"""Bind the actual complete v18 teacher to measured native implementation fixes.
+
+The teacher weights/counters are never changed. Planner feasibility uses the
+declared public camera and robot domain; all4kHz independent QA is retained.
+Numerical integration is calibrated on this actual teacher before execution.
+"""
+from pathlib import Path
+import ast,hashlib,json,shutil
+HERE=Path(__file__).resolve().parent
+text=(HERE/'bind_completed_native_v10.py').read_text()
+text=text.replace('matched-M0-transfer-v10','matched-M0-transfer-v12').replace('matched-M0-native-v10','matched-M0-native-v12')
+exec(compile(text,'<complete-teacher-measured-RGB-and-exact-physics-base>','exec'))
+
+admission=json.loads((HERE/'COMPLETED_NATIVE_IMPLEMENTATION_V12_ADMISSION.json').read_text())
+for key,value in admission['source_files'].items():
+    assert sha(HERE/key)==value,key
+for key,value in admission['implementation_proofs'].items():
+    assert sha(value['path'])==value['sha256'],key
+assert admission['full_model_parameters']==1098888
+assert admission['actual_native_executed_prefix_controls']>=2
+assert admission['formal_Task2_success_claimed'] is False
+package=out/'package'
+helpers=['correlated_mppi_candidate.py','feasible_mppi_backtracking.py','visual_observability_robot_domain.py',
+    'buffered_native_geometry_qa.py','batched_phase_geometry.py']
+for name in helpers:shutil.copy2(HERE/name,package/name)
+
+plan=json.loads((out/'plan.json').read_text())
+source=Path(plan['native_scene']['path'])/'source/contact_physics_v1/operating_envelope.py'
+constants={}
+for node in ast.parse(source.read_text()).body:
+    if isinstance(node,ast.Assign) and len(node.targets)==1 and isinstance(node.targets[0],ast.Name):
+        key=node.targets[0].id
+        if key in ['APERTURE_FLOOR_M','APERTURE_CEILING_M','DECLARED_DOWN_EXTENT_M','SUPPORT_CLEARANCE_M']:
+            constants[key]=ast.literal_eval(node.value)
+assert len(constants)==4
+limits=dict(aperture_min_m=constants['APERTURE_FLOOR_M'],aperture_max_m=constants['APERTURE_CEILING_M'],
+    command_height_above_support_min_m=constants['DECLARED_DOWN_EXTENT_M']+constants['SUPPORT_CLEARANCE_M'],float32_command_guard_m=20e-9)
+assert limits==admission['measured_public_robot_command_domain'],'Actual completed-teacher scene domain differs'
+
+from native_implementation_patch_v12 import policy_source,driver_source
+policy=package/'diagnostic_policy.py';policy.write_text(policy_source(policy.read_text()))
+runner=package/'run_diagnostic_native.py';runner.write_text(driver_source(runner.read_text()))
+manifest=json.loads((package/'source-manifest.json').read_text())
+for name in [*helpers,policy.name,runner.name]:manifest['files'][name]=sha(package/name)
+save(package/'source-manifest.json',manifest)
+plan.update(declared_robot_command_domain=dict(limits=limits,source=binding(source),
+        scope='Known acquisition operating domain; candidate feasibility only, no action postprojection'),
+    visual_observability=dict(source=binding(package/'visual_observability_robot_domain.py'),corner_margin_px=8.,
+        original_physical_validity_flags_unchanged=True,occlusion_prediction_claimed=False),
+    optimizer_proposal=dict(type='stationary full-rank AR1 Gaussian',rho=.8,source=binding(package/'correlated_mppi_candidate.py')),
+    optimizer_feasibility_update=dict(source=binding(package/'feasible_mppi_backtracking.py'),each_trial_full_model_re_evaluated=True),
+    native_QA_execution=dict(source=binding(package/'buffered_native_geometry_qa.py'),batch_geometry=binding(package/'batched_phase_geometry.py'),
+        physics_hz=4000,all400_states_retained=True,live_reference_shadow_checks_required=True),
+    native_implementation_admission=admission,numerical_preflight_required=True,
+    numerical_preflight_scope='Actual complete teacher, fixed public TRAIN calibration, original fine fallback if coarse candidates do not qualify',
+    execution_scope='Actual complete teacher DEVELOPMENT; measured RGB, camera/robot-domain MPPI and buffered full-rate QA; no formal SR authorization')
+for name in ['package','development_source']:plan[name]=dict(path=str(package),sha256=sha(package/'source-manifest.json'))
+plan['diagnostic_execution_receipt']=binding(policy)
+save(out/'plan.json',plan)
+save(out/'READY.json',dict(phase='completed_teacher_implementation_bound_awaiting_numerical_calibration',
+    plan_sha256=sha(out/'plan.json'),actual_training_required=dict(grounding=5000,H1=100,H5=100,H10=100),
+    full_architecture=True,formal_SR=None))
+print(out/'plan.json')

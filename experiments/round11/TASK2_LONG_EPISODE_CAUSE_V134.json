@@ -1,0 +1,145 @@
+{
+  "epoch": 1793682020.7985053,
+  "status": {
+    "scope": "fixed10_paired_development",
+    "phase": "executing_actual_model_action",
+    "PID": 20263,
+    "SDK_started": true,
+    "executed_controls": 77,
+    "formal_SR": null,
+    "formal_qualification": false,
+    "optimizer_updates": 0,
+    "plan_sha256": "d8eccebe4d5295973e62327e3c0171e502a20f77e241b404855a7b0939fd76d1",
+    "episode_seed": 2026112101,
+    "updated_epoch": 1793682018.7476478,
+    "SDK_start_requested": true,
+    "started_policy_call": 77,
+    "policy_call_started_epoch": 1793681959.9615746,
+    "started_control": 78
+  },
+  "latest_monitor": {
+    "control": 77,
+    "valid": true,
+    "eligible": false,
+    "trigger": false,
+    "input": "Same-frame dualRGB, optical calibration, declared support/CAD and robot telemetry only",
+    "private_diagnostics_or_policy_prediction_used": false,
+    "estimated_object_position_m": [
+      0.003927714972504677,
+      -1.4876391756781372e-06,
+      0.0003550799959940521
+    ],
+    "RGB_target_position_m": [
+      0.003987460213938551,
+      -1.332498742030009e-07,
+      0.0003552771074231714
+    ],
+    "estimated_xy_error_m": 5.9760591064444876e-05,
+    "estimated_bottom_gap_m": -2.7354345743094537e-06,
+    "conservative_tool_clearance_m": 1.0950902458027228e-05,
+    "peak_observed_public_lift_m": 1.914387742410985e-05,
+    "consecutive_public_confirmations": 0,
+    "RGB_fit": {
+      "measured": true,
+      "box_RMS_px": 1.0858216978447428,
+      "triangulation": {
+        "ray_angle_deg": 54.290196065776435,
+        "ray_condition": 4.803998762271399
+      }
+    },
+    "monitor_ms": 50.02500500995666
+  },
+  "public_progress": [
+    {
+      "control": 0,
+      "estimated_xy_error_m": 0.0001502055544326248,
+      "conservative_tool_clearance_m": 0.00024096248978986112,
+      "peak_observed_public_lift_m": 0.0,
+      "trigger": false
+    },
+    {
+      "control": 20,
+      "estimated_xy_error_m": 0.00014992039173257596,
+      "conservative_tool_clearance_m": -1.3092845763168599e-05,
+      "peak_observed_public_lift_m": 0.0,
+      "trigger": false
+    },
+    {
+      "control": 30,
+      "estimated_xy_error_m": 6.976658812189875e-05,
+      "conservative_tool_clearance_m": 8.242129104352175e-06,
+      "peak_observed_public_lift_m": 1.914387742410985e-05,
+      "trigger": false
+    },
+    {
+      "control": 40,
+      "estimated_xy_error_m": 6.938928130255831e-05,
+      "conservative_tool_clearance_m": -2.115127673719215e-06,
+      "peak_observed_public_lift_m": 1.914387742410985e-05,
+      "trigger": false
+    },
+    {
+      "control": 48,
+      "estimated_xy_error_m": 6.990009181152345e-05,
+      "conservative_tool_clearance_m": -2.1453880550067146e-06,
+      "peak_observed_public_lift_m": 1.914387742410985e-05,
+      "trigger": false
+    },
+    {
+      "control": 60,
+      "estimated_xy_error_m": 6.964186977146117e-05,
+      "conservative_tool_clearance_m": 6.9151694560819085e-06,
+      "peak_observed_public_lift_m": 1.914387742410985e-05,
+      "trigger": false
+    },
+    {
+      "control": 68,
+      "estimated_xy_error_m": 6.92944900215525e-05,
+      "conservative_tool_clearance_m": -6.745069805805251e-06,
+      "peak_observed_public_lift_m": 1.914387742410985e-05,
+      "trigger": false
+    },
+    {
+      "control": 73,
+      "estimated_xy_error_m": 5.933992978408617e-05,
+      "conservative_tool_clearance_m": -1.0340421845501665e-05,
+      "peak_observed_public_lift_m": 1.914387742410985e-05,
+      "trigger": false
+    }
+  ],
+  "calls": 78,
+  "policy_seconds": {
+    "mean": 50.310613779832074,
+    "recent10_mean": 59.36779262709897,
+    "recent10_min": 41.08772330699139,
+    "recent10_max": 103.35620255299727
+  },
+  "wall_elapsed_s": 4312.732419729233,
+  "hard_timeout_s": 21600,
+  "endpoint": {
+    "control_hz": 10,
+    "decisions": 300,
+    "stable_steps": 10,
+    "xy_tolerance_m": 1e-05,
+    "max_window_drift_m": 2e-06,
+    "support_gap_tolerance_m": 5e-07,
+    "penetration_tolerance_m": 1e-07,
+    "speed_tolerance_m_s": 2e-06,
+    "angular_speed_tolerance_rad_s": 0.05,
+    "tool_clearance_m": 2e-05,
+    "lift_threshold_m": 2e-05,
+    "require_lift": true,
+    "metric_version": "cube-lift-place-public-stop-v126-xy10um"
+  },
+  "termination": null,
+  "hardware_old": {
+    "torch": "2.7.0+cu128",
+    "cuda": "12.8",
+    "GPU": "NVIDIA GeForce RTX 4090"
+  },
+  "hardware_new": {
+    "torch": "2.7.0+cu128",
+    "cuda": "12.8",
+    "GPU": "NVIDIA GeForce RTX 4090"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "qawm-execution-only-repair-v205",
+  "checkpoint": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v205-final_test-H10/checkpoint.pt",
+    "sha256": "e7cf453c8c478422b209a03980f067874726da18105f4a13ad90217a110ec6f8"
+  },
+  "frozen_weights_selected_before_test": true,
+  "training_resumed": false,
+  "optimizer_updates": 0,
+  "same_registered32_seeds": true,
+  "same_full_architecture_and_task_condition": true,
+  "same_success_criterion": true,
+  "selective_fine_enabled": false,
+  "publication_scope": "Exact cached execution only",
+  "complete_MPPI_proof": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/selective-refinement-qualification-v205/candidate-COMPARISON.json",
+    "sha256": "e6e5304d72f421d8951f499fed8b0ce0142b10bcd975d6c0e0d1a4b6b8401ebc"
+  },
+  "original_trial_retained": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v199-final_test-H10",
+  "original_interruption": "First assigned seed ended on storage EIO before task endpoint, no task SR committed. All161 controls and technical failure remain immutable.",
+  "task_failures_must_remain_in_denominator": true
+}

@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-11",
+  "unit_tests_passed": 8,
+  "three_video_smoke_test": "PASS",
+  "video_frames_each": 13,
+  "video_size": [
+    1920,
+    1080
+  ],
+  "fps": 10,
+  "visual_review": "PASS: inspected all three rendered mid-clip layouts",
+  "input_files_unchanged": true,
+  "test_data_origin": "synthetic I/O fixture, explicitly labeled in each frame",
+  "real_task1_model_evaluation_performed": false,
+  "remaining_integration": "Map actual Task 1 model tensors through integration_example.py, then run validate and render on a new real inference recording.",
+  "versions": {
+    "python": "3.13.11",
+    "numpy": "2.5.2",
+    "opencv": "5.0.0",
+    "imageio_ffmpeg": "0.6.0"
+  },
+  "source_sha256": {
+    "task1_visualize.py": "086931e489836546a8aac2628078809b05bc1057092e58e8761114baae888f93",
+    "recording_helpers.py": "3a9e6eeed2b7e4d8e23233bbdbb476c3f40aea4a6b7a289daa0c591db623aa3c",
+    "integration_example.py": "4b7ddbfebc20f107ec925a80e2b43735b4eb7e238ad9046d97ee1fb3ad154ebe",
+    "requirements.txt": "746f3659400989ff29eae29dc6c50854f05fe9132af836c773db0e7c38363286",
+    "README.txt": "072ff34056a5efc21aeb5e9a225e6cbf915910480be3ef5ccb91aacbf8be0ae8",
+    "make_test_fixture.py": "581b6bc9b0b031ad78843a454113f5600753d69d2aa49d019f39d86c5c79dc5e",
+    "test_toolkit.py": "d6b2c49f6d0d996b4f527ad69b7178d17710c51432c1736fc81b5e52c27071cc"
+  }
+}

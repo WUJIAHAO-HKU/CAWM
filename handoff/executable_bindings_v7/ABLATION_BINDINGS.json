@@ -1,0 +1,54 @@
+[
+  {
+    "variant": "M0",
+    "checkpoint": "ablations/M0.pt",
+    "sha256": "893dcbbcb6cf8f015deb01a5215e643f686a938899e07a082c309bae62e63b14",
+    "parameter_count": 1098888,
+    "updates": 2,
+    "total_optimizer_steps": 4,
+    "history_output_sha256": "84d27e58010d2847d6286ec58e00e4cd1025e20111357c1e92a2a2a6f90c6148",
+    "graph_node_output_sha256": "7cba2909df7dc58935d86715c86da3b8cb50bcf3e1ca7f75613fa0e3625284f6",
+    "native_builder": "variants.build_variant",
+    "native_loader": "variants.restore_variant",
+    "task_training": false
+  },
+  {
+    "variant": "A1",
+    "checkpoint": "ablations/A1.pt",
+    "sha256": "5ff9f96dfd04ecc8b4d87acc3c041195c6438d12e8b6ba35916f8e18c0083db3",
+    "parameter_count": 1098888,
+    "updates": 2,
+    "total_optimizer_steps": 4,
+    "history_output_sha256": "bceef46e2a1813bf8f17ee80fd3f2ed9433df6ff81af6191e0b2ff6b5a6f7ca4",
+    "graph_node_output_sha256": "7cba2909df7dc58935d86715c86da3b8cb50bcf3e1ca7f75613fa0e3625284f6",
+    "native_builder": "variants.build_variant",
+    "native_loader": "variants.restore_variant",
+    "task_training": false
+  },
+  {
+    "variant": "A2",
+    "checkpoint": "ablations/A2.pt",
+    "sha256": "fa8b7d9b04fe56813f8972c02ecb860778a84b76ef52210a39c1e9c70ff70ca3",
+    "parameter_count": 988136,
+    "updates": 2,
+    "total_optimizer_steps": 4,
+    "history_output_sha256": "84d27e58010d2847d6286ec58e00e4cd1025e20111357c1e92a2a2a6f90c6148",
+    "graph_node_output_sha256": "169aa214c7a42d4a3778c7be0daf3dceb07bb1484b2c381db6eef2455bc04bda",
+    "native_builder": "variants.build_variant",
+    "native_loader": "variants.restore_variant",
+    "task_training": false
+  },
+  {
+    "variant": "A3",
+    "checkpoint": "ablations/A3.pt",
+    "sha256": "fd9d590170de6d45c20212bb3120cb5d3a8b14d18187611d3dba842ed457fbd9",
+    "parameter_count": 1083638,
+    "updates": 2,
+    "total_optimizer_steps": 4,
+    "history_output_sha256": "84d27e58010d2847d6286ec58e00e4cd1025e20111357c1e92a2a2a6f90c6148",
+    "graph_node_output_sha256": "7cba2909df7dc58935d86715c86da3b8cb50bcf3e1ca7f75613fa0e3625284f6",
+    "native_builder": "variants.build_variant",
+    "native_loader": "variants.restore_variant",
+    "task_training": false
+  }
+]

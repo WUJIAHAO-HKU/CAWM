@@ -1,0 +1,18 @@
+{
+  "schema": "qawm-prefix-certificate-repair-v42",
+  "epoch": 1793638007.7661014,
+  "old_source_sha256": "ff796ebe422ef599010f354434623fda5570e213e1fbaaa1ab70966b26e0d6f1",
+  "new_source": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/prefix-pruning-repair-v42/infeasible_prefix_pruning_v1.py",
+    "sha256": "8b640b8e61183a22394c8b7b51d6e6aed92aac20e64fc380a1d4399d13c35c74"
+  },
+  "confirmed_bug": "Old check used any feasible step rather than any candidate whose entire evaluated prefix survived",
+  "rejected_prefix_cases_passed": 3,
+  "invalid_certificate_cases_rejected": 2,
+  "unchanged_nonpruned_delegation_passed": true,
+  "candidate_feasibility_or_physics_relaxed": false,
+  "full_model_or_training_changed": false,
+  "CUDA_used": false,
+  "old_failed_trial_preserved": true,
+  "formal_SR": null
+}

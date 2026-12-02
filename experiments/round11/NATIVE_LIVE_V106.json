@@ -1,0 +1,68 @@
+{
+  "epoch": 1793657530.7717302,
+  "controls": 300,
+  "attempt": {
+    "episode_seed": 2026112101,
+    "success": false,
+    "outcome": "fixed_horizon_task_failure",
+    "executed_controls": 300,
+    "actual_status": {
+      "scope": "fixed10_paired_development",
+      "phase": "complete_diagnostic_attempt",
+      "PID": 41140,
+      "SDK_started": true,
+      "executed_controls": 300,
+      "formal_SR": null,
+      "formal_qualification": false,
+      "optimizer_updates": 0,
+      "plan_sha256": "b1a381a905db69b2afdf834b1a94e96bfdfe6d4d3853ef456d779aed52c7f9e4",
+      "episode_seed": 2026112101,
+      "updated_epoch": 1793657496.7141848,
+      "SDK_start_requested": true,
+      "started_policy_call": 299,
+      "policy_call_started_epoch": 1793657419.3278713,
+      "started_control": 300,
+      "success": false,
+      "outcome": "fixed_horizon_task_failure"
+    },
+    "worker_pid": 41140,
+    "worker_exit_code": 0,
+    "started_epoch": 1793641520.5441391,
+    "ended_epoch": 1793657502.126535,
+    "checkpoint_sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082",
+    "full_fixed_horizon_required": 300,
+    "hidden_truth_used_by_policy": false,
+    "teacher_actions_used": false
+  },
+  "handoff": {
+    "pid": 58886,
+    "formal_SR": null,
+    "actual_optimizer_updates": 0,
+    "engineering_only": true,
+    "publication_latency_claimed": false,
+    "inference_admitted_for_native": false,
+    "all_physical_equations_and_checks_retained": true,
+    "phase": "collect_actual_complete_model_core_input",
+    "A100_speedup": 1.5406010330317381,
+    "epoch": 1793657522.5426662,
+    "toolchain": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/fused-tiny-QP-native-v94/SYSTEM_COMPILER.json",
+      "sha256": "b832ef5b44983476a05a0f29fc6b3c7a29406d7aa9be8e38eb720c014bbf96e5"
+    },
+    "GPU": "NVIDIA GeForce RTX 4090",
+    "other_GPU_work": "",
+    "CPU_quota_cores": 2,
+    "torch": "2.7.0+cu128",
+    "compile_options": {
+      "calls": 1,
+      "enable_fp_fusion": false
+    },
+    "actual_reference_executor": "CapturedContactKernel",
+    "NN_weights_sha256": "ac55def19595bc8aada4824a05e1c318d217bc2a1b75abb693d705526ce148c5",
+    "logical_parameters": 1098888,
+    "frame": 0
+  },
+  "error": null,
+  "F90start": null,
+  "GPU": "4184, 612 MiB\n"
+}

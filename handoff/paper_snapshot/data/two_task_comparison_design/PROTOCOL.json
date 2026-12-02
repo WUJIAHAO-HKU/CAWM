@@ -1,0 +1,134 @@
+{
+  "origin": "SYNTHETIC_COMPARISON_DESIGN",
+  "formal_result": false,
+  "seed": 2026110708,
+  "generation": "authored category counts -> conditional endpoint errors and stage times -> serialized rows -> summary",
+  "empirical_distribution_fit": false,
+  "real_measurement_column": null,
+  "task1_baseline_sr_anchor": "Original five baseline aggregate success counts retained; rows are synthetic",
+  "added_task2_baselines": [
+    "NVIDIA GR00T",
+    "LingBot-VLA 2.0"
+  ],
+  "baseline_execution_status": "design labels only; no executed checkpoints bound",
+  "error_population": "all 128 terminal planar errors, successful and failed",
+  "time_population": "all 128 elapsed simulated durations, failures assigned timeout",
+  "time_not_wallclock": true,
+  "comparison_scope": "within-task, matched synthetic scenario IDs and fixed protocol",
+  "success_extension": "T1 synthetic design adds final planar tolerance, release, withdrawal, 1s stability while fixing five SR aggregates to original values",
+  "failure_precedence": [
+    "not_reached",
+    "release_withdrawal",
+    "other_post_arrival"
+  ],
+  "failure_denominator": "128 - successful episodes",
+  "specifications": {
+    "T1": {
+      "success": [
+        77,
+        101,
+        108,
+        114,
+        93,
+        120
+      ],
+      "miss": [
+        24,
+        11,
+        9,
+        6,
+        15,
+        5
+      ],
+      "detach": [
+        17,
+        10,
+        8,
+        7,
+        13,
+        2
+      ],
+      "time": [
+        6.8,
+        5.3,
+        5.1,
+        4.8,
+        6.2,
+        5.4
+      ],
+      "error": [
+        0.34,
+        0.3,
+        0.28,
+        0.26,
+        0.32,
+        0.21
+      ],
+      "cap": 10.0,
+      "tol": 0.7265
+    },
+    "T2": {
+      "success": [
+        77,
+        93,
+        99,
+        108,
+        91,
+        119,
+        110,
+        113
+      ],
+      "miss": [
+        19,
+        11,
+        9,
+        6,
+        13,
+        6,
+        5,
+        4
+      ],
+      "detach": [
+        26,
+        19,
+        16,
+        11,
+        20,
+        3,
+        10,
+        8
+      ],
+      "time": [
+        18.3,
+        16.6,
+        15.7,
+        14.4,
+        17.9,
+        15.0,
+        15.2,
+        15.8
+      ],
+      "error": [
+        3.8,
+        3.1,
+        2.8,
+        2.5,
+        3.4,
+        1.7,
+        2.4,
+        2.3
+      ],
+      "cap": 30.0,
+      "tol": 10.0
+    }
+  },
+  "task2_full_endpoint_source_sha256": "7428597eedcba4ec003a52406204e7a33f63508254d2bfa4e10f4cafbfd0c09c",
+  "source_link_scope": "Task2 QAWM success, error and endpoint flags preserved from Figure6; stage events and times newly authored",
+  "not_generated": [
+    "real trajectories",
+    "model inference",
+    "forces",
+    "GPU execution",
+    "empirical timing"
+  ]
+}

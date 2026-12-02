@@ -1,0 +1,15 @@
+{
+  "schema": "measurement-unit-consistency-v1",
+  "current_coordinate": "sum((neuralpx-weakpx)/1px)^2",
+  "future_motion_COM": "sum((project(predictedCOM)-weakpx)/1px)^2",
+  "rationale": "Same declared Gaussian reprojection measurement-noise floor1px, independent of developer errors and image resolution",
+  "unchanged": [
+    "allNN/physics modules and parameter shapes",
+    "allotherloss weights/normalizations incl.corner/CAD geometry",
+    "calibration/camera/data",
+    "3px gates",
+    "fixed500/B16/Adam/LR/seed0sameparentb49"
+  ],
+  "new_world_updates_in_repair": 0,
+  "qualified": false
+}

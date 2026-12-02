@@ -1,0 +1,87 @@
+{
+  "schema": "native-vdw-matched-development-v16",
+  "data_origin": "SYNTHETIC_ENVIRONMENT_ACTUAL_EXECUTION",
+  "qat_sha256": "1ba405c4b96e48d84395c785d082aaf7d667765e10cdd27b1bede5e08295bdc7",
+  "catalogue": [
+    {
+      "id": "FP16-H1-K8",
+      "profile": "FP16",
+      "horizon": 1,
+      "candidates": 8,
+      "iterations": 1
+    },
+    {
+      "id": "FP16-H1-K16",
+      "profile": "FP16",
+      "horizon": 1,
+      "candidates": 16,
+      "iterations": 1
+    },
+    {
+      "id": "FP16-H3-K8",
+      "profile": "FP16",
+      "horizon": 3,
+      "candidates": 8,
+      "iterations": 1
+    },
+    {
+      "id": "FP16-H3-K16",
+      "profile": "FP16",
+      "horizon": 3,
+      "candidates": 16,
+      "iterations": 1
+    },
+    {
+      "id": "W8A8-H1-K8",
+      "profile": "W8A8",
+      "horizon": 1,
+      "candidates": 8,
+      "iterations": 1
+    },
+    {
+      "id": "W8A8-H1-K16",
+      "profile": "W8A8",
+      "horizon": 1,
+      "candidates": 16,
+      "iterations": 1
+    },
+    {
+      "id": "W8A8-H3-K8",
+      "profile": "W8A8",
+      "horizon": 3,
+      "candidates": 8,
+      "iterations": 1
+    },
+    {
+      "id": "W8A8-H3-K16",
+      "profile": "W8A8",
+      "horizon": 3,
+      "candidates": 16,
+      "iterations": 1
+    }
+  ],
+  "fit_seeds": [
+    2026112101
+  ],
+  "validation_seeds": [
+    2026112102
+  ],
+  "prefixes": [
+    0,
+    1
+  ],
+  "prefix_configuration": {
+    "id": "FP16-H1-K8",
+    "profile": "FP16",
+    "horizon": 1,
+    "candidates": 8,
+    "iterations": 1
+  },
+  "window_controls": 1,
+  "utility_fit_seed": 216,
+  "trial_deadline_seconds": 1800.0,
+  "memory_budget_bytes": 24696061952,
+  "utility": "Actual potential difference: target proximity, approach distance, lift away from target, supported placement. Native private state for offline labels only.",
+  "formal_results_eligible": false,
+  "material_calibrated": false
+}

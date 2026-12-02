@@ -1,0 +1,754 @@
+{
+  "source": "Recorded full-architecture native M0 Task2 development calls, same checkpoint and actual controls",
+  "rows": [
+    {
+      "index": 0,
+      "policy_ms": 27884.0266999905,
+      "microsteps": 100,
+      "counts_of_last_numerics": [
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        }
+      ],
+      "search_banks": 1,
+      "model_calls": {
+        "model_imagine_calls": 2,
+        "trajectory_sequences_requested": 17,
+        "predicted_controls_requested": 85
+      },
+      "backtracking_trials": null,
+      "returned_as_best_sample": false
+    },
+    {
+      "index": 20,
+      "policy_ms": 5903.7552850059,
+      "microsteps": 100,
+      "counts_of_last_numerics": [
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        }
+      ],
+      "search_banks": 1,
+      "model_calls": {
+        "model_imagine_calls": 2,
+        "trajectory_sequences_requested": 17,
+        "predicted_controls_requested": 85
+      },
+      "backtracking_trials": null,
+      "returned_as_best_sample": false
+    },
+    {
+      "index": 31,
+      "policy_ms": 26090.76418200857,
+      "microsteps": 300,
+      "counts_of_last_numerics": [
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": true,
+          "fine_microsteps": 200
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        }
+      ],
+      "search_banks": 1,
+      "model_calls": {
+        "model_imagine_calls": 2,
+        "trajectory_sequences_requested": 17,
+        "predicted_controls_requested": 85
+      },
+      "backtracking_trials": null,
+      "returned_as_best_sample": false
+    },
+    {
+      "index": 32,
+      "policy_ms": 70416.46534900065,
+      "microsteps": 1100,
+      "counts_of_last_numerics": [
+        {
+          "coarse_microsteps": 10,
+          "retry": true,
+          "fine_microsteps": 200
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": true,
+          "fine_microsteps": 200
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": true,
+          "fine_microsteps": 200
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": true,
+          "fine_microsteps": 200
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": true,
+          "fine_microsteps": 200
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        }
+      ],
+      "search_banks": 1,
+      "model_calls": {
+        "model_imagine_calls": 2,
+        "trajectory_sequences_requested": 17,
+        "predicted_controls_requested": 85
+      },
+      "backtracking_trials": null,
+      "returned_as_best_sample": false
+    },
+    {
+      "index": 38,
+      "policy_ms": 25586.39896400564,
+      "microsteps": 500,
+      "counts_of_last_numerics": [
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": true,
+          "fine_microsteps": 200
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": true,
+          "fine_microsteps": 200
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        }
+      ],
+      "search_banks": 1,
+      "model_calls": {
+        "model_imagine_calls": 2,
+        "trajectory_sequences_requested": 17,
+        "predicted_controls_requested": 85
+      },
+      "backtracking_trials": null,
+      "returned_as_best_sample": false
+    },
+    {
+      "index": 43,
+      "policy_ms": 27585.150284008705,
+      "microsteps": 500,
+      "counts_of_last_numerics": [
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": true,
+          "fine_microsteps": 200
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": true,
+          "fine_microsteps": 200
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        }
+      ],
+      "search_banks": 1,
+      "model_calls": {
+        "model_imagine_calls": 2,
+        "trajectory_sequences_requested": 17,
+        "predicted_controls_requested": 85
+      },
+      "backtracking_trials": null,
+      "returned_as_best_sample": false
+    },
+    {
+      "index": 46,
+      "policy_ms": 43124.55371300166,
+      "microsteps": 700,
+      "counts_of_last_numerics": [
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": true,
+          "fine_microsteps": 200
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": true,
+          "fine_microsteps": 200
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": true,
+          "fine_microsteps": 200
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        }
+      ],
+      "search_banks": 1,
+      "model_calls": {
+        "model_imagine_calls": 2,
+        "trajectory_sequences_requested": 17,
+        "predicted_controls_requested": 85
+      },
+      "backtracking_trials": null,
+      "returned_as_best_sample": false
+    },
+    {
+      "index": 47,
+      "policy_ms": 40245.1760959957,
+      "microsteps": 700,
+      "counts_of_last_numerics": [
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": true,
+          "fine_microsteps": 200
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": true,
+          "fine_microsteps": 200
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": true,
+          "fine_microsteps": 200
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        }
+      ],
+      "search_banks": 1,
+      "model_calls": {
+        "model_imagine_calls": 2,
+        "trajectory_sequences_requested": 17,
+        "predicted_controls_requested": 85
+      },
+      "backtracking_trials": null,
+      "returned_as_best_sample": false
+    },
+    {
+      "index": 48,
+      "policy_ms": 38254.45095299801,
+      "microsteps": 700,
+      "counts_of_last_numerics": [
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": true,
+          "fine_microsteps": 200
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": true,
+          "fine_microsteps": 200
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": true,
+          "fine_microsteps": 200
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        }
+      ],
+      "search_banks": 1,
+      "model_calls": {
+        "model_imagine_calls": 2,
+        "trajectory_sequences_requested": 17,
+        "predicted_controls_requested": 85
+      },
+      "backtracking_trials": null,
+      "returned_as_best_sample": false
+    },
+    {
+      "index": 49,
+      "policy_ms": 61613.00963901158,
+      "microsteps": 900,
+      "counts_of_last_numerics": [
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": true,
+          "fine_microsteps": 200
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": true,
+          "fine_microsteps": 200
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": true,
+          "fine_microsteps": 200
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": true,
+          "fine_microsteps": 200
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        }
+      ],
+      "search_banks": 1,
+      "model_calls": {
+        "model_imagine_calls": 2,
+        "trajectory_sequences_requested": 17,
+        "predicted_controls_requested": 85
+      },
+      "backtracking_trials": null,
+      "returned_as_best_sample": false
+    },
+    {
+      "index": 50,
+      "policy_ms": 56157.07276000467,
+      "microsteps": 900,
+      "counts_of_last_numerics": [
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": true,
+          "fine_microsteps": 200
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": true,
+          "fine_microsteps": 200
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": true,
+          "fine_microsteps": 200
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": true,
+          "fine_microsteps": 200
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        }
+      ],
+      "search_banks": 1,
+      "model_calls": {
+        "model_imagine_calls": 2,
+        "trajectory_sequences_requested": 17,
+        "predicted_controls_requested": 85
+      },
+      "backtracking_trials": null,
+      "returned_as_best_sample": false
+    },
+    {
+      "index": 51,
+      "policy_ms": 50403.51841499796,
+      "microsteps": 710,
+      "counts_of_last_numerics": [
+        {
+          "coarse_microsteps": 10,
+          "retry": true,
+          "fine_microsteps": 200
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": true,
+          "fine_microsteps": 200
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": true,
+          "fine_microsteps": 200
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        }
+      ],
+      "search_banks": 1,
+      "model_calls": {
+        "model_imagine_calls": 2,
+        "trajectory_sequences_requested": 17,
+        "predicted_controls_requested": 85
+      },
+      "backtracking_trials": null,
+      "returned_as_best_sample": false
+    },
+    {
+      "index": 53,
+      "policy_ms": 59232.65578399878,
+      "microsteps": 910,
+      "counts_of_last_numerics": [
+        {
+          "coarse_microsteps": 10,
+          "retry": true,
+          "fine_microsteps": 200
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": true,
+          "fine_microsteps": 200
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": true,
+          "fine_microsteps": 200
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": true,
+          "fine_microsteps": 200
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        },
+        {
+          "coarse_microsteps": 10,
+          "retry": false
+        }
+      ],
+      "search_banks": 1,
+      "model_calls": {
+        "model_imagine_calls": 2,
+        "trajectory_sequences_requested": 17,
+        "predicted_controls_requested": 85
+      },
+      "backtracking_trials": null,
+      "returned_as_best_sample": false
+    }
+  ]
+}

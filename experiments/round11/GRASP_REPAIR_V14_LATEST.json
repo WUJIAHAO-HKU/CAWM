@@ -1,0 +1,47 @@
+{
+  "scope": "Full model, saved TRAIN grasp, inference repair check; not native SR",
+  "tests": [],
+  "repairs": {
+    "boxes": {
+      "schema": "qawm-per-candidate-collapsed-contact-box-v7",
+      "changed": [
+        "finger_normal_tensors",
+        "finger_normal_prepared"
+      ],
+      "thresholds_or_physical_laws_changed": false,
+      "source_sha256": "c017903b4a092209156761f9642bbe952f762061268aef189334485f4f706059"
+    },
+    "pose": {
+      "schema": "qawm-initial-visual-contact-geometry-offset-v12",
+      "maximum_offset_m": 2e-05,
+      "scope": "Predictor geometric approximation, not native physical slack or independent pose accuracy",
+      "offset_constant_along_rollout": true,
+      "raw_robot_telemetry_unchanged": true,
+      "native_success_criteria_unchanged": true,
+      "source_sha256": "4739269a0be365cca855a8ade924922b6db9d3066023b77a8b8a57c34c620861"
+    },
+    "precision": {
+      "schema": "qawm-FP64-SI-contact-state-v8",
+      "NN_precision_changed": false,
+      "physical_state_and_contact_math_dtype": "float64",
+      "returned_state_dtype": "original NN dtype",
+      "physical_limits_or_validity_bits_changed": false,
+      "source_sha256": "ee77623507ac5bfb67c6b4f7f5774e9fea8785fe834e08012d08870a973c6891"
+    },
+    "tracking": {
+      "schema": "qawm-persistent-prismatic-target-tracking-v9",
+      "target": "declared commanded aperture /2",
+      "tracking_error": "target minus actual public finger joint q",
+      "original_speed_stroke_force_limits_retained": true,
+      "no_contact_truth_or_scripted_grasp": true,
+      "source_sha256": "0514ba4a182f0deab3e2c09b92cecf0ff62cd5fa879adb6e332a2ec5db6812c8"
+    },
+    "sticking_floor": {
+      "schema": "qawm-sticking-candidate-floor-feasibility-v13",
+      "original_traction_force_moment_and_normal_checks_retained": true,
+      "free_fall_does_not_preempt_supported_grasp": true,
+      "source_sha256": "dfb6b8f768670290513d5f2c961d01bfdfbabecdd0f5721b427958478f20fb39"
+    }
+  },
+  "parameters": 1098888
+}

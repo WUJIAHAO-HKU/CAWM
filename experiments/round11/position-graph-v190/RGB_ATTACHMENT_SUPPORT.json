@@ -1,0 +1,90 @@
+{
+  "schema": "qawm-RGB-contact-supervision-actual-commit-audit-v190",
+  "events_manifest_sha256": "b9e695bb0dc5e8b5b7552fd31178a89c544cb87649acc2743fbf59f1032a7e53",
+  "supervision": "Causal RGB-estimated free-space co-motion with robot; any-finger bag, no edge assignment or adhesion truth",
+  "no_simulator_truth_used": true,
+  "individual_edge_positive_labels_cannot_be_inferred_from_bag_labels": true,
+  "dataset": [
+    {
+      "episode": "202611030002",
+      "positive_visible_any_finger": 17,
+      "negative_visible_any_finger": 0
+    },
+    {
+      "episode": "202611040002",
+      "positive_visible_any_finger": 18,
+      "negative_visible_any_finger": 0
+    },
+    {
+      "episode": "202611040001",
+      "positive_visible_any_finger": 18,
+      "negative_visible_any_finger": 0
+    },
+    {
+      "episode": "202611040003",
+      "positive_visible_any_finger": 17,
+      "negative_visible_any_finger": 0
+    },
+    {
+      "episode": "202611040006",
+      "positive_visible_any_finger": 17,
+      "negative_visible_any_finger": 0
+    },
+    {
+      "episode": "202611040005",
+      "positive_visible_any_finger": 17,
+      "negative_visible_any_finger": 0
+    },
+    {
+      "episode": "202611040010",
+      "positive_visible_any_finger": 17,
+      "negative_visible_any_finger": 0
+    },
+    {
+      "episode": "202611040012",
+      "positive_visible_any_finger": 16,
+      "negative_visible_any_finger": 0
+    },
+    {
+      "episode": "202611040016",
+      "positive_visible_any_finger": 16,
+      "negative_visible_any_finger": 0
+    },
+    {
+      "episode": "202611040020",
+      "positive_visible_any_finger": 18,
+      "negative_visible_any_finger": 0
+    }
+  ],
+  "variants": {
+    "M0": {
+      "committed_updates": 100,
+      "positive_any_finger_instances": 157,
+      "negative_any_finger_instances": 0,
+      "masked_unknown_instances": 243,
+      "commits_with_positive_any_finger_supervision": 84
+    },
+    "A2": {
+      "committed_updates": 100,
+      "positive_any_finger_instances": 170,
+      "negative_any_finger_instances": 0,
+      "masked_unknown_instances": 230,
+      "commits_with_positive_any_finger_supervision": 91
+    },
+    "A1": {
+      "committed_updates": 100,
+      "positive_any_finger_instances": 113,
+      "negative_any_finger_instances": 0,
+      "masked_unknown_instances": 287,
+      "commits_with_positive_any_finger_supervision": 81
+    },
+    "A3": {
+      "committed_updates": 22,
+      "positive_any_finger_instances": 38,
+      "negative_any_finger_instances": 0,
+      "masked_unknown_instances": 50,
+      "commits_with_positive_any_finger_supervision": 19
+    }
+  },
+  "training_modified": false
+}

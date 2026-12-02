@@ -1,0 +1,36 @@
+{
+  "epoch": 1793670358.4651656,
+  "status": {
+    "scope": "fixed10_paired_development",
+    "phase": "full_learned_policy_running",
+    "PID": 1491,
+    "SDK_started": true,
+    "executed_controls": 297,
+    "formal_SR": null,
+    "formal_qualification": false,
+    "optimizer_updates": 0,
+    "plan_sha256": "6467927bdeab3a1143c02294c8b752bc16f30750b13e6a31f0bf74980aa8cecc",
+    "episode_seed": 2026112102,
+    "updated_epoch": 1793670327.5683072,
+    "SDK_start_requested": true,
+    "started_policy_call": 297,
+    "policy_call_started_epoch": 1793670327.5683029,
+    "started_control": 297
+  },
+  "attempt": null,
+  "last_private_evaluation_only": {
+    "step": 297,
+    "xy_error_um": 5.051133484422097,
+    "support_gap_um": -7.077393344976138e-05,
+    "tool_clearance_um": 917.4151985371651,
+    "finger_contacts": [
+      0,
+      0
+    ],
+    "finger_adhesion_forces_n": [
+      0.0,
+      0.0
+    ],
+    "never_policy_input": true
+  }
+}

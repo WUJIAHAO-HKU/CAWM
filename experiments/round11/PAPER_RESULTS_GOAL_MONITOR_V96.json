@@ -1,0 +1,29 @@
+{
+  "schema": "qawm-active-three-part-goal-monitor-v69",
+  "pid": 42936,
+  "epoch": 1794072054.213289,
+  "user_target_SR_strictly_above": 0.8,
+  "app_goal_resume_pending_at_registration": false,
+  "training": {
+    "error": "TimeoutError('timed out')"
+  },
+  "evaluation": {
+    "error": "TimeoutError('timed out')"
+  },
+  "completion_check": {
+    "selected_formal_jobs_complete": false,
+    "main_model_SR": null,
+    "main_model_meets_target": false,
+    "candidate_evidence_complete": false,
+    "requires_source_metric_comparability_and_readiness_review_before_goal_completion": true
+  },
+  "actionable_errors": [],
+  "active_goal_thread_id": "01a19d22-17c4-7450-84d5-190bd858f8fa",
+  "three_part_requirements": {
+    "full_float_and_ablation_independent_results_ready": false,
+    "paired_QAT_training_complete": false,
+    "QAT_independent_and_deployment_evidence_ready": false,
+    "all_requirements_candidate_ready": false,
+    "source_and_metric_review_still_required": true
+  }
+}

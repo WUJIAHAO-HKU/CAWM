@@ -1,0 +1,47 @@
+{
+  "stable_release": {
+    "source": "/root/blockdata/qawm-paper-results/synthetic-v2-20261106/synthetic/full_records/episodes/stable_release",
+    "observations": 101,
+    "transitions": 100,
+    "format": "native uint8 T,2,3,512,512; T-1 actions",
+    "rgb_axis_conversion": "T,V,H,W,C -> T,V,C,H,W",
+    "action_memory": "previous_action[t+1]=actions[t]",
+    "labels": "Unknown visual labels masked; zero reward fixture",
+    "derived_robot_fields": [
+      "finger tips from declared aperture/tool pose",
+      "yaw from tool transform",
+      "finger velocity from control timestamps",
+      "support priors from config"
+    ]
+  },
+  "retained_adhesion": {
+    "source": "/root/blockdata/qawm-paper-results/synthetic-v2-20261106/synthetic/full_records/episodes/retained_adhesion",
+    "observations": 101,
+    "transitions": 100,
+    "format": "native uint8 T,2,3,512,512; T-1 actions",
+    "rgb_axis_conversion": "T,V,H,W,C -> T,V,C,H,W",
+    "action_memory": "previous_action[t+1]=actions[t]",
+    "labels": "Unknown visual labels masked; zero reward fixture",
+    "derived_robot_fields": [
+      "finger tips from declared aperture/tool pose",
+      "yaw from tool transform",
+      "finger velocity from control timestamps",
+      "support priors from config"
+    ]
+  },
+  "off_target": {
+    "source": "/root/blockdata/qawm-paper-results/synthetic-v2-20261106/synthetic/full_records/episodes/off_target",
+    "observations": 101,
+    "transitions": 100,
+    "format": "native uint8 T,2,3,512,512; T-1 actions",
+    "rgb_axis_conversion": "T,V,H,W,C -> T,V,C,H,W",
+    "action_memory": "previous_action[t+1]=actions[t]",
+    "labels": "Unknown visual labels masked; zero reward fixture",
+    "derived_robot_fields": [
+      "finger tips from declared aperture/tool pose",
+      "yaw from tool transform",
+      "finger velocity from control timestamps",
+      "support priors from config"
+    ]
+  }
+}

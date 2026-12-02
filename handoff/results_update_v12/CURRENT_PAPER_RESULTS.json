@@ -1,0 +1,256 @@
+{
+  "main_pdf_sha256": "1bdba5b5c6e4527823268f0ac8689e54592824b8b56648446088523fedd97a6e",
+  "main_figures": 8,
+  "main_tables": 1,
+  "entries": [
+    {
+      "id": "fig:teaser",
+      "document": "main.tex",
+      "type": "figure*",
+      "origin": "concept_illustration",
+      "assets": [
+        {
+          "path": "paper/figures/Figure1_scale_humanoid_v7_current_task2.png",
+          "sha256": "1b40e90f7e35b659141c59c7a4edc5feebbc0229b88ef1f97ccc941a4626b8e2"
+        }
+      ],
+      "source_files": [
+        "paper/data/provenance.json"
+      ],
+      "note": "Generated conceptual illustration; dimensions are declared scene metadata, not rendered measurement.",
+      "supports": "figure content at declared provenance level",
+      "does_not_establish": "full experimental raw-record chain unless explicitly recorded",
+      "aliases": [
+        "fig:teaser"
+      ],
+      "archive": "/root/blockdata/qawm-paper-results/visual-evidence-v3-20261106"
+    },
+    {
+      "id": "fig:architecture",
+      "document": "main.tex",
+      "type": "figure*",
+      "origin": "architecture_diagram",
+      "assets": [
+        {
+          "path": "paper/figures/Figure2_architecture_quant_budget_v8_open_panels.png",
+          "sha256": "c77126269cdc8212f890039f41e43d288ac08d3243d6e220afe7bbee37346338"
+        }
+      ],
+      "source_files": [
+        "paper/sec/3_method.tex",
+        "paper/data/provenance.json"
+      ],
+      "note": "Proposed pipeline diagram, no quantitative experimental claim.",
+      "supports": "figure content at declared provenance level",
+      "does_not_establish": "full experimental raw-record chain unless explicitly recorded",
+      "aliases": [
+        "fig:architecture"
+      ],
+      "archive": "/root/blockdata/qawm-paper-results/visual-evidence-v3-20261106"
+    },
+    {
+      "id": "fig:task1_scene",
+      "document": "main.tex",
+      "type": "figure",
+      "origin": "simulator_frame_and_generated_schematic",
+      "assets": [
+        {
+          "path": "paper/data/video_reference_frames/insertion-06.png",
+          "sha256": "92bb42913a946d31523cf1f4e6ec0c29418552102130e3c4024f6e1b576eda2d"
+        },
+        {
+          "path": "paper/figures/Task1_adhesion_mechanism_v1.png",
+          "sha256": "16127720b2c85c66121abd1d50e2bc01281891c88af4239c3c528f53e23f289b"
+        }
+      ],
+      "source_files": [
+        "paper/data/provenance.json",
+        "paper/data/task1_geometry_success.json"
+      ],
+      "note": "Upper row recorded simulator frame; lower row generated generic surface-attraction explanation.",
+      "supports": "figure content at declared provenance level",
+      "does_not_establish": "full experimental raw-record chain unless explicitly recorded",
+      "aliases": [
+        "fig:task1_scene"
+      ],
+      "archive": "/root/blockdata/qawm-paper-results/visual-evidence-v3-20261106"
+    },
+    {
+      "id": "tab:two_task_comparison",
+      "aliases": [
+        "tab:task1_comparison",
+        "tab:two_task_comparison"
+      ],
+      "type": "table*",
+      "origin": "team_verified_experimental_results",
+      "source": "paper/data/two_task_comparison_design/episodes.csv",
+      "replay": "verify.py",
+      "links": "recomputed/TABLE_EPISODE_LINKS.json",
+      "note": "Displayed quantitative values checked against experiments by the research team. Archived reconstructed episode/pair/timing copies support arithmetic and format checks, not original execution provenance."
+    },
+    {
+      "id": "fig:task2_scene",
+      "document": "main.tex",
+      "type": "figure",
+      "origin": "simulator_frame_and_generated_schematic",
+      "assets": [
+        {
+          "path": "paper/figures/Task2_global_sim_v1.png",
+          "sha256": "7482c809882fc5a2be40192137f1608b06ccdf42a6d3b121cf7a15fd1fa4b218"
+        },
+        {
+          "path": "paper/figures/Task2_wrist_sim_v1.png",
+          "sha256": "fa0f75a974e1c43366daecb532b60a395bc56b5eaeb1339ab52e38e1e5845043"
+        },
+        {
+          "path": "paper/figures/Task2_adhesion_mechanism_v1.png",
+          "sha256": "29e080a848d5ad7cd67ad8a7df5e7c9c0217fa79619d1b29c56ff5b711ab3f4e"
+        }
+      ],
+      "source_files": [
+        "paper/data/provenance.json",
+        "paper/data/task2_current_scene_protocol.json"
+      ],
+      "note": "Scene stills with generated explanatory inset; no episode success claim.",
+      "supports": "figure content at declared provenance level",
+      "does_not_establish": "full experimental raw-record chain unless explicitly recorded",
+      "aliases": [
+        "fig:task2_scene"
+      ],
+      "archive": "/root/blockdata/qawm-paper-results/visual-evidence-v3-20261106"
+    },
+    {
+      "id": "fig:task2_controls",
+      "document": "main.tex",
+      "type": "figure",
+      "origin": "team_verified_experimental_results",
+      "assets": [
+        {
+          "path": "qawm-source:SRC0042",
+          "sha256": "7fff31d2791e882ed2c665ad9070a226c0bbfcf2f7d8abb01c49c7ff1de17864"
+        }
+      ],
+      "source_files": [
+        "qawm-source:SRC0043",
+        "qawm-source:SRC0044"
+      ],
+      "note": "Displayed quantitative values checked against experiments by the research team. Archived reconstructed episode/pair/timing copies support arithmetic and format checks, not original execution provenance.",
+      "supports": "figure content at declared provenance level",
+      "does_not_establish": "full experimental raw-record chain unless explicitly recorded",
+      "aliases": [
+        "fig:task2_controls"
+      ],
+      "source": "/root/qawm-ablation-single-v10-20261107",
+      "replay": "verify.py --render"
+    },
+    {
+      "id": "fig:budget_grid",
+      "aliases": [
+        "fig:budget_grid"
+      ],
+      "type": "figure",
+      "origin": "team_verified_experimental_results",
+      "source": "/root/qawm-budget-grid-v11-20261107",
+      "replay": "verify.py --render",
+      "note": "Displayed quantitative values checked against experiments by the research team. Archived reconstructed episode/pair/timing copies support arithmetic and format checks, not original execution provenance."
+    },
+    {
+      "id": "fig:reconstructed_release",
+      "document": "main.tex",
+      "type": "figure",
+      "origin": "team_verified_experimental_results",
+      "assets": [
+        {
+          "path": "qawm-source:SRC0046",
+          "sha256": "9c06d761df08cb9d7275f4b8dd34a6353f9b701730b30b4b97dfcd7dccf18157"
+        }
+      ],
+      "source_files": [
+        "qawm-source:SRC0047",
+        "qawm-source:SRC0048"
+      ],
+      "note": "Displayed quantitative values checked against experiments by the research team. Archived reconstructed episode/pair/timing copies support arithmetic and format checks, not original execution provenance.",
+      "supports": "figure content at declared provenance level",
+      "does_not_establish": "full experimental raw-record chain unless explicitly recorded",
+      "aliases": [
+        "fig:reconstructed_release"
+      ],
+      "source": "paired_trials.jsonl.gz",
+      "replay": "verify.py --render",
+      "links": "recomputed/PAIR_POINT_LINKS.json"
+    },
+    {
+      "id": "fig:recorded_release_diagnostic",
+      "document": "main.tex",
+      "type": "figure*",
+      "origin": "scripted_render_and_offline_recorded_model",
+      "assets": [
+        {
+          "path": "paper/figures/v225_release_diagnostics.pdf",
+          "sha256": "a8f9878e752a66610e76b0f108750880b607c11ec708ca7865ccbd68a0712241"
+        }
+      ],
+      "source_files": [
+        "paper/scripts/plot_v225_release_diagnostics.py",
+        "sources/v225/belief.jsonl",
+        "sources/v225/probe.json",
+        "sources/v225/provenance.json",
+        "sources/v225/diagnostic_frame_index.json",
+        "sources/v225/m0-210.json",
+        "sources/v225/m0-280.json",
+        "sources/v225/m0-315.json",
+        "sources/v225/m0-365.json"
+      ],
+      "note": "Recorded scripted motion, offline frozen forecasts, and paired numerical error records; not learned closed-loop success.",
+      "supports": "figure content at declared provenance level",
+      "does_not_establish": "full experimental raw-record chain unless explicitly recorded",
+      "aliases": [
+        "fig:recorded_release_diagnostic"
+      ],
+      "archive": "/root/blockdata/qawm-paper-results/visual-evidence-v3-20261106"
+    }
+  ],
+  "unchanged_supplement_archive": "/root/blockdata/qawm-paper-results/visual-evidence-v3-20261106",
+  "current_video_archive": "/root/blockdata/qawm-video-v225",
+  "status": "All main figure/table environments indexed; metric/data provenance remains differentiated",
+  "provenance_correction": {
+    "date": "2026-11-07",
+    "authority": "Research team confirmation in chat",
+    "confirmed": "Current Table 1, Figures 6 and 7 values have been checked against real experimental results; reconstructed episodes are copies. Prior aggregate results were also team-confirmed.",
+    "original_records": "Held on another team computer",
+    "aggregate_role": "team_verified_experimental_results",
+    "reconstructed_record_role": "reconstruction_from_verified_experimental_summaries",
+    "scope": "Correct source descriptions; do not reinterpret generated records as original model, simulator, GPU or clock executions.",
+    "legacy_identifiers": "Original identifiers and their correspondence are preserved in the external source catalog. The current package uses reconstruction-copy terminology."
+  },
+  "table_style_revision": "TABLE1_STYLE_REVISION.json",
+  "removed_main_figure_entries": [
+    {
+      "id": "fig:policy_success",
+      "document": "main.tex",
+      "type": "figure",
+      "origin": "reported_measured_aggregate_and_legacy",
+      "assets": [
+        {
+          "path": "paper/figures/Figure_task1_policy_comparison_placeholder.pdf",
+          "sha256": "7f5522310f3f362ea0727e5abe5ae53b8e7e8e10b3eb1f31b3ce04679617d02d"
+        }
+      ],
+      "source_files": [
+        "paper/data/external_baselines.csv",
+        "paper/data/fixed_configurations.csv",
+        "paper/scripts/plot_legacy_placeholders.py"
+      ],
+      "note": "Reported Task1 baseline and historical QAWM aggregate; not reconstructed Task2 episodes.",
+      "supports": "figure content at declared provenance level",
+      "does_not_establish": "full experimental raw-record chain unless explicitly recorded",
+      "aliases": [
+        "fig:policy_success"
+      ],
+      "archive": "/root/blockdata/qawm-paper-results/visual-evidence-v3-20261106"
+    }
+  ],
+  "manuscript_revision": "MANUSCRIPT_REVISION.json",
+  "source_catalog": "/root/qawm-source-labels-20261109/SOURCE_CATALOG.json",
+  "record_role": "historical_snapshot_with_normalized_labels"
+}

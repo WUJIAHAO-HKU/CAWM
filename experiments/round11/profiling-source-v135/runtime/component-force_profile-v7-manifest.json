@@ -1,0 +1,12 @@
+{
+  "schema": "qawm-numerical-runtime-component-v7",
+  "parent_component_receipt": {
+    "receipt": "component-force_profile-manifest.json",
+    "sha256": "0f72d1c9b4c1fdf46fb0c771fe32e2565a3c7681c491bf883cc9d50f5c57643e"
+  },
+  "changes": "Bind the measured2um native contact-generation condition; physical material and force priors retained",
+  "files": {
+    "integrated_force_profile.py": "3ac9aa67c49df39d2d04fcf68b003bfb793feddee722590547c330769c7c5034",
+    "full-condition.json": "1f8adfd84ba554e1f58c697f4e51553805a457f9940a76d08ce17247a8344c57"
+  }
+}

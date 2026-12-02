@@ -1,0 +1,21 @@
+{
+  "schema": "qawm-paper-results-goal-monitor-v39",
+  "pid": 42936,
+  "epoch": 1794072054.213289,
+  "user_target_SR_strictly_above": 0.8,
+  "app_goal_resume_pending_at_registration": true,
+  "training": {
+    "error": "TimeoutError('timed out')"
+  },
+  "evaluation": {
+    "error": "TimeoutError('timed out')"
+  },
+  "completion_check": {
+    "selected_formal_jobs_complete": false,
+    "main_model_SR": null,
+    "main_model_meets_target": false,
+    "candidate_evidence_complete": false,
+    "requires_source_metric_comparability_and_readiness_review_before_goal_completion": true
+  },
+  "actionable_errors": []
+}

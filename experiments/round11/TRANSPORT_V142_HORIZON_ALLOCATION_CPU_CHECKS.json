@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "checks": 9,
+  "receipt": {
+    "schema": "qawm-public-belief-development-budget-v140",
+    "settings": {
+      "default_horizon": 5,
+      "transport_horizon": 3,
+      "minimum_lift_m": 5e-06,
+      "maximum_finger_gap_m": 2e-06,
+      "minimum_target_distance_m": 2.5e-05
+    },
+    "source_sha256": "60a78ef5e5d976f29268f02b4236de2716380f6524f2c691260c5d36075f5e1d",
+    "learned_or_PPO_allocator": false,
+    "all_NN_and_physical_modules_retained": true,
+    "task_actions_or_candidates_overridden": false,
+    "hidden_simulator_input": false,
+    "common_all_float_ablation_and_precision_profiles": true
+  },
+  "RNG_and_actions_unchanged": true
+}

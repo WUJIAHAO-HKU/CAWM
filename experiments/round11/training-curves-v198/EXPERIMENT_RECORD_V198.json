@@ -1,0 +1,215 @@
+{
+  "schema": "qawm-committed-training-curves-v198",
+  "date": "2026-11-04T09:26:36.091540+08:00",
+  "goal_status": "active",
+  "turn_classification": "progress",
+  "snapshot": "/opt/qawm-contact/round11/training-curves-v198-1793755253",
+  "snapshot_epoch": 1793755253.948093,
+  "snapshot_sha256": "3e1de6438a6b36fc1c888b9d63fdd607318be4f64b9566b5ecb7a14a6ce53f7c",
+  "source_logs": [
+    {
+      "path": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/runs/M0/H1/training.jsonl",
+      "bytes": 1015946,
+      "sha256": "2e2ab4b9004692249f57fd92426f3d66991e767229d2e00b3fe73fe6b7de9f33",
+      "raw_archive": "/opt/qawm-contact/round11/training-curves-v198-1793755253/M0-H1-base300.jsonl.gz",
+      "partial_tail_bytes": 0,
+      "protocol_sha256": "558d25cc128a04bbb95c210d67d72bb995ad4989ce927f8b0a5e89924327be13"
+    },
+    {
+      "path": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/runs/M0/H5/training.jsonl",
+      "bytes": 1175808,
+      "sha256": "2379c10263bade4ce6ac676ad633cc339c23f9b9403a4f3df08c872c8d3d7903",
+      "raw_archive": "/opt/qawm-contact/round11/training-curves-v198-1793755253/M0-H5-base300.jsonl.gz",
+      "partial_tail_bytes": 0,
+      "protocol_sha256": "ea9dde895c8863837cfa19d3cf5ebb3eb2d7fae49928cf1096568a5077a52cdb"
+    },
+    {
+      "path": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/runs/M0/H10/training.jsonl",
+      "bytes": 1301151,
+      "sha256": "0b86c08929acaa9d78235616444f228a088482b53cc276682ef0592e45eded34",
+      "raw_archive": "/opt/qawm-contact/round11/training-curves-v198-1793755253/M0-H10-base300.jsonl.gz",
+      "partial_tail_bytes": 0,
+      "protocol_sha256": "bd8a41f82803b3ec337cf92a8513b0f121f94f943029dfc137de2d9acddb9ebd"
+    },
+    {
+      "path": "/opt/qawm-contact/round11/rigid-position600-v182/runs/M0/H1/training.jsonl",
+      "bytes": 872999,
+      "sha256": "1bf74b4dcade69c74a99dfe5411d67cff8a4f9779bf3531835147424710eaac8",
+      "raw_archive": "/opt/qawm-contact/round11/training-curves-v198-1793755253/M0-H1-repaired600.jsonl.gz",
+      "partial_tail_bytes": 0,
+      "protocol_sha256": "3ad9cb2c9e5d3e33beb6921470a1cbb113779446864e189cfda3f20e52e999eb"
+    },
+    {
+      "path": "/opt/qawm-contact/round11/rigid-position600-v182/runs/M0/H5/training.jsonl",
+      "bytes": 1272196,
+      "sha256": "356587a4bdbefb27f9c975ca153cdadf2ecb71ac78312d490d61752dafaed38d",
+      "raw_archive": "/opt/qawm-contact/round11/training-curves-v198-1793755253/M0-H5-repaired600.jsonl.gz",
+      "partial_tail_bytes": 0,
+      "protocol_sha256": "10edc1962cb44f973a3258ff7f074befa7e33159316fa2bb4b2b3727b30a2510"
+    },
+    {
+      "path": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/runs/A1/H1/training.jsonl",
+      "bytes": 1005054,
+      "sha256": "d1ea5bbbea0132ccf7b01ec9c122881f00c199277b0cfb6e231b20414238c30e",
+      "raw_archive": "/opt/qawm-contact/round11/training-curves-v198-1793755253/A1-H1-base300.jsonl.gz",
+      "partial_tail_bytes": 0,
+      "protocol_sha256": "f40e6406a59dbeb9ddee30a1c23da1c775b4550312a35b7362443136503b4b9d"
+    },
+    {
+      "path": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/runs/A1/H5/training.jsonl",
+      "bytes": 1073333,
+      "sha256": "493ea82b68dcb08d2b7dba105366245dde7859a0c730cd7802d7b9ee31bb81b0",
+      "raw_archive": "/opt/qawm-contact/round11/training-curves-v198-1793755253/A1-H5-base300.jsonl.gz",
+      "partial_tail_bytes": 0,
+      "protocol_sha256": "90537ead580b03dee594c700c5f8250597c0462c06b71052f242c7784543cf83"
+    },
+    {
+      "path": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/runs/A1/H10/training.jsonl",
+      "bytes": 1286271,
+      "sha256": "45b7f856b2b3a0dbc39c80d37da71a67931eea26ec9162b93d20c9f100095b54",
+      "raw_archive": "/opt/qawm-contact/round11/training-curves-v198-1793755253/A1-H10-base300.jsonl.gz",
+      "partial_tail_bytes": 0,
+      "protocol_sha256": "53f9cb5a66a3de3a11a36afcb3acc5b09cf4cd317227481f72b9c8b63538b5ee"
+    },
+    {
+      "path": "/opt/qawm-contact/round11/rigid-position600-v182/runs/A1/H1/training.jsonl",
+      "bytes": 794826,
+      "sha256": "b11a69b51423d5afcd84aba079c96f0a2e1ab2385856039788a92b4430d85b06",
+      "raw_archive": "/opt/qawm-contact/round11/training-curves-v198-1793755253/A1-H1-repaired600.jsonl.gz",
+      "partial_tail_bytes": 0,
+      "protocol_sha256": "b5e57e4352a90cafdaa642bd352643447c7918c068e829416b3a5d90bcf03329"
+    },
+    {
+      "path": "/opt/qawm-contact/round11/rigid-position600-v182/runs/A1/H5/training.jsonl",
+      "bytes": 973001,
+      "sha256": "25b89e067a2dd8560f4658124f182ffe42666e16da99bd379ead3844a8e29caa",
+      "raw_archive": "/opt/qawm-contact/round11/training-curves-v198-1793755253/A1-H5-repaired600.jsonl.gz",
+      "partial_tail_bytes": 0,
+      "protocol_sha256": "74a0cf5366b404292ee49438994f1cb518af1f45bc3b12263ffba0ce006eb69f"
+    },
+    {
+      "path": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/runs/A2/H1/training.jsonl",
+      "bytes": 1093672,
+      "sha256": "e26dc7de505e72f361f77d4da19f219acc11eed6b9668a8a7f202bc956f8d71d",
+      "raw_archive": "/opt/qawm-contact/round11/training-curves-v198-1793755253/A2-H1-base300.jsonl.gz",
+      "partial_tail_bytes": 0,
+      "protocol_sha256": "68b284f383a9970a63a930044da4eb063c28134741fdbccad69b89984092f1d5"
+    },
+    {
+      "path": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/runs/A2/H5/training.jsonl",
+      "bytes": 1375648,
+      "sha256": "b80a725993834fe69e0ce61f119c3233536ff5b756c7e93fb24f0702002ac9c7",
+      "raw_archive": "/opt/qawm-contact/round11/training-curves-v198-1793755253/A2-H5-base300.jsonl.gz",
+      "partial_tail_bytes": 0,
+      "protocol_sha256": "18e519c32884cf49df1f2e429f492b754acc1b09ca48043db4df9b4a00aec8e7"
+    },
+    {
+      "path": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/runs/A2/H10/training.jsonl",
+      "bytes": 2426125,
+      "sha256": "d2522d52a555d0c7abb09915b44652f74fa91c7dd0cb486ece4265d823b3c5c9",
+      "raw_archive": "/opt/qawm-contact/round11/training-curves-v198-1793755253/A2-H10-base300.jsonl.gz",
+      "partial_tail_bytes": 0,
+      "protocol_sha256": "ffd43af2d8a33bb854b805d17c03566866e4e4082ab1cb3b267c67c980e5a13f"
+    },
+    {
+      "path": "/opt/qawm-contact/round11/rigid-position600-v182/runs/A2/H1/training.jsonl",
+      "bytes": 1826967,
+      "sha256": "e53fbe0fadebb0120dbace4c6829437ef6e2fed445259f1ad5ea77919948d21b",
+      "raw_archive": "/opt/qawm-contact/round11/training-curves-v198-1793755253/A2-H1-repaired600.jsonl.gz",
+      "partial_tail_bytes": 0,
+      "protocol_sha256": "4ec10e2ca5db801653c2dba41ba980a182ca4ec85984efab86f629fbb6b7535f"
+    },
+    {
+      "path": "/opt/qawm-contact/round11/rigid-position600-v182/runs/A2/H5/training.jsonl",
+      "bytes": 1668764,
+      "sha256": "0f5f657e55796c66d245e891dce595a20adcea4a0a5be98802e2ab664b9985ca",
+      "raw_archive": "/opt/qawm-contact/round11/training-curves-v198-1793755253/A2-H5-repaired600.jsonl.gz",
+      "partial_tail_bytes": 0,
+      "protocol_sha256": "945a3a30fa035d493bae2a09ae86392af3e0a117861b3febd7e5fea4420f6d09"
+    },
+    {
+      "path": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/runs/A3/H1/training.jsonl",
+      "bytes": 1062028,
+      "sha256": "09dd77a572e9ba69a9959b7aa63e04a4125469553f409a3902ad7335234de833",
+      "raw_archive": "/opt/qawm-contact/round11/training-curves-v198-1793755253/A3-H1-base300.jsonl.gz",
+      "partial_tail_bytes": 0,
+      "protocol_sha256": "cb10c392ad775254736767a007a2c394551c0e830bd2ed0eef02d81b38737f75"
+    },
+    {
+      "path": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/runs/A3/H5/training.jsonl",
+      "bytes": 1182459,
+      "sha256": "45adc8dfe2cd6a47340f42582aad2020b43982a14aab72877e3e002d778e1f19",
+      "raw_archive": "/opt/qawm-contact/round11/training-curves-v198-1793755253/A3-H5-base300.jsonl.gz",
+      "partial_tail_bytes": 0,
+      "protocol_sha256": "5a6a0761f314dbbbc15da47c1d061455890ff379238e08355ed2965db85bde2b"
+    },
+    {
+      "path": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/runs/A3/H10/training.jsonl",
+      "bytes": 1852371,
+      "sha256": "01afad42b2b7ae260857d708a1ce54f51c0734fe8a7aaa39cfb5b04dbc0eb8b9",
+      "raw_archive": "/opt/qawm-contact/round11/training-curves-v198-1793755253/A3-H10-base300.jsonl.gz",
+      "partial_tail_bytes": 0,
+      "protocol_sha256": "0a656b54ea3370f13ea5f1054a908a3f27ef5b8aa4d9192f805b0999d4581ea6"
+    },
+    {
+      "path": "/opt/qawm-contact/round11/rigid-position600-v182/runs/A3/H1/training.jsonl",
+      "bytes": 950954,
+      "sha256": "9854bc4433ef466ef7a58e23ffd031ae603393322dc6d9f1571fa99829f09f59",
+      "raw_archive": "/opt/qawm-contact/round11/training-curves-v198-1793755253/A3-H1-repaired600.jsonl.gz",
+      "partial_tail_bytes": 0,
+      "protocol_sha256": "e5793881bdb76cad792e016b1fa33849ac5f3f5df05e75f9743207c9dbf89ed3"
+    },
+    {
+      "path": "/opt/qawm-contact/round11/rigid-position600-v182/runs/A3/H5/training.jsonl",
+      "bytes": 1257010,
+      "sha256": "9ce62d75b06db309ae2bebbd209bcf875a89c3ed51d6552148296b0e33025f25",
+      "raw_archive": "/opt/qawm-contact/round11/training-curves-v198-1793755253/A3-H5-repaired600.jsonl.gz",
+      "partial_tail_bytes": 0,
+      "protocol_sha256": "e3f524a96d6cd2b70e22c6ea2acedb3559143c276ebb1ebdaef9cac9e594a94a"
+    },
+    {
+      "path": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/fit/training.jsonl",
+      "bytes": 28430727,
+      "sha256": "66e402ec0f3546331e3b0d7ab317376051e744ce06430f0aad4dcae3ce4cc987",
+      "raw_archive": "/opt/qawm-contact/round11/training-curves-v198-1793755253/QAT-old-base.jsonl.gz",
+      "partial_tail_bytes": 0,
+      "protocol_sha256": "67231cd6513fe5f7207a424ca130838a8afb93db47835e647d4725c6b8d486d4"
+    },
+    {
+      "path": "/opt/qawm-contact/round11/continuation600-v175/qat-fit/training.jsonl",
+      "bytes": 1546725,
+      "sha256": "014c0fd14aea2a94f42996d113b453d66f00dd1de099f7a811ff66cbe3e4038b",
+      "raw_archive": "/opt/qawm-contact/round11/training-curves-v198-1793755253/QAT-old-continuation.jsonl.gz",
+      "partial_tail_bytes": 0,
+      "protocol_sha256": "72f9f8b1cd2eb6a1925dc2857de491c8cc1dceb5873a88e9eeff3ca31f0e84db"
+    }
+  ],
+  "counts": {
+    "M0": 500,
+    "A1": 500,
+    "A2": 489,
+    "A3": 500
+  },
+  "old_teacher_QAT_updates": 178,
+  "new_teacher_QAT_updates": 0,
+  "plot_source": "Base300 actual parents plus repaired rigid-position600-v182 only; discarded continuation float branch excluded",
+  "physical_model_boundary": "Each horizon phase update100->101; raw and rolling-mean lines break at the boundary",
+  "smoothing": "Trailing arithmetic mean of at most10 observations for float; at most5 same-H observations for QAT; reset at source boundary",
+  "artifacts": {
+    "M0-training.png": "51eee9ebeea7f545e496860e06225d16b2995753db74f41330d8e4ba7c6fa8cf",
+    "model-ablation-training.png": "ebf3a1f08512ba24a08d50f60b991ab07fd5e82d87821262c5a07b6cf10930f8",
+    "QAT-training.png": "638aec4044ccce898508b113f58031d0e3b3deafe6b34b1ee9665ceee1330ec6",
+    "QAWM-training-curves.pdf": "8597bcedc8acea838fbf2216549b5ee7d8f046222b03410ebeb3b8aa992ee7ad",
+    "CURVES_SNAPSHOT.json": "3e1de6438a6b36fc1c888b9d63fdd607318be4f64b9566b5ecb7a14a6ce53f7c"
+  },
+  "canvas": {
+    "path": "C:\\Users\\吴家豪\\.cursor\\projects\\c-Users-Documents\\canvases\\QAWM-training-latest.canvas.tsx",
+    "sha256": "90eeb5a9172188ba8efc36337024c5c4ecc3333d8804d6ff409016c4fd97e069",
+    "typecheck": "TypeScript5.9.3; strict; actual cursor/canvas declarations; no errors; JSX intrinsic shim only"
+  },
+  "interpretation": "Main-model current-coordinate loss is comparatively stable; projected motion loss retains spikes and does not establish stable convergence. H10 has no repaired continuation records in this snapshot. Old-teacher QAT curves cannot substitute for the pending repaired600-teacher experiment.",
+  "known_scope": "Training objective values, not held-out accuracy, metric position errors, deployed latency or SR",
+  "remote_training_or_policy_changed": false,
+  "all_raw_spikes_retained": true,
+  "PDF_rendered_and_visually_checked": true
+}

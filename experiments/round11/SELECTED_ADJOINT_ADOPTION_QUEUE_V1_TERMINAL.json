@@ -1,0 +1,32 @@
+{
+  "phase": "not_adopted_qualification_failed",
+  "actual_owner": {
+    "phase": "qualification_stopped",
+    "pid": 511226,
+    "formal_training_updates": 0,
+    "scheduler_pid": 491458,
+    "training_worker_pid": 505876,
+    "actual_M0_phase_updates": {
+      "grounding": 5000,
+      "H1": 100,
+      "H5": 100,
+      "H10": 16
+    },
+    "actual_worker_phase": "backward",
+    "epoch": 1793570066.7126544,
+    "variant": "reference",
+    "validation_worker_pid": 513817,
+    "actual_formal_M0_updates_at_pause": {
+      "grounding": 5000,
+      "H1": 100,
+      "H5": 100,
+      "H10": 17
+    },
+    "error": "RuntimeError('Full B4 qualification worker failed; preserve actual evidence:reference')",
+    "scheduler_resumed": true,
+    "resumed_scheduler_pid": 491458
+  },
+  "backend_adopted": false,
+  "pid": 40580,
+  "epoch": 1793570082.6574364
+}

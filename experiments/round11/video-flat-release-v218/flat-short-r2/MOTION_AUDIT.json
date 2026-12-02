@@ -1,0 +1,208 @@
+{
+  "samples": 15120,
+  "duration_s": 12.600000000000001,
+  "distinct_tick_count": 15120,
+  "max_tick_displacement_um": 1.000057594970034,
+  "max_speed_um_s": 8342.24931895742,
+  "max_position_velocity_residual_um": 1.4362637656204207,
+  "max_angular_velocity_rad_s": 132.93108433688815,
+  "minimum_support_gap_um": -0.008629952498796133,
+  "largest_steps": [
+    {
+      "tick": 7498,
+      "stage": "ADHESIVE FOLLOW PROBE",
+      "time_s": 6.248333333333334,
+      "displacement_um": 1.000057594970034,
+      "velocity_residual_um": 0.0032277073903006796
+    },
+    {
+      "tick": 7444,
+      "stage": "ADHESIVE FOLLOW PROBE",
+      "time_s": 6.203333333333334,
+      "displacement_um": 0.9663446510534648,
+      "velocity_residual_um": 0.6533901095319218
+    },
+    {
+      "tick": 7427,
+      "stage": "ADHESIVE FOLLOW PROBE",
+      "time_s": 6.189166666666667,
+      "displacement_um": 0.9296531032276832,
+      "velocity_residual_um": 0.660216462381828
+    },
+    {
+      "tick": 7480,
+      "stage": "ADHESIVE FOLLOW PROBE",
+      "time_s": 6.233333333333333,
+      "displacement_um": 0.9077363339306395,
+      "velocity_residual_um": 0.0039555046330128065
+    },
+    {
+      "tick": 7501,
+      "stage": "ADHESIVE FOLLOW PROBE",
+      "time_s": 6.2508333333333335,
+      "displacement_um": 0.8578556956199508,
+      "velocity_residual_um": 1.4362637656204207
+    },
+    {
+      "tick": 7500,
+      "stage": "ADHESIVE FOLLOW PROBE",
+      "time_s": 6.25,
+      "displacement_um": 0.8108579906643788,
+      "velocity_residual_um": 0.718373448870515
+    },
+    {
+      "tick": 7482,
+      "stage": "ADHESIVE FOLLOW PROBE",
+      "time_s": 6.235,
+      "displacement_um": 0.7960821009063789,
+      "velocity_residual_um": 0.7074714237088541
+    },
+    {
+      "tick": 7447,
+      "stage": "ADHESIVE FOLLOW PROBE",
+      "time_s": 6.2058333333333335,
+      "displacement_um": 0.7852900327573533,
+      "velocity_residual_um": 0.0053042255580286616
+    },
+    {
+      "tick": 7430,
+      "stage": "ADHESIVE FOLLOW PROBE",
+      "time_s": 6.191666666666667,
+      "displacement_um": 0.7794628833075832,
+      "velocity_residual_um": 0.0033906969993280148
+    },
+    {
+      "tick": 7495,
+      "stage": "ADHESIVE FOLLOW PROBE",
+      "time_s": 6.245833333333334,
+      "displacement_um": 0.7502590033600683,
+      "velocity_residual_um": 1.0915270999141304
+    }
+  ],
+  "interpretation": "Large finite-step displacement is not by itself proof of teleportation. Residual compares displacement to post-step velocity; contact stabilization can also contribute.",
+  "stages": {
+    "INITIAL SETTLE": {
+      "samples": 360,
+      "max_tick_displacement_um": 1.122322200453052e-05,
+      "max_speed_um_s": 8342.24931895742
+    },
+    "APPROACH": {
+      "samples": 720,
+      "max_tick_displacement_um": 3.2484622630724047e-06,
+      "max_speed_um_s": 0.04261462786491586
+    },
+    "GRASP": {
+      "samples": 1920,
+      "max_tick_displacement_um": 0.0004831685247460856,
+      "max_speed_um_s": 0.3043686774945473
+    },
+    "OPENING STILL ADHERES": {
+      "samples": 3600,
+      "max_tick_displacement_um": 0.0004694134611019742,
+      "max_speed_um_s": 1.814869882908622
+    },
+    "ADHESIVE FOLLOW PROBE": {
+      "samples": 1800,
+      "max_tick_displacement_um": 1.000057594970034,
+      "max_speed_um_s": 2641.185769492191
+    },
+    "SUPPORTED RELEASE": {
+      "samples": 3480,
+      "max_tick_displacement_um": 0.481172478136699,
+      "max_speed_um_s": 687.5488837326473
+    },
+    "WITHDRAW": {
+      "samples": 2040,
+      "max_tick_displacement_um": 3.865352482534945e-06,
+      "max_speed_um_s": 0.04046981966241613
+    },
+    "STABLE OBSERVATION": {
+      "samples": 1200,
+      "max_tick_displacement_um": 3.694822225952521e-06,
+      "max_speed_um_s": 0.04045964068172094
+    }
+  },
+  "max_fingertip_tick_displacement_um": 0.07985769390564292,
+  "minimum_true_needle_clearance_um": 1.5486006514138397,
+  "minimum_contact_separation_um": {
+    "support": -0.008651987570829078,
+    "left_finger": -0.012905461588275102,
+    "right_finger": -0.020125709099261258
+  },
+  "bond_events": [
+    {
+      "tick": 2008,
+      "time_s": 1.6733333333333333,
+      "stage": "GRASP",
+      "before": [
+        {
+          "active": false,
+          "formed": 0,
+          "broken": 0
+        },
+        {
+          "active": false,
+          "formed": 0,
+          "broken": 0
+        }
+      ],
+      "after": [
+        {
+          "active": false,
+          "formed": 0,
+          "broken": 0
+        },
+        {
+          "active": true,
+          "formed": 1,
+          "broken": 0
+        }
+      ],
+      "window_peak_speed_um_s": 0.3043686774945473,
+      "window_peak_adhesive_force_nN": 4.000000000000001
+    },
+    {
+      "tick": 11446,
+      "time_s": 9.538333333333334,
+      "stage": "SUPPORTED RELEASE",
+      "before": [
+        {
+          "active": false,
+          "formed": 0,
+          "broken": 0
+        },
+        {
+          "active": true,
+          "formed": 1,
+          "broken": 0
+        }
+      ],
+      "after": [
+        {
+          "active": false,
+          "formed": 0,
+          "broken": 0
+        },
+        {
+          "active": false,
+          "formed": 1,
+          "broken": 1
+        }
+      ],
+      "window_peak_speed_um_s": 3.6539563423162864,
+      "window_peak_adhesive_force_nN": 10.070358931186947
+    }
+  ],
+  "open_probe_last_0p2s": {
+    "left_contact_peak_nN": 0.0,
+    "adhesive_right_bond_active_fraction": 1.0,
+    "minimum_tip_distance_um": 114.93302229854379
+  },
+  "RGB_sampling": {
+    "frames": 1512,
+    "unique_timestamps": 1512,
+    "max_adjacent_frame_displacement_um": 1.0905260386184314,
+    "max_adjacent_frame_rotation_degrees": 2.4478890640802335,
+    "largest_displacement_at_time_s": 6.25
+  }
+}

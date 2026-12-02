@@ -1,0 +1,24 @@
+[
+  {
+    "data_origin": "synthetic_component_execution",
+    "update": 1,
+    "loss": 6.582828791579232e-05,
+    "profiles": {
+      "FP16": 6.04444672092086e-09,
+      "W8A8": 6.582224159501493e-05
+    },
+    "gradient_l1": 0.6028263568878174,
+    "objective": "synthetic operator distillation plus synthetic output-difference ranking"
+  },
+  {
+    "data_origin": "synthetic_component_execution",
+    "update": 2,
+    "loss": 6.0303460486466065e-05,
+    "profiles": {
+      "FP16": 1.7268546059767687e-07,
+      "W8A8": 6.013077654642984e-05
+    },
+    "gradient_l1": 0.5387217998504639,
+    "objective": "synthetic operator distillation plus synthetic output-difference ranking"
+  }
+]

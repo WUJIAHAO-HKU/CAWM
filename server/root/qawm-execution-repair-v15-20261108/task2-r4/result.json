@@ -1,0 +1,121 @@
+{
+  "data_origin": "real_weights_native_hybrid_isaac_execution",
+  "formal": true,
+  "previous_aggregate_binding": false,
+  "task": "Task2",
+  "seed": 2026112101,
+  "material_calibrated": true,
+  "outcome": "planning_or_perception_failure",
+  "controls_executed": 0,
+  "endpoint": {
+    "episode_seed": 2026112101,
+    "success": false,
+    "outcome": "planning_or_perception_failure",
+    "executed_controls": 0,
+    "endpoint": {
+      "success": false,
+      "complete": false,
+      "observed": 0,
+      "maximum": 300,
+      "reason": "planning_or_perception_failure"
+    },
+    "actions": [],
+    "call_records": [],
+    "private_diagnostic_to_policy": false,
+    "native_QA_mode": "diagnostic_only",
+    "native_QA_advisories": [],
+    "public_completion_records": [
+      {
+        "control": 0,
+        "valid": true,
+        "eligible": false,
+        "trigger": false,
+        "input": "Same-frame dualRGB, optical calibration, declared support/CAD and robot telemetry only",
+        "private_diagnostics_or_policy_prediction_used": false,
+        "estimated_object_position_m": [
+          0.0038380484306122305,
+          -9.066432678650847e-06,
+          0.00035493110517246195
+        ],
+        "RGB_target_position_m": [
+          0.003987817612574376,
+          -5.5974583674750885e-08,
+          0.0003552771074231714
+        ],
+        "estimated_xy_error_m": 0.0001500399820737512,
+        "estimated_bottom_gap_m": -7.585802584555343e-07,
+        "conservative_tool_clearance_m": 0.000240799339399526,
+        "peak_observed_public_lift_m": 0.0,
+        "consecutive_public_confirmations": 0,
+        "RGB_fit": {
+          "measured": true,
+          "box_RMS_px": 0.6641096404493588,
+          "triangulation": {
+            "ray_angle_deg": 55.46030550854465,
+            "ray_condition": 4.618692898627223
+          }
+        },
+        "monitor_ms": 93.36411021649837
+      }
+    ],
+    "sensor_audits": [
+      {
+        "passed": true,
+        "declared_marker_positive_depths_m": [
+          0.002976310123048283,
+          0.001591405793599562
+        ],
+        "positive_depth_from_public_calibration": true,
+        "camera_condition_sha256": "842c88b8529d61ff46eda089c16a4e6927a5e42e64ced38d5e5b5b5f078c56dd",
+        "intrinsic_max_abs_px": 0.0,
+        "mount_position_max_abs_m": 1.7081472347690863e-10,
+        "mount_rotation_max_abs": 4.454970996825569e-07,
+        "robot_telemetry_and_declared_mount_only": true,
+        "object_tracking": false
+      }
+    ],
+    "failure_step": 0,
+    "error": "AttributeError(\"'ProcessBelief' object has no attribute 'cpu'\")",
+    "failure_record": null,
+    "failed_policy_timing": {
+      "policy_ms": 409.59075652062893,
+      "observe_ms": 409.59075652062893,
+      "planning_ms": null,
+      "first_in_episode": true,
+      "batch": 1,
+      "scope": "CUDA-synchronized permitted GPU-ready input to GPU-ready learned-MPPI action; excludes bridge/sim/storage/H2D",
+      "budget": {
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1,
+        "noise_std": 0.35,
+        "temperature": 1.0,
+        "discount": 0.99,
+        "profile": "FP32"
+      },
+      "device": "cuda:0",
+      "deadline_ms": 100,
+      "deadline_missed": true,
+      "call_succeeded": false,
+      "development_only": true,
+      "first_only_declared_stationary_reset_prior": true,
+      "later_missing_velocity_zero_filled": false,
+      "executor_agreement_preflight_included": false
+    },
+    "termination": {
+      "protocol": "public-completion-fixed1s-v126",
+      "maximum_controls": 300,
+      "observation_required": 10,
+      "observation_controls": 0,
+      "task_controls": 0,
+      "trigger_control": null,
+      "termination_reason": "planning_or_perception_failure",
+      "trigger_uses_only_public_RGB_and_robot_state": true,
+      "private_truth_changes_neither_trigger_nor_actions": true,
+      "observation_actions": "Zero normalized command increments; standard robot servo, unchanged physics"
+    }
+  },
+  "kernel_calls": {
+    "int8_mm_calls": 0
+  }
+}

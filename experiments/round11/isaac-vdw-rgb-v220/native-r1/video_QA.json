@@ -1,0 +1,83 @@
+{
+  "full_dual_rgb.mp4": {
+    "fps": 60,
+    "decoded": 1554
+  },
+  "release_dual_rgb_4x.mp4": {
+    "fps": 30,
+    "decoded": 1141
+  },
+  "fixed_pose_change": 0.0,
+  "wrist_translation_range_um": 314.0822518616915,
+  "registration_samples": [
+    {
+      "t": 1.0,
+      "projected_pixel": [
+        253.9749524893186,
+        247.62591286665435
+      ],
+      "gold_fraction": 1.0
+    },
+    {
+      "t": 11.35,
+      "projected_pixel": [
+        142.84797002878204,
+        255.9262362320703
+      ],
+      "gold_fraction": 1.0
+    },
+    {
+      "t": 15.0,
+      "projected_pixel": [
+        142.85224377616873,
+        255.92627160040368
+      ],
+      "gold_fraction": 1.0
+    },
+    {
+      "t": 16.7,
+      "projected_pixel": [
+        142.42608197169355,
+        255.9168775581735
+      ],
+      "gold_fraction": 1.0
+    },
+    {
+      "t": 18.68,
+      "projected_pixel": [
+        142.44124424541053,
+        220.39828675440046
+      ],
+      "gold_fraction": 1.0
+    },
+    {
+      "t": 20.15,
+      "projected_pixel": [
+        80.55171436849348,
+        209.21580452006378
+      ],
+      "gold_fraction": 1.0
+    },
+    {
+      "t": 21.73,
+      "projected_pixel": [
+        133.5233582819377,
+        220.27189728252816
+      ],
+      "gold_fraction": 1.0
+    },
+    {
+      "t": 25.7,
+      "projected_pixel": [
+        160.11221891432243,
+        221.53892744848807
+      ],
+      "gold_fraction": 1.0
+    }
+  ],
+  "material_point_delta_um": 18.51904439812838,
+  "edges": {
+    "actual_last_drop_s": 21.71191223958333,
+    "withdraw_start_s": 20.9
+  }
+}

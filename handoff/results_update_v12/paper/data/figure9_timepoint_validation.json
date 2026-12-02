@@ -1,0 +1,65 @@
+{
+  "status": "PASS",
+  "times_s": [
+    8.0,
+    14.5,
+    21.0,
+    28.0,
+    31.5,
+    36.5
+  ],
+  "stages": [
+    "Approach",
+    "Grasp",
+    "Transport",
+    "Opening",
+    "Shearing",
+    "Withdrawn"
+  ],
+  "contact_scores": [
+    [
+      3.6655511959082787e-09,
+      3.814698779081027e-09,
+      0.970686137676239
+    ],
+    [
+      0.4281281530857086,
+      0.8125982284545898,
+      0.970687747001648
+    ],
+    [
+      0.48697829246520996,
+      0.5331980586051941,
+      1.9287498933537385e-22
+    ],
+    [
+      8.960479469521943e-09,
+      0.4447191059589386,
+      0.9860326647758484
+    ],
+    [
+      7.396367962542172e-10,
+      0.14011356234550476,
+      0.0743219181895256
+    ],
+    [
+      1.1541408020260269e-13,
+      1.1674466731878552e-13,
+      0.9706756472587585
+    ]
+  ],
+  "source_hashes": {
+    "belief.jsonl": "42e8b9ce069426d9a393e04e0d960221ba70d3fe9db645d41a05996cd0d9076a",
+    "probe.json": "1e88c16741d9bb2ca096ac44380491a9def3c06d38c1c9426d2cf21e184bf1fb",
+    "native-r1/full_dual_rgb.mp4": "a141b763ba154d4f09da9b2273e2e5bc9eef22c68a23a1711e3a9bbf5e7de57b",
+    "m0-80.json": "c4fbd763547feaa43142cc29bb637483e33af962d61f23fd8f524e3f01965a6c",
+    "m0-145.json": "a318f9bc1b60d01e621b65bbf145d084c3273fdcc34d4ca726efc225a6eccd1c",
+    "m0-210.json": "dd4c4be7e9adf5ea89f63af59b3b77a4a4bdb9c727222b2c480cf66a61bbeb53",
+    "m0-280.json": "469198b7d68f9da56d201ef550fbfbbf611d70157db037c137cf55671e0dd1ab",
+    "m0-315.json": "0268abdf1694527d0f1fb7bfe3e86a6fd28403d247a38a5b0611d92ab5d82f8f",
+    "m0-365.json": "aeafdbec4c32df887cc3f183169d062c26168d8d3c134c2574822da9c4874d25"
+  },
+  "origin": "Scripted RGB rollout with recorded offline model probes",
+  "style": "Gradient fill; opaque outline; black bar cap; identical [0,1] score scale",
+  "time_alignment": "frame=round((t-1/120)*60)"
+}

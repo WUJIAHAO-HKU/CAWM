@@ -1,0 +1,59 @@
+{
+  "epoch": 1793670472.394707,
+  "old_status": {
+    "scope": "fixed10_paired_development",
+    "phase": "complete_diagnostic_attempt",
+    "PID": 1491,
+    "SDK_started": true,
+    "executed_controls": 300,
+    "formal_SR": null,
+    "formal_qualification": false,
+    "optimizer_updates": 0,
+    "plan_sha256": "6467927bdeab3a1143c02294c8b752bc16f30750b13e6a31f0bf74980aa8cecc",
+    "episode_seed": 2026112102,
+    "updated_epoch": 1793670453.2773588,
+    "SDK_start_requested": true,
+    "started_policy_call": 299,
+    "policy_call_started_epoch": 1793670382.8353965,
+    "started_control": 300,
+    "success": false,
+    "outcome": "fixed_horizon_task_failure"
+  },
+  "old_attempt": {
+    "episode_seed": 2026112102,
+    "success": false,
+    "outcome": "fixed_horizon_task_failure",
+    "executed_controls": 300,
+    "actual_status": {
+      "scope": "fixed10_paired_development",
+      "phase": "complete_diagnostic_attempt",
+      "PID": 1491,
+      "SDK_started": true,
+      "executed_controls": 300,
+      "formal_SR": null,
+      "formal_qualification": false,
+      "optimizer_updates": 0,
+      "plan_sha256": "6467927bdeab3a1143c02294c8b752bc16f30750b13e6a31f0bf74980aa8cecc",
+      "episode_seed": 2026112102,
+      "updated_epoch": 1793670453.2773588,
+      "SDK_start_requested": true,
+      "started_policy_call": 299,
+      "policy_call_started_epoch": 1793670382.8353965,
+      "started_control": 300,
+      "success": false,
+      "outcome": "fixed_horizon_task_failure"
+    },
+    "worker_pid": 1491,
+    "worker_exit_code": 0,
+    "started_epoch": 1793661187.8510594,
+    "ended_epoch": 1793670457.8533993,
+    "checkpoint_sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082",
+    "full_fixed_horizon_required": 300,
+    "hidden_truth_used_by_policy": false,
+    "teacher_actions_used": false
+  },
+  "new_assigned": [
+    "ASSIGNED-2026112101.json"
+  ],
+  "new_status": {}
+}

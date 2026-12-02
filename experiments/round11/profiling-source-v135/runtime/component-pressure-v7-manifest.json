@@ -1,0 +1,12 @@
+{
+  "schema": "qawm-numerical-runtime-component-v7",
+  "parent_component_receipt": {
+    "receipt": "component-pressure-manifest.json",
+    "sha256": "6db0584a9acbf1be1ca0768d452d50b50fbcda6f2420f8af5ba3275342bbd1b6"
+  },
+  "changes": "Enforce exact zero-load tangent and recompute corresponding momentum; original final feasibility audit retained",
+  "files": {
+    "fast_predictor.py": "2425f41a6e156d1e411aae8c7e4105c2b6eefa6b46651751b6ba39e2a4214de4",
+    "canonical_contact_loads.py": "ecc10754c68bac2e16d35b56fd7ff74147fef3573dab8871878472bc1359e5ba"
+  }
+}

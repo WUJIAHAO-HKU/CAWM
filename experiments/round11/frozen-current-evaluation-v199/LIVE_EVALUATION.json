@@ -1,0 +1,265 @@
+{
+  "epoch": 1793772016.0076697,
+  "job": "M0-frozen-current-v211-final_test-H10",
+  "assigned": 32,
+  "completed": 1,
+  "successes": 0,
+  "attempts": [
+    {
+      "episode_seed": 2026114601,
+      "success": false,
+      "outcome": "planning_or_perception_failure",
+      "executed_controls": 40,
+      "actual_status": {
+        "scope": "fixed10_paired_final_test",
+        "phase": "complete_diagnostic_attempt",
+        "PID": 29905,
+        "SDK_started": true,
+        "executed_controls": 40,
+        "formal_SR": null,
+        "formal_qualification": false,
+        "optimizer_updates": 0,
+        "plan_sha256": "4c6f2143145f60a7deb096713ae9ac4c1b5f3380aa85d5a3fe6e09b3ccb737d9",
+        "episode_seed": 2026114601,
+        "updated_epoch": 1793771085.2540743,
+        "SDK_start_requested": true,
+        "started_policy_call": 40,
+        "policy_call_started_epoch": 1793771018.671204,
+        "started_control": 40,
+        "success": false,
+        "outcome": "planning_or_perception_failure",
+        "termination_protocol": "public-completion-fixed1s-v126",
+        "task_controls": 40,
+        "observation_controls": 0,
+        "trigger_control": null
+      },
+      "worker_pid": 29905,
+      "worker_exit_code": 0,
+      "started_epoch": 1793769297.855108,
+      "ended_epoch": 1793771088.2723303,
+      "checkpoint_sha256": "e7cf453c8c478422b209a03980f067874726da18105f4a13ad90217a110ec6f8",
+      "maximum_controls": 300,
+      "termination_protocol": "public-completion-fixed1s-v126",
+      "task_controls": 40,
+      "observation_controls": 0,
+      "trigger_control": null,
+      "hidden_truth_used_by_policy": false,
+      "teacher_actions_used": false
+    }
+  ],
+  "complete_cohort_SR": null,
+  "active": {
+    "phase": "learned_model_closed_loop_running",
+    "job": "M0-frozen-current-v211-final_test-H10",
+    "seed": 2026114602,
+    "worker_pid": 33225
+  },
+  "owner_process": {
+    "state": "S",
+    "command": "/opt/data/private/qawm_assembly/envs/isaac-glibc235/bin/python -u /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/fixed10_native_evaluation_owner_public_stop_v128.py "
+  },
+  "worker_process": {
+    "state": "R",
+    "command": "/opt/data/private/qawm_assembly/envs/isaac-glibc235/bin/python -u /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-selective-runtime-v211/run_diagnostic_native.py --plan /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v211-final_test-H10/plan.json --output /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v211-final_test-H10/seed2026114602 --seed 2026114602 --execute "
+  },
+  "current": {
+    "scope": "fixed10_paired_final_test",
+    "phase": "full_learned_policy_running",
+    "PID": 33225,
+    "SDK_started": true,
+    "executed_controls": 22,
+    "formal_SR": null,
+    "formal_qualification": false,
+    "optimizer_updates": 0,
+    "plan_sha256": "4c6f2143145f60a7deb096713ae9ac4c1b5f3380aa85d5a3fe6e09b3ccb737d9",
+    "episode_seed": 2026114602,
+    "updated_epoch": 1793771991.987064,
+    "SDK_start_requested": true,
+    "started_policy_call": 22,
+    "policy_call_started_epoch": 1793771991.9870622,
+    "started_control": 22
+  },
+  "technical_repair": null,
+  "prior_technical_interruption": {
+    "episode_seed": 2026114601,
+    "worker_pid": 26225,
+    "worker_exit_code": 0,
+    "actual_status": {
+      "scope": "fixed10_paired_final_test",
+      "phase": "diagnostic_failure",
+      "PID": 26225,
+      "SDK_started": true,
+      "executed_controls": 161,
+      "formal_SR": null,
+      "formal_qualification": false,
+      "optimizer_updates": 0,
+      "plan_sha256": "eeb045fc6b88fb9a858e7e13fe7c361c3323544c37ec4272e50058bcd5004c4d",
+      "episode_seed": 2026114601,
+      "updated_epoch": 1793766405.541979,
+      "SDK_start_requested": true,
+      "started_policy_call": 161,
+      "policy_call_started_epoch": 1793766385.718326,
+      "started_control": 161,
+      "error": "OSError(5, 'Input/output error')",
+      "traceback": "Traceback (most recent call last):\n  File \"/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-frozen-current-v199/native_output_io.py\", line 32, in replace\n    try:return _ORIGINAL_REPLACE(source,destination)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nOSError: [Errno 5] Input/output error: '/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v199-final_test-H10/seed2026114601/status.pending' -> '/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v199-final_test-H10/seed2026114601/status.json'\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-frozen-current-v199/run_diagnostic_native.py\", line 142, in main\n    record=run_episode(bridge,package,evaluator,seed=a.seed,decisions=300,completion_monitor=monitor,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-frozen-current-v199/episode_runner_public_stop_v126.py\", line 36, in run_episode\n    try:action,call=policy.act(observation)\n                    ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-frozen-current-v199/run_diagnostic_native.py\", line 65, in recorded_act\n    save('full_learned_policy_running',started_policy_call=index,policy_call_started_epoch=time.time())\n  File \"/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-frozen-current-v199/run_diagnostic_native.py\", line 27, in save\n    def save(phase,**kw):status.update(phase=phase,updated_epoch=time.time(),**kw);atomic(out/'status.json',status)\n                                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-frozen-current-v199/run_diagnostic_native.py\", line 9, in atomic\n    path=Path(path);tmp=path.with_suffix('.pending');tmp.write_text(json.dumps(doc,indent=2)+'\\n');tmp.replace(path)\n                                                                                                   ^^^^^^^^^^^^^^^^^\n  File \"/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-frozen-current-v199/native_output_io.py\", line 53, in path_replace\n    replace(self,target)\n  File \"/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-frozen-current-v199/native_output_io.py\", line 35, in replace\n    if not Path(source).exists():\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/data/private/qawm_assembly/envs/glibc235/python/lib/python3.11/pathlib.py\", line 1235, in exists\n    self.stat()\n  File \"/opt/data/private/qawm_assembly/envs/glibc235/python/lib/python3.11/pathlib.py\", line 1013, in stat\n    return os.stat(self, follow_symlinks=follow_symlinks)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nOSError: [Errno 5] Input/output error: '/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v199-final_test-H10/seed2026114601/status.pending'\n"
+    },
+    "reason": "Infrastructure/runner exception; no task-SR result committed",
+    "epoch": 1793766487.9493537
+  },
+  "user_runtime_switch": {
+    "schema": "qawm-user-runtime-switch-v211",
+    "epoch": 1793769291.7666075,
+    "reason": "User explicitly requested selective integration in formal evaluation and to start it now.",
+    "previous_job": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v205-final_test-H10",
+    "next_job": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v211-final_test-H10",
+    "worker_pid": 29063,
+    "pre_switch_process": {
+      "command": "/opt/data/private/qawm_assembly/envs/isaac-glibc235/bin/python -u /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-runtime-cache-v205/run_diagnostic_native.py --plan /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v205-final_test-H10/plan.json --output /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v205-final_test-H10/seed2026114601 --seed 2026114601 --execute ",
+      "state": "R",
+      "start": "28760871"
+    },
+    "pre_switch_status": {
+      "scope": "fixed10_paired_final_test",
+      "phase": "full_learned_policy_running",
+      "PID": 29063,
+      "SDK_started": true,
+      "executed_controls": 49,
+      "formal_SR": null,
+      "formal_qualification": false,
+      "optimizer_updates": 0,
+      "plan_sha256": "881444c610faa54eb7fc87677f75f019213f4b700967eceac7d91afc91e3430b",
+      "episode_seed": 2026114601,
+      "updated_epoch": 1793769275.3755822,
+      "SDK_start_requested": true,
+      "started_policy_call": 49,
+      "policy_call_started_epoch": 1793769275.3755774,
+      "started_control": 49
+    },
+    "policy": "Preserve all raw observations/actions and completed outcomes. An unfinished user-cancelled attempt is not a completed task-SR result. Separate version results; no task failures are removed.",
+    "checkpoint_unchanged": true,
+    "training_resumed": false
+  },
+  "selective_runtime_activation": {
+    "phase": "selective_evaluation_activated",
+    "job": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v211-final_test-H10",
+    "package": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-selective-runtime-v211",
+      "sha256": "8ad4a8575d8597864cf6139a97ea5aa55e1c25c0dfd35366c03d7ca99412d5b1"
+    },
+    "checkpoint": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v211-final_test-H10/checkpoint.pt",
+      "sha256": "e7cf453c8c478422b209a03980f067874726da18105f4a13ad90217a110ec6f8"
+    },
+    "selective_fine_enabled": true,
+    "training_resumed": false,
+    "epoch": 1793769292.2816868
+  },
+  "current_seed_status": {
+    "scope": "fixed10_paired_final_test",
+    "phase": "full_learned_policy_running",
+    "PID": 33225,
+    "SDK_started": true,
+    "executed_controls": 23,
+    "formal_SR": null,
+    "formal_qualification": false,
+    "optimizer_updates": 0,
+    "plan_sha256": "4c6f2143145f60a7deb096713ae9ac4c1b5f3380aa85d5a3fe6e09b3ccb737d9",
+    "episode_seed": 2026114602,
+    "updated_epoch": 1793772015.9551098,
+    "SDK_start_requested": true,
+    "started_policy_call": 23,
+    "policy_call_started_epoch": 1793772015.9551084,
+    "started_control": 23
+  },
+  "latest_call": {
+    "index": 22,
+    "action": [
+      0.5553718209266663,
+      -0.13914766907691956,
+      -0.3365931808948517,
+      0.1396150439977646,
+      -0.003627890720963478
+    ],
+    "failed": null,
+    "error": null
+  },
+  "latest_timing": {
+    "policy_ms": 21828.90043198131,
+    "observe_ms": 85.98084095865488,
+    "planning_ms": 21742.919591022655,
+    "first_in_episode": false,
+    "batch": 1,
+    "scope": "CUDA-synchronized permitted GPU-ready input to GPU-ready learned-MPPI action; excludes bridge/sim/storage/H2D",
+    "budget": {
+      "horizon": 5,
+      "candidates": 16,
+      "iterations": 1,
+      "noise_std": 0.35,
+      "temperature": 1.0,
+      "discount": 0.99,
+      "profile": "FP32"
+    },
+    "device": "cuda:0",
+    "deadline_ms": 100,
+    "deadline_missed": true,
+    "call_succeeded": true,
+    "development_only": true,
+    "first_only_declared_stationary_reset_prior": false,
+    "later_missing_velocity_zero_filled": false,
+    "executor_agreement_preflight_included": false,
+    "nominal_budget": {
+      "horizon": 5,
+      "candidates": 16,
+      "iterations": 1,
+      "noise_std": 0.35,
+      "temperature": 1.0,
+      "discount": 0.99,
+      "profile": "FP32"
+    },
+    "budget_allocation": {
+      "schema": "qawm-public-belief-development-budget-v140",
+      "settings": {
+        "default_horizon": 5,
+        "transport_horizon": 3,
+        "minimum_lift_m": 5e-06,
+        "maximum_finger_gap_m": 2e-06,
+        "minimum_target_distance_m": 2.5e-05
+      },
+      "source_sha256": "60a78ef5e5d976f29268f02b4236de2716380f6524f2c691260c5d36075f5e1d",
+      "learned_or_PPO_allocator": false,
+      "all_NN_and_physical_modules_retained": true,
+      "task_actions_or_candidates_overridden": false,
+      "hidden_simulator_input": false,
+      "common_all_float_ablation_and_precision_profiles": true,
+      "selected_horizon": 5,
+      "nominal_budget": {
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1,
+        "noise_std": 0.35,
+        "temperature": 1.0,
+        "discount": 0.99,
+        "profile": "FP32"
+      },
+      "selected_budget": {
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1,
+        "noise_std": 0.35,
+        "temperature": 1.0,
+        "discount": 0.99,
+        "profile": "FP32"
+      },
+      "estimated_gaps_m": [
+        [
+          -1.7124439182225615e-06,
+          8.226179488701746e-07,
+          1.193344360217452e-06
+        ]
+      ],
+      "visually_estimated_xy_distance_m": [
+        0.00014581994037143886
+      ]
+    }
+  }
+}

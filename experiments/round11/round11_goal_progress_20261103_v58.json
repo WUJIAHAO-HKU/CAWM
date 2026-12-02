@@ -1,0 +1,280 @@
+{
+  "schema": "qawm-contact-goal-progress-20261103-v58",
+  "recorded_at_Asia_Shanghai": "2026-11-03T02:25:05+08:00",
+  "goal_thread": "01a19d22-17c4-7450-84d5-190bd858f8fa",
+  "goal_status": "active",
+  "goal_complete": false,
+  "requirements": {
+    "main_independent_SR_strictly_greater_than": 0.8,
+    "registered_test_episodes_per_model": 32,
+    "main_successes_required": 26,
+    "models": [
+      "M0",
+      "A1",
+      "A2",
+      "A3"
+    ],
+    "QAT_recipes": [
+      "ordinary",
+      "contact"
+    ],
+    "profiles": [
+      "FP16",
+      "W8A8"
+    ],
+    "QAT_commits_per_recipe": 300,
+    "no_seed_selection_no_threshold_changes_no_task_scripts_no_hidden_truth_to_policy": true
+  },
+  "full_architecture_retained": true,
+  "training_trajectories": 10,
+  "measured_training": {
+    "M0": {
+      "phase_updates": {
+        "grounding": 0,
+        "H1": 100,
+        "H5": 100,
+        "H10": 100
+      },
+      "complete": true,
+      "exports": {
+        "H10": {
+          "checkpoint": {
+            "path": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/exports/M0/H10/checkpoint.pt",
+            "sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082"
+          },
+          "actual_new_data_phase_updates": {
+            "grounding": 0,
+            "H1": 100,
+            "H5": 100,
+            "H10": 100
+          },
+          "logical_parameters": 1098888,
+          "snapshot_sha256": "0f8d5cb542d58be49687c50bf6c221dd1dbfbb8f83a425efb6aad284ac112b17"
+        }
+      }
+    },
+    "A1": {
+      "phase_updates": {
+        "grounding": 0,
+        "H1": 100,
+        "H5": 100,
+        "H10": 100
+      },
+      "complete": true,
+      "exports": {
+        "H10": {
+          "checkpoint": {
+            "path": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/exports/A1/H10/checkpoint.pt",
+            "sha256": "610d31dcfdf91a3a8823a2ee9e971ca1b1894e978e82ecf1c0fe4e388999215a"
+          },
+          "actual_new_data_phase_updates": {
+            "grounding": 0,
+            "H1": 100,
+            "H5": 100,
+            "H10": 100
+          },
+          "logical_parameters": 1098888,
+          "snapshot_sha256": "0f8d5cb542d58be49687c50bf6c221dd1dbfbb8f83a425efb6aad284ac112b17"
+        }
+      }
+    },
+    "A2": {
+      "phase_updates": {
+        "grounding": 0,
+        "H1": 100,
+        "H5": 100,
+        "H10": 100
+      },
+      "complete": true,
+      "exports": {
+        "H10": {
+          "checkpoint": {
+            "path": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/exports/A2/H10/checkpoint.pt",
+            "sha256": "482f1815172b135eda43622b68a55fc92b017b58928fb9dc7dedf352eb8b9031"
+          },
+          "actual_new_data_phase_updates": {
+            "grounding": 0,
+            "H1": 100,
+            "H5": 100,
+            "H10": 100
+          },
+          "logical_parameters": 988136,
+          "snapshot_sha256": "0f8d5cb542d58be49687c50bf6c221dd1dbfbb8f83a425efb6aad284ac112b17"
+        }
+      }
+    },
+    "A3": {
+      "phase_updates": {
+        "grounding": 0,
+        "H1": 100,
+        "H5": 100,
+        "H10": 75
+      },
+      "complete": false,
+      "exports": {}
+    }
+  },
+  "QAT": {
+    "pid": 581269,
+    "phase": "QAT_calibration_running",
+    "gpu": 1,
+    "stage": "calibrate",
+    "worker_pid": 581272,
+    "epoch": 1793643858.0337448,
+    "error": null,
+    "actual": {
+      "phase": "train_only_full_rollout_calibration",
+      "actual_qat_optimizer_updates": {},
+      "profile_updates": null,
+      "calibration_accepted": {
+        "1": 4,
+        "5": 4,
+        "10": 3
+      },
+      "complete": false,
+      "mechanism_support_complete": null,
+      "error": null
+    },
+    "teacher": {
+      "path": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/exports/M0/H10/checkpoint.pt",
+      "sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082"
+    }
+  },
+  "active_native_evaluation": {
+    "pid": 11147,
+    "phase": "learned_model_closed_loop_running",
+    "job": "M0-release-pruning-v42-development-H10",
+    "variant": "M0",
+    "split": "development",
+    "seed": 2026112101,
+    "worker_pid": 41140,
+    "error": null,
+    "controls": 35
+  },
+  "independent_SR": null,
+  "success_above80_not_yet_established": true,
+  "QAT_chain_runtime_repair": {
+    "amendment": {
+      "schema": "qawm-QAT-strict-chain-runtime-amendment-v56",
+      "epoch": 1793643337.8871386,
+      "active_prepared": {
+        "path": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/PREPARED_CHAIN_CONTRACT_V56.json",
+        "sha256": "0287f9d3bb43e801e1597118e76c1a4c92acb514d69c2889056e3c61be9b1ed8"
+      },
+      "source": {
+        "path": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/source-chain-contract-v56",
+        "sha256": "89c1dbea917929d72b1199c021e0d24ddec79390dbd2d87a7f0faa245ace08eb"
+      },
+      "proof": {
+        "path": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/CPU_PREFLIGHT_CHAIN_CONTRACT_V56.json",
+        "sha256": "2b7eca6a3e62fbbeca03a3930046fe0dc0bd206850870a8117722054063d041d"
+      },
+      "actual_QAT_optimizer_updates": 0,
+      "old_failed_attempt_preserved": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/calibration-failed-missing-chain-flag-v49",
+      "strict_chain_checks_retained": true,
+      "weights_or_training_budgets_unchanged": true,
+      "pid": 581269
+    },
+    "proof": {
+      "schema": "qawm-strict-chain-contract-CPU-v56",
+      "epoch": 1793643337.53825,
+      "teacher_and_data_bindings_valid": true,
+      "multi_model_install_regression_passed": true,
+      "models": [
+        {
+          "role": "teacher",
+          "logical_parameters": 1098888,
+          "strict_flag": true,
+          "context_restoration_verified": true,
+          "all_state_tensors_unchanged": true
+        },
+        {
+          "role": "student",
+          "logical_parameters": 1098888,
+          "strict_flag": true,
+          "context_restoration_verified": true,
+          "all_state_tensors_unchanged": true
+        }
+      ],
+      "CUDA_started": false,
+      "actual_QAT_updates": 0,
+      "QAT_source_manifest_sha256": "89c1dbea917929d72b1199c021e0d24ddec79390dbd2d87a7f0faa245ace08eb",
+      "previous_calibration_accepted": {
+        "1": 0,
+        "5": 0,
+        "10": 0
+      },
+      "previous_calibration_updates": 0,
+      "physical_rollout_or_success_not_claimed": true
+    }
+  },
+  "native_failure_diagnosis": {
+    "schema": "qawm-native-local-reference-replay-cpu-v54",
+    "engineering_diagnostic_only": true,
+    "GPU_started": false,
+    "optimizer_updates": 0,
+    "original_failure_step": 169,
+    "native_replay_executed": false,
+    "initial_measured_to_FK_error_m": 3.3901699477734234e-09,
+    "requested_translation_norm_m": 4.340459501703858e-06,
+    "actual_failed_native_tracking_error_m": 0.012612971347505166,
+    "last_native_reference_velocity_max_rad_s": 0.008526234411299072,
+    "local_IK_replay_max_tracking_error_m": 4.211997361217625e-18,
+    "local_IK_replay_max_reference_velocity_rad_s": 0.011213081723138174,
+    "local_IK_replay_final_joints_rad": [
+      0.37132994456184437,
+      -0.546236678921599,
+      -0.45263049641704944,
+      -2.9474155161004334,
+      -0.34953724284936144,
+      2.41625482380716,
+      0.9997974859898807
+    ],
+    "bounds_inactive": true,
+    "conclusion": "Native dynamic articulation tracking failed despite a bounded local IK reference; do not replace IK or weaken the sensor gate on this evidence.",
+    "remaining": "A native replay under the shared GPU lease must establish the contact/servo cause and validate any correction before matched evaluation."
+  },
+  "queued_execution_replay": {
+    "pid": 44038,
+    "phase": "started_waiting_shared_lease",
+    "binding": {
+      "schema": "qawm-native-execution-replay-registration-v55",
+      "plan": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/native-diagnostics-v55/plan.json",
+      "files": {
+        "ideal_reference_boundary_candidate_v55.py": "e14b7b73b48d4959ea13c194c6fd80c253c3a894ccffc9a622c853986b92b0db",
+        "native_servo_action_replay_v55.py": "a5030000645babcd923e00f14bea8929632de84772e84fda97b96cc8e336cbdd",
+        "native_servo_replay_owner_v55.py": "59621c9820790ffa49fac88bf1d475a2a641f230306ac3a911cbdc3bfb20acfc",
+        "ACTIONS.json": "6d26a8e58ca4f596b8d45d09100b05fdf1fbd61c8174ebc5e0bfacb97b6494c3",
+        "plan.json": "b1a381a905db69b2afdf834b1a94e96bfdfe6d4d3853ef456d779aed52c7f9e4"
+      },
+      "no_active_trial_interrupted": true,
+      "global_GPU_lease_shared": true,
+      "actual_optimizer_updates": 0,
+      "candidate_automatically_admitted": false,
+      "original_failure_not_discarded": true
+    }
+  },
+  "numerical_execution_candidate": {
+    "candidate": "deferred residual finite-check host synchronization",
+    "qualification_start": {
+      "pid": 45061,
+      "epoch": 1793643825.0720162,
+      "CPU_reference_backend": "tensor",
+      "prior_failed_reference_preserved": "deferred-sync-qualification-v57"
+    },
+    "automatically_admitted": false,
+    "training_not_modified": true,
+    "CPU_and_GPU_equivalence_required": true
+  },
+  "QAT_deployment_scope": {
+    "W8A8_fake_quantization": true,
+    "true_integer_engine": false,
+    "INT8_latency_speedup_not_established": true
+  },
+  "evidence_files": {
+    "ARM_REFERENCE_CPU_REPLAY_V54.json": "f1eae1867ccab74e32b3f8d7369382bbb427c133895abec418efd5cf0fcedf0f",
+    "QAT_CHAIN_REPAIR_START_V56.json": "2e46ac483cc0b71f18ccec885f3d1344c0cfc7e7c7c755fc85d43018db263a93",
+    "ideal_reference_boundary_candidate_v55.py": "e14b7b73b48d4959ea13c194c6fd80c253c3a894ccffc9a622c853986b92b0db",
+    "deferred_residual_finite_candidate_v57.py": "fb0d538d2910fee2cea589ce2c989191392c44a674d474dc8f5e7f1b97b43a2e"
+  }
+}

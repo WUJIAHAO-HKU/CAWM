@@ -1,0 +1,11 @@
+{
+  "phase": "failed",
+  "pid": 33052,
+  "actual_optimizer_updates": 0,
+  "formal_result": true,
+  "epoch": 1793530652.8377383,
+  "child_pid": 33057,
+  "GPU_UUID": "GPU-bd798f21-ea01-cdb2-b6e2-d87f5d15c564",
+  "error": "RuntimeError('H10 census failed; original evidence retained:KeyboardInterrupt()')",
+  "traceback": "Traceback (most recent call last):\n  File \"/root/blockdata/qawm-contact-task2/opt/qawm-contact/round11/H10-training-census-v1/queue.py\", line 23, in <module>\n    if code or result.get('phase')!='complete':raise RuntimeError('H10 census failed; original evidence retained:'+str(result.get('error')))\nRuntimeError: H10 census failed; original evidence retained:KeyboardInterrupt()\n"
+}

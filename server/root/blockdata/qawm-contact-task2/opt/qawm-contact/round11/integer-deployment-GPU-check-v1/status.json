@@ -1,0 +1,10 @@
+{
+  "phase": "failed",
+  "pid": 12043,
+  "formal_QAT_updates": 0,
+  "epoch": 1793528049.190557,
+  "child_pid": 22015,
+  "GPU_UUID": "GPU-bd798f21-ea01-cdb2-b6e2-d87f5d15c564",
+  "error": "RuntimeError('GPU INT8 math check rejected: 1')",
+  "traceback": "Traceback (most recent call last):\n  File \"/root/blockdata/qawm-contact-task2/opt/qawm-contact/round11/integer-deployment-GPU-check-v1/queue.py\", line 25, in <module>\n    if code:raise RuntimeError('GPU INT8 math check rejected: '+str(code))\nRuntimeError: GPU INT8 math check rejected: 1\n"
+}

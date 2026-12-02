@@ -1,0 +1,51 @@
+{
+  "epoch": 1793639681.0253417,
+  "GPU0": {
+    "pid": 570064,
+    "child_pid": 577003,
+    "phase": "full_joint_training",
+    "variant": "A3",
+    "H": 10,
+    "error": null,
+    "owner_alive": true,
+    "child_alive": true,
+    "counts": {
+      "grounding": 0,
+      "H1": 100,
+      "H5": 100,
+      "H10": 22
+    }
+  },
+  "GPU1": {
+    "pid": 567271,
+    "child_pid": 574533,
+    "phase": "full_joint_training",
+    "variant": "A1",
+    "H": 10,
+    "error": null,
+    "owner_alive": true,
+    "child_alive": true,
+    "counts": {
+      "grounding": 0,
+      "H1": 100,
+      "H5": 100,
+      "H10": 54
+    }
+  },
+  "QAT": {
+    "pid": 576738,
+    "worker_pid": null,
+    "phase": "waiting_matching_ablation_completion_and_exclusive_GPU",
+    "stage": null,
+    "gpu": null,
+    "error": null,
+    "alive": true,
+    "actual": {
+      "phase": null,
+      "actual_qat_optimizer_updates": null,
+      "calibration_accepted": null,
+      "error": null
+    }
+  },
+  "GPU_apps": "GPU-c790eb1c-3ed2-2bac-9c2d-08c039287c00, 3230741, 1962 MiB\nGPU-bd40624f-4248-fb1b-e9b1-000ca511251b, 3131628, 3072 MiB"
+}

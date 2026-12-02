@@ -1,0 +1,44 @@
+{
+  "protocol": "public-completion-fixed1s-v126",
+  "maximum_controls": 300,
+  "observation_required": 10,
+  "observation_controls": 10,
+  "task_controls": 196,
+  "trigger_control": 196,
+  "termination_reason": "public_completion_plus_fixed_observation",
+  "trigger_uses_only_public_RGB_and_robot_state": true,
+  "private_truth_changes_neither_trigger_nor_actions": true,
+  "observation_actions": "Zero normalized command increments; standard robot servo, unchanged physics",
+  "public_trigger_evidence": {
+    "control": 196,
+    "valid": true,
+    "eligible": true,
+    "trigger": true,
+    "input": "Same-frame dualRGB, optical calibration, declared support/CAD and robot telemetry only",
+    "private_diagnostics_or_policy_prediction_used": false,
+    "estimated_object_position_m": [
+      0.003986540382774247,
+      -5.007666049140116e-07,
+      0.00035572422519954
+    ],
+    "RGB_target_position_m": [
+      0.003987629417178154,
+      -1.5850046429282208e-08,
+      0.0003552771074231714
+    ],
+    "estimated_xy_error_m": 1.1921157668555513e-06,
+    "estimated_bottom_gap_m": -4.259779507075209e-06,
+    "conservative_tool_clearance_m": 0.0007177111714799239,
+    "peak_observed_public_lift_m": 5.9984146470956e-05,
+    "consecutive_public_confirmations": 2,
+    "RGB_fit": {
+      "measured": true,
+      "box_RMS_px": 1.1161914020680344,
+      "triangulation": {
+        "ray_angle_deg": 51.29679753354884,
+        "ray_condition": 5.3374079306356474
+      }
+    },
+    "monitor_ms": 51.05167502188124
+  }
+}

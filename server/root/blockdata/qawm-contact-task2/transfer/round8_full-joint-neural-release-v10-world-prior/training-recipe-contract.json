@@ -1,0 +1,31 @@
+{
+  "schema": "qawm-full-neural-curriculum-recipe-v1",
+  "initialization": "fresh native per variant and seed; no development or other-variant weights",
+  "optimizer": "AdamW",
+  "weight_decay": 0.0001,
+  "gradient_clip_norm": 10.0,
+  "grounding": {
+    "updates": 1000,
+    "effective_batch": 16,
+    "vision_learning_rate": 0.0003,
+    "other_learning_rate": 0.0001,
+    "geometry_zero_updates": 500,
+    "geometry_ramp_updates": 500,
+    "geometry_final_weight": 1.0
+  },
+  "joint": {
+    "updates_per_horizon": 100,
+    "horizons": [1, 5, 10],
+    "effective_batch": 4,
+    "vision_learning_rate": 0.00001,
+    "other_learning_rate": 0.0001,
+    "geometry_weight": 1.0,
+    "all_active_learned_modules_trainable": true,
+    "whole_physical_horizon_required": true
+  },
+  "phase_learning_rate_application": "after optional optimizer.load_state_dict; record restored and effective groups",
+  "geometry_curriculum_counter": "completed grounding optimizer updates; no reset at owned-block resume",
+  "network_architecture_unchanged": true,
+  "other_visual_corner_NLL_event_reward_belief_losses_retained": true,
+  "stereo_reprojection_gate_px": 3.0
+}

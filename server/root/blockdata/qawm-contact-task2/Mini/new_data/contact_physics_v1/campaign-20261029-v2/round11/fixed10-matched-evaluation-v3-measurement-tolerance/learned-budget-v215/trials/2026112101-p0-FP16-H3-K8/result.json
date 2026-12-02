@@ -1,0 +1,153 @@
+{
+  "label_source": "matched_hardware_execution_return",
+  "split": "development",
+  "seed": 2026112101,
+  "prefix": 0,
+  "group": "2026112101:0",
+  "configuration": {
+    "id": "FP16-H3-K8",
+    "profile": "FP16",
+    "horizon": 3,
+    "candidates": 8,
+    "iterations": 1
+  },
+  "qat_sha256": "1ba405c4b96e48d84395c785d082aaf7d667765e10cdd27b1bede5e08295bdc7",
+  "window_controls": 3,
+  "completed": true,
+  "formal_results_eligible": true,
+  "initial_state": [
+    0.003837961470708251,
+    -8.575772881158628e-06,
+    0.0003553770948201418,
+    0.003842523701605432,
+    -7.440300785502272e-05,
+    0.0006825884343448375,
+    0.003842523927581742,
+    5.895066520753142e-05,
+    0.0006825884331503073,
+    0.00012835367842734628
+  ],
+  "initial_potential": -0.999390064222425,
+  "features": [
+    0.20207460224628448,
+    5.481667813000968e-06,
+    1.1749855730158743e-05,
+    0.8159259557723999,
+    7.053318768157624e-06,
+    1.5301615349017084e-05,
+    0.8186693787574768,
+    3.502422259771265e-05,
+    5.4300187912303954e-05,
+    0.1617400199174881,
+    1.0,
+    1.0,
+    1.0497726202011108,
+    0.0,
+    0.0,
+    1800.0,
+    23.0
+  ],
+  "utility": -0.0006095625410290628,
+  "final_potential": -0.9999996267634541,
+  "call_seconds": [
+    291.93172335997224,
+    144.25434089824557,
+    143.84146507829428
+  ],
+  "planning_seconds": [
+    291.31497086025774,
+    144.13935575075448,
+    143.72406482882798
+  ],
+  "peak_resident_bytes": 6696206336,
+  "actions": [
+    [
+      -0.14465536177158356,
+      0.018842212855815887,
+      -0.04388051852583885,
+      0.03414849564433098,
+      -0.01737794280052185
+    ],
+    [
+      -0.16093507409095764,
+      0.2521442770957947,
+      -0.46085819602012634,
+      -0.1606389284133911,
+      0.08390297740697861
+    ],
+    [
+      0.09538362920284271,
+      -0.09841909259557724,
+      -0.7484433054924011,
+      0.3721352219581604,
+      0.5720229744911194
+    ]
+  ],
+  "qat_export": {
+    "schema": "qawm-qat-export-v215",
+    "checkpoint_sha256": "1ba405c4b96e48d84395c785d082aaf7d667765e10cdd27b1bede5e08295bdc7",
+    "teacher_sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082",
+    "actual_updates": 178,
+    "profile_updates": {
+      "FP16": 178,
+      "W8A8": 178
+    },
+    "training_complete": false,
+    "quantized_operators": [
+      "graph.node_input.0",
+      "graph.node_input.2",
+      "graph.edge_input.0",
+      "graph.edge_input.2",
+      "graph.node_condition",
+      "graph.edge_condition",
+      "graph.edge_updates.0.0",
+      "graph.edge_updates.0.2",
+      "graph.edge_updates.1.0",
+      "graph.edge_updates.1.2",
+      "graph.messages.0.0",
+      "graph.messages.0.2",
+      "graph.messages.1.0",
+      "graph.messages.1.2",
+      "graph.updates.0.input_linear",
+      "graph.updates.0.hidden_linear",
+      "graph.updates.1.input_linear",
+      "graph.updates.1.hidden_linear",
+      "imagination.input_linear",
+      "imagination.hidden_linear",
+      "contact_head",
+      "event_head.0",
+      "event_head.2",
+      "reward_head.0",
+      "reward_head.2",
+      "uncertainty_head",
+      "residual_head.0",
+      "residual_head.2",
+      "node_prior.input_linear",
+      "node_prior.hidden_linear",
+      "edge_prior.input_linear",
+      "edge_prior.hidden_linear",
+      "measurement_visibility_head",
+      "residual_load_adapter.0",
+      "residual_load_adapter.2"
+    ],
+    "source_sha256": "78b946272cbb070534b7adf4de69d736e93d86cf9bedc834f62768c3259a3af9",
+    "deployment_runtime": "v213 physical executor; explicit development migration",
+    "formal_results_eligible": true,
+    "observation": "FP32",
+    "physical_state": "FP32; inherited internal solver arithmetic",
+    "activation_scale": "frozen QAT per tensor",
+    "weight_scale": "frozen QAT per output channel"
+  },
+  "final_state": [
+    0.0038377447053790092,
+    2.352020054413595e-12,
+    0.0003552771231625229,
+    0.0038386455108942535,
+    -7.46448315293368e-05,
+    0.0006576012793760308,
+    0.0038382990788864355,
+    6.609813248598253e-05,
+    0.0006576017512758634,
+    0.0001411246386092997
+  ]
+}

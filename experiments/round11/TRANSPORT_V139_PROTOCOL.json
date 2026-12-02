@@ -1,0 +1,173 @@
+{
+  "schema": "qawm-matched-public-completion-fixed1s-v126",
+  "epoch": 1793676867.6338346,
+  "score_revision": "precision-score-v89-plus-transport-retention-v139",
+  "source_package": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-transport-retention-v139",
+    "sha256": "9a0b835a4e0f681f38305f123beaaea7c0867287390bcd03664f3167a9e3fea7"
+  },
+  "CPU_validation": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/precision-score-v89/CPU_VALIDATION.json",
+    "sha256": "fb3d8c3c0c6cb156f98e42bca75a4d3a43c10e5f17b553f9f767a329d71789e1"
+  },
+  "main_checkpoint": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-synchronous-H10/checkpoint.pt",
+    "sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082"
+  },
+  "training_repeated": false,
+  "neural_architecture_or_physics_changed": false,
+  "original_four_geometry_score_weights_preserved": true,
+  "success_endpoint": {
+    "control_hz": 10,
+    "decisions": 300,
+    "stable_steps": 10,
+    "xy_tolerance_m": 1e-05,
+    "max_window_drift_m": 2e-06,
+    "support_gap_tolerance_m": 5e-07,
+    "penetration_tolerance_m": 1e-07,
+    "speed_tolerance_m_s": 2e-06,
+    "angular_speed_tolerance_rad_s": 0.05,
+    "tool_clearance_m": 2e-05,
+    "lift_threshold_m": 2e-05,
+    "require_lift": true,
+    "metric_version": "cube-lift-place-public-stop-v126-xy10um"
+  },
+  "native_budget": {
+    "horizon": 3,
+    "candidates": 16,
+    "iterations": 1,
+    "noise_std": 0.35,
+    "temperature": 1.0,
+    "discount": 0.99,
+    "profile": "FP32"
+  },
+  "training_episodes": 10,
+  "development_acceptance": {
+    "episode_seeds": [
+      2026112101,
+      2026112102
+    ],
+    "minimum_successes": 1,
+    "purpose": "Verify corrected score can complete development task before spending on independent tests; not an80percent performance claim",
+    "maximum_controls": 300,
+    "observation_controls": 10,
+    "termination_protocol": "public-completion-fixed1s-v126"
+  },
+  "final_test_seeds": [
+    2026112501,
+    2026112502,
+    2026112503,
+    2026112504,
+    2026112505,
+    2026112506,
+    2026112507,
+    2026112508,
+    2026112509,
+    2026112510,
+    2026112511,
+    2026112512,
+    2026112513,
+    2026112514,
+    2026112515,
+    2026112516,
+    2026112517,
+    2026112518,
+    2026112519,
+    2026112520,
+    2026112521,
+    2026112522,
+    2026112523,
+    2026112524,
+    2026112525,
+    2026112526,
+    2026112527,
+    2026112528,
+    2026112529,
+    2026112530,
+    2026112531,
+    2026112532
+  ],
+  "all_variants": [
+    "M0",
+    "A1",
+    "A2",
+    "A3"
+  ],
+  "final_main_target": {
+    "successes_at_least": 26,
+    "denominator": 32,
+    "SR_strictly_above": 0.8
+  },
+  "no_test_outcomes_used_for_score_or_checkpoint_selection": true,
+  "old_current_episode_runs_to_completion": false,
+  "old_unstarted_final_trials_preserved_and_deferred_by_profile": true,
+  "formal_SR": null,
+  "parent_protocol": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/xy10um-v124/PROTOCOL.json",
+    "sha256": "99788657b7976c0e378af54e190ef83461b6eae402bf299affd27222cd05227d"
+  },
+  "prefix_certificate_repair": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/prefix-pruning-repair-v42/CPU_VALIDATION.json",
+    "sha256": "5fe45dfdc3fb6f27e47ea83666ab3c20c706c391d858ef412d912094a82da0e4"
+  },
+  "original_fresh_test_seeds_retained": true,
+  "all_these_test_seeds_unconsumed": true,
+  "development_job": "M0-transport-retention-v139-development-H10",
+  "formal_job_naming_retains_score_revision": null,
+  "static_collision_contract": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/precision-executor-v90/CONSTRAINT_CONTRACT.json",
+    "sha256": "8b40625f447136f0c95bf1611a700d48a47475ace138adb32a1d69f52baa1327"
+  },
+  "integration_proof": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/memory-safe-executor-v114/FULL_MODEL_CPU_INTEGRATION.json",
+    "sha256": "bbe83f6d37c86604fa2585c85a36a63fb3bfc2e1c7884d65697b5adc1c85b547"
+  },
+  "same_constraint_all_float_ablation_precision_profiles": true,
+  "numerical_executor": "Original complete tensor equations with qualified tiny-QP fusion",
+  "no_current_assigned_trial_interrupted": true,
+  "formal_job_names": {
+    "M0": "M0-transport-retention-v139-H10",
+    "A1": "A1-transport-retention-v139-H10",
+    "A2": "A2-transport-retention-v139-H10",
+    "A3": "A3-transport-retention-v139-H10"
+  },
+  "precision_score_CPU_validation": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/precision-score-v89/CPU_VALIDATION.json",
+    "sha256": "fb3d8c3c0c6cb156f98e42bca75a4d3a43c10e5f17b553f9f767a329d71789e1"
+  },
+  "numerical_executor_contract": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/memory-safe-executor-v114/INFERENCE_EXECUTOR_CONTRACT.json",
+    "sha256": "5dc03d976161d87dc4f74e4cf6dea15986724baeff4658d3a70aaa09e07d2a6d"
+  },
+  "QAT_training_recipes_and_learned_return_ranking_loss_not_rewritten": true,
+  "QAT_evaluation_scope": "Same deployment cost/budget for float/PTQ/QAT; report base training-score and deployed-score ranking separately",
+  "all_task_score_training_sensing_budget_endpoint_values_unchanged": false,
+  "endpoint_metric_contract": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/transport-retention-v139/EVALUATION_ENDPOINT_CONTRACT.json",
+    "sha256": "2f5a09f980147638ae0d451aedefcb7063d9398f3c7a1129596701e29f498166"
+  },
+  "primary_success_metric": "SR@10um",
+  "secondary_success_metric": "SR@5um",
+  "amended_field_only": "endpoint_protocol.xy_tolerance_m5e-6to10e-6; metric version and reporting metadata",
+  "existing_development_trials_finish_under_their_original_plan_then_receive_separate_dual_threshold_sidecars": true,
+  "no_independent_test_selected_or_repeated_using_evaluation_results": true,
+  "public_completion_contract": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/transport-retention-v139/PUBLIC_COMPLETION_CONTRACT.json",
+    "sha256": "d1f734d1d1a5a23d48e8b8616b3e7330ba3bc6449c8f5b326b4943c25d0a9247"
+  },
+  "user_authorized_old_development_interruption_for_new_termination_protocol": true,
+  "old_fixed300results_not_reclassified_as_new_protocol_results": true,
+  "engineering_repair": "Prospective H3/K16/I1, soft unsupported-opening MPC cost, original verified physical executor",
+  "previous_zero_control_infrastructure_failures_retained": true,
+  "development_replay_proof": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/transport-retention-v139/BUDGET_CHECK.json",
+    "sha256": "442e3d98d67ff89fd3da31cfab45418e6c69c8328987d108ef52faf8c7a97268"
+  },
+  "transport_retention_contract": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/transport-retention-v139/TRANSPORT_RETENTION_CONTRACT.json",
+    "sha256": "32004c932de34837244f7d8270488d6fc1b36323d285102332ae54fd632001b4"
+  },
+  "original_execution_equations_retained": true,
+  "rejected_fusion_and_compaction_not_installed": true,
+  "old_interrupted87control_trial_preserved": true
+}

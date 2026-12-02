@@ -1,0 +1,115 @@
+{
+  "pid": 35541,
+  "phase": "complete",
+  "cases": [
+    {
+      "frame": 0,
+      "budget": {
+        "horizon": 3,
+        "candidates": 16,
+        "iterations": 1,
+        "noise_std": 0.35,
+        "temperature": 1.0,
+        "discount": 0.99,
+        "profile": "FP32"
+      },
+      "candidate_bank": {
+        "wall_s": 12.463114853977459,
+        "feasible_count": 16,
+        "sequences": 16,
+        "evaluated_horizon": 3,
+        "cost_max": 2.86879563331604
+      },
+      "returned_sequence": {
+        "wall_s": 19.244336128002033,
+        "feasible_count": 1,
+        "sequences": 1,
+        "evaluated_horizon": 3,
+        "cost_max": 0.009834572672843933
+      },
+      "bank_plus_returned_wall_s": 31.70745098197949
+    },
+    {
+      "frame": 23,
+      "budget": {
+        "horizon": 3,
+        "candidates": 16,
+        "iterations": 1,
+        "noise_std": 0.35,
+        "temperature": 1.0,
+        "discount": 0.99,
+        "profile": "FP32"
+      },
+      "candidate_bank": {
+        "wall_s": 21.21722916798899,
+        "feasible_count": 14,
+        "sequences": 16,
+        "evaluated_horizon": 3,
+        "cost_max": 2.814072847366333
+      },
+      "returned_sequence": {
+        "wall_s": 6.143088537995936,
+        "feasible_count": 1,
+        "sequences": 1,
+        "evaluated_horizon": 3,
+        "cost_max": 0.0
+      },
+      "bank_plus_returned_wall_s": 27.360317705984926
+    },
+    {
+      "frame": 28,
+      "budget": {
+        "horizon": 3,
+        "candidates": 16,
+        "iterations": 1,
+        "noise_std": 0.35,
+        "temperature": 1.0,
+        "discount": 0.99,
+        "profile": "FP32"
+      },
+      "candidate_bank": {
+        "wall_s": 5.05849167300039,
+        "feasible_count": 15,
+        "sequences": 16,
+        "evaluated_horizon": 3,
+        "cost_max": 1.5241619348526
+      },
+      "returned_sequence": {
+        "wall_s": 5.509659565985203,
+        "feasible_count": 1,
+        "sequences": 1,
+        "evaluated_horizon": 3,
+        "cost_max": 0.2833763659000397
+      },
+      "bank_plus_returned_wall_s": 10.568151238985592
+    }
+  ],
+  "formal_SR": null,
+  "unit_tests": 7,
+  "example_opening_penalty": 2.4541807174682617,
+  "epoch": 1793685978.1214027,
+  "frame": 28,
+  "kind": "returned_sequence",
+  "logical_parameters": 1098888,
+  "cost_receipt": {
+    "schema": "qawm-soft-predicted-transport-retention-cost-v137",
+    "settings": {
+      "weight": 10.0,
+      "height_scale_m": 5e-06,
+      "transport_xy_scale_m": 2.5e-05
+    },
+    "source_sha256": "e28d146958e6e45ba9914a895d164602089460b5752482492157b3608f2a2faf",
+    "role": "Additional deployment MPC task cost; learned world-model reward retained",
+    "source": "Predicted physical states, visual target, candidate actions only",
+    "actual_actions_overridden": false,
+    "success_gates_changed": false,
+    "NN_architecture_or_weights_changed": false,
+    "training_or_QAT_loss_unchanged": true,
+    "QAT_rank_analysis_must_report_base_and_final_scores": true,
+    "scope": "Prospective development choice; matched across float/ablations/precision profiles"
+  },
+  "all_architecture_modules_and_physics_constraints_retained": true,
+  "standalone_paper_latency_claim": false,
+  "actual_executed_task_actions": 0,
+  "scope": "Development replay of saved candidate banks, not an MPPI task success result"
+}

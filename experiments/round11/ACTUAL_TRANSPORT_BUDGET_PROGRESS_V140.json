@@ -1,0 +1,117 @@
+{
+  "schema": "qawm-transport-budget-repair-actual-v140",
+  "updated_at": "2026-11-03T14:29:10.355157+08:00",
+  "active_family": {
+    "schema": "qawm-active-immutable-evaluation-family-control-v93",
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/transport-budget-v140",
+    "package": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-transport-budget-v140",
+      "sha256": "44d7931d1e9a3c6d315f304c71ad7eba351d09b7ad8c071b90aa3c91fefabb7d"
+    },
+    "static_constraint": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/public-stop-v126/CONSTRAINT_CONTRACT.json",
+      "sha256": "8b40625f447136f0c95bf1611a700d48a47475ace138adb32a1d69f52baa1327"
+    },
+    "development_job": "M0-transport-budget-v140-development-H10",
+    "formal_job_names": {
+      "M0": "M0-transport-budget-v140-H10",
+      "A1": "A1-transport-budget-v140-H10",
+      "A2": "A2-transport-budget-v140-H10",
+      "A3": "A3-transport-budget-v140-H10"
+    },
+    "endpoint_metric_contract": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/transport-budget-v140/EVALUATION_ENDPOINT_CONTRACT.json",
+      "sha256": "2f5a09f980147638ae0d451aedefcb7063d9398f3c7a1129596701e29f498166"
+    },
+    "public_completion_contract": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/transport-budget-v140/PUBLIC_COMPLETION_CONTRACT.json",
+      "sha256": "d1f734d1d1a5a23d48e8b8616b3e7330ba3bc6449c8f5b326b4943c25d0a9247"
+    },
+    "primary_xy_tolerance_m": 1e-05,
+    "secondary_xy_tolerance_m": 5e-06,
+    "epoch": 1793686933.0757325
+  },
+  "checkpoint": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-transport-budget-v140-development-H10/checkpoint.pt",
+    "sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082"
+  },
+  "logical_parameters": 1098888,
+  "actual_native_worker_pid": 37917,
+  "actual_native_owner_pid": 37859,
+  "learned_world_model_architecture_unchanged": true,
+  "weights_unchanged": true,
+  "original_physical_equations_and_constraints_retained": true,
+  "control_criterion": "Maximum300totalcontrols; common public dualRGB+robot completion trigger; exactly1s stability observation; finalXY10um primary,5um secondary",
+  "prospective_repairs": {
+    "soft_transport_cost": "Opening during predicted unsupported transport away from target adds cost; no action override",
+    "settings": {
+      "weight": 10,
+      "height_scale_um": 5,
+      "target_xy_scale_um": 25
+    },
+    "budget_rule": "H5default; H3onlywhen estimated lift>=5um, both estimated finger gaps<=2um,and visually estimated targetXYdistance>25um",
+    "candidates": 16,
+    "iterations": 1,
+    "precision": "FP32",
+    "learned_PPO_allocator": false,
+    "same_rule_cost_and_checkpoint_stage_for_all_future_float_ablation_precision_profiles": true
+  },
+  "checks": {
+    "retention_cost_unit_checks": 7,
+    "horizon_allocator_checks": 9,
+    "full_neural_CPU_physics_integration": "passed",
+    "actual_native_reference_deployed_MPPI": "accepted",
+    "actual_native_max_action_difference": 0.0,
+    "native_candidate_feasibility_equal": true
+  },
+  "actual_development_status": "New v140 executing actual actions; no full completion or formalSR result claimed",
+  "previous_H3_attempt": {
+    "terminated_controls": 36,
+    "all_raw_recordings_retained": true,
+    "reason": "Lower per-call latency but slow far-field approach; preserveH5reach/release",
+    "initial5_steady_planning_mean_s": 11.926256231789012,
+    "prior_H5_initial5_mean_s": 24.641582968400325,
+    "comparison_scope": "Different development executions/trajectories; not matched standalone latency or paper speedup"
+  },
+  "QAT": {
+    "last_verified": {
+      "ordinary": 82,
+      "contact": 82,
+      "FP16_per_recipe": 82,
+      "W8A8_per_recipe": 82
+    },
+    "target_each": 300,
+    "training_unchanged": true,
+    "ranking_training_objective": "Frozen base score; analyze deployed extra cost separately",
+    "W8A8_engine": "Emulatedfakequant; not actualINT8engine"
+  },
+  "publication": {
+    "development_seeds": [
+      2026112101,
+      2026112102
+    ],
+    "formal_SR": null,
+    "fresh_test_seeds_unconsumed": true,
+    "planned_models": [
+      "M0",
+      "A1",
+      "A2",
+      "A3"
+    ],
+    "episodes_each": 32,
+    "main_target_successes": 26,
+    "publisher_pid": 37856,
+    "quant_followup_pid": 37857
+  },
+  "videos": {
+    "remote_coordinator_pid": 37862,
+    "local_delivery_pid": 54804,
+    "actual_success_required": true,
+    "sensor_order": [
+      "fixed_detail",
+      "wrist"
+    ],
+    "actual_model_tensors_only": true
+  },
+  "next_step": "Continue real native execution through grip/transport/release; preserve all outcomes; automatic matched32 onlyafter prespecified development acceptance"
+}

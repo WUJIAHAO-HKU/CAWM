@@ -1,0 +1,76 @@
+{
+  "phase": "forward",
+  "new_phase_updates": {
+    "grounding": 0,
+    "H1": 5,
+    "H5": 0,
+    "H10": 0
+  },
+  "actual_new_updates_this_block": 5,
+  "logical_parameters": 1098888,
+  "trainable_parameters": 1098888,
+  "effective_batch": 4,
+  "architecture": "qawm-contact-full-neural-visual-graph-state-v5",
+  "modules_with_nonzero_gradients": [
+    "vision",
+    "graph",
+    "fusion",
+    "posterior",
+    "imagination",
+    "contact_head",
+    "event_head",
+    "reward_head",
+    "uncertainty_head",
+    "residual_head",
+    "orientation_head",
+    "visibility_head",
+    "node_roi_project",
+    "edge_roi_project",
+    "node_prior",
+    "edge_prior",
+    "measurement_visibility_head",
+    "residual_load_adapter"
+  ],
+  "modules_with_parameter_changes": [
+    "vision",
+    "graph",
+    "fusion",
+    "posterior",
+    "imagination",
+    "contact_head",
+    "event_head",
+    "reward_head",
+    "uncertainty_head",
+    "residual_head",
+    "orientation_head",
+    "visibility_head",
+    "node_roi_project",
+    "edge_roi_project",
+    "node_prior",
+    "edge_prior",
+    "measurement_visibility_head",
+    "residual_load_adapter"
+  ],
+  "dataset_manifest_sha256": "d4854ae5e4a7c9ce4cab93cce0ea6b56bd121b6e2a1b9702189abc203f27db76",
+  "warm_start": {
+    "path": "/opt/qawm-contact/round11/full-task-600Hz-snapshot9-stage1-v1/initial-full-M0-checkpoint.pt",
+    "sha256": "b5f4c88b6b505658d8e7afe2cf2daedd60543ab38c5eb55b2ef47b660a43d801",
+    "prior_actual_phase_updates": {
+      "grounding": 5000,
+      "H1": 100,
+      "H5": 100,
+      "H10": 69
+    },
+    "same_architecture_strict_load": true,
+    "optimizer_transferred": false,
+    "new_phase_update_counts_start_at_zero": true
+  },
+  "training_data": {
+    "full_episodes": 9,
+    "dual_RGB_frames": 613,
+    "actions": 604
+  },
+  "causal_future_boundary": "image-free imagined rollout completed before no-grad future posterior targets",
+  "first_snapshot_stage_not_final_test": true,
+  "epoch": 1793596760.1299675
+}

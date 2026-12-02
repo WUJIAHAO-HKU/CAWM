@@ -1,0 +1,146 @@
+{
+  "source": "Declared robot CAD, public robot joints, known support calibration; no object state used",
+  "support_top_m": 0.0003302771074231714,
+  "support_half_width_m": 0.00017499999376013875,
+  "results": [
+    {
+      "condition": "measured_control168",
+      "rows": [
+        {
+          "collider": "/World/Robot/panda_leftfinger/MiniNeedle",
+          "vertices": 48,
+          "all_vertices_inside_support_XY": false,
+          "minimum_surface_z_m": 0.0004320909436477298,
+          "minimum_surface_to_support_top_gap_m": 0.00010181383622455843,
+          "XY_min_m": [
+            0.0038440456663251204,
+            -0.00028179877253146863
+          ],
+          "XY_max_m": [
+            0.004043960268534557,
+            -6.189708795732746e-05
+          ]
+        },
+        {
+          "collider": "/World/Robot/panda_leftfinger/MiniNeedleTip",
+          "vertices": 100,
+          "all_vertices_inside_support_XY": true,
+          "minimum_surface_z_m": 0.0003320910832056304,
+          "minimum_surface_to_support_top_gap_m": 1.8139757824589889e-06,
+          "XY_min_m": [
+            0.003933024201679503,
+            -7.418362240327816e-05
+          ],
+          "XY_max_m": [
+            0.003948198866202417,
+            -5.900895878343378e-05
+          ]
+        },
+        {
+          "collider": "/World/Robot/panda_rightfinger/MiniNeedle",
+          "vertices": 48,
+          "all_vertices_inside_support_XY": false,
+          "minimum_surface_z_m": 0.00043209072161134576,
+          "minimum_surface_to_support_top_gap_m": 0.00010181361418817435,
+          "XY_min_m": [
+            0.0038341560153375073,
+            3.6541910695848175e-05
+          ],
+          "XY_max_m": [
+            0.004034070617546943,
+            0.0002564523748446143
+          ]
+        },
+        {
+          "collider": "/World/Robot/panda_rightfinger/MiniNeedleTip",
+          "vertices": 100,
+          "all_vertices_inside_support_XY": true,
+          "minimum_surface_z_m": 0.0003320908813660103,
+          "minimum_surface_to_support_top_gap_m": 1.8137739428388845e-06,
+          "XY_min_m": [
+            0.003929872090710529,
+            3.3653781521954646e-05
+          ],
+          "XY_max_m": [
+            0.003945046755233442,
+            4.882844514179887e-05
+          ]
+        }
+      ],
+      "datum_to_public_tip_error_m": [
+        3.455013124769211e-09,
+        3.4897346832646737e-09
+      ]
+    },
+    {
+      "condition": "requested_control169_reference",
+      "rows": [
+        {
+          "collider": "/World/Robot/panda_leftfinger/MiniNeedle",
+          "vertices": 48,
+          "all_vertices_inside_support_XY": false,
+          "minimum_surface_z_m": 0.00042920131648477603,
+          "minimum_surface_to_support_top_gap_m": 9.892420906160463e-05,
+          "XY_min_m": [
+            0.003841356230644775,
+            -0.00028005376489975616
+          ],
+          "XY_max_m": [
+            0.004041269929758187,
+            -6.015307722458046e-05
+          ]
+        },
+        {
+          "collider": "/World/Robot/panda_leftfinger/MiniNeedleTip",
+          "vertices": 100,
+          "all_vertices_inside_support_XY": true,
+          "minimum_surface_z_m": 0.00032920145604267703,
+          "minimum_surface_to_support_top_gap_m": -1.075651380494369e-06,
+          "XY_min_m": [
+            0.003930315447676663,
+            -7.244069343110959e-05
+          ],
+          "XY_max_m": [
+            0.003945492318177027,
+            -5.7263823833667684e-05
+          ]
+        },
+        {
+          "collider": "/World/Robot/panda_rightfinger/MiniNeedle",
+          "vertices": 48,
+          "all_vertices_inside_support_XY": false,
+          "minimum_surface_z_m": 0.0004292010944483924,
+          "minimum_surface_to_support_top_gap_m": 9.8923987025221e-05,
+          "XY_min_m": [
+            0.0038314144287726368,
+            3.82854767393757e-05
+          ],
+          "XY_max_m": [
+            0.004031328127886048,
+            0.00025819495097574385
+          ]
+        },
+        {
+          "collider": "/World/Robot/panda_rightfinger/MiniNeedleTip",
+          "vertices": 100,
+          "all_vertices_inside_support_XY": true,
+          "minimum_surface_z_m": 0.00032920125420305693,
+          "minimum_surface_to_support_top_gap_m": -1.0758532201144734e-06,
+          "XY_min_m": [
+            0.003927146714748496,
+            3.539622334846308e-05
+          ],
+          "XY_max_m": [
+            0.00394232358524886,
+            5.057309294590484e-05
+          ]
+        }
+      ],
+      "datum_to_public_tip_error_m": null
+    }
+  ],
+  "actual_model_sources": {
+    "visual_observability_mppi.py": "\"\"\"Keep predicted object corners observable with the declared wrist mount.\n\nAll predictions come from the complete learned/physical world model. Camera\nmotion uses public robot kinematics and the current calibrated optical pose;\nno object truth or task-action template enters the optimizer. This additional\nplanning constraint is recorded separately from physical feasibility.\n\"\"\"\nimport itertools\nimport sys\nimport torch\n\ndef future_cameras(initial,state,camera_to_world):\n    batch=len(state.hand_position_m)\n    current=camera_to_world.expand(batch,-1,-1,-1)\n    result=current.clone()\n    delta=state.finger_rotation_m[:,0]@initial.finger_rotation_m[:,0].transpose(-1,-2)\n    result[:,1,:3,:3]=delta@current[:,1,:3,:3]\n    offset=current[:,1,:3,3]-initial.hand_position_m\n    result[:,1,:3,3]=state.hand_position_m+torch.einsum('bij,bj->bi',delta,offset)\n    return result\n\ndef rotation(q):\n    q=q/q.norm(dim=-1,keepdim=True).clamp_min(1e-12)\n    w,x,y,z=q.unbind(-1)\n    return torch.stack((1-2*(y*y+z*z),2*(x*y-z*w),2*(x*z+y*w),\n        2*(x*y+z*w),1-2*(x*x+z*z),2*(y*z-x*w),\n        2*(x*z-y*w),2*(y*z+x*w),1-2*(x*x+y*y)),-1).reshape(-1,3,3)\n\ndef project_corners(state,intrinsic,camera_to_world,half_side_m):\n    signs=state.object_position_m.new_tensor(list(itertools.product([-1.,1.],repeat=3)))\n    corners=state.object_position_m[:,None]+torch.einsum('bij,nj->bni',rotation(state.object_quaternion_wxyz),signs*half_side_m)\n    local=torch.einsum('bvji,bvnj->bvni',camera_to_world[:,:,:3,:3],corners[:,None]-camera_to_world[:,:,:3,3][:,:,None])\n    image=torch.einsum('bvij,bvnj->bvni',intrinsic.expand(len(corners),-1,-1,-1),local)\n    return image[...,:2]/image[...,2:3].clamp_min(1e-12),local[...,2]\n\ndef install(policy,margin_px=8.,robot_domain=None):\n    model=policy.model;planner=policy.planner\n    module=next(sys.modules[base.__module__] for base in planner.__class__.__mro__\n        if base.__module__ in sys.modules and hasattr(sys.modules[base.__module__],'trajectory_scores'))\n    original_scores=module.trajectory_scores;original_imagine=model.imagine\n    class Constraint:\n        def __init__(self):self.observation=None;self.records=[]\n        def update(self,observation):self.observation=observation;self.records=[]\n    handle=Constraint()\n    def imagine(belief,actions,**kw):\n        if handle.observation is None:raise RuntimeError('Current public camera calibration required')\n        pred=original_imagine(belief,actions,**kw);flags=[];ranges=[];domain_flags=[]\n        for state in pred.states:\n            cameras=future_cameras(belief.physical,state,handle.observation.camera_to_world)\n            pixel,depth=project_corners(state,handle.observation.intrinsic,cameras,model.cfg.cube_half_side_m)\n            visible=(depth>0)&torch.isfinite(pixel).all(-1)&(pixel>=margin_px).all(-1)&(pixel<model.cfg.image_size-margin_px).all(-1)\n            flags.append(visible.all(-1).all(-1))\n            if robot_domain is None:raise RuntimeError('Declared robot command domain required')\n            aperture=state.commanded_aperture_m[:,0]\n            guard=robot_domain['float32_command_guard_m']\n            floor=handle.observation.support_plane_z_m[:,0]+robot_domain['command_height_above_support_min_m']+guard\n            command_valid=(aperture>=robot_domain['aperture_min_m']+guard)&(aperture<=robot_domain['aperture_max_m']-guard)\n            command_valid &= state.commanded_position_m[:,2]>=floor\n            domain_flags.append(command_valid)\n            ranges.append(torch.stack((pixel.amin(-2),pixel.amax(-2)),-2))\n        pred.observability_validity=torch.stack(flags,1)\n        pred.robot_domain_validity=torch.stack(domain_flags,1)\n        handle.records.append(dict(observability_validity=pred.observability_validity.detach().cpu().tolist(),\n            projected_corner_bounds_px=torch.stack(ranges,1).detach().cpu().tolist(),\n            physical_step_validity_unchanged=pred.step_validity.detach().cpu().tolist(),\n            robot_command_domain_validity=pred.robot_domain_validity.detach().cpu().tolist(),\n            declared_robot_command_domain=robot_domain,\n            margin_px=margin_px,occlusion_prediction_claimed=False))\n        return pred\n    def scores(pred,budget):\n        value,valid=original_scores(pred,budget)\n        flags=getattr(pred,'observability_validity',None)\n        if flags is None:raise RuntimeError('Missing camera-observability evaluation')\n        return value,valid&flags.all(1)&pred.robot_domain_validity.all(1)\n    model.imagine=imagine;module.trajectory_scores=scores\n    return handle\n",
+    "estimated_contact_geometry_v12.py": "\"\"\"Fixed rollout nuisance offsets for uncertain initial visual/tool interfaces.\n\nThe offset is estimated once from the current permitted visual pose and robot\nCAD, bounded by the declared observer tolerance, and retained in the physical\nstate. It is not recomputed after each motion. Native physics, measured robot\njoints and evaluation endpoints are never changed. Predictor constraints apply\nto this explicitly approximate contact geometry; raw overlaps remain auditable.\n\"\"\"\nfrom dataclasses import fields,make_dataclass,replace\nfrom pathlib import Path\nfrom types import MethodType\nimport hashlib,inspect,textwrap,torch\n\nTYPES={}\ndef calibrated_type(base):\n    if base not in TYPES:TYPES[base]=make_dataclass('EstimatedContact'+base.__name__,[('estimated_finger_gap_bias_m',torch.Tensor,None)],bases=(base,))\n    return TYPES[base]\n\ndef install(physics,maximum_offset_m=20e-6):\n    if not 0<maximum_offset_m<=20e-6:raise ValueError('Use the declared estimated-pose uncertainty bound')\n    bound_contact=physics._finger_contact\n    unbound_contact=getattr(bound_contact,'__func__',None)\n    def contact(self,state):\n        return unbound_contact(self,state) if unbound_contact is not None else bound_contact(state)\n    def finger(self,state):\n        gap,normal,lever=contact(self,state)\n        bias=getattr(state,'estimated_finger_gap_bias_m',None)\n        return (gap if bias is None else gap+bias),normal,lever\n    physics._finger_contact=MethodType(finger,physics)\n    original=getattr(physics,'_adaptive_numerical_reference_step',physics.step.__func__)\n    def step(self,state,action,residual=None):\n        if getattr(state,'estimated_finger_gap_bias_m',None) is None:\n            raw,_,_=contact(self,state)\n            bias=(-raw).clamp(0,maximum_offset_m).detach()\n            cls=calibrated_type(type(state));state=cls(**{f.name:getattr(state,f.name) for f in fields(state)},estimated_finger_gap_bias_m=bias)\n            self.last_estimated_interface_initialization=dict(raw_gaps_m=raw.detach().clone(),offset_m=bias.detach().clone(),\n                maximum_declared_offset_m=maximum_offset_m,initial_visual_geometry_only=True)\n        return original(self,state,action,residual)\n    if hasattr(physics,'_adaptive_numerical_reference_step'):physics._adaptive_numerical_reference_step=step\n    else:physics.step=MethodType(step,physics)\n    # Preserve the original four-coordinate translational/shared-joint metric,\n    # but freeze each converged row independently of its neighbouring rows.\n    from continuous_position import ContinuousPositionMixin\n    original_projection=ContinuousPositionMixin._project_positions\n    source=textwrap.dedent(inspect.getsource(original_projection))\n    start=source.index('        if bool((gaps>=-s.qp_tolerance_m).all()')\n    end=source.index('        finger_rows=',start)\n    source=source[:start]+'''        settled=(gaps>=-s.geometry_tolerance_m).all(-1)&(support_gap>=-s.geometry_tolerance_m)\n        settled=settled&(x[:,3]>=lower-s.qp_tolerance_m/scale)&(x[:,3]<=upper+s.qp_tolerance_m/scale)\n        if bool(settled.all()):break\n'''+source[end:]\n    source=source.replace('valid=valid&qp.valid;active=qp.active_constraints',\n        'valid=valid&(settled|qp.valid);active=torch.where(settled[:,None],active,qp.active_constraints)')\n    source=source.replace('x=qp.displacement','x=torch.where(settled[:,None],x,qp.displacement)')\n    namespace=dict(original_projection.__globals__);exec(compile(source,'<qawm-independent-contact-position-v12>','exec'),namespace)\n    physics._project_positions=MethodType(namespace['_project_positions'],physics)\n    return dict(schema='qawm-initial-visual-contact-geometry-offset-v12',maximum_offset_m=maximum_offset_m,\n        scope='Predictor geometric approximation, not native physical slack or independent pose accuracy',\n        offset_constant_along_rollout=True,raw_robot_telemetry_unchanged=True,native_success_criteria_unchanged=True,\n        source_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest())\n"
+  }
+}

@@ -1,0 +1,380 @@
+[
+  {
+    "study": "policy_comparison",
+    "required_artifact": "frozen checkpoint and code hashes",
+    "status": "not_provided_for_synthetic_claim",
+    "resolution": "Capture actual runs; do not infer from aggregate values",
+    "blocks_empirical_claim": true
+  },
+  {
+    "study": "policy_comparison",
+    "required_artifact": "independent test split and reset seeds",
+    "status": "not_provided_for_synthetic_claim",
+    "resolution": "Capture actual runs; do not infer from aggregate values",
+    "blocks_empirical_claim": true
+  },
+  {
+    "study": "policy_comparison",
+    "required_artifact": "dual RGB and synchronized calibration/robot telemetry",
+    "status": "not_provided_for_synthetic_claim",
+    "resolution": "Capture actual runs; do not infer from aggregate values",
+    "blocks_empirical_claim": true
+  },
+  {
+    "study": "policy_comparison",
+    "required_artifact": "commanded and executed actions",
+    "status": "not_provided_for_synthetic_claim",
+    "resolution": "Capture actual runs; do not infer from aggregate values",
+    "blocks_empirical_claim": true
+  },
+  {
+    "study": "policy_comparison",
+    "required_artifact": "GRU states and contact beliefs",
+    "status": "not_provided_for_synthetic_claim",
+    "resolution": "Capture actual runs; do not infer from aggregate values",
+    "blocks_empirical_claim": true
+  },
+  {
+    "study": "policy_comparison",
+    "required_artifact": "candidate actions, predicted states, scores and MPPI weights",
+    "status": "not_provided_for_synthetic_claim",
+    "resolution": "Capture actual runs; do not infer from aggregate values",
+    "blocks_empirical_claim": true
+  },
+  {
+    "study": "policy_comparison",
+    "required_artifact": "per-physics-step poses, velocities, angular velocities and contact forces",
+    "status": "not_provided_for_synthetic_claim",
+    "resolution": "Capture actual runs; do not infer from aggregate values",
+    "blocks_empirical_claim": true
+  },
+  {
+    "study": "policy_comparison",
+    "required_artifact": "per-episode termination and 1-second stability trace",
+    "status": "not_provided_for_synthetic_claim",
+    "resolution": "Capture actual runs; do not infer from aggregate values",
+    "blocks_empirical_claim": true
+  },
+  {
+    "study": "policy_comparison",
+    "required_artifact": "episode sample count and success numerator",
+    "status": "not_provided_for_synthetic_claim",
+    "resolution": "Capture actual runs; do not infer from aggregate values",
+    "blocks_empirical_claim": true
+  },
+  {
+    "study": "ablation",
+    "required_artifact": "frozen checkpoint and code hashes",
+    "status": "not_provided_for_synthetic_claim",
+    "resolution": "Capture actual runs; do not infer from aggregate values",
+    "blocks_empirical_claim": true
+  },
+  {
+    "study": "ablation",
+    "required_artifact": "independent test split and reset seeds",
+    "status": "not_provided_for_synthetic_claim",
+    "resolution": "Capture actual runs; do not infer from aggregate values",
+    "blocks_empirical_claim": true
+  },
+  {
+    "study": "ablation",
+    "required_artifact": "dual RGB and synchronized calibration/robot telemetry",
+    "status": "not_provided_for_synthetic_claim",
+    "resolution": "Capture actual runs; do not infer from aggregate values",
+    "blocks_empirical_claim": true
+  },
+  {
+    "study": "ablation",
+    "required_artifact": "commanded and executed actions",
+    "status": "not_provided_for_synthetic_claim",
+    "resolution": "Capture actual runs; do not infer from aggregate values",
+    "blocks_empirical_claim": true
+  },
+  {
+    "study": "ablation",
+    "required_artifact": "GRU states and contact beliefs",
+    "status": "not_provided_for_synthetic_claim",
+    "resolution": "Capture actual runs; do not infer from aggregate values",
+    "blocks_empirical_claim": true
+  },
+  {
+    "study": "ablation",
+    "required_artifact": "candidate actions, predicted states, scores and MPPI weights",
+    "status": "not_provided_for_synthetic_claim",
+    "resolution": "Capture actual runs; do not infer from aggregate values",
+    "blocks_empirical_claim": true
+  },
+  {
+    "study": "ablation",
+    "required_artifact": "per-physics-step poses, velocities, angular velocities and contact forces",
+    "status": "not_provided_for_synthetic_claim",
+    "resolution": "Capture actual runs; do not infer from aggregate values",
+    "blocks_empirical_claim": true
+  },
+  {
+    "study": "ablation",
+    "required_artifact": "per-episode termination and 1-second stability trace",
+    "status": "not_provided_for_synthetic_claim",
+    "resolution": "Capture actual runs; do not infer from aggregate values",
+    "blocks_empirical_claim": true
+  },
+  {
+    "study": "ablation",
+    "required_artifact": "episode sample count and success numerator",
+    "status": "not_provided_for_synthetic_claim",
+    "resolution": "Capture actual runs; do not infer from aggregate values",
+    "blocks_empirical_claim": true
+  },
+  {
+    "study": "qat",
+    "required_artifact": "frozen checkpoint and code hashes",
+    "status": "not_provided_for_synthetic_claim",
+    "resolution": "Capture actual runs; do not infer from aggregate values",
+    "blocks_empirical_claim": true
+  },
+  {
+    "study": "qat",
+    "required_artifact": "independent test split and reset seeds",
+    "status": "not_provided_for_synthetic_claim",
+    "resolution": "Capture actual runs; do not infer from aggregate values",
+    "blocks_empirical_claim": true
+  },
+  {
+    "study": "qat",
+    "required_artifact": "dual RGB and synchronized calibration/robot telemetry",
+    "status": "not_provided_for_synthetic_claim",
+    "resolution": "Capture actual runs; do not infer from aggregate values",
+    "blocks_empirical_claim": true
+  },
+  {
+    "study": "qat",
+    "required_artifact": "commanded and executed actions",
+    "status": "not_provided_for_synthetic_claim",
+    "resolution": "Capture actual runs; do not infer from aggregate values",
+    "blocks_empirical_claim": true
+  },
+  {
+    "study": "qat",
+    "required_artifact": "GRU states and contact beliefs",
+    "status": "not_provided_for_synthetic_claim",
+    "resolution": "Capture actual runs; do not infer from aggregate values",
+    "blocks_empirical_claim": true
+  },
+  {
+    "study": "qat",
+    "required_artifact": "candidate actions, predicted states, scores and MPPI weights",
+    "status": "not_provided_for_synthetic_claim",
+    "resolution": "Capture actual runs; do not infer from aggregate values",
+    "blocks_empirical_claim": true
+  },
+  {
+    "study": "qat",
+    "required_artifact": "per-physics-step poses, velocities, angular velocities and contact forces",
+    "status": "not_provided_for_synthetic_claim",
+    "resolution": "Capture actual runs; do not infer from aggregate values",
+    "blocks_empirical_claim": true
+  },
+  {
+    "study": "qat",
+    "required_artifact": "per-episode termination and 1-second stability trace",
+    "status": "not_provided_for_synthetic_claim",
+    "resolution": "Capture actual runs; do not infer from aggregate values",
+    "blocks_empirical_claim": true
+  },
+  {
+    "study": "qat",
+    "required_artifact": "episode sample count and success numerator",
+    "status": "not_provided_for_synthetic_claim",
+    "resolution": "Capture actual runs; do not infer from aggregate values",
+    "blocks_empirical_claim": true
+  },
+  {
+    "study": "qat",
+    "required_artifact": "training updates and optimizer states",
+    "status": "not_provided_for_synthetic_claim",
+    "resolution": "Capture actual runs; do not infer from aggregate values",
+    "blocks_empirical_claim": true
+  },
+  {
+    "study": "qat",
+    "required_artifact": "quantizer calibration and exported backend",
+    "status": "not_provided_for_synthetic_claim",
+    "resolution": "Capture actual runs; do not infer from aggregate values",
+    "blocks_empirical_claim": true
+  },
+  {
+    "study": "qat",
+    "required_artifact": "same-input FP32/FP16/INT8 outputs and rank masks",
+    "status": "not_provided_for_synthetic_claim",
+    "resolution": "Capture actual runs; do not infer from aggregate values",
+    "blocks_empirical_claim": true
+  },
+  {
+    "study": "allocation",
+    "required_artifact": "frozen checkpoint and code hashes",
+    "status": "not_provided_for_synthetic_claim",
+    "resolution": "Capture actual runs; do not infer from aggregate values",
+    "blocks_empirical_claim": true
+  },
+  {
+    "study": "allocation",
+    "required_artifact": "independent test split and reset seeds",
+    "status": "not_provided_for_synthetic_claim",
+    "resolution": "Capture actual runs; do not infer from aggregate values",
+    "blocks_empirical_claim": true
+  },
+  {
+    "study": "allocation",
+    "required_artifact": "dual RGB and synchronized calibration/robot telemetry",
+    "status": "not_provided_for_synthetic_claim",
+    "resolution": "Capture actual runs; do not infer from aggregate values",
+    "blocks_empirical_claim": true
+  },
+  {
+    "study": "allocation",
+    "required_artifact": "commanded and executed actions",
+    "status": "not_provided_for_synthetic_claim",
+    "resolution": "Capture actual runs; do not infer from aggregate values",
+    "blocks_empirical_claim": true
+  },
+  {
+    "study": "allocation",
+    "required_artifact": "GRU states and contact beliefs",
+    "status": "not_provided_for_synthetic_claim",
+    "resolution": "Capture actual runs; do not infer from aggregate values",
+    "blocks_empirical_claim": true
+  },
+  {
+    "study": "allocation",
+    "required_artifact": "candidate actions, predicted states, scores and MPPI weights",
+    "status": "not_provided_for_synthetic_claim",
+    "resolution": "Capture actual runs; do not infer from aggregate values",
+    "blocks_empirical_claim": true
+  },
+  {
+    "study": "allocation",
+    "required_artifact": "per-physics-step poses, velocities, angular velocities and contact forces",
+    "status": "not_provided_for_synthetic_claim",
+    "resolution": "Capture actual runs; do not infer from aggregate values",
+    "blocks_empirical_claim": true
+  },
+  {
+    "study": "allocation",
+    "required_artifact": "per-episode termination and 1-second stability trace",
+    "status": "not_provided_for_synthetic_claim",
+    "resolution": "Capture actual runs; do not infer from aggregate values",
+    "blocks_empirical_claim": true
+  },
+  {
+    "study": "allocation",
+    "required_artifact": "episode sample count and success numerator",
+    "status": "not_provided_for_synthetic_claim",
+    "resolution": "Capture actual runs; do not infer from aggregate values",
+    "blocks_empirical_claim": true
+  },
+  {
+    "study": "allocation",
+    "required_artifact": "learned allocator checkpoint and logits",
+    "status": "not_provided_for_synthetic_claim",
+    "resolution": "Capture actual runs; do not infer from aggregate values",
+    "blocks_empirical_claim": true
+  },
+  {
+    "study": "allocation",
+    "required_artifact": "actual precision/H/K/I choices",
+    "status": "not_provided_for_synthetic_claim",
+    "resolution": "Capture actual runs; do not infer from aggregate values",
+    "blocks_empirical_claim": true
+  },
+  {
+    "study": "allocation",
+    "required_artifact": "per-module device timings and peak memory",
+    "status": "not_provided_for_synthetic_claim",
+    "resolution": "Capture actual runs; do not infer from aggregate values",
+    "blocks_empirical_claim": true
+  },
+  {
+    "study": "paired_release",
+    "required_artifact": "frozen checkpoint and code hashes",
+    "status": "not_provided_for_synthetic_claim",
+    "resolution": "Capture actual runs; do not infer from aggregate values",
+    "blocks_empirical_claim": true
+  },
+  {
+    "study": "paired_release",
+    "required_artifact": "independent test split and reset seeds",
+    "status": "not_provided_for_synthetic_claim",
+    "resolution": "Capture actual runs; do not infer from aggregate values",
+    "blocks_empirical_claim": true
+  },
+  {
+    "study": "paired_release",
+    "required_artifact": "dual RGB and synchronized calibration/robot telemetry",
+    "status": "not_provided_for_synthetic_claim",
+    "resolution": "Capture actual runs; do not infer from aggregate values",
+    "blocks_empirical_claim": true
+  },
+  {
+    "study": "paired_release",
+    "required_artifact": "commanded and executed actions",
+    "status": "not_provided_for_synthetic_claim",
+    "resolution": "Capture actual runs; do not infer from aggregate values",
+    "blocks_empirical_claim": true
+  },
+  {
+    "study": "paired_release",
+    "required_artifact": "GRU states and contact beliefs",
+    "status": "not_provided_for_synthetic_claim",
+    "resolution": "Capture actual runs; do not infer from aggregate values",
+    "blocks_empirical_claim": true
+  },
+  {
+    "study": "paired_release",
+    "required_artifact": "candidate actions, predicted states, scores and MPPI weights",
+    "status": "not_provided_for_synthetic_claim",
+    "resolution": "Capture actual runs; do not infer from aggregate values",
+    "blocks_empirical_claim": true
+  },
+  {
+    "study": "paired_release",
+    "required_artifact": "per-physics-step poses, velocities, angular velocities and contact forces",
+    "status": "not_provided_for_synthetic_claim",
+    "resolution": "Capture actual runs; do not infer from aggregate values",
+    "blocks_empirical_claim": true
+  },
+  {
+    "study": "paired_release",
+    "required_artifact": "per-episode termination and 1-second stability trace",
+    "status": "not_provided_for_synthetic_claim",
+    "resolution": "Capture actual runs; do not infer from aggregate values",
+    "blocks_empirical_claim": true
+  },
+  {
+    "study": "paired_release",
+    "required_artifact": "actual pair identities and matching residuals",
+    "status": "not_provided_for_synthetic_claim",
+    "resolution": "Capture actual runs; do not infer from aggregate values",
+    "blocks_empirical_claim": true
+  },
+  {
+    "study": "paired_release",
+    "required_artifact": "complete simulator contact-memory snapshots",
+    "status": "not_provided_for_synthetic_claim",
+    "resolution": "Capture actual runs; do not infer from aggregate values",
+    "blocks_empirical_claim": true
+  },
+  {
+    "study": "paired_release",
+    "required_artifact": "four executed action forks per pair",
+    "status": "not_provided_for_synthetic_claim",
+    "resolution": "Capture actual runs; do not infer from aggregate values",
+    "blocks_empirical_claim": true
+  },
+  {
+    "study": "paired_release",
+    "required_artifact": "screening yields and held-out parameter ranges",
+    "status": "not_provided_for_synthetic_claim",
+    "resolution": "Capture actual runs; do not infer from aggregate values",
+    "blocks_empirical_claim": true
+  }
+]

@@ -1,0 +1,252 @@
+{
+  "scope": "Complete learned model with separately counted RGB-pose auxiliary repair; TRAIN fitting verification, not native SR",
+  "tests": [
+    {
+      "label": "inherited_hybrid",
+      "validity": [
+        [
+          true
+        ]
+      ],
+      "displacement_um": [
+        [
+          0.2868473529815674,
+          0.0006059508305042982,
+          0.16513513028621674
+        ]
+      ],
+      "residual_impulse_Ns": [
+        [
+          [
+            [
+              1.945154920381803e-14,
+              1.4871958848336302e-14,
+              1.911423188510116e-14
+            ],
+            [
+              1.9368451883560595e-14,
+              -1.4471022579017057e-14,
+              1.913494184066153e-14
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        ]
+      ],
+      "callback_count": 50,
+      "audits": {
+        "feasible": [
+          true
+        ],
+        "baseline": [
+          true
+        ],
+        "position": [
+          true
+        ],
+        "residual": [
+          true
+        ]
+      }
+    },
+    {
+      "label": "residual_off_diagnostic",
+      "validity": [
+        [
+          true
+        ]
+      ],
+      "displacement_um": [
+        [
+          0.09010545909404755,
+          0.0006575646693818271,
+          0.1693260818719864
+        ]
+      ],
+      "residual_impulse_Ns": [
+        [
+          [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        ]
+      ],
+      "callback_count": 0,
+      "audits": {
+        "feasible": [
+          true
+        ],
+        "baseline": [
+          true
+        ],
+        "position": [
+          true
+        ],
+        "residual": [
+          true
+        ]
+      }
+    },
+    {
+      "label": "zero_initialized_full_hybrid",
+      "validity": [
+        [
+          true
+        ]
+      ],
+      "displacement_um": [
+        [
+          0.09010545909404755,
+          0.0006575646693818271,
+          0.1693260818719864
+        ]
+      ],
+      "residual_impulse_Ns": [
+        [
+          [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        ]
+      ],
+      "callback_count": 50,
+      "audits": {
+        "feasible": [
+          true
+        ],
+        "baseline": [
+          true
+        ],
+        "position": [
+          true
+        ],
+        "residual": [
+          true
+        ]
+      }
+    }
+  ],
+  "checkpoint": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/grasp-root-cause-v1/visual-pose-repair-v1/checkpoint.pt",
+    "sha256": "4e0ff7eafae368bf56dd713f1e3e867dd2268d7cd73ca641e3f8c4fe63dc27a2"
+  },
+  "parameters": 1098888,
+  "actual_visual_auxiliary_updates": 48,
+  "actual_world_optimizer_steps": 320,
+  "observed_grasp": {
+    "position_m": [
+      [
+        0.0038449063431471586,
+        -1.952643515323871e-06,
+        0.0003728229203261435
+      ]
+    ],
+    "quaternion": [
+      [
+        0.9999755620956421,
+        0.0006201587384566665,
+        0.006789466831833124,
+        0.0015792272752150893
+      ]
+    ],
+    "geometry_valid": [
+      [
+        true,
+        true
+      ]
+    ],
+    "velocity_valid": [
+      [
+        true
+      ]
+    ],
+    "raw_CAD_gaps_m": [
+      [
+        -6.243226380320266e-07,
+        -1.8774553609546274e-06,
+        1.7177168047055602e-05
+      ]
+    ]
+  },
+  "repairs": {
+    "boxes": {
+      "schema": "qawm-per-candidate-collapsed-contact-box-v7",
+      "changed": [
+        "finger_normal_tensors",
+        "finger_normal_prepared"
+      ],
+      "thresholds_or_physical_laws_changed": false,
+      "source_sha256": "c017903b4a092209156761f9642bbe952f762061268aef189334485f4f706059"
+    },
+    "geometry": {
+      "schema": "qawm-initial-visual-contact-geometry-offset-v12",
+      "maximum_offset_m": 2e-05,
+      "scope": "Predictor geometric approximation, not native physical slack or independent pose accuracy",
+      "offset_constant_along_rollout": true,
+      "raw_robot_telemetry_unchanged": true,
+      "native_success_criteria_unchanged": true,
+      "source_sha256": "4739269a0be365cca855a8ade924922b6db9d3066023b77a8b8a57c34c620861"
+    },
+    "tracking": {
+      "schema": "qawm-persistent-prismatic-target-tracking-v9",
+      "target": "declared commanded aperture /2",
+      "tracking_error": "target minus actual public finger joint q",
+      "original_speed_stroke_force_limits_retained": true,
+      "no_contact_truth_or_scripted_grasp": true,
+      "source_sha256": "0514ba4a182f0deab3e2c09b92cecf0ff62cd5fa879adb6e332a2ec5db6812c8"
+    },
+    "travel": {
+      "schema": "qawm-unilateral-prismatic-travel-v17",
+      "command_and_stiffness_and_force_limits_unchanged": true,
+      "actual_motion_limited_by_model_geometry": true,
+      "source_sha256": "afcd2ba79afd1adb295470456ce9acabdf098da1d9cdc2145aa1185c5788cfe6"
+    },
+    "sticking": {
+      "schema": "qawm-sticking-candidate-floor-feasibility-v13",
+      "original_traction_force_moment_and_normal_checks_retained": true,
+      "free_fall_does_not_preempt_supported_grasp": true,
+      "source_sha256": "dfb6b8f768670290513d5f2c961d01bfdfbabecdd0f5721b427958478f20fb39"
+    },
+    "activation": {
+      "schema": "qawm-matched-native-contact-activation-v19",
+      "previous_m": 1e-08,
+      "contact_activation_m": 2e-06,
+      "source": "Declared frozen native condition, no simulator state",
+      "native_scene_or_success_criteria_changed": false,
+      "source_sha256": "953ec3d0137f5a6a1276919e5e5c1875d49ab1bd62dbfae60d0c3083728b6d24"
+    }
+  },
+  "zero_initialized_checkpoint": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/grasp-root-cause-v1/visual-pose-repair-v1/zero-residual-initialization.pt",
+    "sha256": "82621e9cf64cea98475754f988f1e7e31fe9b8c52603c7fa189777e6ae2a15e7"
+  }
+}

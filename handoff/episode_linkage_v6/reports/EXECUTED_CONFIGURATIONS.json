@@ -1,0 +1,202 @@
+[
+  {
+    "study": "policy_comparison",
+    "method": "Strong RGB policy (hyp.)",
+    "profile": "FP32",
+    "H": 5,
+    "K": 16,
+    "planning_calls": 3012
+  },
+  {
+    "study": "policy_comparison",
+    "method": "Visual world model (hyp.)",
+    "profile": "FP32",
+    "H": 5,
+    "K": 16,
+    "planning_calls": 3065
+  },
+  {
+    "study": "policy_comparison",
+    "method": "QAWM adaptive (hyp.)",
+    "profile": "W8A8",
+    "H": 5,
+    "K": 8,
+    "planning_calls": 1863
+  },
+  {
+    "study": "policy_comparison",
+    "method": "QAWM adaptive (hyp.)",
+    "profile": "FP16",
+    "H": 10,
+    "K": 16,
+    "planning_calls": 1087
+  },
+  {
+    "study": "ablation",
+    "method": "M0 full\nFP32 fixed",
+    "profile": "FP32",
+    "H": 5,
+    "K": 16,
+    "planning_calls": 2566
+  },
+  {
+    "study": "ablation",
+    "method": "A1\nNo history",
+    "profile": "FP32",
+    "H": 5,
+    "K": 16,
+    "planning_calls": 2626
+  },
+  {
+    "study": "ablation",
+    "method": "A2\nPooled relations",
+    "profile": "FP32",
+    "H": 5,
+    "K": 16,
+    "planning_calls": 2619
+  },
+  {
+    "study": "ablation",
+    "method": "A3\nResidual off",
+    "profile": "FP32",
+    "H": 5,
+    "K": 16,
+    "planning_calls": 2644
+  },
+  {
+    "study": "qat",
+    "method": "FP32\nReference",
+    "profile": "FP32",
+    "H": 5,
+    "K": 16,
+    "planning_calls": 1312
+  },
+  {
+    "study": "qat",
+    "method": "FP16\nShared\nQAT",
+    "profile": "FP16",
+    "H": 5,
+    "K": 16,
+    "planning_calls": 1313
+  },
+  {
+    "study": "qat",
+    "method": "INT8\nPTQ",
+    "profile": "W8A8",
+    "H": 5,
+    "K": 16,
+    "planning_calls": 1327
+  },
+  {
+    "study": "qat",
+    "method": "INT8\nOrdinary\nQAT",
+    "profile": "W8A8",
+    "H": 5,
+    "K": 16,
+    "planning_calls": 1317
+  },
+  {
+    "study": "qat",
+    "method": "INT8\nContact\nQAT",
+    "profile": "W8A8",
+    "H": 5,
+    "K": 16,
+    "planning_calls": 1313
+  },
+  {
+    "study": "allocation",
+    "method": "Fixed low",
+    "profile": "W8A8",
+    "H": 3,
+    "K": 8,
+    "planning_calls": 1324
+  },
+  {
+    "study": "allocation",
+    "method": "Fixed medium",
+    "profile": "FP16",
+    "H": 5,
+    "K": 16,
+    "planning_calls": 1316
+  },
+  {
+    "study": "allocation",
+    "method": "Fixed high",
+    "profile": "FP16",
+    "H": 10,
+    "K": 16,
+    "planning_calls": 1312
+  },
+  {
+    "study": "allocation",
+    "method": "Rule allocator",
+    "profile": "W8A8",
+    "H": 5,
+    "K": 8,
+    "planning_calls": 734
+  },
+  {
+    "study": "allocation",
+    "method": "Rule allocator",
+    "profile": "FP16",
+    "H": 10,
+    "K": 16,
+    "planning_calls": 583
+  },
+  {
+    "study": "allocation",
+    "method": "Learned allocator",
+    "profile": "W8A8",
+    "H": 5,
+    "K": 8,
+    "planning_calls": 726
+  },
+  {
+    "study": "allocation",
+    "method": "Learned allocator",
+    "profile": "FP16",
+    "H": 10,
+    "K": 16,
+    "planning_calls": 587
+  },
+  {
+    "study": "paired_release",
+    "method": "Full model",
+    "profile": "FP32",
+    "H": 5,
+    "K": 16,
+    "planning_calls": 637
+  },
+  {
+    "study": "paired_release",
+    "method": "Single time step",
+    "profile": "FP32",
+    "H": 5,
+    "K": 16,
+    "planning_calls": 640
+  },
+  {
+    "study": "paired_release",
+    "method": "Robot/action history",
+    "profile": "FP32",
+    "H": 5,
+    "K": 16,
+    "planning_calls": 620
+  },
+  {
+    "study": "paired_release",
+    "method": "Past contact masked",
+    "profile": "FP32",
+    "H": 5,
+    "K": 16,
+    "planning_calls": 633
+  },
+  {
+    "study": "paired_release",
+    "method": "Always withdraw",
+    "profile": "FP32",
+    "H": 5,
+    "K": 16,
+    "planning_calls": 512
+  }
+]

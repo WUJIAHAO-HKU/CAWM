@@ -1,0 +1,35 @@
+{
+  "schema": "qawm-formal-training-ready-bindings-v1",
+  "status": "ready",
+  "camera_condition_sha256": "7142e70e8bf69529ef11b7c708c4fe40c1115b7474b3f55a34b15708816502db",
+  "physical_parent_full_condition_sha256": "a029561d56524fa8c1d85ba27eda13ffeec05dc4b650356f64674167d7148da8",
+  "data_admission_contract_sha256": "3f0cc9c6cf251715fa3b1080930a292e66b93c45ea3f32e313038a11cc4cbaf3",
+  "episode_ids": [
+    "202610601",
+    "202610602",
+    "202610603",
+    "202610604"
+  ],
+  "full_native_condition_sha256": "a029561d56524fa8c1d85ba27eda13ffeec05dc4b650356f64674167d7148da8",
+  "created_epoch": 1793339003.173503,
+  "dataset": {
+    "path": "/opt/qawm-contact/round7/b2-camera-data-v1/dataset/manifest.json",
+    "sha256": "9bc1df685c62f95506f2cb798983d1ed6de58c7638c657ef1c982f0a3bf0d4c4"
+  },
+  "labels": {
+    "path": "/opt/qawm-contact/round7/b2-camera-data-v1/labels-v5-cadclip/manifest.json",
+    "sha256": "b609daa9ad560854142d23369329b7993c01e5a4344c7beeda077935385828f9"
+  },
+  "quality": {
+    "path": "/opt/qawm-contact/round7/b2-camera-data-v1/dataset/transition-quality-mask.json",
+    "sha256": "9d1c9b570677481dd79a562d0b7331e9c4f1112f563f5ec8f3562d091e52b502"
+  },
+  "events": {
+    "path": "/opt/qawm-contact/round7/b2-camera-data-v1/events-v5-cadclip/manifest.json",
+    "sha256": "0b00ee569bc11171ae5926ef19bb4f20614aab0dbb65b294f2769729872c20bb"
+  },
+  "reward": {
+    "path": "/opt/qawm-contact/round7/b2-camera-data-v1/rewards/manifest.json",
+    "sha256": "ab6a13ef5b8139adbf6b9bfdfa3c63bf378b12ef005ebe0c31f785b21b678455"
+  }
+}

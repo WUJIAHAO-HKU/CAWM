@@ -1,0 +1,109 @@
+{
+  "schema": "qawm-actual-progress-check-v132",
+  "epoch": 1793681431.485941,
+  "status": {
+    "scope": "fixed10_paired_development",
+    "phase": "full_learned_policy_running",
+    "PID": 20263,
+    "SDK_started": true,
+    "executed_controls": 68,
+    "formal_SR": null,
+    "formal_qualification": false,
+    "optimizer_updates": 0,
+    "plan_sha256": "d8eccebe4d5295973e62327e3c0171e502a20f77e241b404855a7b0939fd76d1",
+    "episode_seed": 2026112101,
+    "updated_epoch": 1793681403.2815902,
+    "SDK_start_requested": true,
+    "started_policy_call": 68,
+    "policy_call_started_epoch": 1793681403.2815883,
+    "started_control": 68
+  },
+  "public_monitor": {
+    "control": 68,
+    "valid": true,
+    "eligible": false,
+    "trigger": false,
+    "input": "Same-frame dualRGB, optical calibration, declared support/CAD and robot telemetry only",
+    "private_diagnostics_or_policy_prediction_used": false,
+    "estimated_object_position_m": [
+      0.00391821912342583,
+      2.586627320862527e-06,
+      0.0003551239627191771
+    ],
+    "RGB_target_position_m": [
+      0.003987460213938551,
+      -1.332498742030009e-07,
+      0.0003552771074231714
+    ],
+    "estimated_xy_error_m": 6.92944900215525e-05,
+    "estimated_bottom_gap_m": -2.606575270294605e-06,
+    "conservative_tool_clearance_m": -6.745069805805251e-06,
+    "peak_observed_public_lift_m": 1.914387742410985e-05,
+    "consecutive_public_confirmations": 0,
+    "RGB_fit": {
+      "measured": true,
+      "box_RMS_px": 0.6209990147057582,
+      "triangulation": {
+        "ray_angle_deg": 54.54039581909728,
+        "ray_condition": 4.763365838029367
+      }
+    },
+    "monitor_ms": 31.96443698834628
+  },
+  "video_coordinator": {
+    "phase": "waiting_actual_success_or_encoding",
+    "ready": [],
+    "pending": [
+      {
+        "seed": 2026112101,
+        "phase": "full_learned_policy_running",
+        "controls": 68
+      },
+      {
+        "seed": 2026112102,
+        "phase": null,
+        "controls": null
+      }
+    ],
+    "pid": 21226,
+    "epoch": 1793681408.2439463
+  },
+  "last_four_policy_seconds": [
+    33.273324462992605,
+    21.06558497500373,
+    33.2279972260003,
+    19.76911766300327
+  ],
+  "QAT": {
+    "actual_qat_optimizer_updates": {
+      "ordinary": 68,
+      "contact": 68
+    },
+    "profile_updates": {
+      "ordinary": {
+        "FP16": 68,
+        "W8A8": 68
+      },
+      "contact": {
+        "FP16": 68,
+        "W8A8": 68
+      }
+    },
+    "rank_support": {
+      "ordinary": {
+        "optimizer_updates_with_rank_pairs": 0,
+        "trained_pairs_seen": 0,
+        "optimizer_updates_with_nonzero_rank_gradient": 0
+      },
+      "contact": {
+        "optimizer_updates_with_rank_pairs": 68,
+        "trained_pairs_seen": 2667,
+        "optimizer_updates_with_nonzero_rank_gradient": 68
+      }
+    },
+    "phase": "full_task_or_candidate_backward"
+  },
+  "formal_M0_ablation_SR": null,
+  "full_success_video_ready": false,
+  "model_checkpoint_data_protocol_unchanged": true
+}

@@ -1,0 +1,11 @@
+{
+  "pid": 58733,
+  "epoch": 1793655405.0240333,
+  "source_sha256": "61c7d934cc927de424339bdef88791c978881629cc5ff98d1cc838045aaafd35",
+  "previous_waiting_worker_pid": 55405,
+  "CPU_precision_score_already_qualified": true,
+  "automatic_handoff": "After native proof, freeze one common source for float/ablations/PTQ/QAT, run full-model CPU integration, queue two fixed development trials, then publish original32independent tests",
+  "native_optimization_failure_policy": "Preserve its failure and use original complete executor; the precision score is still eligible after CPU verification",
+  "active_task_trial_unchanged": true,
+  "formal_SR": null
+}

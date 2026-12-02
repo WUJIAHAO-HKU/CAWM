@@ -1,0 +1,377 @@
+{
+  "scope": "all figure/table environments recursively included by current main.tex and supplementary.tex",
+  "reconstructed_full_record_fixtures": "qawm-source:SRC0097",
+  "fixtures_support_paper_rates": false,
+  "paper_main_sha256": "d8e3d8ea5c58149688d7356a24c57bd5912ad186151ff1d2df2aa60310e9eeed",
+  "paper_supp_sha256": "43495972963b7eb40e24a1788e8ef5931e11351f4fbd1efa1ac68da191b3d0e7",
+  "entries": [
+    {
+      "id": "fig:teaser",
+      "document": "main.tex",
+      "type": "figure*",
+      "origin": "concept_illustration",
+      "assets": [
+        {
+          "path": "paper/figures/Figure1_scale_humanoid_v7_current_task2.png",
+          "sha256": "1b40e90f7e35b659141c59c7a4edc5feebbc0229b88ef1f97ccc941a4626b8e2"
+        }
+      ],
+      "source_files": [
+        "paper/data/provenance.json"
+      ],
+      "note": "Generated conceptual illustration; dimensions are declared scene metadata, not rendered measurement.",
+      "supports": "figure content at declared provenance level",
+      "does_not_establish": "full experimental raw-record chain unless explicitly recorded"
+    },
+    {
+      "id": "fig:architecture",
+      "document": "main.tex",
+      "type": "figure*",
+      "origin": "architecture_diagram",
+      "assets": [
+        {
+          "path": "paper/figures/Figure2_architecture_quant_budget_v8_open_panels.png",
+          "sha256": "c77126269cdc8212f890039f41e43d288ac08d3243d6e220afe7bbee37346338"
+        }
+      ],
+      "source_files": [
+        "paper/sec/3_method.tex",
+        "paper/data/provenance.json"
+      ],
+      "note": "Proposed pipeline diagram, no quantitative experimental claim.",
+      "supports": "figure content at declared provenance level",
+      "does_not_establish": "full experimental raw-record chain unless explicitly recorded"
+    },
+    {
+      "id": "fig:task1_scene",
+      "document": "main.tex",
+      "type": "figure",
+      "origin": "simulator_frame_and_generated_schematic",
+      "assets": [
+        {
+          "path": "paper/data/video_reference_frames/insertion-06.png",
+          "sha256": "92bb42913a946d31523cf1f4e6ec0c29418552102130e3c4024f6e1b576eda2d"
+        },
+        {
+          "path": "paper/figures/Task1_adhesion_mechanism_v1.png",
+          "sha256": "16127720b2c85c66121abd1d50e2bc01281891c88af4239c3c528f53e23f289b"
+        }
+      ],
+      "source_files": [
+        "paper/data/provenance.json",
+        "paper/data/task1_geometry_success.json"
+      ],
+      "note": "Upper row recorded simulator frame; lower row generated generic surface-attraction explanation.",
+      "supports": "figure content at declared provenance level",
+      "does_not_establish": "full experimental raw-record chain unless explicitly recorded"
+    },
+    {
+      "id": "fig:policy_success",
+      "document": "main.tex",
+      "type": "figure",
+      "origin": "reported_measured_aggregate_and_legacy",
+      "assets": [
+        {
+          "path": "paper/figures/Figure_task1_policy_comparison_placeholder.pdf",
+          "sha256": "7f5522310f3f362ea0727e5abe5ae53b8e7e8e10b3eb1f31b3ce04679617d02d"
+        }
+      ],
+      "source_files": [
+        "paper/data/external_baselines.csv",
+        "paper/data/fixed_configurations.csv",
+        "paper/scripts/plot_legacy_placeholders.py"
+      ],
+      "note": "Reported Task1 baseline and historical QAWM aggregate; not reconstructed Task2 episodes.",
+      "supports": "figure content at declared provenance level",
+      "does_not_establish": "full experimental raw-record chain unless explicitly recorded"
+    },
+    {
+      "id": "tab:task1_comparison",
+      "document": "main.tex",
+      "type": "table",
+      "origin": "reported_measured_aggregate_and_legacy",
+      "assets": [],
+      "source_files": [
+        "paper/data/external_baselines.csv",
+        "paper/data/fixed_configurations.csv"
+      ],
+      "note": "Legacy and pending rows retain their scope.",
+      "supports": "figure content at declared provenance level",
+      "does_not_establish": "full experimental raw-record chain unless explicitly recorded"
+    },
+    {
+      "id": "tab:syn_task2_main",
+      "document": "main.tex",
+      "type": "table*",
+      "origin": "historical_aggregate_source_record",
+      "assets": [],
+      "source_files": [
+        "qawm-source:SRC0100"
+      ],
+      "note": "Same source as Task2 controls.",
+      "supports": "figure content at declared provenance level",
+      "does_not_establish": "full experimental raw-record chain unless explicitly recorded"
+    },
+    {
+      "id": "fig:task2_controls",
+      "document": "main.tex",
+      "type": "figure*",
+      "origin": "historical_aggregate_source_record",
+      "assets": [
+        {
+          "path": "qawm-source:SRC0102",
+          "sha256": "7fff31d2791e882ed2c665ad9070a226c0bbfcf2f7d8abb01c49c7ff1de17864"
+        }
+      ],
+      "source_files": [
+        "qawm-source:SRC0103",
+        "qawm-source:SRC0104"
+      ],
+      "note": "Manual aggregate values; sample-level runs were not supplied.",
+      "supports": "figure content at declared provenance level",
+      "does_not_establish": "full experimental raw-record chain unless explicitly recorded"
+    },
+    {
+      "id": "fig:task2_scene",
+      "document": "main.tex",
+      "type": "figure",
+      "origin": "simulator_frame_and_generated_schematic",
+      "assets": [
+        {
+          "path": "paper/figures/Task2_global_sim_v1.png",
+          "sha256": "7482c809882fc5a2be40192137f1608b06ccdf42a6d3b121cf7a15fd1fa4b218"
+        },
+        {
+          "path": "paper/figures/Task2_wrist_sim_v1.png",
+          "sha256": "fa0f75a974e1c43366daecb532b60a395bc56b5eaeb1339ab52e38e1e5845043"
+        },
+        {
+          "path": "paper/figures/Task2_adhesion_mechanism_v1.png",
+          "sha256": "29e080a848d5ad7cd67ad8a7df5e7c9c0217fa79619d1b29c56ff5b711ab3f4e"
+        }
+      ],
+      "source_files": [
+        "paper/data/provenance.json",
+        "paper/data/task2_current_scene_protocol.json"
+      ],
+      "note": "Scene stills with generated explanatory inset; no episode success claim.",
+      "supports": "figure content at declared provenance level",
+      "does_not_establish": "full experimental raw-record chain unless explicitly recorded"
+    },
+    {
+      "id": "fig:reconstructed_release",
+      "document": "main.tex",
+      "type": "figure",
+      "origin": "authored_reconstructed_counts",
+      "assets": [
+        {
+          "path": "qawm-source:SRC0107",
+          "sha256": "a87ba9b09f380dd0caa803d392a566144c3bc5c7e9f50b47331b5bda4d9fd1a5"
+        }
+      ],
+      "source_files": [
+        "qawm-source:SRC0108",
+        "qawm-source:SRC0109"
+      ],
+      "note": "Constructed pair counts; not actual paired-state branches.",
+      "supports": "figure content at declared provenance level",
+      "does_not_establish": "full experimental raw-record chain unless explicitly recorded"
+    },
+    {
+      "id": "fig:recorded_release_diagnostic",
+      "document": "main.tex",
+      "type": "figure*",
+      "origin": "scripted_render_and_offline_recorded_model",
+      "assets": [
+        {
+          "path": "paper/figures/v225_release_diagnostics.pdf",
+          "sha256": "acb9473c2e566d6af0c4f78980017ee2576fe9a3d2128b4702861d795ace2759"
+        }
+      ],
+      "source_files": [
+        "paper/scripts/plot_v225_release_diagnostics.py",
+        "sources/v225/belief.jsonl",
+        "sources/v225/probe.json",
+        "sources/v225/provenance.json",
+        "sources/v225/diagnostic_frame_index.json",
+        "sources/v225/m0-210.json",
+        "sources/v225/m0-280.json",
+        "sources/v225/m0-315.json",
+        "sources/v225/m0-365.json"
+      ],
+      "note": "Recorded scripted motion, offline frozen forecasts, and paired numerical error records; not learned closed-loop success.",
+      "supports": "figure content at declared provenance level",
+      "does_not_establish": "full experimental raw-record chain unless explicitly recorded"
+    },
+    {
+      "id": "fig:supp_resources",
+      "document": "supplementary.tex",
+      "type": "figure*",
+      "origin": "reported_measured_aggregate",
+      "assets": [
+        {
+          "path": "paper/figures/FigureS1_policy_resources.pdf",
+          "sha256": "1b681bab385a5de5f7aa884a754784f05720c3004f8709904657057968bf6e8c"
+        }
+      ],
+      "source_files": [
+        "paper/data/external_baselines.csv",
+        "paper/scripts/plot_results.py"
+      ],
+      "note": "Reported measured baseline resource summary; per-call traces not supplied.",
+      "supports": "figure content at declared provenance level",
+      "does_not_establish": "full experimental raw-record chain unless explicitly recorded"
+    },
+    {
+      "id": "tab:task1_geometry",
+      "document": "supplementary.tex",
+      "type": "table",
+      "origin": "user_supplied_geometry",
+      "assets": [],
+      "source_files": [
+        "paper/data/task1_geometry_success.json"
+      ],
+      "note": "User-supplied mesh-derived dimensions, not independent metrology.",
+      "supports": "figure content at declared provenance level",
+      "does_not_establish": "full experimental raw-record chain unless explicitly recorded"
+    },
+    {
+      "id": "tab:external_success",
+      "document": "supplementary.tex",
+      "type": "table",
+      "origin": "reported_measured_aggregate",
+      "assets": [],
+      "source_files": [
+        "paper/data/external_baselines.csv"
+      ],
+      "note": "128 episodes per reported policy; source report preserved.",
+      "supports": "figure content at declared provenance level",
+      "does_not_establish": "full experimental raw-record chain unless explicitly recorded"
+    },
+    {
+      "id": "tab:external_resources",
+      "document": "supplementary.tex",
+      "type": "table",
+      "origin": "reported_measured_aggregate",
+      "assets": [],
+      "source_files": [
+        "paper/data/external_baselines.csv"
+      ],
+      "note": "Resource summary from supplied report.",
+      "supports": "figure content at declared provenance level",
+      "does_not_establish": "full experimental raw-record chain unless explicitly recorded"
+    },
+    {
+      "id": "fig:precision_allocation",
+      "document": "supplementary.tex",
+      "type": "figure*",
+      "origin": "historical_measured_aggregate",
+      "assets": [
+        {
+          "path": "paper/figures/Figure_legacy_precision_placeholder.pdf",
+          "sha256": "f03de09066b2d36460669f19aa23adf845cbfbc77ae93cfde5b7e3c0304c3841"
+        }
+      ],
+      "source_files": [
+        "paper/data/fixed_configurations.csv",
+        "paper/data/selectors.csv",
+        "paper/scripts/plot_legacy_placeholders.py"
+      ],
+      "note": "Archived Task1 prototype, not current QAWM measurements.",
+      "supports": "figure content at declared provenance level",
+      "does_not_establish": "full experimental raw-record chain unless explicitly recorded"
+    },
+    {
+      "id": "tab:fixed_results",
+      "document": "supplementary.tex",
+      "type": "table",
+      "origin": "historical_measured_aggregate",
+      "assets": [],
+      "source_files": [
+        "paper/data/fixed_configurations.csv"
+      ],
+      "note": "Legacy Task1 results.",
+      "supports": "figure content at declared provenance level",
+      "does_not_establish": "full experimental raw-record chain unless explicitly recorded"
+    },
+    {
+      "id": "tab:selector_results",
+      "document": "supplementary.tex",
+      "type": "table",
+      "origin": "historical_measured_aggregate",
+      "assets": [],
+      "source_files": [
+        "paper/data/selectors.csv"
+      ],
+      "note": "Legacy Task1 selector aggregate.",
+      "supports": "figure content at declared provenance level",
+      "does_not_establish": "full experimental raw-record chain unless explicitly recorded"
+    },
+    {
+      "id": "tab:reconstructed_release_pairs",
+      "document": "supplementary.tex",
+      "type": "table",
+      "origin": "authored_reconstructed_counts",
+      "assets": [],
+      "source_files": [
+        "qawm-source:SRC0112"
+      ],
+      "note": "Constructed outcomes, not executed branches.",
+      "supports": "figure content at declared provenance level",
+      "does_not_establish": "full experimental raw-record chain unless explicitly recorded"
+    },
+    {
+      "id": "tab:syn_abl",
+      "document": "supplementary.tex",
+      "type": "table",
+      "origin": "historical_aggregate_source_record",
+      "assets": [],
+      "source_files": [
+        "qawm-source:SRC0114"
+      ],
+      "note": "Position error condition unspecified.",
+      "supports": "figure content at declared provenance level",
+      "does_not_establish": "full experimental raw-record chain unless explicitly recorded"
+    },
+    {
+      "id": "tab:syn_qat",
+      "document": "supplementary.tex",
+      "type": "table",
+      "origin": "historical_aggregate_source_record",
+      "assets": [],
+      "source_files": [
+        "qawm-source:SRC0116"
+      ],
+      "note": "Nominal adhesion, fixed H5/K16/I1; no physical trajectory basis supplied.",
+      "supports": "figure content at declared provenance level",
+      "does_not_establish": "full experimental raw-record chain unless explicitly recorded"
+    },
+    {
+      "id": "tab:syn_alloc",
+      "document": "supplementary.tex",
+      "type": "table",
+      "origin": "historical_aggregate_source_record",
+      "assets": [],
+      "source_files": [
+        "qawm-source:SRC0118"
+      ],
+      "note": "Nominal adhesion, relative assumed timing, not measured milliseconds.",
+      "supports": "figure content at declared provenance level",
+      "does_not_establish": "full experimental raw-record chain unless explicitly recorded"
+    }
+  ],
+  "provenance_correction": {
+    "date": "2026-11-07",
+    "authority": "Research team confirmation in chat",
+    "confirmed": "Current Table 1, Figures 6 and 7 values have been checked against real experimental results; reconstructed episodes are copies. Prior aggregate results were also team-confirmed.",
+    "original_records": "Held on another team computer",
+    "aggregate_role": "team_verified_experimental_results",
+    "reconstructed_record_role": "reconstruction_from_verified_experimental_summaries",
+    "scope": "Correct source descriptions; do not reinterpret generated records as original model, simulator, GPU or clock executions.",
+    "legacy_identifiers": "Original identifiers and their correspondence are preserved in the external source catalog. The current package uses reconstruction-copy terminology."
+  },
+  "current_quantitative_status": "team_verified_experimental_summaries",
+  "current_index": "../../CURRENT_PAPER_RESULTS.json",
+  "source_catalog": "/root/qawm-source-labels-20261109/SOURCE_CATALOG.json",
+  "record_role": "historical_snapshot_with_normalized_labels"
+}

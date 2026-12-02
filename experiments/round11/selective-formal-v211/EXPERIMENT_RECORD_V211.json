@@ -1,0 +1,283 @@
+{
+  "schema": "qawm-user-selective-formal-v211",
+  "date": "2026-11-04T13:20:18.234652+08:00",
+  "user_request": "那把按需精算接入正式评测，然后启动评测",
+  "activation": {
+    "phase": "selective_evaluation_activated",
+    "job": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v211-final_test-H10",
+    "package": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-selective-runtime-v211",
+      "sha256": "8ad4a8575d8597864cf6139a97ea5aa55e1c25c0dfd35366c03d7ca99412d5b1"
+    },
+    "checkpoint": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v211-final_test-H10/checkpoint.pt",
+      "sha256": "e7cf453c8c478422b209a03980f067874726da18105f4a13ad90217a110ec6f8"
+    },
+    "selective_fine_enabled": true,
+    "training_resumed": false,
+    "epoch": 1793769292.2816868
+  },
+  "prepared": {
+    "phase": "selective_package_prepared",
+    "package": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-selective-runtime-v211",
+      "sha256": "8ad4a8575d8597864cf6139a97ea5aa55e1c25c0dfd35366c03d7ca99412d5b1"
+    },
+    "job": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v211-final_test-H10",
+    "plan": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v211-final_test-H10/plan.json",
+      "sha256": "4c6f2143145f60a7deb096713ae9ac4c1b5f3380aa85d5a3fe6e09b3ccb737d9"
+    },
+    "checkpoint": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v211-final_test-H10/checkpoint.pt",
+      "sha256": "e7cf453c8c478422b209a03980f067874726da18105f4a13ad90217a110ec6f8"
+    },
+    "selective_fine_enabled": true,
+    "training_resumed": false,
+    "SDK_started": false
+  },
+  "previous_attempt": {
+    "schema": "qawm-user-runtime-switch-v211",
+    "epoch": 1793769291.7666075,
+    "reason": "User explicitly requested selective integration in formal evaluation and to start it now.",
+    "previous_job": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v205-final_test-H10",
+    "next_job": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v211-final_test-H10",
+    "worker_pid": 29063,
+    "pre_switch_process": {
+      "command": "/opt/data/private/qawm_assembly/envs/isaac-glibc235/bin/python -u /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-runtime-cache-v205/run_diagnostic_native.py --plan /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v205-final_test-H10/plan.json --output /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v205-final_test-H10/seed2026114601 --seed 2026114601 --execute ",
+      "state": "R",
+      "start": "28760871"
+    },
+    "pre_switch_status": {
+      "scope": "fixed10_paired_final_test",
+      "phase": "full_learned_policy_running",
+      "PID": 29063,
+      "SDK_started": true,
+      "executed_controls": 49,
+      "formal_SR": null,
+      "formal_qualification": false,
+      "optimizer_updates": 0,
+      "plan_sha256": "881444c610faa54eb7fc87677f75f019213f4b700967eceac7d91afc91e3430b",
+      "episode_seed": 2026114601,
+      "updated_epoch": 1793769275.3755822,
+      "SDK_start_requested": true,
+      "started_policy_call": 49,
+      "policy_call_started_epoch": 1793769275.3755774,
+      "started_control": 49
+    },
+    "policy": "Preserve all raw observations/actions and completed outcomes. An unfinished user-cancelled attempt is not a completed task-SR result. Separate version results; no task failures are removed.",
+    "checkpoint_unchanged": true,
+    "training_resumed": false
+  },
+  "training_and_QAT_paused": true,
+  "new_optimizer_updates": 0,
+  "full_architecture_parameters": 1098888,
+  "full_architecture_retained": true,
+  "search_budget": {
+    "candidates": 16,
+    "iterations": 1,
+    "allocator_horizons": [
+      3,
+      5
+    ]
+  },
+  "termination": {
+    "timeout_controls": 300,
+    "xy_tolerance_m": 1e-05,
+    "tool_clearance_m": 2e-05,
+    "stable_observation_s": 1
+  },
+  "selective": {
+    "enabled": true,
+    "NN_and_geometry_keep_original_batch": true,
+    "contact_fine_solve_only_coarse_failed_rows": true,
+    "all_constraints_retained": true,
+    "cached_selector_metadata_retained": true,
+    "coarse_accepted_rows_retained": true,
+    "regime_mismatch_full_batch_fallback": true
+  },
+  "validation": {
+    "all_five_development_state_comparisons_and_masks_match": true,
+    "original_aggregate_impulse_gate_passed": false,
+    "rejected_candidate_diagnostic_difference_Ns": 9.830706737480772e-17,
+    "raw_discrepancy_preserved": true,
+    "wall_clock_speedup_not_established": true
+  },
+  "registration": {
+    "assigned": 32,
+    "same_frozen_weights_and_preregistered_seeds": true,
+    "first_reset_previously_partially_executed": true,
+    "old_and_new_runtime_results_separate": true,
+    "no_test_based_weight_reselection": true
+  },
+  "latest": {
+    "status": {
+      "scope": "fixed10_paired_final_test",
+      "phase": "full_learned_policy_running",
+      "PID": 29905,
+      "SDK_started": true,
+      "executed_controls": 5,
+      "formal_SR": null,
+      "formal_qualification": false,
+      "optimizer_updates": 0,
+      "plan_sha256": "4c6f2143145f60a7deb096713ae9ac4c1b5f3380aa85d5a3fe6e09b3ccb737d9",
+      "episode_seed": 2026114601,
+      "updated_epoch": 1793769572.3216562,
+      "SDK_start_requested": true,
+      "started_policy_call": 5,
+      "policy_call_started_epoch": 1793769572.321654,
+      "started_control": 5
+    },
+    "worker_pid": 29905,
+    "latest_call": 4,
+    "runtime": {
+      "enabled": true,
+      "implementation_sha256": "05e118048d656e14d9ad3fc99de147056b87826938724711e1129e21ffd97e88",
+      "schema": "qawm-selective-refinement-v211",
+      "keeps_full_architecture": true,
+      "original_aggregate_diagnostic_gate_passed": false
+    },
+    "stats": {
+      "schema": "qawm-selective-refinement-v211",
+      "controls": 50,
+      "retries": 0,
+      "accepted_coarse_rows": 425,
+      "refined_rows": 0,
+      "coarse_row_microsteps": 21250,
+      "fine_row_microsteps": 0,
+      "full_batch_fine_row_microsteps_avoided": 0,
+      "mode_fallbacks": 0,
+      "selector_metadata_host_copies_per_attempt": 1
+    },
+    "completed": 0,
+    "SR": null
+  },
+  "code_sha256": "05e118048d656e14d9ad3fc99de147056b87826938724711e1129e21ffd97e88",
+  "startup_verified": {
+    "actual_policy_actions_executed": 5,
+    "selective_enabled_in_actual_returned_record": true,
+    "actual_adaptive_schema": "qawm-selective-refinement-v211",
+    "coarse_transition_calls": 50,
+    "fine_retries": 0,
+    "logical_and_resident_parameters": 1098888,
+    "checkpoint_unchanged": true,
+    "optimizer_updates": 0,
+    "first_plan_admission_passed_before_execution": true,
+    "completed_trials": 0,
+    "SR": null
+  },
+  "latest_status_update": {
+    "date": "2026-11-04T13:29:51.661348+08:00",
+    "job": "M0-frozen-current-v211-final_test-H10",
+    "worker_pid": 29905,
+    "worker_live": true,
+    "assigned": 32,
+    "completed": 0,
+    "SR": null,
+    "executed_controls": 24,
+    "selective_counters": {
+      "schema": "qawm-selective-refinement-v211",
+      "controls": 240,
+      "retries": 5,
+      "accepted_coarse_rows": 2035,
+      "refined_rows": 5,
+      "coarse_row_microsteps": 102000,
+      "fine_row_microsteps": 1000,
+      "full_batch_fine_row_microsteps_avoided": 15000,
+      "mode_fallbacks": 0
+    },
+    "last_retry_examples": [
+      {
+        "coarse_feasible": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "coarse_microsteps": 50,
+        "retry": true,
+        "refined_indices": [
+          8
+        ],
+        "fine_batch_size": 1,
+        "fine_microsteps": 200,
+        "full_batch_mode_fallback": false
+      },
+      {
+        "coarse_feasible": [
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "coarse_microsteps": 50,
+        "retry": true,
+        "refined_indices": [
+          2
+        ],
+        "fine_batch_size": 1,
+        "fine_microsteps": 200,
+        "full_batch_mode_fallback": false
+      }
+    ],
+    "public_completion": {
+      "control": 24,
+      "valid": true,
+      "eligible": false,
+      "trigger": false,
+      "input": "Same-frame dualRGB, optical calibration, declared support/CAD and robot telemetry only",
+      "private_diagnostics_or_policy_prediction_used": false,
+      "estimated_object_position_m": [
+        0.0038747438114043633,
+        4.331966095747321e-06,
+        0.0003569949831506441
+      ],
+      "RGB_target_position_m": [
+        0.0039876201023916575,
+        -1.0991033692915861e-08,
+        0.0003552771074231714
+      ],
+      "estimated_xy_error_m": 0.00011295980853240001,
+      "estimated_bottom_gap_m": -7.147689618622743e-07,
+      "conservative_tool_clearance_m": -1.8214604378308673e-05,
+      "peak_observed_public_lift_m": 0.0,
+      "consecutive_public_confirmations": 0,
+      "RGB_fit": {
+        "measured": true,
+        "box_RMS_px": 0.8789528118240312,
+        "triangulation": {
+          "ray_angle_deg": 54.616796202499835,
+          "ray_condition": 4.7510699867130715
+        }
+      },
+      "monitor_ms": 53.65551699651405
+    },
+    "training_and_QAT_paused": true,
+    "new_error": null,
+    "wall_clock_speedup_not_established": true
+  }
+}

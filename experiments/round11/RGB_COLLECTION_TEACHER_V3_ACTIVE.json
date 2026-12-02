@@ -1,0 +1,19 @@
+{
+  "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/full-task-RGB-servo-cohort-v2/releases/rgb_teacher_v3.py",
+  "sha256": "4109f4b93739edb0dd9fd30ca972ac32f2cc7912ca2d48c12591c1c177862a77",
+  "controller_settings_overrides": {
+    "contact_speed_m_s": 8e-05,
+    "approach_speed_m_s": 0.00018,
+    "close_aperture_m": 4.8e-05
+  },
+  "role": "Nonprivileged RGB-servo train-data teacher only; not QAWM result",
+  "reason": "52.5um commanded gap clears50um cube.48um target requests real dynamic gripping. Robot-observed joint tracking and velocity confirm closure; only fresh RGB can confirm lift.",
+  "physical_forces_CAD_robot_state_or_gravity_changed": false,
+  "old_robot_simulator_actual_aperture_range_m": [
+    0.0,
+    0.00095
+  ],
+  "former_diagnostic_aperture_limit": "50.508729um was a collection command envelope, explicitly not a hardware limit; new collection uses native actuator range",
+  "private_contact_or_pose_to_teacher": false,
+  "epoch": 1793587337.94156
+}

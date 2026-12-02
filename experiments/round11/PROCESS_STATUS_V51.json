@@ -1,0 +1,49 @@
+{
+  "epoch": 1793640694.0075061,
+  "GPU0": {
+    "pid": 570064,
+    "phase": "full_joint_training",
+    "H": 10,
+    "variant": "A3",
+    "error": null,
+    "live": true,
+    "counts": {
+      "grounding": 0,
+      "H1": 100,
+      "H5": 100,
+      "H10": 36
+    }
+  },
+  "GPU1": {
+    "pid": 567271,
+    "phase": "full_joint_training",
+    "H": 10,
+    "variant": "A1",
+    "error": null,
+    "live": true,
+    "counts": {
+      "grounding": 0,
+      "H1": 100,
+      "H5": 100,
+      "H10": 68
+    }
+  },
+  "OWNER_STATUS.json": {
+    "pid": 578337,
+    "phase": "waiting_matching_ablation_completion_and_exclusive_GPU",
+    "stage": null,
+    "worker_pid": null,
+    "error": null,
+    "exports": null,
+    "live": true
+  },
+  "DEPLOYMENT_EXPORTS.json": {
+    "pid": 578423,
+    "phase": "waiting_actual_calibration_and_QAT_budgets",
+    "stage": null,
+    "worker_pid": null,
+    "error": null,
+    "exports": {},
+    "live": true
+  }
+}

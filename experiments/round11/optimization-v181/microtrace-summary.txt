@@ -1,0 +1,23 @@
+Traceback (most recent call last):
+  File "/opt/qawm-contact/round11/canonical-runtime-v23-synchronous-grasp/run_canonical_backend.py", line 100, in <module>
+    sys.argv=[str(entry),*args];runpy.run_path(str(entry),run_name='__main__')
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 291, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "/opt/qawm-contact/round11/optimization-v181/replay.py", line 98, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/opt/qawm-contact/round11/optimization-v181/replay.py", line 59, in main
+    (out/(method+'-source.txt')).write_text(inspect.getsource(original_method))
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/qawm-contact/python/cpython-3.11.14-linux-x86_64-gnu/lib/python3.11/inspect.py", line 1258, in getsource
+    lines, lnum = getsourcelines(object)
+                  ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/qawm-contact/python/cpython-3.11.14-linux-x86_64-gnu/lib/python3.11/inspect.py", line 1240, in getsourcelines
+    lines, lnum = findsource(object)
+                  ^^^^^^^^^^^^^^^^^^
+  File "/opt/qawm-contact/python/cpython-3.11.14-linux-x86_64-gnu/lib/python3.11/inspect.py", line 1077, in findsource
+    raise OSError('could not get source code')
+OSError: could not get source code
+

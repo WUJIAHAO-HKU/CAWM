@@ -1,0 +1,178 @@
+{
+  "schema": "qawm-native-grasp-lift-development-milestone-v29",
+  "scope": "Preliminary native grasp/lift, not completed placement or task SR",
+  "seed": 2026112101,
+  "job": "M0-grasp-repaired-v22r2-U10",
+  "checkpoint": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-grasp-repaired-v22r2-U10/checkpoint.pt",
+    "sha256": "4e0ff7eafae368bf56dd713f1e3e867dd2268d7cd73ca641e3f8c4fe63dc27a2"
+  },
+  "package": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-synchronous-grasp-v22",
+    "sha256": "11ae3fcca653bfa1dac4cbbdd4f088dbadfdb03a58dd34780072891815f8f190"
+  },
+  "actual_evidence": [
+    {
+      "control": 22,
+      "support_gap_m": -1.4726003081129272e-09,
+      "object_position_m": [
+        0.0038362834602594376,
+        -4.7779985834495164e-06,
+        0.00035527683212421834
+      ],
+      "finger_contact_counts": [
+        63,
+        63
+      ],
+      "finger_adhesion_forces_n": [
+        3.2379816641597614e-09,
+        0.0
+      ],
+      "source": {
+        "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-grasp-repaired-v22r2-U10/seed2026112101/native/2026112101/private-control-022.json",
+        "sha256": "344751e99d2333603f9ddb37850641bc1a2783961076fa41f807df8182148768"
+      }
+    },
+    {
+      "control": 23,
+      "support_gap_m": -2.735915648200199e-08,
+      "object_position_m": [
+        0.0038404350634664297,
+        3.859659955196548e-06,
+        0.0003552727575879544
+      ],
+      "finger_contact_counts": [
+        63,
+        63
+      ],
+      "finger_adhesion_forces_n": [
+        3.3338363411817615e-09,
+        2.561983303297886e-09
+      ],
+      "source": {
+        "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-grasp-repaired-v22r2-U10/seed2026112101/native/2026112101/private-control-023.json",
+        "sha256": "6e4c15a4e3a5e72c2a3e1ece24736f5d90483e0f4f29fcccb9eca5900ae6a822"
+      }
+    },
+    {
+      "control": 24,
+      "support_gap_m": 1.0346463144255378e-05,
+      "object_position_m": [
+        0.0038453033193945885,
+        8.155985597113613e-06,
+        0.00036564486799761653
+      ],
+      "finger_contact_counts": [
+        74,
+        74
+      ],
+      "finger_adhesion_forces_n": [
+        2.3421110781915484e-09,
+        2.8618156853287175e-09
+      ],
+      "source": {
+        "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-grasp-repaired-v22r2-U10/seed2026112101/native/2026112101/private-control-024.json",
+        "sha256": "226197891edab1e483184eb5941cf869258d292646580f3f5bf9632f7eb76168"
+      }
+    },
+    {
+      "control": 25,
+      "support_gap_m": 1.778801377089785e-05,
+      "object_position_m": [
+        0.0038464325480163097,
+        1.3294107702677138e-05,
+        0.00037308866740204394
+      ],
+      "finger_contact_counts": [
+        74,
+        74
+      ],
+      "finger_adhesion_forces_n": [
+        2.3113770497439556e-09,
+        2.6083099918043243e-09
+      ],
+      "source": {
+        "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-grasp-repaired-v22r2-U10/seed2026112101/native/2026112101/private-control-025.json",
+        "sha256": "7c0e9e04575d3a9b8f70537ff4405b27e44d4e2733b04fb3a9ff1d2e23a68025"
+      }
+    },
+    {
+      "control": 26,
+      "support_gap_m": 2.3727149919647587e-05,
+      "object_position_m": [
+        0.0038548996672034264,
+        1.0671425116015598e-05,
+        0.00037902785697951913
+      ],
+      "finger_contact_counts": [
+        74,
+        74
+      ],
+      "finger_adhesion_forces_n": [
+        2.247393477473748e-09,
+        2.4700175919838896e-09
+      ],
+      "source": {
+        "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-grasp-repaired-v22r2-U10/seed2026112101/native/2026112101/private-control-026.json",
+        "sha256": "cdb29218c4745bb101d516f2f3b622d64c7975c7cceb46d39b14f5a8304af6cf"
+      }
+    }
+  ],
+  "max_verified_support_gap_m": 2.3727149919647587e-05,
+  "architecture_complete": true,
+  "logical_parameters": 1098888,
+  "policy": "Full learned visual contact graph/physics+residual/MPPI H5K16I1",
+  "teacher_actions_in_policy": false,
+  "private_truth_in_policy": false,
+  "private_truth_scope": "Read offline only to record actual native physics, never used to choose the actions",
+  "corrected_joint_training_checkpoint_used": false,
+  "checkpoint_lineage": {
+    "scope": "fixed10_actual_trained_stage",
+    "variant_id": "M0",
+    "training_episodes": 10,
+    "trained_horizon": 10,
+    "interim_training_progress": true,
+    "snapshot_sha256": "0f8d5cb542d58be49687c50bf6c221dd1dbfbb8f83a425efb6aad284ac112b17",
+    "checkpoint_sha256": "4e0ff7eafae368bf56dd713f1e3e867dd2268d7cd73ca641e3f8c4fe63dc27a2",
+    "logical_parameters": 1098888,
+    "actual_phase_updates": {
+      "grounding": 0,
+      "H1": 100,
+      "H5": 10,
+      "H10": 10
+    },
+    "world_optimizer_steps": 320,
+    "global_qualification_flags": {
+      "scene_qualified": false,
+      "target_marker_qualified": false,
+      "orientation_qualified": false
+    },
+    "visual_auxiliary_repair": {
+      "actual_optimizer_updates": 48,
+      "episode": 202611030002,
+      "current_RGB_only": true,
+      "separate_from_world_updates": true,
+      "full_architecture_retained": true,
+      "formal_result": false
+    },
+    "inference_physics_amendment": {
+      "admission": {
+        "ready_for_native_development": true,
+        "teacher_lift_H5_um": 19.984232494607568,
+        "singleton_vs_mixed_difference_um": 0.0,
+        "formal_SR": null,
+        "full_task_success_not_established": true
+      },
+      "package": {
+        "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-synchronous-grasp-v22/source-manifest.json",
+        "sha256": "11ae3fcca653bfa1dac4cbbdd4f088dbadfdb03a58dd34780072891815f8f190"
+      },
+      "matched_new_physics_joint_training_pending": true,
+      "formal_qualification": false
+    }
+  },
+  "success_rate": null,
+  "full_pick_place_success": false,
+  "formal_result": false,
+  "epoch": 1793617169.415003
+}

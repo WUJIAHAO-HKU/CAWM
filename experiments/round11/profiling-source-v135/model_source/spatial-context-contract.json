@@ -1,0 +1,23 @@
+{
+  "architecture": "qawm-contact-full-neural-visual-graph-context-v3",
+  "shared_backbone_retained": true,
+  "input_size": 512,
+  "feature_grid": [32, 32],
+  "input_feature_stride": 16,
+  "channels": 64,
+  "context": "raw + pointwise_1x1(SiLU(depthwise_5x5_dilation2(raw)))",
+  "depthwise_kernel": 5,
+  "depthwise_dilation": 2,
+  "depthwise_padding": 4,
+  "depthwise_groups": 64,
+  "pointwise_kernel": 1,
+  "pointwise_zero_weights_and_bias": true,
+  "original_initializer_RNG_stream_preserved": true,
+  "heatmap_receptive_field_px": 221,
+  "raw_spatial_ROI_features_retained": true,
+  "context_used_for_heatmap_and_pooled_visual": true,
+  "added_parameters": 5824,
+  "M0_logical_parameters": 1098888,
+  "all_existing_modules_retained": true,
+  "data_and_physical_thresholds_unchanged": true
+}

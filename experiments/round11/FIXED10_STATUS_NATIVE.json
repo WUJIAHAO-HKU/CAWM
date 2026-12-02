@@ -1,0 +1,69 @@
+{
+  "host": "native",
+  "epoch": 1793599408.2967534,
+  "evaluation": {
+    "pid": 42835,
+    "phase": "waiting_actual_fixed10_trained_exports",
+    "SR": null,
+    "epoch": 1793599395.891842,
+    "job": "A2-H1-U10",
+    "variant": "A2",
+    "split": "development",
+    "seed": 2026112102,
+    "worker_pid": 45067,
+    "current": {
+      "scope": "fixed10_paired_development",
+      "phase": "full_learned_policy_running",
+      "PID": 45067,
+      "SDK_started": true,
+      "executed_controls": 0,
+      "formal_SR": null,
+      "formal_qualification": false,
+      "optimizer_updates": 0,
+      "plan_sha256": "b628062b13e4f37cbd45e1ad453a112bf14f9e220ab3db86f0e123b1a7d0136b",
+      "episode_seed": 2026112102,
+      "updated_epoch": 1793599315.218045,
+      "SDK_start_requested": true,
+      "started_policy_call": 0,
+      "policy_call_started_epoch": 1793599315.2180424
+    },
+    "attempt": {
+      "episode_seed": 2026112102,
+      "success": false,
+      "outcome": "planning_or_perception_failure",
+      "executed_controls": 0,
+      "actual_status": {
+        "scope": "fixed10_paired_development",
+        "phase": "complete_diagnostic_attempt",
+        "PID": 45067,
+        "SDK_started": true,
+        "executed_controls": 0,
+        "formal_SR": null,
+        "formal_qualification": false,
+        "optimizer_updates": 0,
+        "plan_sha256": "b628062b13e4f37cbd45e1ad453a112bf14f9e220ab3db86f0e123b1a7d0136b",
+        "episode_seed": 2026112102,
+        "updated_epoch": 1793599317.4249477,
+        "SDK_start_requested": true,
+        "started_policy_call": 0,
+        "policy_call_started_epoch": 1793599315.2180424,
+        "success": false,
+        "outcome": "planning_or_perception_failure"
+      },
+      "worker_pid": 45067,
+      "worker_exit_code": 0,
+      "started_epoch": 1793599097.799651,
+      "ended_epoch": 1793599320.6900678,
+      "checkpoint_sha256": "b11cde5697bcdbb3ba3717bc4ee24a6a4425bf7d7092a5d1036bec750d313922",
+      "full_fixed_horizon_required": 300,
+      "hidden_truth_used_by_policy": false,
+      "teacher_actions_used": false
+    }
+  },
+  "owner_log": "0-matched-evaluation-v1/fixed10_native_evaluation_owner.py\", line 54, in <module>\n  File \"/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v1/fixed10_native_evaluation_owner.py\", line 12, in stop\nKeyboardInterrupt: Fixed10 evaluation owner interrupted\nTraceback (most recent call last):\n  File \"/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v1/fixed10_native_evaluation_owner.py\", line 54, in <module>\n    time.sleep(15);continue\n    ^^^^^^^^^^^^^^\n  File \"/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v1/fixed10_native_evaluation_owner.py\", line 12, in stop\n    def stop(*_):raise KeyboardInterrupt('Fixed10 evaluation owner interrupted')\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nKeyboardInterrupt: Fixed10 evaluation owner interrupted\n",
+  "jobs": [
+    "A2-H1-U10",
+    "M0-H1-U10"
+  ],
+  "GPU": "NVIDIA GeForce RTX 4090, 0 %, 2 MiB\n"
+}

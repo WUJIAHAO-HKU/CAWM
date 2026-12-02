@@ -1,0 +1,378 @@
+{
+  "schema": "qawm-real-numerical-speed-work-results-v1",
+  "recorded_at": "2026-11-02T02:42:38.434369+08:00",
+  "full_architecture_retained": true,
+  "main_training_or_QAT_backend_modified": false,
+  "formal_Task2_success_rate": null,
+  "fixed": {
+    "status.json": {
+      "phase": "complete",
+      "pid": 52025,
+      "formal": false,
+      "optimizer_updates": 0,
+      "native_actions_executed": 0,
+      "simulator_pose_or_contact_labels_used": false,
+      "full_architecture": true,
+      "standalone_latency_claim": false,
+      "epoch": 1793558096.1597588,
+      "near_substep_s": 0.002,
+      "checkpoint_phase_updates": {
+        "grounding": 5000,
+        "H1": 100,
+        "H5": 48,
+        "H10": 0
+      },
+      "results": [
+        {
+          "near_substep_s": 0.0005,
+          "all_fifteen_predicted_steps_valid": true,
+          "step_validity": [
+            [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            [
+              true,
+              true,
+              true,
+              true,
+              true
+            ]
+          ],
+          "forecast_wall_s_including_shape_checks": 101.67995798699849,
+          "microsteps_per_control": [
+            200,
+            200,
+            200,
+            200,
+            200,
+            200
+          ],
+          "numerical_resolution": {
+            "near_substep_s": 0.0005,
+            "original_near_substep_s": 0.0005,
+            "far_substep_s": 0.01,
+            "control_period_s": 0.1,
+            "source_sha256": "65afd09dc276dc91fe432c6bdab5d94d6f3580f51038233b6de23a2f74e51aee",
+            "original_selector_source_sha256": "e5b9a91f93fffd9da1bea9fc0017e4d72c12310bd2f9dc67cf694765179ff5b5",
+            "effective_selector_bytecode_sha256": "33767f49c880c7829bee6faccd5b87d947df6dee784469805c9b56413bdbfbf5",
+            "solver_iterations_unchanged": true,
+            "all_contact_constraints_and_learned_modules_retained": true,
+            "native_simulation_rate_changed": false,
+            "admitted": false
+          },
+          "RGB_comparable_offsets": [
+            {
+              "row": 0,
+              "offset": 0,
+              "error_um": 23.80615234375
+            },
+            {
+              "row": 0,
+              "offset": 1,
+              "error_um": 19.025779724121094
+            },
+            {
+              "row": 0,
+              "offset": 2,
+              "error_um": 14.373153686523438
+            },
+            {
+              "row": 0,
+              "offset": 3,
+              "error_um": 9.971114158630371
+            },
+            {
+              "row": 0,
+              "offset": 4,
+              "error_um": 4.841527462005615
+            },
+            {
+              "row": 1,
+              "offset": 1,
+              "error_um": 19.274507522583008
+            },
+            {
+              "row": 1,
+              "offset": 2,
+              "error_um": 26.244169235229492
+            }
+          ],
+          "mean_position_error_to_RGB_reference_um": 16.790914876120432,
+          "maximum_position_error_to_RGB_reference_um": 26.244169235229492
+        },
+        {
+          "near_substep_s": 0.001,
+          "all_fifteen_predicted_steps_valid": false,
+          "step_validity": [
+            [
+              true,
+              true,
+              true,
+              true,
+              true
+            ],
+            [
+              false,
+              true,
+              true,
+              true,
+              true
+            ],
+            [
+              true,
+              true,
+              true,
+              true,
+              true
+            ]
+          ],
+          "forecast_wall_s_including_shape_checks": 55.50679359800415,
+          "microsteps_per_control": [
+            100,
+            100,
+            100,
+            100,
+            100
+          ],
+          "numerical_resolution": {
+            "near_substep_s": 0.001,
+            "original_near_substep_s": 0.0005,
+            "far_substep_s": 0.01,
+            "control_period_s": 0.1,
+            "source_sha256": "65afd09dc276dc91fe432c6bdab5d94d6f3580f51038233b6de23a2f74e51aee",
+            "original_selector_source_sha256": "e5b9a91f93fffd9da1bea9fc0017e4d72c12310bd2f9dc67cf694765179ff5b5",
+            "effective_selector_bytecode_sha256": "695a0a18297caffbdadee96687470208d4a148f66f4d08f0b8e68386622fdb25",
+            "solver_iterations_unchanged": true,
+            "all_contact_constraints_and_learned_modules_retained": true,
+            "native_simulation_rate_changed": false,
+            "admitted": false
+          },
+          "RGB_comparable_offsets": [
+            {
+              "row": 0,
+              "offset": 0,
+              "error_um": 23.808128356933594
+            },
+            {
+              "row": 0,
+              "offset": 1,
+              "error_um": 19.03024673461914
+            },
+            {
+              "row": 0,
+              "offset": 2,
+              "error_um": 14.376175880432129
+            },
+            {
+              "row": 0,
+              "offset": 3,
+              "error_um": 9.96894359588623
+            },
+            {
+              "row": 0,
+              "offset": 4,
+              "error_um": 4.772993087768555
+            },
+            {
+              "row": 1,
+              "offset": 1,
+              "error_um": 19.40185546875
+            },
+            {
+              "row": 1,
+              "offset": 2,
+              "error_um": 26.364309310913086
+            }
+          ],
+          "mean_position_error_to_RGB_reference_um": 16.817521776471818,
+          "maximum_position_error_to_RGB_reference_um": 26.364309310913086,
+          "mean_position_deviation_from_500us_um": 0.7216941118240356,
+          "maximum_position_deviation_from_500us_um": 1.958424687385559,
+          "mean_additional_RGB_error_um": 0.026606900351388112,
+          "maximum_additional_RGB_error_um": 0.1273479461669922,
+          "maximum_event_probability_deviation": 3.0018600227776915e-07,
+          "prediction_resolution_criteria_passed": false
+        },
+        {
+          "near_substep_s": 0.002,
+          "all_fifteen_predicted_steps_valid": false,
+          "step_validity": [
+            [
+              false,
+              false,
+              true,
+              true,
+              true
+            ],
+            [
+              false,
+              false,
+              true,
+              true,
+              true
+            ],
+            [
+              true,
+              true,
+              true,
+              true,
+              true
+            ]
+          ],
+          "forecast_wall_s_including_shape_checks": 32.05605539199314,
+          "microsteps_per_control": [
+            50,
+            50,
+            50,
+            50,
+            50
+          ],
+          "numerical_resolution": {
+            "near_substep_s": 0.002,
+            "original_near_substep_s": 0.0005,
+            "far_substep_s": 0.01,
+            "control_period_s": 0.1,
+            "source_sha256": "65afd09dc276dc91fe432c6bdab5d94d6f3580f51038233b6de23a2f74e51aee",
+            "original_selector_source_sha256": "e5b9a91f93fffd9da1bea9fc0017e4d72c12310bd2f9dc67cf694765179ff5b5",
+            "effective_selector_bytecode_sha256": "82e06f9b8efcede5539d10196cab1232d4c623824f52e4643c4e04a4a984e5dd",
+            "solver_iterations_unchanged": true,
+            "all_contact_constraints_and_learned_modules_retained": true,
+            "native_simulation_rate_changed": false,
+            "admitted": false
+          },
+          "RGB_comparable_offsets": [
+            {
+              "row": 0,
+              "offset": 0,
+              "error_um": 4.994839668273926
+            },
+            {
+              "row": 0,
+              "offset": 1,
+              "error_um": 1.5941359996795654
+            },
+            {
+              "row": 0,
+              "offset": 2,
+              "error_um": 14.465991973876953
+            },
+            {
+              "row": 0,
+              "offset": 3,
+              "error_um": 10.197454452514648
+            },
+            {
+              "row": 0,
+              "offset": 4,
+              "error_um": 5.620060920715332
+            },
+            {
+              "row": 1,
+              "offset": 1,
+              "error_um": 19.720928192138672
+            },
+            {
+              "row": 1,
+              "offset": 2,
+              "error_um": 26.59558868408203
+            }
+          ],
+          "mean_position_error_to_RGB_reference_um": 11.88414284161159,
+          "maximum_position_error_to_RGB_reference_um": 26.59558868408203,
+          "mean_position_deviation_from_500us_um": 4.065546989440918,
+          "maximum_position_deviation_from_500us_um": 18.951107025146484,
+          "mean_additional_RGB_error_um": -4.906772034508841,
+          "maximum_additional_RGB_error_um": 0.7785334587097168,
+          "maximum_event_probability_deviation": 3.0018600227776915e-07,
+          "prediction_resolution_criteria_passed": false
+        }
+      ],
+      "preregistered_criteria": {
+        "all_fifteen_predicted_steps_valid": true,
+        "mean_additional_RGB_error_um_max": 1.0,
+        "maximum_additional_RGB_error_um_max": 3.0,
+        "maximum_event_probability_deviation": 0.05
+      },
+      "full_B4_training_update_or_native_execution_admitted": false,
+      "scope": "Numerical-resolution prediction experiment only; no Task2 success or formal deployed latency claim"
+    },
+    "queue-status.json": {
+      "phase": "numerical_sweep_exited",
+      "pid": 51562,
+      "formal": false,
+      "native_actions": 0,
+      "active_collection_workers": [
+        51067
+      ],
+      "epoch": 1793558096.9540617,
+      "worker_pid": 52025,
+      "returncode": 0,
+      "collection_parent_resumed": true
+    }
+  },
+  "no_FMA": {
+    "result/status.json": {
+      "phase": "deployment_core_compile_or_execute",
+      "pid": 52937,
+      "formal": false,
+      "SDK_jobs_started": 0,
+      "actions_executed": 0,
+      "optimizer_updates": 0,
+      "standalone_latency_claim": false,
+      "epoch": 1793558305.8181484,
+      "elapsed_s": 208.25869631767273,
+      "checkpoint": {
+        "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-transfer-v18/checkpoint.pt",
+        "sha256": "a33600858276a8115fa02cf41f4d34c1e952d9ac60df3934a123874d5335872a"
+      },
+      "parent_updates": {
+        "grounding": 5000,
+        "H1": 100,
+        "H5": 0,
+        "H10": 0
+      },
+      "logical_parameters": 1098888,
+      "GPU": "NVIDIA GeForce RTX 4090",
+      "architecture_unchanged": true,
+      "rank_source": {
+        "parent_projection_call_source_sha256": "701979eca1c037820786dfe251275c39c4cf6297ce7dde1f808ca950e35e4fa1",
+        "installed_epoch": 1793558102.9443116,
+        "source_sha256": "a52e99028a6a497dbaa0d5862123679753d2a4587c9e421d86ab717bd4f5c724",
+        "complete_active_basis_enumeration_preserved": true,
+        "neural_architecture_unchanged": true
+      },
+      "latest_core_event": {
+        "epoch": 1793558305.8171337,
+        "phase": "fused_QP_compile_and_capture",
+        "batch": 16,
+        "dt": 0.0005
+      }
+    },
+    "queue-status.json": {
+      "phase": "full_MPPI_strict_no_FMA_check_running",
+      "pid": 51580,
+      "formal_SR": null,
+      "epoch": 1793558097.3815293,
+      "worker_pid": 52937
+    }
+  },
+  "adaptive": {
+    "queue-status.json": {
+      "phase": "waiting_shared_native_GPU",
+      "pid": 53483,
+      "formal_SR": null,
+      "epoch": 1793558554.740235
+    }
+  }
+}

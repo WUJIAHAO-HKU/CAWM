@@ -1,0 +1,211 @@
+{
+  "pid": 58886,
+  "formal_SR": null,
+  "actual_optimizer_updates": 0,
+  "engineering_only": true,
+  "publication_latency_claimed": false,
+  "inference_admitted_for_native": false,
+  "all_physical_equations_and_checks_retained": true,
+  "phase": "complete",
+  "A100_speedup": 1.5406010330317381,
+  "epoch": 1793658045.422822,
+  "toolchain": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/fused-tiny-QP-native-v94/SYSTEM_COMPILER.json",
+    "sha256": "b832ef5b44983476a05a0f29fc6b3c7a29406d7aa9be8e38eb720c014bbf96e5"
+  },
+  "GPU": "NVIDIA GeForce RTX 4090",
+  "other_GPU_work": "",
+  "CPU_quota_cores": 2,
+  "torch": "2.7.0+cu128",
+  "compile_options": {
+    "calls": 98,
+    "enable_fp_fusion": false
+  },
+  "actual_reference_executor": "CapturedContactKernel",
+  "NN_weights_sha256": "ac55def19595bc8aada4824a05e1c318d217bc2a1b75abb693d705526ce148c5",
+  "logical_parameters": 1098888,
+  "frame": 165,
+  "source_functions": {
+    "floor_normal_prepared": {
+      "name": "floor_normal_prepared",
+      "code_sha256": "5497648f36e2caec8f073ce28f312e617a1262178e3356a244ba35c817bead21"
+    },
+    "finger_normal_prepared": {
+      "name": "finger_normal_prepared",
+      "code_sha256": "03010871bed391f7d6212a046bedf3f8d51450c8b5909aa604c7cd5b234e7b49"
+    }
+  },
+  "batch": 16,
+  "horizon": 5,
+  "rows": [
+    {
+      "frame": 0,
+      "batch": 1,
+      "horizon": 1,
+      "tensors": 115,
+      "all_forward_tensors_bitwise_equal": true,
+      "changed_float_tensors": [],
+      "numerical_comparison_passed": true,
+      "failed": [],
+      "baseline_engineering_s": 4.8450178150087595,
+      "fused_engineering_s": 31.68318864700268
+    },
+    {
+      "frame": 0,
+      "batch": 16,
+      "horizon": 5,
+      "tensors": 355,
+      "all_forward_tensors_bitwise_equal": true,
+      "changed_float_tensors": [],
+      "numerical_comparison_passed": true,
+      "failed": [],
+      "baseline_engineering_s": 11.649048860999756,
+      "fused_engineering_s": 8.278090329986298
+    },
+    {
+      "frame": 45,
+      "batch": 1,
+      "horizon": 1,
+      "tensors": 115,
+      "all_forward_tensors_bitwise_equal": true,
+      "changed_float_tensors": [],
+      "numerical_comparison_passed": true,
+      "failed": [],
+      "baseline_engineering_s": 2.358143382007256,
+      "fused_engineering_s": 1.8060789059964009
+    },
+    {
+      "frame": 45,
+      "batch": 16,
+      "horizon": 5,
+      "tensors": 355,
+      "all_forward_tensors_bitwise_equal": true,
+      "changed_float_tensors": [],
+      "numerical_comparison_passed": true,
+      "failed": [],
+      "baseline_engineering_s": 85.96691278397338,
+      "fused_engineering_s": 56.6371310740069
+    },
+    {
+      "frame": 75,
+      "batch": 1,
+      "horizon": 1,
+      "tensors": 115,
+      "all_forward_tensors_bitwise_equal": true,
+      "changed_float_tensors": [],
+      "numerical_comparison_passed": true,
+      "failed": [],
+      "baseline_engineering_s": 2.349098716978915,
+      "fused_engineering_s": 1.6903675110079348
+    },
+    {
+      "frame": 75,
+      "batch": 16,
+      "horizon": 5,
+      "tensors": 355,
+      "all_forward_tensors_bitwise_equal": true,
+      "changed_float_tensors": [],
+      "numerical_comparison_passed": true,
+      "failed": [],
+      "baseline_engineering_s": 45.899323129997356,
+      "fused_engineering_s": 32.6504917400016
+    },
+    {
+      "frame": 120,
+      "batch": 1,
+      "horizon": 1,
+      "tensors": 115,
+      "all_forward_tensors_bitwise_equal": true,
+      "changed_float_tensors": [],
+      "numerical_comparison_passed": true,
+      "failed": [],
+      "baseline_engineering_s": 7.51676176401088,
+      "fused_engineering_s": 1.8317803330137394
+    },
+    {
+      "frame": 120,
+      "batch": 16,
+      "horizon": 5,
+      "tensors": 355,
+      "all_forward_tensors_bitwise_equal": true,
+      "changed_float_tensors": [],
+      "numerical_comparison_passed": true,
+      "failed": [],
+      "baseline_engineering_s": 13.113928798004054,
+      "fused_engineering_s": 9.381540105998283
+    },
+    {
+      "frame": 165,
+      "batch": 1,
+      "horizon": 1,
+      "tensors": 115,
+      "all_forward_tensors_bitwise_equal": true,
+      "changed_float_tensors": [],
+      "numerical_comparison_passed": true,
+      "failed": [],
+      "baseline_engineering_s": 2.677665889990749,
+      "fused_engineering_s": 2.0551366709987633
+    },
+    {
+      "frame": 165,
+      "batch": 16,
+      "horizon": 5,
+      "tensors": 355,
+      "all_forward_tensors_bitwise_equal": true,
+      "changed_float_tensors": [],
+      "numerical_comparison_passed": true,
+      "failed": [],
+      "baseline_engineering_s": 25.466281309025362,
+      "fused_engineering_s": 9.50859337602742
+    }
+  ],
+  "steady": [
+    {
+      "repeat": 0,
+      "executor": "reference",
+      "seconds": 12.836927852011286,
+      "batch": 16,
+      "horizon": 5
+    },
+    {
+      "repeat": 0,
+      "executor": "fused",
+      "seconds": 9.448932159983087,
+      "batch": 16,
+      "horizon": 5
+    },
+    {
+      "repeat": 1,
+      "executor": "reference",
+      "seconds": 13.87876899697585,
+      "batch": 16,
+      "horizon": 5
+    },
+    {
+      "repeat": 1,
+      "executor": "fused",
+      "seconds": 9.281003060983494,
+      "batch": 16,
+      "horizon": 5
+    },
+    {
+      "repeat": 2,
+      "executor": "reference",
+      "seconds": 13.311759544012602,
+      "batch": 16,
+      "horizon": 5
+    },
+    {
+      "repeat": 2,
+      "executor": "fused",
+      "seconds": 9.186982956016436,
+      "batch": 16,
+      "horizon": 5
+    }
+  ],
+  "NN_weights_unchanged": true,
+  "all_boolean_and_integer_predictions_bitwise_equal": true,
+  "all_complete_predictions_within_registered_roundoff_comparison": true,
+  "native_admission_requires_review": true,
+  "source_sha256": "cc1764e1d657421d602d7c6a1407edde619868fcdd77ccb50d466d5b583ccf61"
+}

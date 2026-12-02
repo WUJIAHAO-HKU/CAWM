@@ -1,0 +1,63 @@
+{
+  "owner": {
+    "phase": "requires_repair",
+    "error": "RuntimeError('QAT worker exited1; /opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/calibrate-block1.log')",
+    "traceback": "Traceback (most recent call last):\n  File \"/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/fixed10_qat_owner_v49.py\", line 71, in <module>\n    if child.returncode:raise RuntimeError('QAT worker exited'+str(child.returncode)+'; '+str(Q/(stage+'-block'+str(block)+'.log')))\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: QAT worker exited1; /opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/calibrate-block1.log\n",
+    "formal_SR": null,
+    "pid": 578337,
+    "epoch": 1793643046.7463956
+  },
+  "worker_live": false,
+  "files": [
+    "fixed10_qat_owner_v49.py",
+    "QUEUE_START.json",
+    "ACTIVE_QAT_BINDING.json",
+    "OWNER_STATUS.json",
+    "EXACT_TEACHER_BINDING.json",
+    "PREPARED_SAFE_METADATA_V49.json",
+    "DEPLOYMENT_EXPORTS.json",
+    "PREPARED.json",
+    "DEPLOYMENT_EXPORTER_START_V50.json",
+    "calibrate-block1.log",
+    "owner.log",
+    "source-safe-metadata-v49",
+    "source",
+    "CPU_PREFLIGHT_SAFE_METADATA_V49.json",
+    "fixed10_qat_owner_v44.py",
+    "deployment-exporter-v50.log",
+    "OWNER_BEFORE_METADATA_FIX_V49.json",
+    "BACKEND_AMENDMENT.json",
+    "diagnostics",
+    "owner-safe-metadata-v49.log",
+    "calibration",
+    "qat_deployment_exporter_v50.py",
+    "campaign",
+    "CPU_PREFLIGHT.json"
+  ],
+  "calibrate-block1.log": [
+    "  File \"/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/source-safe-metadata-v49/train_task_qat.py\", line 141, in check_teacher\n",
+    "    return teacher_bundle(teacher,window,3,h,device,InvalidPhysicalTrainingChain)\n",
+    "           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+    "  File \"/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/source-safe-metadata-v49/training.py\", line 33, in teacher_bundle\n",
+    "    with chain_abort(teacher,True):prediction=teacher.imagine(b,actions)\n",
+    "  File \"/opt/qawm-contact/python/cpython-3.11.14-linux-x86_64-gnu/lib/python3.11/contextlib.py\", line 137, in __enter__\n",
+    "    return next(self.gen)\n",
+    "           ^^^^^^^^^^^^^^\n",
+    "  File \"/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/source-safe-metadata-v49/training.py\", line 17, in chain_abort\n",
+    "    if not hasattr(model,'training_abort_on_invalid_chain'):raise RuntimeError('Formal source lacks the explicit training-chain abort contract')\n",
+    "                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+    "RuntimeError: Formal source lacks the explicit training-chain abort contract\n"
+  ],
+  "owner-safe-metadata-v49.log": [],
+  "calibration/status.json": {
+    "phase": "failed",
+    "pid": 580850,
+    "formal": true,
+    "actual_qat_optimizer_updates": {},
+    "complete": false,
+    "elapsed_s": 3.87138082832098,
+    "GPU_preflight": "GPU-c790eb1c-3ed2-2bac-9c2d-08c039287c00, 3230741, 2770 MiB\n",
+    "error": "RuntimeError('Formal source lacks the explicit training-chain abort contract')",
+    "traceback": "Traceback (most recent call last):\n  File \"/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/source-safe-metadata-v49/train_task_qat.py\", line 171, in main\n    check_teacher(window,h)\n  File \"/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/source-safe-metadata-v49/train_task_qat.py\", line 141, in check_teacher\n    return teacher_bundle(teacher,window,3,h,device,InvalidPhysicalTrainingChain)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/source-safe-metadata-v49/training.py\", line 33, in teacher_bundle\n    with chain_abort(teacher,True):prediction=teacher.imagine(b,actions)\n  File \"/opt/qawm-contact/python/cpython-3.11.14-linux-x86_64-gnu/lib/python3.11/contextlib.py\", line 137, in __enter__\n    return next(self.gen)\n           ^^^^^^^^^^^^^^\n  File \"/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/source-safe-metadata-v49/training.py\", line 17, in chain_abort\n    if not hasattr(model,'training_abort_on_invalid_chain'):raise RuntimeError('Formal source lacks the explicit training-chain abort contract')\n                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Formal source lacks the explicit training-chain abort contract\n"
+  }
+}

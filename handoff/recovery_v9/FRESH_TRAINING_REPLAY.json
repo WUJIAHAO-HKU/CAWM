@@ -1,0 +1,104 @@
+{
+  "status": "PASS",
+  "data_origin": "synthetic_training_execution",
+  "fresh_interpreter": true,
+  "updates_replayed": 14,
+  "checks": [
+    {
+      "branch": "M0",
+      "from_step": 0,
+      "to_step": 1,
+      "exact": true,
+      "precision_runtime_restored": false
+    },
+    {
+      "branch": "M0",
+      "from_step": 1,
+      "to_step": 2,
+      "exact": true,
+      "precision_runtime_restored": false
+    },
+    {
+      "branch": "A1",
+      "from_step": 0,
+      "to_step": 1,
+      "exact": true,
+      "precision_runtime_restored": false
+    },
+    {
+      "branch": "A1",
+      "from_step": 1,
+      "to_step": 2,
+      "exact": true,
+      "precision_runtime_restored": false
+    },
+    {
+      "branch": "A2",
+      "from_step": 0,
+      "to_step": 1,
+      "exact": true,
+      "precision_runtime_restored": false
+    },
+    {
+      "branch": "A2",
+      "from_step": 1,
+      "to_step": 2,
+      "exact": true,
+      "precision_runtime_restored": false
+    },
+    {
+      "branch": "A3",
+      "from_step": 0,
+      "to_step": 1,
+      "exact": true,
+      "precision_runtime_restored": false
+    },
+    {
+      "branch": "A3",
+      "from_step": 1,
+      "to_step": 2,
+      "exact": true,
+      "precision_runtime_restored": false
+    },
+    {
+      "branch": "ordinary",
+      "from_step": 0,
+      "to_step": 1,
+      "exact": true,
+      "precision_runtime_restored": true
+    },
+    {
+      "branch": "ordinary",
+      "from_step": 1,
+      "to_step": 2,
+      "exact": true,
+      "precision_runtime_restored": true
+    },
+    {
+      "branch": "contact",
+      "from_step": 0,
+      "to_step": 1,
+      "exact": true,
+      "precision_runtime_restored": true
+    },
+    {
+      "branch": "contact",
+      "from_step": 1,
+      "to_step": 2,
+      "exact": true,
+      "precision_runtime_restored": true
+    },
+    {
+      "branch": "allocator",
+      "from_step": 0,
+      "to_step": 1,
+      "exact": true
+    },
+    {
+      "branch": "allocator",
+      "from_step": 1,
+      "to_step": 2,
+      "exact": true
+    }
+  ]
+}

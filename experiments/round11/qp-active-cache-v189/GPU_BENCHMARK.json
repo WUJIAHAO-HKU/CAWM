@@ -1,0 +1,1071 @@
+{
+  "schema": "qawm-exclusive-active-cache-GPU-v189",
+  "cases": 131,
+  "passed": true,
+  "gradient_equal": true,
+  "cache_statistics": {
+    "calls": 132,
+    "rows": 471,
+    "zero_rows": 229,
+    "certified_rows": 98,
+    "fallback_rows": 144,
+    "gradient_calls": 1
+  },
+  "reference_s": 0.9987641796469688,
+  "early_KKT_s": 0.5084805265069008,
+  "cached_s": 0.681189738214016,
+  "native_admitted": false,
+  "device": "NVIDIA A100-SXM4-80GB",
+  "GPU_uuid": "GPU-bd40624f-4248-fb1b-e9b1-000ca511251b",
+  "peak_allocated_bytes": 64320512,
+  "details": [
+    {
+      "name": "0-original",
+      "passed": true,
+      "reference_s": 0.00725933164358139,
+      "early_KKT_s": 0.005213245749473572,
+      "cached_s": 0.0060037970542907715,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "0-repeat",
+      "passed": true,
+      "reference_s": 0.007214672863483429,
+      "early_KKT_s": 0.005210027098655701,
+      "cached_s": 0.0016709938645362854,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "0-rhs-1e-08",
+      "passed": true,
+      "reference_s": 0.007309950888156891,
+      "early_KKT_s": 0.005228482186794281,
+      "cached_s": 0.0032415688037872314,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "0-rhs-1e-06",
+      "passed": true,
+      "reference_s": 0.0071122124791145325,
+      "early_KKT_s": 0.005198650062084198,
+      "cached_s": 0.016202740371227264,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "0-rhs-0.0001",
+      "passed": true,
+      "reference_s": 0.0071311891078948975,
+      "early_KKT_s": 0.0014645084738731384,
+      "cached_s": 0.003162667155265808,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "0-rows",
+      "passed": true,
+      "reference_s": 0.042850665748119354,
+      "early_KKT_s": 0.0054162293672561646,
+      "cached_s": 0.006886489689350128,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "0-permuted",
+      "passed": true,
+      "reference_s": 0.008778229355812073,
+      "early_KKT_s": 0.005226366221904755,
+      "cached_s": 0.006839625537395477,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "0-single",
+      "passed": true,
+      "reference_s": 0.006819218397140503,
+      "early_KKT_s": 0.0014540255069732666,
+      "cached_s": 0.0022518709301948547,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "1-original",
+      "passed": true,
+      "reference_s": 0.007064931094646454,
+      "early_KKT_s": 0.005220361053943634,
+      "cached_s": 0.04244697093963623,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "1-repeat",
+      "passed": true,
+      "reference_s": 0.0075861141085624695,
+      "early_KKT_s": 0.005263902246952057,
+      "cached_s": 0.0013848990201950073,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "1-rhs-1e-08",
+      "passed": true,
+      "reference_s": 0.007126621901988983,
+      "early_KKT_s": 0.006470568478107452,
+      "cached_s": 0.008524566888809204,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "1-rhs-1e-06",
+      "passed": true,
+      "reference_s": 0.0071506500244140625,
+      "early_KKT_s": 0.004034645855426788,
+      "cached_s": 0.005592308938503265,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "1-rhs-0.0001",
+      "passed": true,
+      "reference_s": 0.007102698087692261,
+      "early_KKT_s": 0.0030815526843070984,
+      "cached_s": 0.03601671755313873,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "1-rows",
+      "passed": true,
+      "reference_s": 0.007177948951721191,
+      "early_KKT_s": 0.005175016820430756,
+      "cached_s": 0.0066225603222846985,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "1-permuted",
+      "passed": true,
+      "reference_s": 0.007048867642879486,
+      "early_KKT_s": 0.005179382860660553,
+      "cached_s": 0.006646394729614258,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "1-single",
+      "passed": true,
+      "reference_s": 0.006795354187488556,
+      "early_KKT_s": 0.000848129391670227,
+      "cached_s": 0.056897133588790894,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "2-original",
+      "passed": true,
+      "reference_s": 0.007368467748165131,
+      "early_KKT_s": 0.005241617560386658,
+      "cached_s": 0.006685264408588409,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "2-repeat",
+      "passed": true,
+      "reference_s": 0.007120110094547272,
+      "early_KKT_s": 0.005207531154155731,
+      "cached_s": 0.001357533037662506,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "2-rhs-1e-08",
+      "passed": true,
+      "reference_s": 0.0070580244064331055,
+      "early_KKT_s": 0.005159705877304077,
+      "cached_s": 0.006700403988361359,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "2-rhs-1e-06",
+      "passed": true,
+      "reference_s": 0.04237845540046692,
+      "early_KKT_s": 0.0014460310339927673,
+      "cached_s": 0.0030884966254234314,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "2-rhs-0.0001",
+      "passed": true,
+      "reference_s": 0.007092833518981934,
+      "early_KKT_s": 0.004026763141155243,
+      "cached_s": 0.005598902702331543,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "2-rows",
+      "passed": true,
+      "reference_s": 0.007218308746814728,
+      "early_KKT_s": 0.005218721926212311,
+      "cached_s": 0.006658688187599182,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "2-permuted",
+      "passed": true,
+      "reference_s": 0.0071722641587257385,
+      "early_KKT_s": 0.0051750317215919495,
+      "cached_s": 0.006653614342212677,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "2-single",
+      "passed": true,
+      "reference_s": 0.006769679486751556,
+      "early_KKT_s": 0.0007304325699806213,
+      "cached_s": 0.001420430839061737,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "3-original",
+      "passed": true,
+      "reference_s": 0.0070848241448402405,
+      "early_KKT_s": 0.0051774755120277405,
+      "cached_s": 0.006731830537319183,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "3-repeat",
+      "passed": true,
+      "reference_s": 0.010458499193191528,
+      "early_KKT_s": 0.005164027214050293,
+      "cached_s": 0.0013505518436431885,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "3-rhs-1e-08",
+      "passed": true,
+      "reference_s": 0.007044374942779541,
+      "early_KKT_s": 0.005157262086868286,
+      "cached_s": 0.0013370737433433533,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "3-rhs-1e-06",
+      "passed": true,
+      "reference_s": 0.007036536931991577,
+      "early_KKT_s": 0.00517292320728302,
+      "cached_s": 0.0066367387771606445,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "3-rhs-0.0001",
+      "passed": true,
+      "reference_s": 0.007081031799316406,
+      "early_KKT_s": 0.005168810486793518,
+      "cached_s": 0.0038313567638397217,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "3-rows",
+      "passed": true,
+      "reference_s": 0.007150016725063324,
+      "early_KKT_s": 0.005178734660148621,
+      "cached_s": 0.006661951541900635,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "3-permuted",
+      "passed": true,
+      "reference_s": 0.0070974454283714294,
+      "early_KKT_s": 0.005151577293872833,
+      "cached_s": 0.010127916932106018,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "3-single",
+      "passed": true,
+      "reference_s": 0.0068039968609809875,
+      "early_KKT_s": 0.0014622583985328674,
+      "cached_s": 0.00315982848405838,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "4-original",
+      "passed": true,
+      "reference_s": 0.00709330290555954,
+      "early_KKT_s": 0.003063902258872986,
+      "cached_s": 0.004585146903991699,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "4-repeat",
+      "passed": true,
+      "reference_s": 0.007047906517982483,
+      "early_KKT_s": 0.0030565112829208374,
+      "cached_s": 0.0013229623436927795,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "4-rhs-1e-08",
+      "passed": true,
+      "reference_s": 0.007045000791549683,
+      "early_KKT_s": 0.0021949559450149536,
+      "cached_s": 0.003793857991695404,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "4-rhs-1e-06",
+      "passed": true,
+      "reference_s": 0.0070654600858688354,
+      "early_KKT_s": 0.004030197858810425,
+      "cached_s": 0.005533464252948761,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "4-rhs-0.0001",
+      "passed": true,
+      "reference_s": 0.007016621530056,
+      "early_KKT_s": 0.002197936177253723,
+      "cached_s": 0.003775395452976227,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "4-rows",
+      "passed": true,
+      "reference_s": 0.007128611207008362,
+      "early_KKT_s": 0.0030540525913238525,
+      "cached_s": 0.007994130253791809,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "4-permuted",
+      "passed": true,
+      "reference_s": 0.007052801549434662,
+      "early_KKT_s": 0.0030421465635299683,
+      "cached_s": 0.0045828670263290405,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "4-single",
+      "passed": true,
+      "reference_s": 0.006747826933860779,
+      "early_KKT_s": 0.000731445848941803,
+      "cached_s": 0.0014108940958976746,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "5-original",
+      "passed": true,
+      "reference_s": 0.007077768445014954,
+      "early_KKT_s": 0.001437172293663025,
+      "cached_s": 0.0030218511819839478,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "5-repeat",
+      "passed": true,
+      "reference_s": 0.00702165812253952,
+      "early_KKT_s": 0.0014545246958732605,
+      "cached_s": 0.0013118013739585876,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "5-rhs-1e-08",
+      "passed": true,
+      "reference_s": 0.008490301668643951,
+      "early_KKT_s": 0.0015003383159637451,
+      "cached_s": 0.0030849575996398926,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "5-rhs-1e-06",
+      "passed": true,
+      "reference_s": 0.007085062563419342,
+      "early_KKT_s": 0.0014480948448181152,
+      "cached_s": 0.0030526146292686462,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "5-rhs-0.0001",
+      "passed": true,
+      "reference_s": 0.007208965718746185,
+      "early_KKT_s": 0.0022353827953338623,
+      "cached_s": 0.003852538764476776,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "5-rows",
+      "passed": true,
+      "reference_s": 0.0072779059410095215,
+      "early_KKT_s": 0.001496627926826477,
+      "cached_s": 0.0013518258929252625,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "5-permuted",
+      "passed": true,
+      "reference_s": 0.0071506500244140625,
+      "early_KKT_s": 0.0014570802450180054,
+      "cached_s": 0.003066428005695343,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "5-single",
+      "passed": true,
+      "reference_s": 0.006822593510150909,
+      "early_KKT_s": 0.0007299929857254028,
+      "cached_s": 0.0014984607696533203,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "6-original",
+      "passed": true,
+      "reference_s": 0.0070908814668655396,
+      "early_KKT_s": 0.0051956623792648315,
+      "cached_s": 0.006747819483280182,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "6-repeat",
+      "passed": true,
+      "reference_s": 0.00706019252538681,
+      "early_KKT_s": 0.0051686763763427734,
+      "cached_s": 0.0013452842831611633,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "6-rhs-1e-08",
+      "passed": true,
+      "reference_s": 0.0070361122488975525,
+      "early_KKT_s": 0.005156062543392181,
+      "cached_s": 0.0013423711061477661,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "6-rhs-1e-06",
+      "passed": true,
+      "reference_s": 0.007074102759361267,
+      "early_KKT_s": 0.005159713327884674,
+      "cached_s": 0.0013360455632209778,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "6-rhs-0.0001",
+      "passed": true,
+      "reference_s": 0.00701875239610672,
+      "early_KKT_s": 0.005149491131305695,
+      "cached_s": 0.003069564700126648,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "6-rows",
+      "passed": true,
+      "reference_s": 0.007114827632904053,
+      "early_KKT_s": 0.005189329385757446,
+      "cached_s": 0.006681084632873535,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "6-permuted",
+      "passed": true,
+      "reference_s": 0.007049448788166046,
+      "early_KKT_s": 0.005166582763195038,
+      "cached_s": 0.006811507046222687,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "6-single",
+      "passed": true,
+      "reference_s": 0.006847009062767029,
+      "early_KKT_s": 0.0014663562178611755,
+      "cached_s": 0.003153853118419647,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "7-original",
+      "passed": true,
+      "reference_s": 0.007106184959411621,
+      "early_KKT_s": 0.005203232169151306,
+      "cached_s": 0.006690941751003265,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "7-repeat",
+      "passed": true,
+      "reference_s": 0.00706685334444046,
+      "early_KKT_s": 0.005193628370761871,
+      "cached_s": 0.0013526007533073425,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "7-rhs-1e-08",
+      "passed": true,
+      "reference_s": 0.007048115134239197,
+      "early_KKT_s": 0.005154535174369812,
+      "cached_s": 0.0013428181409835815,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "7-rhs-1e-06",
+      "passed": true,
+      "reference_s": 0.0070611461997032166,
+      "early_KKT_s": 0.005154184997081757,
+      "cached_s": 0.003085501492023468,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "7-rhs-0.0001",
+      "passed": true,
+      "reference_s": 0.0070101916790008545,
+      "early_KKT_s": 0.005161449313163757,
+      "cached_s": 0.006642639636993408,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "7-rows",
+      "passed": true,
+      "reference_s": 0.007146507501602173,
+      "early_KKT_s": 0.0052003562450408936,
+      "cached_s": 0.0013428255915641785,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "7-permuted",
+      "passed": true,
+      "reference_s": 0.007076658308506012,
+      "early_KKT_s": 0.005157016217708588,
+      "cached_s": 0.006664790213108063,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "7-single",
+      "passed": true,
+      "reference_s": 0.006727404892444611,
+      "early_KKT_s": 0.0014585331082344055,
+      "cached_s": 0.0014277398586273193,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "8-original",
+      "passed": true,
+      "reference_s": 0.007084988057613373,
+      "early_KKT_s": 0.005162350833415985,
+      "cached_s": 0.006676115095615387,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "8-repeat",
+      "passed": true,
+      "reference_s": 0.010461047291755676,
+      "early_KKT_s": 0.005163498222827911,
+      "cached_s": 0.0013561174273490906,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "8-rhs-1e-08",
+      "passed": true,
+      "reference_s": 0.0070378705859184265,
+      "early_KKT_s": 0.005192644894123077,
+      "cached_s": 0.006728269159793854,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "8-rhs-1e-06",
+      "passed": true,
+      "reference_s": 0.00935172289609909,
+      "early_KKT_s": 0.004069603979587555,
+      "cached_s": 0.005622051656246185,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "8-rhs-0.0001",
+      "passed": true,
+      "reference_s": 0.007082499563694,
+      "early_KKT_s": 0.004042133688926697,
+      "cached_s": 0.0013518929481506348,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "8-rows",
+      "passed": true,
+      "reference_s": 0.007171556353569031,
+      "early_KKT_s": 0.005173340439796448,
+      "cached_s": 0.006694234907627106,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "8-permuted",
+      "passed": true,
+      "reference_s": 0.007075734436511993,
+      "early_KKT_s": 0.005167834460735321,
+      "cached_s": 0.006634064018726349,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "8-single",
+      "passed": true,
+      "reference_s": 0.006714954972267151,
+      "early_KKT_s": 0.0014384910464286804,
+      "cached_s": 0.0014210492372512817,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "9-original",
+      "passed": true,
+      "reference_s": 0.007066644728183746,
+      "early_KKT_s": 0.005169704556465149,
+      "cached_s": 0.0066123902797698975,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "9-repeat",
+      "passed": true,
+      "reference_s": 0.007049828767776489,
+      "early_KKT_s": 0.005167454481124878,
+      "cached_s": 0.0013380572199821472,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "9-rhs-1e-08",
+      "passed": true,
+      "reference_s": 0.007050111889839172,
+      "early_KKT_s": 0.005160145461559296,
+      "cached_s": 0.003070339560508728,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "9-rhs-1e-06",
+      "passed": true,
+      "reference_s": 0.008831910789012909,
+      "early_KKT_s": 0.001465238630771637,
+      "cached_s": 0.003061331808567047,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "9-rhs-0.0001",
+      "passed": true,
+      "reference_s": 0.007051900029182434,
+      "early_KKT_s": 0.004034265875816345,
+      "cached_s": 0.005588270723819733,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "9-rows",
+      "passed": true,
+      "reference_s": 0.007173530757427216,
+      "early_KKT_s": 0.0051856935024261475,
+      "cached_s": 0.006634220480918884,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "9-permuted",
+      "passed": true,
+      "reference_s": 0.007106505334377289,
+      "early_KKT_s": 0.005163006484508514,
+      "cached_s": 0.006641514599323273,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "9-single",
+      "passed": true,
+      "reference_s": 0.006735384464263916,
+      "early_KKT_s": 0.000728607177734375,
+      "cached_s": 0.0014225170016288757,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "10-original",
+      "passed": true,
+      "reference_s": 0.007063709199428558,
+      "early_KKT_s": 0.004030704498291016,
+      "cached_s": 0.0055036768317222595,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "10-repeat",
+      "passed": true,
+      "reference_s": 0.007039166986942291,
+      "early_KKT_s": 0.004010945558547974,
+      "cached_s": 0.0013410523533821106,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "10-rhs-1e-08",
+      "passed": true,
+      "reference_s": 0.00706973671913147,
+      "early_KKT_s": 0.003060281276702881,
+      "cached_s": 0.00463036447763443,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "10-rhs-1e-06",
+      "passed": true,
+      "reference_s": 0.007055789232254028,
+      "early_KKT_s": 0.00400678813457489,
+      "cached_s": 0.005612179636955261,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "10-rhs-0.0001",
+      "passed": true,
+      "reference_s": 0.0070749446749687195,
+      "early_KKT_s": 0.0030527263879776,
+      "cached_s": 0.004584893584251404,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "10-rows",
+      "passed": true,
+      "reference_s": 0.007120005786418915,
+      "early_KKT_s": 0.004022039473056793,
+      "cached_s": 0.005521111190319061,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "10-permuted",
+      "passed": true,
+      "reference_s": 0.007100678980350494,
+      "early_KKT_s": 0.004017695784568787,
+      "cached_s": 0.005517676472663879,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "10-single",
+      "passed": true,
+      "reference_s": 0.00669870525598526,
+      "early_KKT_s": 0.000729486346244812,
+      "cached_s": 0.0014254525303840637,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "11-original",
+      "passed": true,
+      "reference_s": 0.007085032761096954,
+      "early_KKT_s": 0.005206264555454254,
+      "cached_s": 0.006840430200099945,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "11-repeat",
+      "passed": true,
+      "reference_s": 0.007117114961147308,
+      "early_KKT_s": 0.005182132124900818,
+      "cached_s": 0.0013677477836608887,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "11-rhs-1e-08",
+      "passed": true,
+      "reference_s": 0.007123306393623352,
+      "early_KKT_s": 0.005201645195484161,
+      "cached_s": 0.0013566911220550537,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "11-rhs-1e-06",
+      "passed": true,
+      "reference_s": 0.007082588970661163,
+      "early_KKT_s": 0.005163721740245819,
+      "cached_s": 0.0066629573702812195,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "11-rhs-0.0001",
+      "passed": true,
+      "reference_s": 0.007053270936012268,
+      "early_KKT_s": 0.005171738564968109,
+      "cached_s": 0.0013530775904655457,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "11-rows",
+      "passed": true,
+      "reference_s": 0.007123380899429321,
+      "early_KKT_s": 0.005162514746189117,
+      "cached_s": 0.006713002920150757,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "11-permuted",
+      "passed": true,
+      "reference_s": 0.00710953027009964,
+      "early_KKT_s": 0.005173787474632263,
+      "cached_s": 0.006781056523323059,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "11-single",
+      "passed": true,
+      "reference_s": 0.006766580045223236,
+      "early_KKT_s": 0.0014538392424583435,
+      "cached_s": 0.0031701400876045227,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "12-original",
+      "passed": true,
+      "reference_s": 0.007058650255203247,
+      "early_KKT_s": 0.00519060343503952,
+      "cached_s": 0.006758198142051697,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "12-repeat",
+      "passed": true,
+      "reference_s": 0.007060877978801727,
+      "early_KKT_s": 0.005161553621292114,
+      "cached_s": 0.0013606175780296326,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "12-rhs-1e-08",
+      "passed": true,
+      "reference_s": 0.0070121437311172485,
+      "early_KKT_s": 0.005162738263607025,
+      "cached_s": 0.0013533011078834534,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "12-rhs-1e-06",
+      "passed": true,
+      "reference_s": 0.0070827677845954895,
+      "early_KKT_s": 0.005267143249511719,
+      "cached_s": 0.0067618489265441895,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "12-rhs-0.0001",
+      "passed": true,
+      "reference_s": 0.0070888325572013855,
+      "early_KKT_s": 0.0022221803665161133,
+      "cached_s": 0.003812156617641449,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "12-rows",
+      "passed": true,
+      "reference_s": 0.00718776136636734,
+      "early_KKT_s": 0.0051795318722724915,
+      "cached_s": 0.006745591759681702,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "12-permuted",
+      "passed": true,
+      "reference_s": 0.007108218967914581,
+      "early_KKT_s": 0.005169659852981567,
+      "cached_s": 0.006749570369720459,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "12-single",
+      "passed": true,
+      "reference_s": 0.006756797432899475,
+      "early_KKT_s": 0.001447148621082306,
+      "cached_s": 0.0014339238405227661,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "13-original",
+      "passed": true,
+      "reference_s": 0.007068201899528503,
+      "early_KKT_s": 0.005184434354305267,
+      "cached_s": 0.006603166460990906,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "13-repeat",
+      "passed": true,
+      "reference_s": 0.007056623697280884,
+      "early_KKT_s": 0.0051712095737457275,
+      "cached_s": 0.0013406500220298767,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "13-rhs-1e-08",
+      "passed": true,
+      "reference_s": 0.007045947015285492,
+      "early_KKT_s": 0.005185388028621674,
+      "cached_s": 0.0013449862599372864,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "13-rhs-1e-06",
+      "passed": true,
+      "reference_s": 0.0071284472942352295,
+      "early_KKT_s": 0.0030553117394447327,
+      "cached_s": 0.004689998924732208,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "13-rhs-0.0001",
+      "passed": true,
+      "reference_s": 0.007070206105709076,
+      "early_KKT_s": 0.0021905824542045593,
+      "cached_s": 0.0037913918495178223,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "13-rows",
+      "passed": true,
+      "reference_s": 0.0071623921394348145,
+      "early_KKT_s": 0.005199834704399109,
+      "cached_s": 0.006606735289096832,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "13-permuted",
+      "passed": true,
+      "reference_s": 0.007125928997993469,
+      "early_KKT_s": 0.005188494920730591,
+      "cached_s": 0.006632514297962189,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "13-single",
+      "passed": true,
+      "reference_s": 0.006761178374290466,
+      "early_KKT_s": 0.0007406473159790039,
+      "cached_s": 0.0014231503009796143,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "14-original",
+      "passed": true,
+      "reference_s": 0.007118262350559235,
+      "early_KKT_s": 0.0030769407749176025,
+      "cached_s": 0.004671305418014526,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "14-repeat",
+      "passed": true,
+      "reference_s": 0.007108524441719055,
+      "early_KKT_s": 0.003042474389076233,
+      "cached_s": 0.001337103545665741,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "14-rhs-1e-08",
+      "passed": true,
+      "reference_s": 0.00714574009180069,
+      "early_KKT_s": 0.0030881986021995544,
+      "cached_s": 0.0013328790664672852,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "14-rhs-1e-06",
+      "passed": true,
+      "reference_s": 0.0077568888664245605,
+      "early_KKT_s": 0.006134033203125,
+      "cached_s": 0.00768076628446579,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "14-rhs-0.0001",
+      "passed": true,
+      "reference_s": 0.007053904235363007,
+      "early_KKT_s": 0.0014642328023910522,
+      "cached_s": 0.001337893307209015,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "14-rows",
+      "passed": true,
+      "reference_s": 0.007138997316360474,
+      "early_KKT_s": 0.003059282898902893,
+      "cached_s": 0.004577711224555969,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "14-permuted",
+      "passed": true,
+      "reference_s": 0.007084205746650696,
+      "early_KKT_s": 0.0030658990144729614,
+      "cached_s": 0.004598766565322876,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "14-single",
+      "passed": true,
+      "reference_s": 0.006718181073665619,
+      "early_KKT_s": 0.0007370784878730774,
+      "cached_s": 0.0014199018478393555,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "15-original",
+      "passed": true,
+      "reference_s": 0.007076568901538849,
+      "early_KKT_s": 0.005157493054866791,
+      "cached_s": 0.006615780293941498,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "15-repeat",
+      "passed": true,
+      "reference_s": 0.007104590535163879,
+      "early_KKT_s": 0.005186200141906738,
+      "cached_s": 0.0013453736901283264,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "15-rhs-1e-08",
+      "passed": true,
+      "reference_s": 0.010465018451213837,
+      "early_KKT_s": 0.005205631256103516,
+      "cached_s": 0.006647340953350067,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "15-rhs-1e-06",
+      "passed": true,
+      "reference_s": 0.007045760750770569,
+      "early_KKT_s": 0.004047222435474396,
+      "cached_s": 0.005670532584190369,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "15-rhs-0.0001",
+      "passed": true,
+      "reference_s": 0.007038839161396027,
+      "early_KKT_s": 0.00304587185382843,
+      "cached_s": 0.004609391093254089,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "15-rows",
+      "passed": true,
+      "reference_s": 0.00712064653635025,
+      "early_KKT_s": 0.005193658173084259,
+      "cached_s": 0.006643116474151611,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "15-permuted",
+      "passed": true,
+      "reference_s": 0.007111243903636932,
+      "early_KKT_s": 0.005160428583621979,
+      "cached_s": 0.0066498517990112305,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "15-single",
+      "passed": true,
+      "reference_s": 0.0067376792430877686,
+      "early_KKT_s": 0.0007278099656105042,
+      "cached_s": 0.0014249607920646667,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "infeasible",
+      "passed": true,
+      "reference_s": 0.002209804952144623,
+      "early_KKT_s": 0.0021213889122009277,
+      "cached_s": 0.002939090132713318,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "zero",
+      "passed": true,
+      "reference_s": 0.0019426941871643066,
+      "early_KKT_s": 0.000714130699634552,
+      "cached_s": 0.0013359785079956055,
+      "displacement_error": 0.0
+    },
+    {
+      "name": "different-active",
+      "passed": true,
+      "reference_s": 0.001951567828655243,
+      "early_KKT_s": 0.0014165937900543213,
+      "cached_s": 0.003041774034500122,
+      "displacement_error": 0.0
+    }
+  ]
+}

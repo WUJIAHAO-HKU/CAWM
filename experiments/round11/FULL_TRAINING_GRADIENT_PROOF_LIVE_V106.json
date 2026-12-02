@@ -1,0 +1,96 @@
+{
+  "pid": 599552,
+  "formal_SR": null,
+  "actual_optimizer_updates": 0,
+  "training_admitted": false,
+  "engineering_only": true,
+  "rows": [
+    {
+      "recipe": "ordinary",
+      "profile": "FP16",
+      "H": 1,
+      "kind": "task",
+      "full_loss_identical": true,
+      "validity_identical": true,
+      "all_neural_gradient_comparisons_passed": true,
+      "all_neural_gradients_bitwise_equal": false,
+      "original_engineering_seconds": 12.315792016685009,
+      "fused_engineering_seconds": 28.906637102365494
+    },
+    {
+      "recipe": "ordinary",
+      "profile": "W8A8",
+      "H": 1,
+      "kind": "task",
+      "full_loss_identical": true,
+      "validity_identical": true,
+      "all_neural_gradient_comparisons_passed": true,
+      "all_neural_gradients_bitwise_equal": false,
+      "original_engineering_seconds": 7.478022813796997,
+      "fused_engineering_seconds": 4.565467640757561
+    },
+    {
+      "recipe": "contact",
+      "profile": "FP16",
+      "H": 1,
+      "kind": "task",
+      "full_loss_identical": true,
+      "validity_identical": true,
+      "all_neural_gradient_comparisons_passed": true,
+      "all_neural_gradients_bitwise_equal": true,
+      "original_engineering_seconds": 12.858459822833538,
+      "fused_engineering_seconds": 8.515065804123878
+    },
+    {
+      "recipe": "contact",
+      "profile": "FP16",
+      "H": 1,
+      "kind": "ranking",
+      "full_loss_identical": true,
+      "validity_identical": true,
+      "all_neural_gradient_comparisons_passed": true,
+      "all_neural_gradients_bitwise_equal": false,
+      "original_engineering_seconds": 12.416136056184769,
+      "fused_engineering_seconds": 5.286403827369213
+    },
+    {
+      "recipe": "contact",
+      "profile": "W8A8",
+      "H": 1,
+      "kind": "task",
+      "full_loss_identical": true,
+      "validity_identical": true,
+      "all_neural_gradient_comparisons_passed": true,
+      "all_neural_gradients_bitwise_equal": false,
+      "original_engineering_seconds": 7.533349208533764,
+      "fused_engineering_seconds": 4.658107854425907
+    },
+    {
+      "recipe": "contact",
+      "profile": "W8A8",
+      "H": 1,
+      "kind": "ranking",
+      "full_loss_identical": true,
+      "validity_identical": true,
+      "all_neural_gradient_comparisons_passed": true,
+      "all_neural_gradients_bitwise_equal": false,
+      "original_engineering_seconds": 7.1654102727770805,
+      "fused_engineering_seconds": 4.3574468940496445
+    }
+  ],
+  "phase": "actual_teacher_full_chain",
+  "GPU": "NVIDIA A100-SXM4-80GB",
+  "torch": "2.7.1+cu128",
+  "original_live_QAT_snapshot_sha256": "b8a8dc3b680a642dbb1b7e5eb2d91fba1693ece54326288078916123babefb15",
+  "actual_QAT_commits_at_snapshot": 23,
+  "teacher": {
+    "path": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/exports/M0/H10/checkpoint.pt",
+    "sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082"
+  },
+  "live_QAT_worker_unchanged": true,
+  "epoch": 1793657573.690346,
+  "H": 5,
+  "recipe": "contact",
+  "profile": "W8A8",
+  "mode": "fused"
+}

@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "checks": 10,
+  "settings": {
+    "weight": 10.0,
+    "height_scale_m": 5e-06,
+    "transport_xy_scale_m": 2.5e-05,
+    "near_contact_scale_m": 5e-06,
+    "minimum_lift_m": 5e-06
+  },
+  "approach_and_regrasp_unpenalized": true,
+  "small_height_errors_unpenalized": true,
+  "task_actions_unchanged": true
+}

@@ -1,0 +1,62 @@
+{
+  "reason": "Retire obsolete40-update development trial after measured743\u20131143s planning calls; retain all five executed controls and benchmark compiled execution of exactly the same full model/budget. Current matched formal training continues on the dual A100.",
+  "old_processes": [
+    {
+      "pid": 16653,
+      "argv": [
+        "/root/miniconda3/bin/python3",
+        "/root/blockdata/qawm-contact-task2/opt/qawm-contact/round11/operations/queue_k16_closed_loop.py"
+      ]
+    },
+    {
+      "pid": 38499,
+      "argv": [
+        "python",
+        "/root/blockdata/qawm-contact-task2/opt/qawm-contact/round11/complete-k16-package/run_diagnostic_native.py",
+        "--plan",
+        "/root/blockdata/qawm-contact-task2/opt/qawm-contact/round11/task2-k16-plan.json",
+        "--output",
+        "/root/blockdata/qawm-contact-task2/opt/qawm-contact/round11/task2-K16-seed202610901-v1",
+        "--seed",
+        "202610901",
+        "--execute"
+      ]
+    }
+  ],
+  "old_status": {
+    "scope": "development_diagnostic_execution",
+    "phase": "full_learned_policy_running",
+    "PID": 38499,
+    "SDK_started": true,
+    "executed_controls": 6,
+    "formal_SR": null,
+    "formal_qualification": false,
+    "optimizer_updates": 0,
+    "plan_sha256": "186711eb820458a381d767e6213cd1da117a75552cd95b240336457852fb7385",
+    "episode_seed": 202610901,
+    "updated_epoch": 1793524531.397988,
+    "SDK_start_requested": true,
+    "started_policy_call": 6,
+    "policy_call_started_epoch": 1793524531.3979867,
+    "started_control": 6
+  },
+  "epoch": 1793525349.2922,
+  "formal_SR": null,
+  "driver_status_after_exit": {
+    "scope": "development_diagnostic_execution",
+    "phase": "full_learned_policy_running",
+    "PID": 38499,
+    "SDK_started": true,
+    "executed_controls": 6,
+    "formal_SR": null,
+    "formal_qualification": false,
+    "optimizer_updates": 0,
+    "plan_sha256": "186711eb820458a381d767e6213cd1da117a75552cd95b240336457852fb7385",
+    "episode_seed": 202610901,
+    "updated_epoch": 1793524531.397988,
+    "SDK_start_requested": true,
+    "started_policy_call": 6,
+    "policy_call_started_epoch": 1793524531.3979867,
+    "started_control": 6
+  }
+}

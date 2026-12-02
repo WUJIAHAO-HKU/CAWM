@@ -1,0 +1,130 @@
+{
+  "data_origin": "synthetic_native_isaac_recovery",
+  "formal": false,
+  "completed": true,
+  "start": 3481,
+  "frames": 24,
+  "total": 3505,
+  "wall_s": 2.573265790939331,
+  "outcome": {
+    "final_position_um": [
+      -18.782894010542808,
+      12.433319472501678,
+      24.999820350119073
+    ],
+    "final_attraction_nN": 25.0,
+    "final_support_nN": 21.557939163493224,
+    "final_release_time_s": -1.0
+  },
+  "images": {
+    "3504": {
+      "fixed_detail": {
+        "path": "frame-3504-fixed_detail.png",
+        "sha256": "99566afb302fa3f6d8128d0ae46e6233de34f8cc292217a1921a8c3217078dc4",
+        "K": [
+          [
+            [
+              1638.4000244140625,
+              0.0,
+              256.0
+            ],
+            [
+              0.0,
+              1638.4000244140625,
+              256.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        ],
+        "T": [
+          [
+            0.8262273669242859,
+            0.2764940857887268,
+            -0.49081501364707947,
+            0.005412744358181953
+          ],
+          [
+            0.5633367896080017,
+            -0.40552476048469543,
+            0.7198619842529297,
+            -0.002199999988079071
+          ],
+          [
+            -4.868039482630593e-08,
+            -0.871263861656189,
+            -0.4908149540424347,
+            0.0017427770653739572
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "wrist": {
+        "path": "frame-3504-wrist.png",
+        "sha256": "5f764a0590d61bf6f13b63068cd618ef99e1cdbd79ab22be846f4d143f5318ca",
+        "K": [
+          [
+            [
+              2560.0,
+              0.0,
+              256.0
+            ],
+            [
+              0.0,
+              2560.0,
+              256.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ]
+        ],
+        "T": [
+          [
+            0.9712973237037659,
+            -4.077935500390595e-07,
+            -0.2378687709569931,
+            0.004352888558059931
+          ],
+          [
+            -4.234326809182676e-07,
+            -1.0,
+            -1.4653020130594996e-08,
+            -6.9476150201808196e-06
+          ],
+          [
+            -0.2378687709569931,
+            1.1495385621174137e-07,
+            -0.9712973237037659,
+            0.0016323348972946405
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "restore": {
+    "checkpoint": "/root/qawm-recovery-v9-20261106/baseline-r2/checkpoint-3480.pt",
+    "sha256": "576351fcca3de21a3994610948468c36b5035f8324bf34a22f2ec34f7d5f7b42",
+    "restored_frame": 3480
+  },
+  "backend_binary_sha256": "46ff3b659500cb85021ec3a603ccc852718a9cefaa975fa2cb6e891c72408dd6",
+  "source_sha256": "cc6ebba63dbdb7a40b34b6a1f83ba2bdffe0c685cabecdf057d4fca96896f7ad",
+  "capture": "native Isaac API state + all 75 external solver state scalars at every 120Hz scene tick",
+  "physics": "Original v225 hybrid scene; custom backend owns cube/contact dynamics; no PhysX-integrated cube claim"
+}

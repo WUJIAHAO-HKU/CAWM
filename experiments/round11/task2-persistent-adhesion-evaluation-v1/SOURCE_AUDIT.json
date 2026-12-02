@@ -1,0 +1,23 @@
+{
+  "schema": "qawm-persistent-adhesion-capability-audit-v1",
+  "client_date": "2026-11-02",
+  "timezone": "Asia/Shanghai",
+  "full_model_source": {
+    "path": "/opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference/source/full_model.py",
+    "sha256": "9ad1fd3f3a0c5820e02ff73b7e7316559f4869d32434804676798f80bfc66335"
+  },
+  "observed_state": "Dual-view visual history, geometry, GRU memory and estimated contact graph",
+  "current_prediction": "Fixed configured adhesion peak/range, contact-belief-gated finite-range forces, bounded residual",
+  "dedicated_online_adhesion_parameter_identification_implemented": false,
+  "attachment_formation_persistence_and_rupture_belief_implemented": false,
+  "persistent_native_test_dynamics_implemented": false,
+  "actual_test_results": null,
+  "current_native_adhesion_config": {
+    "adhesion_mode": "synthetic-finite-range",
+    "adhesion_range_m": 5e-07,
+    "finger_adhesion_peak_n": 4e-09,
+    "table_adhesion_peak_n": 2e-09,
+    "physics_hz": 600,
+    "control_hz": 10
+  }
+}

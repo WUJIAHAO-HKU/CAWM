@@ -1,0 +1,572 @@
+{
+  "job": "A2-H1-U10",
+  "scope": "Actual checkpoint/public failed-frame CPU replay; no truth, flags, weights or final resets modified",
+  "rows": [
+    {
+      "seed": 2026112101,
+      "geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "object_confidence": [
+        [
+          0.5748181939125061
+        ]
+      ],
+      "goal_confidence": [
+        [
+          0.9999675750732422
+        ]
+      ],
+      "fresh_geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "velocity_valid": [
+        [
+          true
+        ]
+      ],
+      "visibility_by_view": [
+        [
+          [
+            0.9946035742759705,
+            0.9999675750732422
+          ],
+          [
+            0.5748181939125061,
+            0.06867402791976929
+          ]
+        ]
+      ],
+      "raw_neural_keypoint_px": [
+        [
+          [
+            [
+              227.00743103027344,
+              191.58116149902344
+            ],
+            [
+              295.505615234375,
+              229.54025268554688
+            ]
+          ],
+          [
+            [
+              257.2962951660156,
+              257.52301025390625
+            ],
+            [
+              475.97454833984375,
+              252.64962768554688
+            ]
+          ]
+        ]
+      ],
+      "raw_triangulation": {
+        "valid": [
+          [
+            true,
+            false
+          ]
+        ],
+        "depth_m": [
+          [
+            [
+              0.0030270640272647142,
+              0.002983969170600176
+            ],
+            [
+              0.0015949697699397802,
+              0.0016015456058084965
+            ]
+          ]
+        ],
+        "parallax_deg": [
+          [
+            55.5899543762207,
+            56.9798698425293
+          ]
+        ],
+        "condition_ratio": [
+          [
+            0.21744418144226074,
+            0.22753317654132843
+          ]
+        ],
+        "reprojection_px": [
+          [
+            6.141293048858643,
+            13.764358520507812
+          ]
+        ],
+        "ray_error_m": [
+          [
+            6.316714916465571e-06,
+            1.400184555677697e-05
+          ]
+        ],
+        "per_view_reprojection_px": [
+          [
+            [
+              6.141293048858643,
+              13.764358520507812
+            ],
+            [
+              2.071868419647217,
+              4.714226722717285
+            ]
+          ]
+        ],
+        "initializer_reprojection_px": [
+          [
+            10.13894271850586,
+            22.46096420288086
+          ]
+        ]
+      },
+      "raw_triangulated_positions": [
+        [
+          [
+            0.0038400134071707726,
+            -8.054840691329446e-06,
+            0.00036293701850809157
+          ],
+          [
+            0.003972738981246948,
+            -4.20356445829384e-06,
+            0.0003236624470446259
+          ]
+        ]
+      ],
+      "estimated_object_m": [
+        [
+          0.0038400134071707726,
+          -8.054840691329446e-06,
+          0.00036293701850809157
+        ]
+      ],
+      "estimated_goal_m": [
+        [
+          0.0040045008063316345,
+          -7.773861398163717e-06,
+          0.00035527709405869246
+        ]
+      ],
+      "public_commanded_height_above_support_um": [
+        [
+          352.31231689453125
+        ]
+      ],
+      "support_RGB": [
+        {
+          "orientation_independent_cube_lower_bound": true,
+          "known_support_footprint": [
+            true
+          ],
+          "raw_center_height_above_support_m": [
+            3.265991108492017e-05
+          ],
+          "raw_lower_bound_violation_m": [
+            0.0
+          ],
+          "current_RGB_correction_applied": [
+            false
+          ],
+          "accepted_vertical_correction_m": [
+            0.0
+          ],
+          "constrained_reprojection_error_px": [
+            [
+              6.141269683837891,
+              2.072014570236206
+            ]
+          ],
+          "maximum_reprojection_error_px": 10.0,
+          "contact_or_visibility_truth_used": false,
+          "geometry_valid_flags_promoted": false
+        }
+      ],
+      "contact_RGB": [
+        {
+          "rejected_current_RGB_pose": [
+            [
+              false
+            ]
+          ],
+          "estimated_CAD_gaps_m": [
+            [
+              0.00024757880601100624,
+              0.0002445115242153406,
+              7.507653208449483e-06
+            ]
+          ],
+          "previous_evidence_present": false,
+          "tracker_anchor_invalidated": false
+        }
+      ],
+      "temporal_RGB": [
+        {
+          "raw_stereo_valid": true,
+          "views": [],
+          "both_current_RGB_tracks_accepted": false,
+          "confidence_or_geometry_flags_overridden": false,
+          "current_RGB_tracks_accepted": 0,
+          "new_neural_stereo_anchor": true,
+          "tracked_stereo_valid": true
+        }
+      ],
+      "goal_audit": {
+        "visible_views": [
+          [
+            true,
+            false
+          ]
+        ],
+        "usable_views": [
+          [
+            true,
+            false
+          ]
+        ],
+        "ray_positive_depth": [
+          [
+            true,
+            true
+          ]
+        ],
+        "ray_incidence_deg": [
+          [
+            28.459903717041016,
+            81.15006256103516
+          ]
+        ],
+        "condition_ratio": [
+          0.22709383070468903
+        ],
+        "reprojection_px": [
+          [
+            1.1718570721002547e-13,
+            53.386619567871094
+          ]
+        ],
+        "marker_plane_z_m": [
+          0.0003304271085653454
+        ],
+        "fresh_valid": [
+          [
+            true
+          ]
+        ],
+        "original_world_ray_reprojection_px": [
+          [
+            6.671481969533488e-05,
+            53.38663864135742
+          ]
+        ],
+        "pixel_likelihood_iterations": 5,
+        "all_visible_cameras_retained": true,
+        "fitting_metric": "sum squared RGB-predicted pixel reprojection residuals at declared equal1px noise floor",
+        "visibility_gate": 0.5,
+        "max_reprojection_px": 3.0,
+        "min_incidence_deg": 1.0,
+        "numerical_solve_valid": [
+          true
+        ],
+        "simulator_pose_or_goal_used": false,
+        "static_history_used": [
+          [
+            false
+          ]
+        ]
+      }
+    },
+    {
+      "seed": 2026112102,
+      "geometry_valid": [
+        [
+          false,
+          true
+        ]
+      ],
+      "object_confidence": [
+        [
+          0.0
+        ]
+      ],
+      "goal_confidence": [
+        [
+          0.9999786615371704
+        ]
+      ],
+      "fresh_geometry_valid": [
+        [
+          false,
+          true
+        ]
+      ],
+      "velocity_valid": [
+        [
+          false
+        ]
+      ],
+      "visibility_by_view": [
+        [
+          [
+            0.9949299693107605,
+            0.9999786615371704
+          ],
+          [
+            0.33738383650779724,
+            0.03108254447579384
+          ]
+        ]
+      ],
+      "raw_neural_keypoint_px": [
+        [
+          [
+            [
+              237.0305633544922,
+              192.025390625
+            ],
+            [
+              295.4515380859375,
+              229.6584930419922
+            ]
+          ],
+          [
+            [
+              255.00558471679688,
+              259.6819152832031
+            ],
+            [
+              486.2767333984375,
+              262.2049255371094
+            ]
+          ]
+        ]
+      ],
+      "raw_triangulation": {
+        "valid": [
+          [
+            true,
+            true
+          ]
+        ],
+        "depth_m": [
+          [
+            [
+              0.003027778584510088,
+              0.002976606599986553
+            ],
+            [
+              0.001601263415068388,
+              0.0016049398109316826
+            ]
+          ]
+        ],
+        "parallax_deg": [
+          [
+            55.6733283996582,
+            57.27141189575195
+          ]
+        ],
+        "condition_ratio": [
+          [
+            0.21804474294185638,
+            0.22966992855072021
+          ]
+        ],
+        "reprojection_px": [
+          [
+            6.135826587677002,
+            2.1466469764709473
+          ]
+        ],
+        "ray_error_m": [
+          [
+            6.318034138530493e-06,
+            2.1803541585541097e-06
+          ]
+        ],
+        "per_view_reprojection_px": [
+          [
+            [
+              6.135826587677002,
+              2.1466469764709473
+            ],
+            [
+              2.077378511428833,
+              0.7386501431465149
+            ]
+          ]
+        ],
+        "initializer_reprojection_px": [
+          [
+            10.10115909576416,
+            3.488711357116699
+          ]
+        ]
+      },
+      "raw_triangulated_positions": [
+        [
+          [
+            0.003855176502838731,
+            2.6029395030491287e-06,
+            0.0003619495837483555
+          ],
+          [
+            0.003994413651525974,
+            6.212984544617939e-07,
+            0.00032406559330411255
+          ]
+        ]
+      ],
+      "estimated_object_m": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "estimated_goal_m": [
+        [
+          0.004004665184766054,
+          -8.204719051718712e-06,
+          0.00035527709405869246
+        ]
+      ],
+      "public_commanded_height_above_support_um": [
+        [
+          357.10052490234375
+        ]
+      ],
+      "support_RGB": [
+        {
+          "orientation_independent_cube_lower_bound": true,
+          "known_support_footprint": [
+            true
+          ],
+          "raw_center_height_above_support_m": [
+            3.167247632518411e-05
+          ],
+          "raw_lower_bound_violation_m": [
+            0.0
+          ],
+          "current_RGB_correction_applied": [
+            false
+          ],
+          "accepted_vertical_correction_m": [
+            0.0
+          ],
+          "constrained_reprojection_error_px": [
+            [
+              6.135730743408203,
+              2.077486038208008
+            ]
+          ],
+          "maximum_reprojection_error_px": 10.0,
+          "contact_or_visibility_truth_used": false,
+          "geometry_valid_flags_promoted": false
+        }
+      ],
+      "contact_RGB": [
+        {
+          "rejected_current_RGB_pose": [
+            [
+              false
+            ]
+          ],
+          "estimated_CAD_gaps_m": [
+            [
+              0.0038357682060450315,
+              0.0038357682060450315,
+              -5.27711927134078e-06
+            ]
+          ],
+          "previous_evidence_present": false,
+          "tracker_anchor_invalidated": false
+        }
+      ],
+      "temporal_RGB": [
+        {
+          "raw_stereo_valid": true,
+          "views": [],
+          "both_current_RGB_tracks_accepted": false,
+          "confidence_or_geometry_flags_overridden": false,
+          "current_RGB_tracks_accepted": 0,
+          "tracked_stereo_valid": true
+        }
+      ],
+      "goal_audit": {
+        "visible_views": [
+          [
+            true,
+            false
+          ]
+        ],
+        "usable_views": [
+          [
+            true,
+            false
+          ]
+        ],
+        "ray_positive_depth": [
+          [
+            true,
+            true
+          ]
+        ],
+        "ray_incidence_deg": [
+          [
+            28.464059829711914,
+            81.37813568115234
+          ]
+        ],
+        "condition_ratio": [
+          0.22715462744235992
+        ],
+        "reprojection_px": [
+          [
+            1.7975467577098503e-13,
+            20.729154586791992
+          ]
+        ],
+        "marker_plane_z_m": [
+          0.0003304271085653454
+        ],
+        "fresh_valid": [
+          [
+            true
+          ]
+        ],
+        "original_world_ray_reprojection_px": [
+          [
+            6.671931623714045e-05,
+            20.72934913635254
+          ]
+        ],
+        "pixel_likelihood_iterations": 5,
+        "all_visible_cameras_retained": true,
+        "fitting_metric": "sum squared RGB-predicted pixel reprojection residuals at declared equal1px noise floor",
+        "visibility_gate": 0.5,
+        "max_reprojection_px": 3.0,
+        "min_incidence_deg": 1.0,
+        "numerical_solve_valid": [
+          true
+        ],
+        "simulator_pose_or_goal_used": false,
+        "static_history_used": [
+          [
+            false
+          ]
+        ]
+      }
+    }
+  ],
+  "epoch": 1793599718.9482324
+}

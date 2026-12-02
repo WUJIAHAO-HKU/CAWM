@@ -1,0 +1,329 @@
+{
+  "schema": "qawm-verified-status-v123",
+  "epoch": 1793673965.7895408,
+  "server_jobs_running": true,
+  "native": {
+    "epoch": 1793673854.0219283,
+    "active_family": {
+      "schema": "qawm-active-immutable-evaluation-family-control-v93",
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/memory-safe-executor-v114",
+      "package": {
+        "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-memory-safe-executor-v114",
+        "sha256": "8d49bff948b4df032c73479802b43265be6cafa6b3e3aeef212714656d875561"
+      },
+      "static_constraint": {
+        "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/memory-safe-executor-v114/CONSTRAINT_CONTRACT.json",
+        "sha256": "8b40625f447136f0c95bf1611a700d48a47475ace138adb32a1d69f52baa1327"
+      },
+      "development_job": "M0-memory-safe-executor-v114-development-H10",
+      "formal_job_names": {
+        "M0": "M0-memory-safe-executor-v114-H10",
+        "A1": "A1-memory-safe-executor-v114-H10",
+        "A2": "A2-memory-safe-executor-v114-H10",
+        "A3": "A3-memory-safe-executor-v114-H10"
+      },
+      "epoch": 1793667423.7208464
+    },
+    "publisher": {
+      "schema": "qawm-task-precision-matched-publisher-v90",
+      "pid": 8533,
+      "epoch": 1793673850.349768,
+      "development_complete": 0,
+      "development_required": 2,
+      "published": [],
+      "formal_SR": null,
+      "phase": "waiting_prespecified_full_development_trials"
+    },
+    "development": {
+      "seed2026112101": {
+        "status": {
+          "scope": "fixed10_paired_development",
+          "phase": "full_learned_policy_running",
+          "PID": 11769,
+          "SDK_started": true,
+          "executed_controls": 93,
+          "formal_SR": null,
+          "formal_qualification": false,
+          "optimizer_updates": 0,
+          "plan_sha256": "0e97f6b32652a7592decea441f6ba0bed09a9a247922676c9962497de5096ed7",
+          "episode_seed": 2026112101,
+          "updated_epoch": 1793673846.201833,
+          "SDK_start_requested": true,
+          "started_policy_call": 93,
+          "policy_call_started_epoch": 1793673846.2018287,
+          "started_control": 93
+        },
+        "attempt": null,
+        "controls": 94
+      }
+    },
+    "formal": {
+      "M0": {
+        "tag": "M0-memory-safe-executor-v114-H10",
+        "assigned": 0,
+        "results": {},
+        "running": {}
+      },
+      "A1": {
+        "tag": "A1-memory-safe-executor-v114-H10",
+        "assigned": 0,
+        "results": {},
+        "running": {}
+      },
+      "A2": {
+        "tag": "A2-memory-safe-executor-v114-H10",
+        "assigned": 0,
+        "results": {},
+        "running": {}
+      },
+      "A3": {
+        "tag": "A3-memory-safe-executor-v114-H10",
+        "assigned": 0,
+        "results": {},
+        "running": {}
+      }
+    },
+    "GPU": "61844, 16560 MiB\n"
+  },
+  "A100": {
+    "epoch": 1793673853.979728,
+    "owner": {
+      "pid": 610240,
+      "phase": "QAT_full_task_fit_running",
+      "worker_pid": 614625,
+      "gpu": 1,
+      "stage": "fit",
+      "error": null
+    },
+    "QAT": {
+      "pid": 614625,
+      "phase": "full_task_or_candidate_backward",
+      "actual_qat_optimizer_updates": {
+        "ordinary": 53,
+        "contact": 53
+      },
+      "profile_updates": {
+        "ordinary": {
+          "FP16": 53,
+          "W8A8": 53
+        },
+        "contact": {
+          "FP16": 53,
+          "W8A8": 53
+        }
+      },
+      "rank_support": {
+        "ordinary": {
+          "optimizer_updates_with_rank_pairs": 0,
+          "trained_pairs_seen": 0,
+          "optimizer_updates_with_nonzero_rank_gradient": 0
+        },
+        "contact": {
+          "optimizer_updates_with_rank_pairs": 53,
+          "trained_pairs_seen": 2045,
+          "optimizer_updates_with_nonzero_rank_gradient": 53
+        }
+      },
+      "complete": false,
+      "error": null,
+      "traceback": null,
+      "elapsed_s": 2196.5984725281596,
+      "H": 10,
+      "current_component": {
+        "recipe": "ordinary",
+        "profile": "FP16",
+        "kind": "task",
+        "start": 0,
+        "end": 4
+      }
+    },
+    "handoff": {
+      "phase": "clean_original_block_completed_ready_for_qualified_resume",
+      "error": null,
+      "GPU_worker_interrupted": false
+    },
+    "GPU": "GPU-bd40624f-4248-fb1b-e9b1-000ca511251b, 358965, 2590 MiB\n",
+    "live": {
+      "owner": "/opt/qawm-contact/envs/train/bin/python -u /opt/qawm-contact/round11/qualified-QAT-owner-v112/fixed10_qat_owner_qualified_v108.py ",
+      "worker": "/opt/qawm-contact/envs/train/bin/python -u /opt/qawm-contact/round11/qualified-QAT-owner-v112/launch_qualified_qat_v108.py --model-source /opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference/source --model-source-sha 7bd396b268362556aa4ee292730128de95715b1e2e9a8f60cf77ca8e1cc56021 --framework-source /opt/qawm-contact/source-v4-kernel5 --runtime /opt/qawm-contact/round11/integrated-release-v7-margin2 --runtime-sha 794f46c9485326fcd61e96a3075dbafc6ddafd028435dbef9316431001393624 --teacher /opt/qawm-contact/round11/fixed10-grasp-repaired-v2/exports/M0/H10/checkpoint.pt --teacher-sha 5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082 --teacher-training-source /opt/qawm-contact/round11/fixed10-grasp-repaired-v2/entry --teacher-training-source-sha 30bbd2311f4bbc3504435ac7707f68c5198ee948de11b02460b90a22e6d2a6b7 --campaign /opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/campaign --score-source /opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/source-chain-contract-v56/planning_score.py --score-sha 7ca0756a0988d3c4cc121d81f03652bb2e48b87e3eed57404ca9aab50bdd2a46 --seed 0 --device cuda --gpu 1 --max-seconds 6900 --microbatch 4 --recipes ordinary,contact --calibration-windows-per-H 4 --dataset /opt/qawm-contact/round11/full-task-fixed10-matched-v1/dataset/manifest.json --dataset-sha 709d58e5bc6ff041223facf1d8eeebd34ece815b47a8aa676f0f86044893e7e3 --labels /opt/qawm-contact/round11/full-task-fixed10-matched-v1/labels/manifest.json --labels-sha aede0f7f2876c3b4dc3cb0deeaacc4ed3a31745b9dd0f5f96dbc2f2b33f54582 --quality /opt/qawm-contact/round11/full-task-fixed10-matched-v1/dataset/transition-quality-mask.json --quality-sha 01cfcbe5aa92261adc211cf8142b1142a793d91acab75fcd94c6fe01057510ee --events /opt/qawm-contact/round11/full-task-fixed10-matched-v1/events/manifest.json --events-sha b9e695bb0dc5e8b5b7552fd31178a89c544cb87649acc2743fbf59f1032a7e53 --stage fit --output /opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/fit --initialization /opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/calibration/calibrated-initialization.pt --resume /opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/fit/paired-resume.pt "
+    },
+    "owner_log_tail": ""
+  },
+  "development_prefix": {
+    "epoch": 1793673884.3665998,
+    "step": 94,
+    "xy_um": 7.41123549782609,
+    "support_gap_um": -0.00012524971310752184,
+    "tool_clear_um": 36.7622679062114,
+    "finger_contacts": [
+      0,
+      0
+    ],
+    "adhesion_n": [
+      0.0,
+      0.0
+    ],
+    "private_evaluation_only": true,
+    "last_policy_record_keys": [
+      "index",
+      "action",
+      "record"
+    ],
+    "record_keys": [
+      "timing",
+      "planner"
+    ]
+  },
+  "public_planning_snapshot": {
+    "index": 94,
+    "action": [
+      -0.06192715838551521,
+      0.08492767065763474,
+      0.10920549929141998,
+      0.06298578530550003,
+      0.15578454732894897
+    ],
+    "planner_keys": [
+      "optimizer",
+      "budget",
+      "mode",
+      "iterations",
+      "analytic_task_controller",
+      "best_sample_substitution",
+      "importance_correction",
+      "bounded_sampling",
+      "proposal_distribution",
+      "returned_sequence",
+      "returned_score",
+      "returned_feasible",
+      "returned_mean_re_evaluated",
+      "horizon",
+      "candidates",
+      "iterations_count",
+      "outcome",
+      "first_action",
+      "bounded_search_restart",
+      "predicted_return_scaling",
+      "visual_observability",
+      "adaptive_integration",
+      "warm_gaussian_reference",
+      "exact_invalid_prefix_pruning",
+      "temporal_RGB_measurement",
+      "visual_task_potential",
+      "support_RGB_geometry",
+      "geometry_acceptance",
+      "contact_consistent_RGB_observer",
+      "oriented_support_observation",
+      "grasp_dynamics_repair",
+      "static_residual_context_cache",
+      "physics_optimization",
+      "authorization_scope",
+      "declared_tool_static_clearance",
+      "qualified_original_tensor_fusion"
+    ],
+    "visual_task_potential": {
+      "settings": {
+        "distance_scale_m": 5e-05,
+        "goal_xy_scale_m": 5e-06,
+        "lift_scale_m": 2e-05,
+        "release_clearance_m": 2e-05,
+        "transport_xy_scale_m": 2.5e-05,
+        "goal_weight": 2.0,
+        "reach_weight": 1.0,
+        "lift_weight": 1.0,
+        "release_weight": 0.25,
+        "goal_xy_tolerance_m": 5e-06,
+        "support_gap_tolerance_m": 5e-07,
+        "penetration_tolerance_m": 1e-07,
+        "support_transition_scale_m": 5e-07
+      },
+      "last_terminal_components": {
+        "goal": [
+          -1.8110108375549316
+        ],
+        "goal_3d": [
+          -0.22787994146347046
+        ],
+        "goal_xy_precision": [
+          -1.583130955696106
+        ],
+        "reach": [
+          -0.025078659877181053
+        ],
+        "lift": [
+          0.0
+        ],
+        "release": [
+          0.23076479136943817
+        ],
+        "predicted_goal_distance_m": [
+          6.0342422329995316e-06
+        ],
+        "predicted_mean_finger_gap_m": [
+          4.0993614675244316e-05
+        ],
+        "predicted_minimum_finger_gap_m": [
+          3.982678026659414e-05
+        ],
+        "predicted_lift_height_m": [
+          0.0
+        ],
+        "predicted_goal_xy_m": [
+          6.0342422329995316e-06
+        ],
+        "predicted_support_membership": [
+          1.0
+        ],
+        "predicted_completed_region_membership": [
+          0.9581161141395569
+        ]
+      }
+    },
+    "temporal_RGB_measurement": [
+      {
+        "raw_stereo_valid": true,
+        "views": [
+          {
+            "view": 0,
+            "accepted": true,
+            "features": 23,
+            "bidirectional_features": 22,
+            "inliers": 22,
+            "inlier_fraction": 1.0,
+            "affine_scale": 1.0031505641083585,
+            "neural_difference_px": 2.3729466690969896,
+            "patch_correlation": 0.9951080652126993,
+            "reason": "current_bidirectional_RGB_measurement",
+            "pixel": [
+              287.17967380466126,
+              211.72874471461606
+            ]
+          },
+          {
+            "view": 1,
+            "accepted": true,
+            "features": 21,
+            "bidirectional_features": 21,
+            "inliers": 21,
+            "inlier_fraction": 1.0,
+            "affine_scale": 0.9952938002273709,
+            "neural_difference_px": 0.08248161223644274,
+            "patch_correlation": 0.8815721009764873,
+            "reason": "current_bidirectional_RGB_measurement",
+            "pixel": [
+              285.4970899594755,
+              266.01287163879823
+            ]
+          }
+        ],
+        "both_current_RGB_tracks_accepted": true,
+        "confidence_or_geometry_flags_overridden": false,
+        "current_RGB_tracks_accepted": 2,
+        "tracked_stereo_valid": true
+      }
+    ]
+  },
+  "formal_results_available": false,
+  "main_independent_SR": null,
+  "goal_requirements_complete": false
+}

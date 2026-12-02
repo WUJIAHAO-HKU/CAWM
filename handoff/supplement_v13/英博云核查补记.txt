@@ -1,0 +1,13 @@
+2026年11月8日英博云进一步核查
+
+信延和勇祥的Tailscale跳板均可达，但当前SSH身份被拒绝；经跳板的AIMAX/A100连接未建立。因此只能记录为当前访问路径未打通，不能据此判断服务器未开机。
+英博云存在独立于结果重建包的执行资料：
+/root/blockdata/qawm-contact-task2/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11
+/root/blockdata/qawm-contact-task2/opt/qawm-contact
+/root/blockdata/qawm-video-v225
+/root/blockdata/qawm-task2-vdw-eval-v226
+
+本次逐项核对了Figure8（原Figure9）所引用的9个源文件：原录像、belief.jsonl、probe.json及6个时点候选记录。9/9个SHA256均与论文绘图验证清单一致。这部分已有英博云源文件对应关系，不应笼统描述为所有原始资料都在其他电脑。
+发现的v215开发效用试验仍为6/48配置快照；v226记录是接口资格测试；这些记录不能单独证明当前完整128回合实验批次。找到检查点文件也不自动证明其与某个结果批次绑定。
+正文与附录的汇总复算已通过，但目前仍未定位能覆盖全部正式结果的原始运行批次，尤其是Table1、完整消融/预算网格和新增附录QAT/预测窗口的执行绑定。尚未定位不等于服务器上不存在，后续应按批次清单继续匹配。
+本次保留所有数据和执行标志，仅补充目录、源文件哈希与连接状态证据。

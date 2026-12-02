@@ -1,0 +1,26 @@
+{
+  "schema": "qawm-native-local-reference-replay-cpu-v54",
+  "engineering_diagnostic_only": true,
+  "GPU_started": false,
+  "optimizer_updates": 0,
+  "original_failure_step": 169,
+  "native_replay_executed": false,
+  "initial_measured_to_FK_error_m": 3.3901699477734234e-09,
+  "requested_translation_norm_m": 4.340459501703858e-06,
+  "actual_failed_native_tracking_error_m": 0.012612971347505166,
+  "last_native_reference_velocity_max_rad_s": 0.008526234411299072,
+  "local_IK_replay_max_tracking_error_m": 4.211997361217625e-18,
+  "local_IK_replay_max_reference_velocity_rad_s": 0.011213081723138174,
+  "local_IK_replay_final_joints_rad": [
+    0.37132994456184437,
+    -0.546236678921599,
+    -0.45263049641704944,
+    -2.9474155161004334,
+    -0.34953724284936144,
+    2.41625482380716,
+    0.9997974859898807
+  ],
+  "bounds_inactive": true,
+  "conclusion": "Native dynamic articulation tracking failed despite a bounded local IK reference; do not replace IK or weaken the sensor gate on this evidence.",
+  "remaining": "A native replay under the shared GPU lease must establish the contact/servo cause and validate any correction before matched evaluation."
+}

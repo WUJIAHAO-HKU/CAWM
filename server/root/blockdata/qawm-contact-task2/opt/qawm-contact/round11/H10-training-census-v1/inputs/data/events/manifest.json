@@ -1,0 +1,1047 @@
+{
+  "schema": "qawm-RGB-observable-events-v1",
+  "source_dataset_manifest_sha256": "9ecd33180a8ec0f4f684d1764cb09bfce2e0baa678e634621f76c3a19faf3f5c",
+  "source_fit_manifest_sha256": "a2130a36a18d9f903bf47383f910bb0a6fabab6ebc11a63495b20e4e94a48c18",
+  "quality_mask_sha256": "5f166c38beb787c7bbde1fbb8c77fe58a48dedaebfa2c50ba7bd26702faa45db",
+  "declared_robot_CAD_sha256": "a499c5d85762693bcf77d85e0d2e649eab7194e63b84bd7997f89e73885d7624",
+  "source_generator_sha256": "c092ba1bf4c92c0b080a4410b95bcc5476bf60f86aa380ceb388fcd4d7d134a6",
+  "edge_order": [
+    "LO",
+    "RO",
+    "OS"
+  ],
+  "event_order": [
+    "contact",
+    "slip",
+    "visible_separation"
+  ],
+  "episodes": [
+    {
+      "episode_id": "2026111401",
+      "split": "train",
+      "shard": "episode-2026111401-events.pt",
+      "sha256": "8ab61b5692b6cacbcb835907366abfa9ac96e7eb05694369676731e001be6bd5",
+      "source_shard_sha256": "f867383a181afd741351ed9be1163f290eea7b1b1a053bd71636989cdc456039",
+      "observations": 17,
+      "transitions": 16,
+      "counts_positive_negative_unknown": [
+        [
+          [
+            0,
+            0,
+            16
+          ],
+          [
+            0,
+            0,
+            16
+          ],
+          [
+            0,
+            0,
+            16
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            16
+          ],
+          [
+            0,
+            0,
+            16
+          ],
+          [
+            0,
+            0,
+            16
+          ]
+        ],
+        [
+          [
+            0,
+            15,
+            1
+          ],
+          [
+            0,
+            15,
+            1
+          ],
+          [
+            0,
+            14,
+            2
+          ]
+        ]
+      ],
+      "weighted_support": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          3.987854480743408,
+          3.987854480743408,
+          7.0
+        ]
+      ]
+    },
+    {
+      "episode_id": "2026111402",
+      "split": "train",
+      "shard": "episode-2026111402-events.pt",
+      "sha256": "cea7de949f35096cba17952f280a3fd5998aa23eca30ae1ac9e00c10ff6a26f9",
+      "source_shard_sha256": "0bec46f8b27c21d0ccfc3645588b4d5f3d02796583bbf6885f47f5ce06893a7d",
+      "observations": 17,
+      "transitions": 16,
+      "counts_positive_negative_unknown": [
+        [
+          [
+            0,
+            0,
+            16
+          ],
+          [
+            0,
+            0,
+            16
+          ],
+          [
+            0,
+            0,
+            16
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            16
+          ],
+          [
+            0,
+            0,
+            16
+          ],
+          [
+            0,
+            0,
+            16
+          ]
+        ],
+        [
+          [
+            0,
+            14,
+            2
+          ],
+          [
+            0,
+            14,
+            2
+          ],
+          [
+            0,
+            13,
+            3
+          ]
+        ]
+      ],
+      "weighted_support": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.4181239604949951,
+          1.4181239604949951,
+          6.5
+        ]
+      ]
+    },
+    {
+      "episode_id": "2026111403",
+      "split": "train",
+      "shard": "episode-2026111403-events.pt",
+      "sha256": "659178e345cbaebc73bbcab8351ba289d635c71ffbbc94b77579a50c057056ae",
+      "source_shard_sha256": "1aaea45ec7b93fcbdabd9336856bc20ecfa859016b6fc2e9f65393dc4093b4a1",
+      "observations": 17,
+      "transitions": 16,
+      "counts_positive_negative_unknown": [
+        [
+          [
+            0,
+            1,
+            15
+          ],
+          [
+            0,
+            1,
+            15
+          ],
+          [
+            0,
+            0,
+            16
+          ]
+        ],
+        [
+          [
+            0,
+            9,
+            7
+          ],
+          [
+            0,
+            9,
+            7
+          ],
+          [
+            0,
+            7,
+            9
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            16
+          ],
+          [
+            0,
+            0,
+            16
+          ],
+          [
+            0,
+            0,
+            16
+          ]
+        ]
+      ],
+      "weighted_support": [
+        [
+          0.07570455223321915,
+          0.07570455223321915,
+          0.0
+        ],
+        [
+          2.5408987998962402,
+          2.5408987998962402,
+          3.5
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "episode_id": "2026111404",
+      "split": "train",
+      "shard": "episode-2026111404-events.pt",
+      "sha256": "154a7f5de5c93dc3ed4b52fa5fe07dffd632d57acd57907a373ea30f2691258a",
+      "source_shard_sha256": "8be44e617c603f9e05620e7b8fdb0249350609f4aa1f9bedc574d1d40f2ccadd",
+      "observations": 17,
+      "transitions": 16,
+      "counts_positive_negative_unknown": [
+        [
+          [
+            0,
+            0,
+            16
+          ],
+          [
+            0,
+            0,
+            16
+          ],
+          [
+            0,
+            0,
+            16
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            16
+          ],
+          [
+            0,
+            0,
+            16
+          ],
+          [
+            0,
+            0,
+            16
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            16
+          ],
+          [
+            0,
+            0,
+            16
+          ],
+          [
+            0,
+            0,
+            16
+          ]
+        ]
+      ],
+      "weighted_support": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "episode_id": "2026111405",
+      "split": "train",
+      "shard": "episode-2026111405-events.pt",
+      "sha256": "b827065181a38e6f1abc00ae096fb2d0d548395a732f81bc32efebc932bac615",
+      "source_shard_sha256": "30e6c66ae19d22d4e50f1311d769034ceaf39518f631c80439dd1bf694cda967",
+      "observations": 17,
+      "transitions": 16,
+      "counts_positive_negative_unknown": [
+        [
+          [
+            0,
+            0,
+            16
+          ],
+          [
+            0,
+            0,
+            16
+          ],
+          [
+            0,
+            0,
+            16
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            16
+          ],
+          [
+            0,
+            0,
+            16
+          ],
+          [
+            0,
+            0,
+            16
+          ]
+        ],
+        [
+          [
+            0,
+            3,
+            13
+          ],
+          [
+            0,
+            3,
+            13
+          ],
+          [
+            0,
+            2,
+            14
+          ]
+        ]
+      ],
+      "weighted_support": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.40778064727783203,
+          0.40778064727783203,
+          1.0
+        ]
+      ]
+    },
+    {
+      "episode_id": "2026111406",
+      "split": "train",
+      "shard": "episode-2026111406-events.pt",
+      "sha256": "d6bfdb7c5e623e11ac341f57f047ccb738c1470add9a4d2b03729ae8735b2b08",
+      "source_shard_sha256": "1d047a7721554c66f3eed05f99fc6503b31193a081e8d82734e7fe7cb2ee1f6a",
+      "observations": 17,
+      "transitions": 16,
+      "counts_positive_negative_unknown": [
+        [
+          [
+            0,
+            0,
+            16
+          ],
+          [
+            0,
+            0,
+            16
+          ],
+          [
+            0,
+            0,
+            16
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            16
+          ],
+          [
+            0,
+            0,
+            16
+          ],
+          [
+            0,
+            0,
+            16
+          ]
+        ],
+        [
+          [
+            0,
+            3,
+            13
+          ],
+          [
+            0,
+            3,
+            13
+          ],
+          [
+            0,
+            3,
+            13
+          ]
+        ]
+      ],
+      "weighted_support": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.3660091459751129,
+          0.3660091459751129,
+          1.5
+        ]
+      ]
+    },
+    {
+      "episode_id": "2026111407",
+      "split": "train",
+      "shard": "episode-2026111407-events.pt",
+      "sha256": "62a83e75027a281e5d0f87ffd4688ab4b19682c569d56ba077b30a4c942a6960",
+      "source_shard_sha256": "fe4a05a64e500135734fed5e8ccc739e4bf7e64887634f07218904619b40ed95",
+      "observations": 17,
+      "transitions": 16,
+      "counts_positive_negative_unknown": [
+        [
+          [
+            0,
+            0,
+            16
+          ],
+          [
+            0,
+            0,
+            16
+          ],
+          [
+            0,
+            0,
+            16
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            16
+          ],
+          [
+            0,
+            0,
+            16
+          ],
+          [
+            0,
+            0,
+            16
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            16
+          ],
+          [
+            0,
+            0,
+            16
+          ],
+          [
+            0,
+            0,
+            16
+          ]
+        ]
+      ],
+      "weighted_support": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "episode_id": "2026111408",
+      "split": "train",
+      "shard": "episode-2026111408-events.pt",
+      "sha256": "507a11610f0d576aaa0e62af1605dd242ad0de77a8bd7b222f2289427402a1f8",
+      "source_shard_sha256": "42578b5fddd2d20d3c0a5adf086498ec50fbdd6664264e55da062c0b42df3878",
+      "observations": 17,
+      "transitions": 16,
+      "counts_positive_negative_unknown": [
+        [
+          [
+            0,
+            0,
+            16
+          ],
+          [
+            0,
+            0,
+            16
+          ],
+          [
+            0,
+            0,
+            16
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            16
+          ],
+          [
+            0,
+            0,
+            16
+          ],
+          [
+            0,
+            0,
+            16
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            16
+          ],
+          [
+            0,
+            0,
+            16
+          ],
+          [
+            0,
+            0,
+            16
+          ]
+        ]
+      ],
+      "weighted_support": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "episode_id": "2026111411",
+      "split": "train",
+      "shard": "episode-2026111411-events.pt",
+      "sha256": "3ba9419e9b59ab0f6846e83eadd8723bdb22baec57238a4818584b00765dc991",
+      "source_shard_sha256": "7f487bb2429f533960bae0b15f9e999a1300144e9ae524e27c8aa0c323aee3a6",
+      "observations": 17,
+      "transitions": 16,
+      "counts_positive_negative_unknown": [
+        [
+          [
+            0,
+            6,
+            10
+          ],
+          [
+            0,
+            6,
+            10
+          ],
+          [
+            0,
+            4,
+            12
+          ]
+        ],
+        [
+          [
+            0,
+            16,
+            0
+          ],
+          [
+            0,
+            16,
+            0
+          ],
+          [
+            0,
+            16,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            16
+          ],
+          [
+            0,
+            0,
+            16
+          ],
+          [
+            0,
+            0,
+            16
+          ]
+        ]
+      ],
+      "weighted_support": [
+        [
+          0.5379153490066528,
+          0.5379153490066528,
+          2.0
+        ],
+        [
+          5.740747451782227,
+          5.740747451782227,
+          8.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "episode_id": "2026111412",
+      "split": "train",
+      "shard": "episode-2026111412-events.pt",
+      "sha256": "2e4a0a01a89f95ece58f60fe1579baeca8eeab145ed2b8826843172ae47430ea",
+      "source_shard_sha256": "0c6f2bd56b64d490ef85ea85fe078673f049ce02c0edb82db28cf84c66e255ac",
+      "observations": 17,
+      "transitions": 16,
+      "counts_positive_negative_unknown": [
+        [
+          [
+            0,
+            16,
+            0
+          ],
+          [
+            0,
+            16,
+            0
+          ],
+          [
+            0,
+            16,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            16,
+            0
+          ],
+          [
+            0,
+            16,
+            0
+          ],
+          [
+            0,
+            16,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            16
+          ],
+          [
+            0,
+            0,
+            16
+          ],
+          [
+            0,
+            0,
+            16
+          ]
+        ]
+      ],
+      "weighted_support": [
+        [
+          8.926178932189941,
+          8.926178932189941,
+          8.0
+        ],
+        [
+          7.231760025024414,
+          7.231760025024414,
+          8.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "episode_id": "2026111413",
+      "split": "train",
+      "shard": "episode-2026111413-events.pt",
+      "sha256": "6da4d5580c91ff954470f03d840ba238024763451cae5bf89c8bf74cc035cb0b",
+      "source_shard_sha256": "7fa1c8d85de53ab5467fc79da6f60dd70f6c165a52d67e3b1d0326cad643c797",
+      "observations": 17,
+      "transitions": 16,
+      "counts_positive_negative_unknown": [
+        [
+          [
+            0,
+            4,
+            12
+          ],
+          [
+            0,
+            4,
+            12
+          ],
+          [
+            0,
+            3,
+            13
+          ]
+        ],
+        [
+          [
+            0,
+            6,
+            10
+          ],
+          [
+            0,
+            6,
+            10
+          ],
+          [
+            0,
+            5,
+            11
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            16
+          ],
+          [
+            0,
+            0,
+            16
+          ],
+          [
+            0,
+            0,
+            16
+          ]
+        ]
+      ],
+      "weighted_support": [
+        [
+          0.49174919724464417,
+          0.49174919724464417,
+          1.5
+        ],
+        [
+          2.508025646209717,
+          2.508025646209717,
+          2.5
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "episode_id": "2026111414",
+      "split": "train",
+      "shard": "episode-2026111414-events.pt",
+      "sha256": "d9fc00bac2f652eacd4d2040dc918c359ceef982371e96d595afa8d00c3126bf",
+      "source_shard_sha256": "50831155c2e5c4e3c737f08f5a345c35fd4ae24e8cb2cedcec24369caa9355f1",
+      "observations": 17,
+      "transitions": 16,
+      "counts_positive_negative_unknown": [
+        [
+          [
+            0,
+            15,
+            1
+          ],
+          [
+            0,
+            15,
+            1
+          ],
+          [
+            0,
+            14,
+            2
+          ]
+        ],
+        [
+          [
+            0,
+            7,
+            9
+          ],
+          [
+            0,
+            7,
+            9
+          ],
+          [
+            0,
+            6,
+            10
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            16
+          ],
+          [
+            0,
+            0,
+            16
+          ],
+          [
+            0,
+            0,
+            16
+          ]
+        ]
+      ],
+      "weighted_support": [
+        [
+          7.812788963317871,
+          7.812788963317871,
+          7.0
+        ],
+        [
+          1.8682270050048828,
+          1.8682270050048828,
+          3.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    }
+  ],
+  "ground_truth_used": false,
+  "future_frames_used": false,
+  "input_to_model": false,
+  "temporal_semantics": "event[t]targetfromobs[t]->obs[t+1],causalatlabeltimet+1;nevertargetinputtoimaginationt",
+  "contact_or_slip_positives_fabricated": false,
+  "contact_slip_positive_support": "Noautomaticpositivesfromsubpixelproximity; near-interfacecontact/slipunknown",
+  "visible_separation_semantics": "Image-supportednear/unresolvedtoresolvedgapwithoutwardrelativemotion,nottruephysicaldetachment",
+  "uncertainty_margin": "Conservativedeclared8-degreeorientationambiguity+3pixel-derivedpositionmargin;notcalibratedtrue3Duncertainty",
+  "counts_positive_negative_unknown": [
+    [
+      [
+        0,
+        42,
+        150
+      ],
+      [
+        0,
+        42,
+        150
+      ],
+      [
+        0,
+        37,
+        155
+      ]
+    ],
+    [
+      [
+        0,
+        54,
+        138
+      ],
+      [
+        0,
+        54,
+        138
+      ],
+      [
+        0,
+        50,
+        142
+      ]
+    ],
+    [
+      [
+        0,
+        35,
+        157
+      ],
+      [
+        0,
+        35,
+        157
+      ],
+      [
+        0,
+        32,
+        160
+      ]
+    ]
+  ],
+  "two_class_supervision_ready": [
+    [
+      false,
+      false,
+      false
+    ],
+    [
+      false,
+      false,
+      false
+    ],
+    [
+      false,
+      false,
+      false
+    ]
+  ],
+  "visual_attachment_semantics": "weight0.5 causal ANY-finger visual co-motion bag; unknown finger identities retained"
+}

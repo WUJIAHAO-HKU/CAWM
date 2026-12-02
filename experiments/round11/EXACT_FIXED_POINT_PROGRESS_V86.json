@@ -1,0 +1,113 @@
+{
+  "epoch": 1793653633.3283224,
+  "phase": "complete_model_fused_prediction",
+  "pid": 592565,
+  "live": true,
+  "rows": [
+    {
+      "frame": 0,
+      "batch": 1,
+      "horizon": 1,
+      "tensors": 111,
+      "all_forward_tensors_bitwise_equal": true,
+      "changed_float_tensors": [],
+      "numerical_comparison_passed": true,
+      "failed": [],
+      "baseline_engineering_s": 4.733479529619217,
+      "fused_engineering_s": 12.693184927105904
+    },
+    {
+      "frame": 0,
+      "batch": 16,
+      "horizon": 5,
+      "tensors": 351,
+      "all_forward_tensors_bitwise_equal": true,
+      "changed_float_tensors": [],
+      "numerical_comparison_passed": true,
+      "failed": [],
+      "baseline_engineering_s": 13.926003456115723,
+      "fused_engineering_s": 19.834957614541054
+    },
+    {
+      "frame": 45,
+      "batch": 1,
+      "horizon": 1,
+      "tensors": 111,
+      "all_forward_tensors_bitwise_equal": true,
+      "changed_float_tensors": [],
+      "numerical_comparison_passed": true,
+      "failed": [],
+      "baseline_engineering_s": 2.629897452890873,
+      "fused_engineering_s": 3.500992387533188
+    },
+    {
+      "frame": 45,
+      "batch": 16,
+      "horizon": 5,
+      "tensors": 351,
+      "all_forward_tensors_bitwise_equal": true,
+      "changed_float_tensors": [],
+      "numerical_comparison_passed": true,
+      "failed": [],
+      "baseline_engineering_s": 73.50006605684757,
+      "fused_engineering_s": 97.0875156968832
+    },
+    {
+      "frame": 75,
+      "batch": 1,
+      "horizon": 1,
+      "tensors": 111,
+      "all_forward_tensors_bitwise_equal": true,
+      "changed_float_tensors": [],
+      "numerical_comparison_passed": true,
+      "failed": [],
+      "baseline_engineering_s": 2.6331950798630714,
+      "fused_engineering_s": 4.874863646924496
+    },
+    {
+      "frame": 75,
+      "batch": 16,
+      "horizon": 5,
+      "tensors": 351,
+      "all_forward_tensors_bitwise_equal": true,
+      "changed_float_tensors": [],
+      "numerical_comparison_passed": true,
+      "failed": [],
+      "baseline_engineering_s": 46.16958659887314,
+      "fused_engineering_s": 91.46432516723871
+    },
+    {
+      "frame": 120,
+      "batch": 1,
+      "horizon": 1,
+      "tensors": 111,
+      "all_forward_tensors_bitwise_equal": true,
+      "changed_float_tensors": [],
+      "numerical_comparison_passed": true,
+      "failed": [],
+      "baseline_engineering_s": 2.625982202589512,
+      "fused_engineering_s": 3.5137228965759277
+    }
+  ],
+  "steady": null,
+  "stats": {
+    "calls": 2151,
+    "friction_iterations": 34416,
+    "normal_iterations": 24081,
+    "friction_exact_exits": 0,
+    "normal_exact_exits": 1317,
+    "inference_only": true,
+    "complete_carried_state": [
+      "velocity",
+      "omega",
+      "normal_impulse",
+      "tangent_impulse",
+      "valid_all"
+    ],
+    "unchanged_original_update_bytecode_schema_verified": true,
+    "comparison": "exact equality; no tolerance",
+    "original_iteration_upper_bounds_retained": true,
+    "training_gradient_path_changed": false
+  },
+  "error": null
+}

@@ -1,0 +1,41 @@
+{
+  "schema": "qawm-neural-observer-state-repair-v1",
+  "architecture": "qawm-contact-full-neural-visual-graph-state-v5",
+  "predecessor": "qawm-contact-full-neural-visual-graph-context-v3",
+  "neural_parameter_keys_shapes_unchanged": true,
+  "all_NN_and_full_physical_planner_modules_retained": true,
+  "goal": {
+    "source": "per-view neural RGB goal pixels/visibility plus declared static marker/support height; no goalXY supplied",
+    "plane_z": "public support_plane_z_m +0.15um",
+    "physical_COM_z": "marker_intersection_z +known_half_side -0.15um",
+    "visibility_gate": 0.5,
+    "max_used_view_reprojection_px": 3.0,
+    "min_ray_plane_incidence_deg": 1.0,
+    "condition_ratio_min": 1e-05,
+    "used_views": "all declared visible views; no cherry-picked view on conflict",
+    "history": "retain previously valid static goal without appearance-driven decay only while support-plane prior unchanged; reset at episode boundary"
+  },
+  "object_velocity": {
+    "measurement": "difference between last two fresh neural COM observations divided by actual elapsed steps*dt",
+    "retained_on_missing": "last estimate retained numerically but current velocity evidence false",
+    "reacquisition": "requires current fresh geometry, a prior measurement, and still-valid previous object state; long-lost reacquisition remains invalid until evidence re-established"
+  },
+  "orientation": "last fresh quaternion and its real elapsed steps used for angular velocity; same24cube symmetry alignment",
+  "not_changed": [
+    "CNN/context/ROI/GRU/4node2roundgraph",
+    "6DoF physics+load-aware residual",
+    "full MPPI",
+    "stereo3px,positive depth,parallax thresholds",
+    "camera/data/rawshards/NNweights"
+  ],
+  "training_supervision_bug": "fixed: rawRGB-visible without supported COM is unknown for visibility; absent rawRGB region retains weaknegative; coordinates still fit-supported physicalCOM",
+  "qualification": false,
+  "optimizer_updates": 0,
+  "pixel_geometry": {
+    "objective": "equal-variance pixel reprojection SSE, not equal world-ray distance",
+    "initializer": "unchanged native triangulation",
+    "fixed_GN_iterations": 5,
+    "candidate_acceptance": "non-increasing original image reprojection SSE",
+    "gates": "original3px max reprojection/positive depth/parallax/conditioning, against original NN pixels; no pseudo-measurement reprojection"
+  }
+}

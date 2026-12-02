@@ -1,0 +1,73 @@
+{
+  "schema": "qawm-rgb-cuboid-fit-v1",
+  "source_dataset_manifest_sha256": "9bc1df685c62f95506f2cb798983d1ed6de58c7638c657ef1c982f0a3bf0d4c4",
+  "fitter_sha256": "840bacad43fabd1f5cd76c6f5dbd3df0ecffc802e946fdca0b5ff55a456d81f9",
+  "robot_cad_sha256": "a499c5d85762693bcf77d85e0d2e649eab7194e63b84bd7997f89e73885d7624",
+  "robot_kinematics_sha256": "5a9cb15095e624685ce3982f4c953943225162066dce1c94010ea6784f104a97",
+  "known_edge_m": 5e-05,
+  "ground_truth_used": false,
+  "future_frames_used": false,
+  "position_semantics": "rgb_fitted_physical_center",
+  "measurement_semantics": "current-frame algorithmic RGB/CAD sensor; COM original from projected centre; q is estimate, not supervision",
+  "online_full_loop_latency_validated": false,
+  "orientation_qualified": false,
+  "episodes": [
+    {
+      "episode_id": "202610601",
+      "split": "train",
+      "shard": "episode-202610601-labels.pt",
+      "sha256": "a3e1fa68cc47902451eae5b017a1f356d71c55aaa97398d4cfca8938a1b614a5",
+      "source_shard_sha256": "552985dcea14914be139e789f6dba9498ec6e874b9880f3acd2bce337e501c20",
+      "measurement_cache": "episode-202610601-sensor.json",
+      "measurement_cache_sha256": "fe1f728b0451fec3693de90bba46fbc6bba2cc591a21ba02a67980c3fd089c9b",
+      "report": "episode-202610601-fit-report.json",
+      "report_sha256": "cc7c646cdf6ffe5aaa98a6a62b47fdcb7d8c32e120399518bf92de8083ec210d",
+      "accepted": 0,
+      "frames": 33
+    },
+    {
+      "episode_id": "202610602",
+      "split": "train",
+      "shard": "episode-202610602-labels.pt",
+      "sha256": "f5e0da4b596d760c5e517bbf849b8276008b9b05b3a7f286d23e7a0ce97123b5",
+      "source_shard_sha256": "36c9264c2fcc8edebd3742adbaca07d7f1f97e3035ea93f456cced9549880cec",
+      "measurement_cache": "episode-202610602-sensor.json",
+      "measurement_cache_sha256": "ba69fd4ab4b0f943d17e59fadfba638da38373acfdc30cfed73b48a15da82472",
+      "report": "episode-202610602-fit-report.json",
+      "report_sha256": "c6c8baf1901cc7cf1839fa2675ad2f735522d2c247fa41ae2417910db87dc343",
+      "accepted": 0,
+      "frames": 20
+    },
+    {
+      "episode_id": "202610603",
+      "split": "train",
+      "shard": "episode-202610603-labels.pt",
+      "sha256": "52ab68d12b27692f56fcd4e7cc1a79edf2ea3c21e9f87f0df3f459ff559cabd4",
+      "source_shard_sha256": "816fd43fb6bf1030eeeb2474fd3f7efe8b163fc551ce648833f23116addebbb5",
+      "measurement_cache": "episode-202610603-sensor.json",
+      "measurement_cache_sha256": "f2993d5c7b6a51db4c96e9bb7bb7055107b916ade549675e0661fc1046d58a5f",
+      "report": "episode-202610603-fit-report.json",
+      "report_sha256": "b93ee128d35d61326dd8816102476413cfcef8bdb51f3b5ad7b7fe4b9141c5e0",
+      "accepted": 0,
+      "frames": 33
+    },
+    {
+      "episode_id": "202610604",
+      "split": "train",
+      "shard": "episode-202610604-labels.pt",
+      "sha256": "f61f4e2e72f0d21ab1e23ee5ea0ea397139d8874dbc9b3794d39f5f05ffd1625",
+      "source_shard_sha256": "d2770280ed3d0b6b95254e105cfc1cf21f80ab51837bc90f4ee0718ce41ba66b",
+      "measurement_cache": "episode-202610604-sensor.json",
+      "measurement_cache_sha256": "d46b480e849676dc6ae7b73f00c7759229fd3fe9330b4cc5e345d9cd61e0a41d",
+      "report": "episode-202610604-fit-report.json",
+      "report_sha256": "3451cab1a83fa402c6250941d8d6ecd6e717db415891b9ab4347e85b9b743142",
+      "accepted": 0,
+      "frames": 15
+    }
+  ],
+  "camera_condition_sha256": "7142e70e8bf69529ef11b7c708c4fe40c1115b7474b3f55a34b15708816502db",
+  "full_native_condition_sha256": "a029561d56524fa8c1d85ba27eda13ffeec05dc4b650356f64674167d7148da8",
+  "data_admission_contract_sha256": "3f0cc9c6cf251715fa3b1080930a292e66b93c45ea3f32e313038a11cc4cbaf3",
+  "metadata_binding_source_sha256": "3b6c9393d0e6f5efde6efc59ecd0170b933f81715e42630e96b82d1de17192ad",
+  "prefix_reports_reused_without_refit": true
+}

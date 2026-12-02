@@ -1,0 +1,26 @@
+{
+  "schema": "qawm-native-QAT-package-blueprint-v48",
+  "epoch": 1793640226.9232717,
+  "package": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-QAT-deployment-v48",
+    "sha256": "ab1edc0e13d93200524de643b71fa2b50eee70c5a6d80244a5a99317eb6f7505"
+  },
+  "accepts_complete_QAT_recipes": [
+    "ordinary",
+    "contact"
+  ],
+  "accepts_train_calibrated_zero_update_PTQ": true,
+  "profiles": [
+    "FP16",
+    "W8A8"
+  ],
+  "same_H5_K16_I1_search_budget": true,
+  "shared_weight_profile_setter_explicit": true,
+  "original_success_metric_and_physics_unchanged": true,
+  "no_trial_launched": true,
+  "true_integer_engine": false,
+  "scope": "Actual PyTorch FP16 GEMMs or W8A8 fake-quantized neural rollout, with original FP32 physical state/score and existing internalFP64 QPs",
+  "checkpoint_requirement": "Completed300paired QAT commits, or explicit zero-update calibrated PTQ; reject untrained engineering packages",
+  "source_transfer_and_real_checkpoint_qualification_pending": true,
+  "formal_SR": null
+}

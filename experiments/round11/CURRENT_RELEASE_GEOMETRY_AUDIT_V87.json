@@ -1,0 +1,161 @@
+{
+  "scope": "Offline development audit, never model input",
+  "source": "139         self.source_center=self.np.asarray(self.last_diagnostic['object_position_m']).copy()\n140         self.goal_center=self.env.source_position_m+self.np.asarray(self.env.cfg.target_offset_m)\n144         return dict(goal_center_m=self.goal_center.tolist(),source_center_m=self.source_center.tolist(),",
+  "files": [
+    "native/runtime-proxy-audit.json",
+    "native/effective-physics.json",
+    "native/STATIC_NATIVE_PROPERTIES.json",
+    "native/bridge-bindings.json",
+    "native/2026112101/private-initial-geometry.json",
+    "native/2026112101/literal-reset.json",
+    "native/2026112101/private-initial-diagnostic.json"
+  ],
+  "public_control": 218,
+  "public_audit": {
+    "visual_task_potential": {
+      "schema": "qawm-predicted-visual-terminal-task-score-release-v39",
+      "settings": {
+        "distance_scale_m": 5e-05,
+        "goal_xy_scale_m": 5e-06,
+        "lift_scale_m": 2e-05,
+        "release_clearance_m": 2e-05,
+        "transport_xy_scale_m": 2.5e-05,
+        "goal_weight": 2.0,
+        "reach_weight": 1.0,
+        "lift_weight": 1.0,
+        "release_weight": 0.25,
+        "goal_xy_tolerance_m": 5e-06,
+        "support_gap_tolerance_m": 5e-07,
+        "penetration_tolerance_m": 1e-07,
+        "support_transition_scale_m": 5e-07
+      },
+      "source_sha256": "d4bba4c8de4686142dbd2bc1c52245bca078ab903f7fe615545ec60a2324ea13",
+      "neural_architecture_or_weights_changed": false,
+      "learned_reward_retained": true,
+      "scripted_action_generator": false,
+      "simulator_state_or_outcomes_used": false,
+      "training_supervision_changed": false,
+      "formal_evaluation_qualified": false,
+      "change": "Smooth target/support-region membership suppresses grasp-reaching cost after predicted supported placement",
+      "last_terminal_components": {
+        "goal": [
+          -0.21281801164150238
+        ],
+        "reach": [
+          -0.009406963363289833
+        ],
+        "lift": [
+          0.0
+        ],
+        "release": [
+          0.2401512861251831
+        ],
+        "predicted_goal_distance_m": [
+          5.61383558306261e-06
+        ],
+        "predicted_mean_finger_gap_m": [
+          4.37733979197219e-05
+        ],
+        "predicted_minimum_finger_gap_m": [
+          4.377289587864652e-05
+        ],
+        "predicted_lift_height_m": [
+          0.0
+        ],
+        "predicted_goal_xy_m": [
+          5.61383558306261e-06
+        ],
+        "predicted_support_membership": [
+          1.0
+        ],
+        "predicted_completed_region_membership": [
+          0.9850412011146545
+        ]
+      }
+    },
+    "support_RGB_geometry": [
+      {
+        "orientation_independent_cube_lower_bound": true,
+        "known_support_footprint": [
+          true
+        ],
+        "raw_center_height_above_support_m": [
+          3.0768365832045674e-05
+        ],
+        "raw_lower_bound_violation_m": [
+          0.0
+        ],
+        "current_RGB_correction_applied": [
+          false
+        ],
+        "accepted_vertical_correction_m": [
+          0.0
+        ],
+        "constrained_reprojection_error_px": [
+          [
+            0.533446729183197,
+            0.15866240859031677
+          ]
+        ],
+        "maximum_reprojection_error_px": 10.0,
+        "contact_or_visibility_truth_used": false,
+        "geometry_valid_flags_promoted": false
+      }
+    ],
+    "geometry_acceptance": {
+      "schema": "qawm-explicit-reprojection-acceptance-v1",
+      "max_object_reprojection_px": 10.0,
+      "source_sha256": "a62880b6ed44c0f897da0a18bbe3b8de6d16432c32d7425e75985734c3c93a41",
+      "original_coordinate_solver_and_iterations_retained": true,
+      "validity_recomputed_by_original_solver": true,
+      "positive_depth_parallax_conditioning_finiteness_and_visibility_checks_retained": true,
+      "neural_parameters_or_physics_solver_changed": false,
+      "goal_plane_tolerance_changed": false
+    },
+    "contact_consistent_RGB_observer": [
+      {
+        "rejected_current_RGB_pose": [
+          [
+            false
+          ]
+        ],
+        "estimated_CAD_gaps_m": [
+          [
+            2.7936937840422615e-05,
+            2.2181840904522687e-05,
+            5.631445674225688e-06
+          ]
+        ],
+        "previous_evidence_present": true,
+        "tracker_anchor_invalidated": false
+      }
+    ],
+    "oriented_support_observation": [
+      {
+        "correction_applied": [
+          false
+        ],
+        "orientation_extent_m": [
+          2.5136905605904758e-05
+        ],
+        "required_height_correction_m": [
+          0.0
+        ],
+        "constrained_reprojection_px": [
+          [
+            0.533446729183197,
+            0.15866240859031677
+          ]
+        ],
+        "original_fresh": [
+          true
+        ],
+        "known_support_footprint": [
+          true
+        ]
+      }
+    ],
+    "returned_score": 4.1307759284973145,
+    "returned_feasible": true
+  }
+}

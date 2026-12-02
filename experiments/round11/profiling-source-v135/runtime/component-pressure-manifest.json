@@ -1,0 +1,19 @@
+{
+  "scope": "v3 base40 unchanged plus optional host-triggered bounded feasibility repair; already feasible baseline rows preserved",
+  "parent_manifest_sha256": "c1320e2c30c8a739cf5df8adb8d8cca229a58a20ab328bdcef6d4bb7a7de5e94",
+  "extra_coupled_budget": 64,
+  "repair": "same-resultant minL2 pressure with existing-T lower bounds, otherwise total normal/disk projection; no extra optimization or preload",
+  "strict_default": true,
+  "invalid_nonstrict": "finite placeholders and AND across microstep last_physics_feasible; horizon mask caller responsibility",
+  "files": {
+    "contact_math_kernel.py": "08fc79958bedc70de0fee2f199bcfca3507a37fae4540b47f9889f6d0ec83a42",
+    "coupled_repair.py": "44a74d569ce3fc951314182f8a7f2dbbffd0e473f285a9ea7b9d93f1e399c87b",
+    "cuda_graph_kernel.py": "0b85dd5b20de6f6416176a1c73c3e2e01579c26b84737959edf313f85ba0daf3",
+    "fast_predictor.py": "6a204b611ee21d093e08c0113b37cc03ce2d322dccda1aa15068cea3abed1db1",
+    "implicit_drive.py": "0d31fe6599abb6085944ca4079b642cc710f4ab377fbb63a2cdad0c081010315",
+    "pressure_lower_bound.py": "9b513a353818d4cdddac646a3d5ecf9405395f2c5da950d464f0349a1d34ee44",
+    "pressure_selection.py": "5ac6b9d513f056f003c58b90f1eeef7732d7ff5f3af57a6308fc72bdc1b16c1c",
+    "tiny_qp_tensors.py": "b12715c33b0850c5075984a940c05180a113baceaa00fa43524f470a685b4fe2"
+  },
+  "capture_fix": "Use immutable device constant cache prewarmed outside CUDA capture; no numerical/force/objective changes"
+}

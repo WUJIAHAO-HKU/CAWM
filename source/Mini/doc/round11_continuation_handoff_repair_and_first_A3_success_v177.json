@@ -1,0 +1,185 @@
+{
+  "time_Asia_Shanghai": "2026-11-03T23:48:27.509711+08:00",
+  "repair": {
+    "epoch": 1793720745.5942683,
+    "pid": 675633,
+    "previous_error": "KeyError('command')",
+    "correction": "Read exact adopted argv from immutable handoff receipt; preserve teacher and every numerical/training setting",
+    "old_source_sha256": "dc4e8629049751af7363f02d1c6fbddc4fdd775c2147ae11cf5d77421c005c1a",
+    "new_source_sha256": "891b7090bb465a72d5b8cd3e1a946ceb4f49d9fcc89ca437dcb4e85231f61a50"
+  },
+  "training": {
+    "epoch": 1793720850.57761,
+    "owner": {
+      "phase": "running_float",
+      "worker_pid": 675662,
+      "error": null,
+      "variant": "M0",
+      "H": 1
+    },
+    "actual": {
+      "phase": "backward",
+      "phase_updates": {
+        "grounding": 0,
+        "H1": 109,
+        "H5": 100,
+        "H10": 100
+      },
+      "actual_optimizer_updates_this_block": 9,
+      "elapsed_s": 91.72133737802505,
+      "error": null,
+      "last_gradient_evidence": {
+        "vision": {
+          "tensors": 14,
+          "nonzero_gradient_tensors": 14,
+          "changed_tensors": 14,
+          "gradient_abs_max": 32.62934494018555
+        },
+        "graph": {
+          "tensors": 36,
+          "nonzero_gradient_tensors": 36,
+          "changed_tensors": 36,
+          "gradient_abs_max": 4.224239826202393
+        },
+        "fusion": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 1.1191184520721436
+        },
+        "posterior": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 0.6224924325942993
+        },
+        "imagination": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 1.2167880535125732
+        },
+        "contact_head": {
+          "tensors": 2,
+          "nonzero_gradient_tensors": 2,
+          "changed_tensors": 2,
+          "gradient_abs_max": 2.5202019214630127
+        },
+        "event_head": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 5.564647674560547
+        },
+        "reward_head": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 6.137929916381836
+        },
+        "uncertainty_head": {
+          "tensors": 2,
+          "nonzero_gradient_tensors": 2,
+          "changed_tensors": 2,
+          "gradient_abs_max": 0.0008994778618216515
+        },
+        "residual_head": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 0.4111485183238983
+        },
+        "orientation_head": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 31.3798885345459
+        },
+        "visibility_head": {
+          "tensors": 2,
+          "nonzero_gradient_tensors": 2,
+          "changed_tensors": 2,
+          "gradient_abs_max": 0.0024275549221783876
+        },
+        "node_roi_project": {
+          "tensors": 2,
+          "nonzero_gradient_tensors": 2,
+          "changed_tensors": 2,
+          "gradient_abs_max": 2.1113529205322266
+        },
+        "edge_roi_project": {
+          "tensors": 2,
+          "nonzero_gradient_tensors": 2,
+          "changed_tensors": 2,
+          "gradient_abs_max": 0.7324053645133972
+        },
+        "node_prior": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 0.2880614101886749
+        },
+        "edge_prior": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 0.13478219509124756
+        },
+        "measurement_visibility_head": {
+          "tensors": 2,
+          "nonzero_gradient_tensors": 2,
+          "changed_tensors": 2,
+          "gradient_abs_max": 0.038044266402721405
+        },
+        "residual_load_adapter": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 9.049468994140625
+        }
+      }
+    },
+    "worker_log": ""
+  },
+  "formal": {
+    "M0": {
+      "completed": 1,
+      "successes": 0,
+      "outcome": "task_timeout",
+      "controls": 300
+    },
+    "A3": {
+      "completed": 1,
+      "successes": 1,
+      "task_controls": 110,
+      "observation_controls": 10,
+      "xy_error_um": 7.538991563073545,
+      "primary_xy10": true,
+      "secondary_xy5": false,
+      "residual_off_ablation_not_M0": true
+    },
+    "A1": {
+      "running": true,
+      "controls_at_check": 89
+    },
+    "A2": {
+      "technical_failure": "OSError EIO writing status at control15",
+      "completed_valid_trials": 0,
+      "retry_required": true
+    }
+  },
+  "QAT": {
+    "ordinary": 169,
+    "contact": 169,
+    "checkpoint_saved": true,
+    "scheduled_after_float_blocks": true
+  },
+  "monitor_fix": "Count public-stop success after exact10 observation controls;300 is timeout not required trial length. Existing failure retained.",
+  "publisher_restart": {
+    "old_pid": 48515,
+    "old_live": false,
+    "epoch": 1793720871.755795,
+    "new_pid": 11243
+  },
+  "formal_cohort_SR": null
+}

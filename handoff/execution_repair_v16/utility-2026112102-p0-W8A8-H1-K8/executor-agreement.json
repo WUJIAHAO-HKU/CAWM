@@ -1,0 +1,856 @@
+{
+  "phase": "accepted",
+  "reference_wall_s": 49.2477747220546,
+  "reference_workspace_released_before_accelerated": true,
+  "reference_memory_before_release": {
+    "allocated": 18664448,
+    "reserved": 54525952
+  },
+  "memory_after_reference_release": {
+    "allocated": 18573312,
+    "reserved": 29360128
+  },
+  "accelerated_wall_s": 49.43843386694789,
+  "max_action_difference": 0.0,
+  "candidate_and_mean_feasibility_equal": true,
+  "reference_error": null,
+  "accelerated_error": null,
+  "reference_record": {
+    "optimizer": "MPPI",
+    "budget": {
+      "horizon": 1,
+      "candidates": 8,
+      "iterations": 1,
+      "noise_std": 0.35,
+      "temperature": 1.0,
+      "discount": 0.99,
+      "profile": "W8A8"
+    },
+    "mode": "hybrid",
+    "iterations": [
+      {
+        "iteration": 0,
+        "proposals": [
+          [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          [
+            [
+              0.10367827117443085,
+              0.4284558892250061,
+              -0.22252725064754486,
+              0.09451466798782349,
+              -0.08414748311042786
+            ]
+          ],
+          [
+            [
+              0.11189492791891098,
+              -0.32160860300064087,
+              -0.20892171561717987,
+              0.2709946632385254,
+              0.07901047170162201
+            ]
+          ],
+          [
+            [
+              -0.3381862938404083,
+              -0.4383029639720917,
+              0.07190223783254623,
+              0.01199625339359045,
+              -0.01842709258198738
+            ]
+          ],
+          [
+            [
+              -0.008383718319237232,
+              0.13590262830257416,
+              -0.1913912445306778,
+              -0.0018578810850158334,
+              -0.04145851731300354
+            ]
+          ],
+          [
+            [
+              -0.25923290848731995,
+              -0.10263200104236603,
+              0.15306346118450165,
+              -0.22697234153747559,
+              0.32646721601486206
+            ]
+          ],
+          [
+            [
+              -0.5158697962760925,
+              -0.40489569306373596,
+              -0.27730393409729004,
+              0.4935850203037262,
+              -0.3780079483985901
+            ]
+          ],
+          [
+            [
+              0.1431661993265152,
+              -0.14047648012638092,
+              -0.4467860162258148,
+              0.20730215311050415,
+              -0.24895671010017395
+            ]
+          ]
+        ],
+        "scores": [
+          -10.800814628601074,
+          -10.786149024963379,
+          -10.788342475891113,
+          -10.795079231262207,
+          -10.788456916809082,
+          -10.810444831848145,
+          -10.777632713317871,
+          -10.774710655212402
+        ],
+        "feasible": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "feasible_count": 8,
+        "weights": [
+          0.031190678477287292,
+          0.11838943511247635,
+          0.09697774797677994,
+          0.052549876272678375,
+          0.09597358107566833,
+          0.01299073826521635,
+          0.2568652927875519,
+          0.3350626826286316
+        ],
+        "updated_nominal_sequence": [
+          [
+            -0.0833575651049614,
+            -0.14285926520824432,
+            -0.28013837337493896,
+            0.231217622756958,
+            -0.1835193634033203
+          ]
+        ],
+        "search_bank": 0
+      }
+    ],
+    "analytic_task_controller": false,
+    "best_sample_substitution": false,
+    "importance_correction": "matching stationary AR1 Gaussian reference likelihood ratio",
+    "bounded_sampling": "projected Gaussian perturbations",
+    "qualification_scope": "frozen_current_independent_evaluation_v199",
+    "proposal_distribution": {
+      "temporal_correlation": 0.8,
+      "marginal_noise_std_source": "unchanged MPPI budget",
+      "covariance": "sigma^2*rho^abs(t-s), independent control dimensions",
+      "full_rank": true,
+      "importance_correction": "matching stationary AR1 Gaussian reference likelihood ratio",
+      "action_bounds": "same projected-Gaussian approximation as the baseline",
+      "task_directions_or_action_scripts": false,
+      "NN_or_physical_modules_removed": false,
+      "source_sha256": "813544c6a7f6dc013656284e9c1ebdbb8afee5757882def8c6a96b79c3073c74",
+      "development_only": true
+    },
+    "returned_sequence": [
+      [
+        -0.0833575651049614,
+        -0.14285926520824432,
+        -0.28013837337493896,
+        0.231217622756958,
+        -0.1835193634033203
+      ]
+    ],
+    "returned_score": -10.783208847045898,
+    "returned_feasible": true,
+    "returned_mean_re_evaluated": true,
+    "horizon": 1,
+    "candidates": 8,
+    "iterations_count": 1,
+    "outcome": "plan_ready",
+    "first_action": [
+      -0.0833575651049614,
+      -0.14285926520824432,
+      -0.28013837337493896,
+      0.231217622756958,
+      -0.1835193634033203
+    ],
+    "bounded_search_restart": {
+      "maximum_restarts": 1,
+      "trigger": "no_feasible_candidates",
+      "restart": "clear optimizer warm sequence; retain the caller RNG state and draw a fresh AR1 catalogue",
+      "same_complete_model_and_constraints": true,
+      "task_action_template": false,
+      "forced_hold_or_action_fallback": false,
+      "actual_extra_candidate_and_rollout_work_recorded": true,
+      "development_only": true,
+      "source_sha256": "91a4cd2b61be081c0f4acd6ab29084b59a2c752371cd3e02780dd99a8cfce7c4",
+      "banks": [
+        {
+          "record": {
+            "optimizer": "MPPI",
+            "budget": {
+              "horizon": 1,
+              "candidates": 8,
+              "iterations": 1,
+              "noise_std": 0.35,
+              "temperature": 1.0,
+              "discount": 0.99,
+              "profile": "W8A8"
+            },
+            "mode": "hybrid",
+            "iterations": [
+              {
+                "iteration": 0,
+                "proposals": [
+                  [
+                    [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  [
+                    [
+                      0.10367827117443085,
+                      0.4284558892250061,
+                      -0.22252725064754486,
+                      0.09451466798782349,
+                      -0.08414748311042786
+                    ]
+                  ],
+                  [
+                    [
+                      0.11189492791891098,
+                      -0.32160860300064087,
+                      -0.20892171561717987,
+                      0.2709946632385254,
+                      0.07901047170162201
+                    ]
+                  ],
+                  [
+                    [
+                      -0.3381862938404083,
+                      -0.4383029639720917,
+                      0.07190223783254623,
+                      0.01199625339359045,
+                      -0.01842709258198738
+                    ]
+                  ],
+                  [
+                    [
+                      -0.008383718319237232,
+                      0.13590262830257416,
+                      -0.1913912445306778,
+                      -0.0018578810850158334,
+                      -0.04145851731300354
+                    ]
+                  ],
+                  [
+                    [
+                      -0.25923290848731995,
+                      -0.10263200104236603,
+                      0.15306346118450165,
+                      -0.22697234153747559,
+                      0.32646721601486206
+                    ]
+                  ],
+                  [
+                    [
+                      -0.5158697962760925,
+                      -0.40489569306373596,
+                      -0.27730393409729004,
+                      0.4935850203037262,
+                      -0.3780079483985901
+                    ]
+                  ],
+                  [
+                    [
+                      0.1431661993265152,
+                      -0.14047648012638092,
+                      -0.4467860162258148,
+                      0.20730215311050415,
+                      -0.24895671010017395
+                    ]
+                  ]
+                ],
+                "scores": [
+                  -10.800814628601074,
+                  -10.786149024963379,
+                  -10.788342475891113,
+                  -10.795079231262207,
+                  -10.788456916809082,
+                  -10.810444831848145,
+                  -10.777632713317871,
+                  -10.774710655212402
+                ],
+                "feasible": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "feasible_count": 8,
+                "weights": [
+                  0.031190678477287292,
+                  0.11838943511247635,
+                  0.09697774797677994,
+                  0.052549876272678375,
+                  0.09597358107566833,
+                  0.01299073826521635,
+                  0.2568652927875519,
+                  0.3350626826286316
+                ],
+                "updated_nominal_sequence": [
+                  [
+                    -0.0833575651049614,
+                    -0.14285926520824432,
+                    -0.28013837337493896,
+                    0.231217622756958,
+                    -0.1835193634033203
+                  ]
+                ]
+              }
+            ],
+            "analytic_task_controller": false,
+            "best_sample_substitution": false,
+            "importance_correction": "matching stationary AR1 Gaussian reference likelihood ratio",
+            "bounded_sampling": "projected Gaussian perturbations",
+            "qualification_scope": "frozen_current_independent_evaluation_v199",
+            "proposal_distribution": {
+              "temporal_correlation": 0.8,
+              "marginal_noise_std_source": "unchanged MPPI budget",
+              "covariance": "sigma^2*rho^abs(t-s), independent control dimensions",
+              "full_rank": true,
+              "importance_correction": "matching stationary AR1 Gaussian reference likelihood ratio",
+              "action_bounds": "same projected-Gaussian approximation as the baseline",
+              "task_directions_or_action_scripts": false,
+              "NN_or_physical_modules_removed": false,
+              "source_sha256": "813544c6a7f6dc013656284e9c1ebdbb8afee5757882def8c6a96b79c3073c74",
+              "development_only": true
+            },
+            "returned_sequence": [
+              [
+                -0.0833575651049614,
+                -0.14285926520824432,
+                -0.28013837337493896,
+                0.231217622756958,
+                -0.1835193634033203
+              ]
+            ],
+            "returned_score": -10.783208847045898,
+            "returned_feasible": true,
+            "returned_mean_re_evaluated": true,
+            "horizon": 1,
+            "candidates": 8,
+            "iterations_count": 1,
+            "outcome": "plan_ready",
+            "first_action": [
+              -0.0833575651049614,
+              -0.14285926520824432,
+              -0.28013837337493896,
+              0.231217622756958,
+              -0.1835193634033203
+            ]
+          },
+          "work": {
+            "model_imagine_calls": 2,
+            "trajectory_sequences_requested": 9,
+            "predicted_controls_requested": 9
+          },
+          "wall_s": 49.24710055813193
+        }
+      ],
+      "restarts_used": 0,
+      "actual_candidate_sequences": 8,
+      "work": {
+        "model_imagine_calls": 2,
+        "trajectory_sequences_requested": 9,
+        "predicted_controls_requested": 9
+      },
+      "configured_budget_per_bank": {
+        "horizon": 1,
+        "candidates": 8,
+        "iterations": 1,
+        "noise_std": 0.35,
+        "temperature": 1.0,
+        "discount": 0.99,
+        "profile": "W8A8"
+      },
+      "returned_action_requires_original_full_model_validation": true
+    },
+    "planning_IO_resilience": {
+      "schema": "qawm-transactional-planning-IO-v146",
+      "maximum_retries": 2,
+      "transient_errno": [
+        5,
+        16,
+        110,
+        116
+      ],
+      "source_sha256": "e92cd5e0c069ff590accc7c03e746ede02d5a3b8162ce87aee5c55168e785096",
+      "journal_path": "/tmp/qawm-planning-io-journals/planning-io-55170.jsonl",
+      "restore_rng_and_warm_sequence": true,
+      "task_actions_overridden": false,
+      "physical_validity_and_success_rules_unchanged": true,
+      "all_failed_work_in_action_wall_time": true,
+      "retries_used": 0,
+      "attempts": [
+        {
+          "attempt": 0,
+          "success": true,
+          "requested_work": {
+            "imagine_calls_requested": 2,
+            "sequences_requested": 9,
+            "controls_requested": 9
+          },
+          "wall_s": 49.247415175661445
+        }
+      ],
+      "total_requested_work": {
+        "imagine_calls_requested": 2,
+        "sequences_requested": 9,
+        "controls_requested": 9
+      }
+    }
+  },
+  "accelerated_record": {
+    "optimizer": "MPPI",
+    "budget": {
+      "horizon": 1,
+      "candidates": 8,
+      "iterations": 1,
+      "noise_std": 0.35,
+      "temperature": 1.0,
+      "discount": 0.99,
+      "profile": "W8A8"
+    },
+    "mode": "hybrid",
+    "iterations": [
+      {
+        "iteration": 0,
+        "proposals": [
+          [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          [
+            [
+              0.10367827117443085,
+              0.4284558892250061,
+              -0.22252725064754486,
+              0.09451466798782349,
+              -0.08414748311042786
+            ]
+          ],
+          [
+            [
+              0.11189492791891098,
+              -0.32160860300064087,
+              -0.20892171561717987,
+              0.2709946632385254,
+              0.07901047170162201
+            ]
+          ],
+          [
+            [
+              -0.3381862938404083,
+              -0.4383029639720917,
+              0.07190223783254623,
+              0.01199625339359045,
+              -0.01842709258198738
+            ]
+          ],
+          [
+            [
+              -0.008383718319237232,
+              0.13590262830257416,
+              -0.1913912445306778,
+              -0.0018578810850158334,
+              -0.04145851731300354
+            ]
+          ],
+          [
+            [
+              -0.25923290848731995,
+              -0.10263200104236603,
+              0.15306346118450165,
+              -0.22697234153747559,
+              0.32646721601486206
+            ]
+          ],
+          [
+            [
+              -0.5158697962760925,
+              -0.40489569306373596,
+              -0.27730393409729004,
+              0.4935850203037262,
+              -0.3780079483985901
+            ]
+          ],
+          [
+            [
+              0.1431661993265152,
+              -0.14047648012638092,
+              -0.4467860162258148,
+              0.20730215311050415,
+              -0.24895671010017395
+            ]
+          ]
+        ],
+        "scores": [
+          -10.800814628601074,
+          -10.786149024963379,
+          -10.788342475891113,
+          -10.795079231262207,
+          -10.788456916809082,
+          -10.810444831848145,
+          -10.777632713317871,
+          -10.774710655212402
+        ],
+        "feasible": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "feasible_count": 8,
+        "weights": [
+          0.031190678477287292,
+          0.11838943511247635,
+          0.09697774797677994,
+          0.052549876272678375,
+          0.09597358107566833,
+          0.01299073826521635,
+          0.2568652927875519,
+          0.3350626826286316
+        ],
+        "updated_nominal_sequence": [
+          [
+            -0.0833575651049614,
+            -0.14285926520824432,
+            -0.28013837337493896,
+            0.231217622756958,
+            -0.1835193634033203
+          ]
+        ],
+        "search_bank": 0
+      }
+    ],
+    "analytic_task_controller": false,
+    "best_sample_substitution": false,
+    "importance_correction": "matching stationary AR1 Gaussian reference likelihood ratio",
+    "bounded_sampling": "projected Gaussian perturbations",
+    "qualification_scope": "frozen_current_independent_evaluation_v199",
+    "proposal_distribution": {
+      "temporal_correlation": 0.8,
+      "marginal_noise_std_source": "unchanged MPPI budget",
+      "covariance": "sigma^2*rho^abs(t-s), independent control dimensions",
+      "full_rank": true,
+      "importance_correction": "matching stationary AR1 Gaussian reference likelihood ratio",
+      "action_bounds": "same projected-Gaussian approximation as the baseline",
+      "task_directions_or_action_scripts": false,
+      "NN_or_physical_modules_removed": false,
+      "source_sha256": "813544c6a7f6dc013656284e9c1ebdbb8afee5757882def8c6a96b79c3073c74",
+      "development_only": true
+    },
+    "returned_sequence": [
+      [
+        -0.0833575651049614,
+        -0.14285926520824432,
+        -0.28013837337493896,
+        0.231217622756958,
+        -0.1835193634033203
+      ]
+    ],
+    "returned_score": -10.783208847045898,
+    "returned_feasible": true,
+    "returned_mean_re_evaluated": true,
+    "horizon": 1,
+    "candidates": 8,
+    "iterations_count": 1,
+    "outcome": "plan_ready",
+    "first_action": [
+      -0.0833575651049614,
+      -0.14285926520824432,
+      -0.28013837337493896,
+      0.231217622756958,
+      -0.1835193634033203
+    ],
+    "bounded_search_restart": {
+      "maximum_restarts": 1,
+      "trigger": "no_feasible_candidates",
+      "restart": "clear optimizer warm sequence; retain the caller RNG state and draw a fresh AR1 catalogue",
+      "same_complete_model_and_constraints": true,
+      "task_action_template": false,
+      "forced_hold_or_action_fallback": false,
+      "actual_extra_candidate_and_rollout_work_recorded": true,
+      "development_only": true,
+      "source_sha256": "91a4cd2b61be081c0f4acd6ab29084b59a2c752371cd3e02780dd99a8cfce7c4",
+      "banks": [
+        {
+          "record": {
+            "optimizer": "MPPI",
+            "budget": {
+              "horizon": 1,
+              "candidates": 8,
+              "iterations": 1,
+              "noise_std": 0.35,
+              "temperature": 1.0,
+              "discount": 0.99,
+              "profile": "W8A8"
+            },
+            "mode": "hybrid",
+            "iterations": [
+              {
+                "iteration": 0,
+                "proposals": [
+                  [
+                    [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  [
+                    [
+                      0.10367827117443085,
+                      0.4284558892250061,
+                      -0.22252725064754486,
+                      0.09451466798782349,
+                      -0.08414748311042786
+                    ]
+                  ],
+                  [
+                    [
+                      0.11189492791891098,
+                      -0.32160860300064087,
+                      -0.20892171561717987,
+                      0.2709946632385254,
+                      0.07901047170162201
+                    ]
+                  ],
+                  [
+                    [
+                      -0.3381862938404083,
+                      -0.4383029639720917,
+                      0.07190223783254623,
+                      0.01199625339359045,
+                      -0.01842709258198738
+                    ]
+                  ],
+                  [
+                    [
+                      -0.008383718319237232,
+                      0.13590262830257416,
+                      -0.1913912445306778,
+                      -0.0018578810850158334,
+                      -0.04145851731300354
+                    ]
+                  ],
+                  [
+                    [
+                      -0.25923290848731995,
+                      -0.10263200104236603,
+                      0.15306346118450165,
+                      -0.22697234153747559,
+                      0.32646721601486206
+                    ]
+                  ],
+                  [
+                    [
+                      -0.5158697962760925,
+                      -0.40489569306373596,
+                      -0.27730393409729004,
+                      0.4935850203037262,
+                      -0.3780079483985901
+                    ]
+                  ],
+                  [
+                    [
+                      0.1431661993265152,
+                      -0.14047648012638092,
+                      -0.4467860162258148,
+                      0.20730215311050415,
+                      -0.24895671010017395
+                    ]
+                  ]
+                ],
+                "scores": [
+                  -10.800814628601074,
+                  -10.786149024963379,
+                  -10.788342475891113,
+                  -10.795079231262207,
+                  -10.788456916809082,
+                  -10.810444831848145,
+                  -10.777632713317871,
+                  -10.774710655212402
+                ],
+                "feasible": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "feasible_count": 8,
+                "weights": [
+                  0.031190678477287292,
+                  0.11838943511247635,
+                  0.09697774797677994,
+                  0.052549876272678375,
+                  0.09597358107566833,
+                  0.01299073826521635,
+                  0.2568652927875519,
+                  0.3350626826286316
+                ],
+                "updated_nominal_sequence": [
+                  [
+                    -0.0833575651049614,
+                    -0.14285926520824432,
+                    -0.28013837337493896,
+                    0.231217622756958,
+                    -0.1835193634033203
+                  ]
+                ]
+              }
+            ],
+            "analytic_task_controller": false,
+            "best_sample_substitution": false,
+            "importance_correction": "matching stationary AR1 Gaussian reference likelihood ratio",
+            "bounded_sampling": "projected Gaussian perturbations",
+            "qualification_scope": "frozen_current_independent_evaluation_v199",
+            "proposal_distribution": {
+              "temporal_correlation": 0.8,
+              "marginal_noise_std_source": "unchanged MPPI budget",
+              "covariance": "sigma^2*rho^abs(t-s), independent control dimensions",
+              "full_rank": true,
+              "importance_correction": "matching stationary AR1 Gaussian reference likelihood ratio",
+              "action_bounds": "same projected-Gaussian approximation as the baseline",
+              "task_directions_or_action_scripts": false,
+              "NN_or_physical_modules_removed": false,
+              "source_sha256": "813544c6a7f6dc013656284e9c1ebdbb8afee5757882def8c6a96b79c3073c74",
+              "development_only": true
+            },
+            "returned_sequence": [
+              [
+                -0.0833575651049614,
+                -0.14285926520824432,
+                -0.28013837337493896,
+                0.231217622756958,
+                -0.1835193634033203
+              ]
+            ],
+            "returned_score": -10.783208847045898,
+            "returned_feasible": true,
+            "returned_mean_re_evaluated": true,
+            "horizon": 1,
+            "candidates": 8,
+            "iterations_count": 1,
+            "outcome": "plan_ready",
+            "first_action": [
+              -0.0833575651049614,
+              -0.14285926520824432,
+              -0.28013837337493896,
+              0.231217622756958,
+              -0.1835193634033203
+            ]
+          },
+          "work": {
+            "model_imagine_calls": 2,
+            "trajectory_sequences_requested": 9,
+            "predicted_controls_requested": 9
+          },
+          "wall_s": 49.43791204690933
+        }
+      ],
+      "restarts_used": 0,
+      "actual_candidate_sequences": 8,
+      "work": {
+        "model_imagine_calls": 2,
+        "trajectory_sequences_requested": 9,
+        "predicted_controls_requested": 9
+      },
+      "configured_budget_per_bank": {
+        "horizon": 1,
+        "candidates": 8,
+        "iterations": 1,
+        "noise_std": 0.35,
+        "temperature": 1.0,
+        "discount": 0.99,
+        "profile": "W8A8"
+      },
+      "returned_action_requires_original_full_model_validation": true
+    },
+    "planning_IO_resilience": {
+      "schema": "qawm-transactional-planning-IO-v146",
+      "maximum_retries": 2,
+      "transient_errno": [
+        5,
+        16,
+        110,
+        116
+      ],
+      "source_sha256": "e92cd5e0c069ff590accc7c03e746ede02d5a3b8162ce87aee5c55168e785096",
+      "journal_path": "/tmp/qawm-planning-io-journals/planning-io-55170.jsonl",
+      "restore_rng_and_warm_sequence": true,
+      "task_actions_overridden": false,
+      "physical_validity_and_success_rules_unchanged": true,
+      "all_failed_work_in_action_wall_time": true,
+      "retries_used": 0,
+      "attempts": [
+        {
+          "attempt": 0,
+          "success": true,
+          "requested_work": {
+            "imagine_calls_requested": 2,
+            "sequences_requested": 9,
+            "controls_requested": 9
+          },
+          "wall_s": 49.43816445581615
+        }
+      ],
+      "total_requested_work": {
+        "imagine_calls_requested": 2,
+        "sequences_requested": 9,
+        "controls_requested": 9
+      }
+    }
+  },
+  "exact_same_belief_generator_and_warm_sequence": true,
+  "executed_actions_during_check": 0,
+  "scope": "Completed teacher first native development planning input; first policy timing includes this calibration",
+  "formal_task_success_claimed": false
+}

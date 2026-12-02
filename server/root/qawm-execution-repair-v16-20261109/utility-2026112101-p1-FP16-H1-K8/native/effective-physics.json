@@ -1,0 +1,252 @@
+{
+  "schema": "qawm-effective-physics-audit-v1",
+  "captured_epoch": 1794157413.0489483,
+  "diagnostic_only": true,
+  "never_policy_input": true,
+  "physics_dt_s": 0.0008333333333333334,
+  "physics_hz": 1200,
+  "configured_scene": {
+    "solver_type": 1,
+    "min_position_iteration_count": 1,
+    "max_position_iteration_count": 192,
+    "min_velocity_iteration_count": 0,
+    "max_velocity_iteration_count": 0,
+    "enable_external_forces_every_iteration": null,
+    "solve_articulation_contact_last": true
+  },
+  "usd_scene": [
+    {
+      "path": "/physicsScene",
+      "schemas": [
+        "PhysxSceneAPI",
+        "MaterialBindingAPI"
+      ],
+      "attributes": {
+        "physxScene:enableExternalForcesEveryIteration": false,
+        "physxScene:maxPositionIterationCount": 192,
+        "physxScene:maxVelocityIterationCount": 0,
+        "physxScene:minPositionIterationCount": 1,
+        "physxScene:minVelocityIterationCount": 0,
+        "physxScene:solverType": "TGS"
+      }
+    }
+  ],
+  "usd_rigid_bodies": [
+    {
+      "path": "/World/Robot/panda_link0",
+      "schemas": [
+        "PhysxRigidBodyAPI",
+        "PhysicsRigidBodyAPI",
+        "PhysicsMassAPI"
+      ],
+      "attributes": {
+        "physxRigidBody:solverPositionIterationCount": 192,
+        "physxRigidBody:solverVelocityIterationCount": 0
+      }
+    },
+    {
+      "path": "/World/Robot/panda_link1",
+      "schemas": [
+        "PhysxRigidBodyAPI",
+        "PhysicsRigidBodyAPI",
+        "PhysicsMassAPI"
+      ],
+      "attributes": {
+        "physxRigidBody:solverPositionIterationCount": 192,
+        "physxRigidBody:solverVelocityIterationCount": 0
+      }
+    },
+    {
+      "path": "/World/Robot/panda_link2",
+      "schemas": [
+        "PhysxRigidBodyAPI",
+        "PhysicsRigidBodyAPI",
+        "PhysicsMassAPI"
+      ],
+      "attributes": {
+        "physxRigidBody:solverPositionIterationCount": 192,
+        "physxRigidBody:solverVelocityIterationCount": 0
+      }
+    },
+    {
+      "path": "/World/Robot/panda_link3",
+      "schemas": [
+        "PhysxRigidBodyAPI",
+        "PhysicsRigidBodyAPI",
+        "PhysicsMassAPI"
+      ],
+      "attributes": {
+        "physxRigidBody:solverPositionIterationCount": 192,
+        "physxRigidBody:solverVelocityIterationCount": 0
+      }
+    },
+    {
+      "path": "/World/Robot/panda_link4",
+      "schemas": [
+        "PhysxRigidBodyAPI",
+        "PhysicsRigidBodyAPI",
+        "PhysicsMassAPI"
+      ],
+      "attributes": {
+        "physxRigidBody:solverPositionIterationCount": 192,
+        "physxRigidBody:solverVelocityIterationCount": 0
+      }
+    },
+    {
+      "path": "/World/Robot/panda_link5",
+      "schemas": [
+        "PhysxRigidBodyAPI",
+        "PhysicsRigidBodyAPI",
+        "PhysicsMassAPI"
+      ],
+      "attributes": {
+        "physxRigidBody:solverPositionIterationCount": 192,
+        "physxRigidBody:solverVelocityIterationCount": 0
+      }
+    },
+    {
+      "path": "/World/Robot/panda_link6",
+      "schemas": [
+        "PhysxRigidBodyAPI",
+        "PhysicsRigidBodyAPI",
+        "PhysicsMassAPI"
+      ],
+      "attributes": {
+        "physxRigidBody:solverPositionIterationCount": 192,
+        "physxRigidBody:solverVelocityIterationCount": 0
+      }
+    },
+    {
+      "path": "/World/Robot/panda_link7",
+      "schemas": [
+        "PhysxRigidBodyAPI",
+        "PhysicsRigidBodyAPI",
+        "PhysicsMassAPI"
+      ],
+      "attributes": {
+        "physxRigidBody:solverPositionIterationCount": 192,
+        "physxRigidBody:solverVelocityIterationCount": 0
+      }
+    },
+    {
+      "path": "/World/Robot/force_sensor",
+      "schemas": [
+        "PhysxRigidBodyAPI",
+        "PhysicsRigidBodyAPI",
+        "PhysicsMassAPI"
+      ],
+      "attributes": {
+        "physxRigidBody:solverPositionIterationCount": 192,
+        "physxRigidBody:solverVelocityIterationCount": 0
+      }
+    },
+    {
+      "path": "/World/Robot/panda_hand",
+      "schemas": [
+        "PhysxRigidBodyAPI",
+        "PhysicsRigidBodyAPI",
+        "PhysicsMassAPI"
+      ],
+      "attributes": {
+        "physxRigidBody:solverPositionIterationCount": 192,
+        "physxRigidBody:solverVelocityIterationCount": 0
+      }
+    },
+    {
+      "path": "/World/Robot/panda_leftfinger",
+      "schemas": [
+        "PhysxRigidBodyAPI",
+        "PhysicsRigidBodyAPI",
+        "PhysicsMassAPI"
+      ],
+      "attributes": {
+        "physxRigidBody:solverPositionIterationCount": 192,
+        "physxRigidBody:solverVelocityIterationCount": 0
+      }
+    },
+    {
+      "path": "/World/Robot/panda_rightfinger",
+      "schemas": [
+        "PhysxRigidBodyAPI",
+        "PhysicsRigidBodyAPI",
+        "PhysicsMassAPI"
+      ],
+      "attributes": {
+        "physxRigidBody:solverPositionIterationCount": 192,
+        "physxRigidBody:solverVelocityIterationCount": 0
+      }
+    },
+    {
+      "path": "/World/Robot/panda_fingertip_centered",
+      "schemas": [
+        "PhysxRigidBodyAPI",
+        "PhysicsRigidBodyAPI",
+        "PhysicsMassAPI"
+      ],
+      "attributes": {
+        "physxRigidBody:solverPositionIterationCount": 192,
+        "physxRigidBody:solverVelocityIterationCount": 0
+      }
+    },
+    {
+      "path": "/World/Cube",
+      "schemas": [
+        "PhysicsMassAPI",
+        "PhysicsRigidBodyAPI",
+        "PhysxRigidBodyAPI",
+        "PhysxContactReportAPI"
+      ],
+      "attributes": {
+        "physxRigidBody:solverPositionIterationCount": 32,
+        "physxRigidBody:solverVelocityIterationCount": 0
+      }
+    }
+  ],
+  "usd_articulations": [
+    {
+      "path": "/World/Robot/root_joint",
+      "schemas": [
+        "PhysicsArticulationRootAPI",
+        "PhysxArticulationAPI"
+      ],
+      "attributes": {
+        "physxArticulation:solverPositionIterationCount": 192,
+        "physxArticulation:solverVelocityIterationCount": 0
+      }
+    }
+  ],
+  "tensor_view_readback": {
+    "cube": {
+      "view_type": "RigidBodyView",
+      "available_iteration_methods": [],
+      "readbacks": {
+        "get_solver_position_iteration_counts": null,
+        "get_solver_velocity_iteration_counts": null,
+        "get_solver_iteration_counts": null
+      },
+      "unavailable_reasons": {
+        "get_solver_position_iteration_counts": "Not exposed by installed RigidBodyView",
+        "get_solver_velocity_iteration_counts": "Not exposed by installed RigidBodyView",
+        "get_solver_iteration_counts": "Not exposed by installed RigidBodyView"
+      }
+    },
+    "robot_articulation": {
+      "view_type": "ArticulationView",
+      "available_iteration_methods": [],
+      "readbacks": {
+        "get_solver_position_iteration_counts": null,
+        "get_solver_velocity_iteration_counts": null,
+        "get_solver_iteration_counts": null
+      },
+      "unavailable_reasons": {
+        "get_solver_position_iteration_counts": "Not exposed by installed ArticulationView",
+        "get_solver_velocity_iteration_counts": "Not exposed by installed ArticulationView",
+        "get_solver_iteration_counts": "Not exposed by installed ArticulationView"
+      }
+    }
+  },
+  "semantics": "Actor iteration counts are requested lower bounds, not independent actor min/max ranges. Scene min/max clamp the per-island maximum; actual solver-island iteration schedules are not exposed by this audit.",
+  "audit_complete": true,
+  "audit_scope": "Read-only cfg, resolved USD and available tensor readbacks. Actor counts are requested lower bounds; scene min/max constrain islands. No independent per-actor maximum or actual island schedule is exposed.",
+  "effective_settings_sha256": "b87fd23147b90764b269b4075391a2725422c0dfb3fb1d124c98d3c2b941554c"
+}

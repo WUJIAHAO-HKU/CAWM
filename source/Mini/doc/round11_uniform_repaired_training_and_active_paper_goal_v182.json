@@ -1,0 +1,62 @@
+{
+  "schema": "qawm-formal-paper-active-goal-handoff-v182",
+  "date": "2026-11-04 Asia/Shanghai",
+  "goal_status": "active",
+  "performance_target": "Main Task2 success rate above80percent on a frozen common-condition independent cohort; report all outcomes and uncertainty",
+  "qualification": {
+    "repaired_full_H10_GPU_updates": 1,
+    "actual_B4": true,
+    "elapsed_s": 63.56511354446411,
+    "QAT_old_teacher_updates": {
+      "ordinary": 178,
+      "contact": 178
+    }
+  },
+  "training": {
+    "owner_pid": 681930,
+    "owner": "/opt/qawm-contact/round11/rigid-position600-v182/owner.py",
+    "status": "/opt/qawm-contact/round11/rigid-position600-v182/OWNER_STATUS.json",
+    "phase": "queued_safe_handoff_after_old_worker681883",
+    "old_owner": "/opt/qawm-contact/round11/continuation600-v175/owner.py",
+    "old_branch_preserved": true,
+    "checkpoint_parents": "Each immutable300-update variant, full optimizer/RNG resume",
+    "target": {
+      "H1": 200,
+      "H5": 200,
+      "H10": 200
+    },
+    "protocol_sha256": "b338ec7d7b5b11beb440942b08793ded9bd07d3c7db09578bbe2096cc60b8316",
+    "variants": [
+      "M0",
+      "A2",
+      "A1",
+      "A3"
+    ],
+    "QAT_next": "/opt/qawm-contact/round11/rigid-position600-v182/FORMAL_QAT_READY.json"
+  },
+  "native_package": {
+    "epoch": 1793737009.01839,
+    "phase": "package_prepared_not_executed",
+    "package": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-rigid-position-v182",
+      "sha256": "1ab7453bba180056864a1e97219d051e18c1a4123d6fed30a3b0c2b294855469"
+    },
+    "training_protocol": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/rigid-position-v182/TRAINING_PROTOCOL.json",
+      "sha256": "b338ec7d7b5b11beb440942b08793ded9bd07d3c7db09578bbe2096cc60b8316"
+    },
+    "next": "Bind frozen repaired stage checkpoint and explicit reset/receipt contract; qualify first-plan reference/accelerated agreement before any learned action.",
+    "original_cohort_unchanged": true
+  },
+  "monitor_actions": [
+    "Inspect new owner heartbeat, worker PID/start, actual checkpoint counters and errors; do not restart retired v175 after v182 HANDOFF_COMPLETE.",
+    "If handoff/new training fails before first commit, original owner is automatically resumed; preserve error and repair the new branch.",
+    "Bind completed repaired stage exports to matching native physics, development reset/receipt contract and first-plan reference/accelerated check.",
+    "Prepare final-teacher QAT calibration/paired fit when FORMAL_QAT_READY appears; retain old178-update teacher experiments as a separate lineage.",
+    "Optimize certified equivalent support-QP execution and whole planning runtime without removing neural modules or relaxing endpoint conditions.",
+    "Freeze final checkpoint/source/precision/budget/adhesion/reset catalogue before independent matched testing; keep every failure and technical retry.",
+    "Update paper only with measured tables/figures and linked raw results; no admission or success claims from training steps alone."
+  ],
+  "notifications": "Report meaningful completion, failure or needed user action; no repetitive unchanged status",
+  "goal_complete": false
+}

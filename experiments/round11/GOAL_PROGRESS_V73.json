@@ -1,0 +1,137 @@
+{
+  "schema": "qawm-active-goal-state-v73",
+  "epoch": 1793650872.602841,
+  "goal_status": "active",
+  "formal_results_complete": false,
+  "float_training_complete": [
+    "M0",
+    "A1",
+    "A2",
+    "A3"
+  ],
+  "all_four_complete_checkpoints_transferred_to_native": true,
+  "actual_QAT": {
+    "phase": "setup",
+    "actual_qat_optimizer_updates": {},
+    "profile_updates": null,
+    "calibration_accepted": null,
+    "complete": false,
+    "mechanism_support_complete": null,
+    "error": null
+  },
+  "live_evaluation": {
+    "pid": 11147,
+    "phase": "learned_model_closed_loop_running",
+    "job": "M0-release-pruning-v42-development-H10",
+    "variant": "M0",
+    "split": "development",
+    "seed": 2026112101,
+    "worker_pid": 41140,
+    "error": null,
+    "controls": 140
+  },
+  "required_package": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-static-clearance-v68",
+    "sha256": "0262e45a9c005aa093f340cb7cc2b412a4cb89cc4dd62817714e7f556c79afd2"
+  },
+  "prospective_pipeline": {
+    "epoch": 1793650179.9523423,
+    "package": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-static-clearance-v68",
+      "sha256": "0262e45a9c005aa093f340cb7cc2b412a4cb89cc4dd62817714e7f556c79afd2"
+    },
+    "protocol": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/static-clearance-v68/PROTOCOL.json",
+      "sha256": "134ea28bfeb4b381a80e9bb627a19b5982998d2888daf8ba6bcef29e4a2d1e65"
+    },
+    "development_job": "M0-static-clearance-v68-development-H10",
+    "preserved_live_evaluation": 41140,
+    "cancelled_owned_waiters": [
+      {
+        "pid": 37870,
+        "cmdline": "python3 -u /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/release_pruning_publisher_v43.py ",
+        "reason": "Superseded before any final tests; active episode preserved",
+        "epoch": 1793650179.5937145
+      },
+      {
+        "pid": 41074,
+        "cmdline": "python3 -u /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/native_qat_followup_v52.py ",
+        "reason": "Use the same static constraint for float and quantized deployments",
+        "epoch": 1793650179.5945268
+      },
+      {
+        "pid": 44038,
+        "cmdline": "/usr/bin/python3 /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/native-diagnostics-v55/native_servo_replay_owner_v55.py ",
+        "reason": "CAD proves tool/platform collision; fix candidate feasibility instead of altering servo",
+        "epoch": 1793650179.5949893
+      },
+      {
+        "pid": 47187,
+        "cmdline": "/usr/bin/python3 /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/deferred-sync-qualification-v62/deferred_qualification_owner_v57.py ",
+        "reason": "A100 equivalence passed but no stable speed gain; original executor retained",
+        "epoch": 1793650179.5983403
+      },
+      {
+        "pid": 47348,
+        "cmdline": "/opt/data/private/qawm_assembly/envs/isaac-glibc235/bin/python /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/deferred-sync-qualification-v62/qualify_deferred_residual_v57.py --root /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/deferred-sync-qualification-v62 --device cuda:0 ",
+        "reason": "Cancel unstarted redundant GPU qualification; preserve A100 proof",
+        "epoch": 1793650179.5984116
+      }
+    ],
+    "rebased_unassigned_precision_plans": [
+      "M0-PTQ-FP16-H10",
+      "M0-PTQ-W8A8-H10"
+    ],
+    "formal_SR": null,
+    "publisher_pid": 52868,
+    "precision_followup_pid": 52869
+  },
+  "precision_queue_gate": {
+    "pid": 53569,
+    "epoch": 1793650773.2764564,
+    "phase": "gated_precision_tests_until_registered_float_cohort",
+    "gated": [
+      "M0-PTQ-FP16-H10",
+      "M0-PTQ-W8A8-H10"
+    ],
+    "previous_followup_pid": 52869,
+    "source_sha256": "da8a3a502d6146feb9b14903e0a8336f2c0064afdb08244edef765c58fe4c542",
+    "no_trials_interrupted": true,
+    "formal_SR": null
+  },
+  "local_controllers": {
+    "epoch": 1793650787,
+    "superseded_pids": [
+      15276,
+      46956
+    ],
+    "started": {
+      "relay_qat_deployments_v73": 15972,
+      "paper_results_goal_monitor_v73": 50972
+    }
+  },
+  "full_physics_profile": {
+    "phase": "complete",
+    "engineering_only": true,
+    "publication_latency": false,
+    "cudaStreamSynchronize_calls": 1804,
+    "direct_cudaLaunchKernel_calls": 75867,
+    "scope": "One B16 H1 rollout on A100 with profiler and shared2CPU quota; not end-to-end policy time"
+  },
+  "controller_repair": "Windows transient PermissionError previously killed the checkpoint relay. Versioned status writers retry; actual missing A1/A3 final checkpoints transferred and hash checked.",
+  "formal_SR": null,
+  "strict_main_target": {
+    "minimum_successes": 26,
+    "episodes": 32,
+    "SR_strictly_above": 0.8
+  },
+  "next_actions": [
+    "Inspect live old-package development attempt completion; let automatic owner select the new static-CAD development job.",
+    "Verify the new native run records declared_tool_static_clearance and the actual returned MPPI mean is checked.",
+    "Both registered development trials must complete with at least1full300-step success before publishing final32 per float variant.",
+    "Keep actual paired ordinary/contact QAT running to300commits each; future exports/6precision profiles are gated until the four float cohorts complete.",
+    "Speed work should target many small physical kernels/host synchronizations while preserving complete equations and checks, rather than reusing the rejected no-benefit deferral.",
+    "A100 currently has no C/C++ compiler or apt package lists; toolchain preparation for fusion is outstanding, no runtime libraries were changed.",
+    "No formal result or >80percent success claim exists yet; retain every failure and warm-start/source/data lineage."
+  ]
+}

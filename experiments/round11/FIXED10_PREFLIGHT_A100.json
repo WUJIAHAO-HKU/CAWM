@@ -1,0 +1,1542 @@
+{
+  "kind": "a100",
+  "epoch": 1793598038.6381583,
+  "snapshot9_training": {
+    "pid": 535776,
+    "phase": "failed",
+    "new_data_optimizer_updates": 25,
+    "full_architecture": true,
+    "H": 1,
+    "effective_batch": 4,
+    "child_command": [
+      "/opt/qawm-contact/envs/train/bin/python",
+      "-u",
+      "/opt/qawm-contact/round11/canonical-runtime-v18-stable-RGB-contact-likelihood/run_canonical_backend.py",
+      "/opt/qawm-contact/round11/full-task-600Hz-snapshot9-stage1-v1/entry/train_full_joint.py",
+      "--model-source",
+      "/opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference/source",
+      "--model-source-sha",
+      "7bd396b268362556aa4ee292730128de95715b1e2e9a8f60cf77ca8e1cc56021",
+      "--runtime",
+      "/opt/qawm-contact/round11/integrated-release-v7-margin2",
+      "--runtime-sha",
+      "794f46c9485326fcd61e96a3075dbafc6ddafd028435dbef9316431001393624",
+      "--seed",
+      "0",
+      "--device",
+      "cuda",
+      "--gpu",
+      "0",
+      "--phase",
+      "joint",
+      "--horizon",
+      "1",
+      "--burn-in",
+      "3",
+      "--variant",
+      "M0",
+      "--output",
+      "/opt/qawm-contact/round11/full-task-600Hz-snapshot9-stage1-v1/runs/H1",
+      "--max-seconds",
+      "6900",
+      "--development-only",
+      "--development-updates",
+      "100",
+      "--development-batch",
+      "4",
+      "--dataset",
+      "/opt/qawm-contact/round11/full-task-600Hz-snapshot9-stage1-v1/dataset/manifest.json",
+      "--dataset-sha",
+      "d4854ae5e4a7c9ce4cab93cce0ea6b56bd121b6e2a1b9702189abc203f27db76",
+      "--labels",
+      "/opt/qawm-contact/round11/full-task-600Hz-snapshot9-stage1-v1/labels/manifest.json",
+      "--labels-sha",
+      "d53f9442d0ae6c6cfc2f697df2d9bf26f300acc37b95794f7ce961a0126fac38",
+      "--quality",
+      "/opt/qawm-contact/round11/full-task-600Hz-snapshot9-stage1-v1/dataset/transition-quality-mask.json",
+      "--quality-sha",
+      "db8877ffd1ac00ba5142a989932b0b3cf5d73f2f24009004b04e983c1801589c",
+      "--events",
+      "/opt/qawm-contact/round11/full-task-600Hz-snapshot9-stage1-v1/events/manifest.json",
+      "--events-sha",
+      "dfca2aaa3adc53bb7931be8da88ff8831fd9a0c01b5a615df4e8a7bebee10107",
+      "--initialize-from",
+      "/opt/qawm-contact/round11/full-task-600Hz-snapshot9-stage1-v1/initial-full-M0-checkpoint.pt",
+      "--initialize-from-sha",
+      "b5f4c88b6b505658d8e7afe2cf2daedd60543ab38c5eb55b2ef47b660a43d801"
+    ],
+    "first_complete_episode_snapshot": true,
+    "initializer_sha256": "b5f4c88b6b505658d8e7afe2cf2daedd60543ab38c5eb55b2ef47b660a43d801",
+    "future_data_will_not_mutate_training": true,
+    "epoch": 1793597734.8936608,
+    "child_pid": 535777,
+    "child_status": {
+      "phase": "forward",
+      "pid": 535777,
+      "actual_optimizer_updates_this_block": 25,
+      "actual_motion_updates_this_block": 25,
+      "formal": false,
+      "complete": false,
+      "elapsed_s": 1178.0334630161524,
+      "GPU_preflight": "GPU-bd40624f-4248-fb1b-e9b1-000ca511251b, 1480797, 4436 MiB\n",
+      "current": {
+        "attempt": 81,
+        "epoch": 1,
+        "episode_id": [
+          "202611040016",
+          "202611040016",
+          "202611040010",
+          "202611040016"
+        ],
+        "sample_indices": [
+          524,
+          515,
+          389,
+          556
+        ],
+        "frame_or_start": [
+          11,
+          2,
+          3,
+          43
+        ],
+        "physical_microbatch": 4,
+        "phase_key": "H1",
+        "phase_updates": 25,
+        "effective_batch_pending": 0,
+        "geometry_weight": 1.0,
+        "phase_learning_rates": [
+          {
+            "role": "vision",
+            "lr": 1e-05
+          },
+          {
+            "role": "other",
+            "lr": 0.0001
+          }
+        ]
+      },
+      "phase_updates": {
+        "grounding": 0,
+        "H1": 25,
+        "H5": 0,
+        "H10": 0
+      },
+      "rejected_samples": 104,
+      "last_gradient_evidence": {
+        "vision": {
+          "tensors": 14,
+          "nonzero_gradient_tensors": 14,
+          "changed_tensors": 14,
+          "gradient_abs_max": 141.8438262939453
+        },
+        "graph": {
+          "tensors": 36,
+          "nonzero_gradient_tensors": 36,
+          "changed_tensors": 36,
+          "gradient_abs_max": 2.316373348236084
+        },
+        "fusion": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 0.49716266989707947
+        },
+        "posterior": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 0.2987680435180664
+        },
+        "imagination": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 0.5669275522232056
+        },
+        "contact_head": {
+          "tensors": 2,
+          "nonzero_gradient_tensors": 2,
+          "changed_tensors": 2,
+          "gradient_abs_max": 0.00020506556029431522
+        },
+        "event_head": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 0.0009316044161096215
+        },
+        "reward_head": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 8.888704299926758
+        },
+        "uncertainty_head": {
+          "tensors": 2,
+          "nonzero_gradient_tensors": 2,
+          "changed_tensors": 2,
+          "gradient_abs_max": 0.003875166177749634
+        },
+        "residual_head": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 0.23328933119773865
+        },
+        "orientation_head": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 65.31574249267578
+        },
+        "visibility_head": {
+          "tensors": 2,
+          "nonzero_gradient_tensors": 2,
+          "changed_tensors": 2,
+          "gradient_abs_max": 0.17449134588241577
+        },
+        "node_roi_project": {
+          "tensors": 2,
+          "nonzero_gradient_tensors": 2,
+          "changed_tensors": 2,
+          "gradient_abs_max": 0.49426278471946716
+        },
+        "edge_roi_project": {
+          "tensors": 2,
+          "nonzero_gradient_tensors": 2,
+          "changed_tensors": 2,
+          "gradient_abs_max": 0.16718442738056183
+        },
+        "node_prior": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 0.0857403501868248
+        },
+        "edge_prior": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 0.02175651118159294
+        },
+        "measurement_visibility_head": {
+          "tensors": 2,
+          "nonzero_gradient_tensors": 2,
+          "changed_tensors": 2,
+          "gradient_abs_max": 1.4043164253234863
+        },
+        "residual_load_adapter": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 0.3238438069820404
+        }
+      }
+    },
+    "error": "KeyboardInterrupt('Full-task joint training owner interrupted')",
+    "traceback": "Traceback (most recent call last):\n  File \"/opt/qawm-contact/round11/full-task-600Hz-snapshot9-stage1-v1/fulltask_snapshot9_training_owner.py\", line 52, in <module>\n    time.sleep(5)\n  File \"/opt/qawm-contact/round11/full-task-600Hz-snapshot9-stage1-v1/fulltask_snapshot9_training_owner.py\", line 14, in stop\n    def stop(*_):raise KeyboardInterrupt('Full-task joint training owner interrupted')\n                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nKeyboardInterrupt: Full-task joint training owner interrupted\n"
+  },
+  "snapshot9_live": {
+    "phase": "forward",
+    "pid": 535777,
+    "actual_optimizer_updates_this_block": 25,
+    "actual_motion_updates_this_block": 25,
+    "formal": false,
+    "complete": false,
+    "elapsed_s": 1178.0334630161524,
+    "GPU_preflight": "GPU-bd40624f-4248-fb1b-e9b1-000ca511251b, 1480797, 4436 MiB\n",
+    "current": {
+      "attempt": 81,
+      "epoch": 1,
+      "episode_id": [
+        "202611040016",
+        "202611040016",
+        "202611040010",
+        "202611040016"
+      ],
+      "sample_indices": [
+        524,
+        515,
+        389,
+        556
+      ],
+      "frame_or_start": [
+        11,
+        2,
+        3,
+        43
+      ],
+      "physical_microbatch": 4,
+      "phase_key": "H1",
+      "phase_updates": 25,
+      "effective_batch_pending": 0,
+      "geometry_weight": 1.0,
+      "phase_learning_rates": [
+        {
+          "role": "vision",
+          "lr": 1e-05
+        },
+        {
+          "role": "other",
+          "lr": 0.0001
+        }
+      ]
+    },
+    "phase_updates": {
+      "grounding": 0,
+      "H1": 25,
+      "H5": 0,
+      "H10": 0
+    },
+    "rejected_samples": 104,
+    "last_gradient_evidence": {
+      "vision": {
+        "tensors": 14,
+        "nonzero_gradient_tensors": 14,
+        "changed_tensors": 14,
+        "gradient_abs_max": 141.8438262939453
+      },
+      "graph": {
+        "tensors": 36,
+        "nonzero_gradient_tensors": 36,
+        "changed_tensors": 36,
+        "gradient_abs_max": 2.316373348236084
+      },
+      "fusion": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 0.49716266989707947
+      },
+      "posterior": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 0.2987680435180664
+      },
+      "imagination": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 0.5669275522232056
+      },
+      "contact_head": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 0.00020506556029431522
+      },
+      "event_head": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 0.0009316044161096215
+      },
+      "reward_head": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 8.888704299926758
+      },
+      "uncertainty_head": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 0.003875166177749634
+      },
+      "residual_head": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 0.23328933119773865
+      },
+      "orientation_head": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 65.31574249267578
+      },
+      "visibility_head": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 0.17449134588241577
+      },
+      "node_roi_project": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 0.49426278471946716
+      },
+      "edge_roi_project": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 0.16718442738056183
+      },
+      "node_prior": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 0.0857403501868248
+      },
+      "edge_prior": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 0.02175651118159294
+      },
+      "measurement_visibility_head": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 1.4043164253234863
+      },
+      "residual_load_adapter": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 0.3238438069820404
+      }
+    }
+  },
+  "snap9_ids": [
+    "202611030002",
+    "202611040002",
+    "202611040001",
+    "202611040003",
+    "202611040006",
+    "202611040005",
+    "202611040010",
+    "202611040012",
+    "202611040016"
+  ],
+  "train600": [
+    {
+      "episode_id": "202611030002",
+      "collection_ended_epoch": 1793590929.1867008,
+      "actual_actions": 67,
+      "original_RGB_frames": 68,
+      "public_shard": "/opt/qawm-contact/round11/full-task-RGB-servo-dataset-v3/physics600Hz/train/202611030002.pt.gz"
+    },
+    {
+      "episode_id": "202611040001",
+      "collection_ended_epoch": 1793591555.1454365,
+      "actual_actions": 68,
+      "original_RGB_frames": 69,
+      "public_shard": "/opt/qawm-contact/round11/full-task-RGB-servo-dataset-v3/physics600Hz/train/202611040001.pt.gz"
+    },
+    {
+      "episode_id": "202611040003",
+      "collection_ended_epoch": 1793591783.6347501,
+      "actual_actions": 67,
+      "original_RGB_frames": 68,
+      "public_shard": "/opt/qawm-contact/round11/full-task-RGB-servo-dataset-v3/physics600Hz/train/202611040003.pt.gz"
+    },
+    {
+      "episode_id": "202611040005",
+      "collection_ended_epoch": 1793592016.8909233,
+      "actual_actions": 67,
+      "original_RGB_frames": 68,
+      "public_shard": "/opt/qawm-contact/round11/full-task-RGB-servo-dataset-v3/physics600Hz/train/202611040005.pt.gz"
+    },
+    {
+      "episode_id": "202611040002",
+      "collection_ended_epoch": 1793591362.6140735,
+      "actual_actions": 68,
+      "original_RGB_frames": 69,
+      "public_shard": "/opt/qawm-contact/round11/full-task-RGB-servo-dataset-v3/physics600Hz/train/202611040002.pt.gz"
+    },
+    {
+      "episode_id": "202611040006",
+      "collection_ended_epoch": 1793591794.0430756,
+      "actual_actions": 67,
+      "original_RGB_frames": 68,
+      "public_shard": "/opt/qawm-contact/round11/full-task-RGB-servo-dataset-v3/physics600Hz/train/202611040006.pt.gz"
+    },
+    {
+      "episode_id": "202611040010",
+      "collection_ended_epoch": 1793592226.0717638,
+      "actual_actions": 67,
+      "original_RGB_frames": 68,
+      "public_shard": "/opt/qawm-contact/round11/full-task-RGB-servo-dataset-v3/physics600Hz/train/202611040010.pt.gz"
+    },
+    {
+      "episode_id": "202611040012",
+      "collection_ended_epoch": 1793592451.9317496,
+      "actual_actions": 66,
+      "original_RGB_frames": 67,
+      "public_shard": "/opt/qawm-contact/round11/full-task-RGB-servo-dataset-v3/physics600Hz/train/202611040012.pt.gz"
+    },
+    {
+      "episode_id": "202611040016",
+      "collection_ended_epoch": 1793593206.9830422,
+      "actual_actions": 67,
+      "original_RGB_frames": 68,
+      "public_shard": "/opt/qawm-contact/round11/full-task-RGB-servo-dataset-v3/physics600Hz/train/202611040016.pt.gz"
+    },
+    {
+      "episode_id": "202611040015",
+      "collection_ended_epoch": 1793596244.4123735,
+      "actual_actions": 68,
+      "original_RGB_frames": 69,
+      "public_shard": "/opt/qawm-contact/round11/full-task-RGB-servo-dataset-v3/physics600Hz/train/202611040015.pt.gz"
+    },
+    {
+      "episode_id": "202611040017",
+      "collection_ended_epoch": 1793596519.349489,
+      "actual_actions": 67,
+      "original_RGB_frames": 68,
+      "public_shard": "/opt/qawm-contact/round11/full-task-RGB-servo-dataset-v3/physics600Hz/train/202611040017.pt.gz"
+    },
+    {
+      "episode_id": "202611040019",
+      "collection_ended_epoch": 1793596779.2832284,
+      "actual_actions": 67,
+      "original_RGB_frames": 68,
+      "public_shard": "/opt/qawm-contact/round11/full-task-RGB-servo-dataset-v3/physics600Hz/train/202611040019.pt.gz"
+    },
+    {
+      "episode_id": "202611040020",
+      "collection_ended_epoch": 1793596029.9905431,
+      "actual_actions": 68,
+      "original_RGB_frames": 69,
+      "public_shard": "/opt/qawm-contact/round11/full-task-RGB-servo-dataset-v3/physics600Hz/train/202611040020.pt.gz"
+    }
+  ],
+  "old_training": {
+    "runs/A2/seed0/H10/status.json": {
+      "phase": "forward",
+      "pid": 534801,
+      "actual_optimizer_updates_this_block": 5,
+      "actual_motion_updates_this_block": 5,
+      "formal": true,
+      "complete": false,
+      "elapsed_s": 2152.493242047727,
+      "GPU_preflight": "GPU-c790eb1c-3ed2-2bac-9c2d-08c039287c00, 1378362, 4736 MiB\n",
+      "current": {
+        "attempt": 159,
+        "epoch": 5,
+        "episode_id": [
+          "2026111903",
+          "2026112004",
+          "2026111903",
+          "2026112004"
+        ],
+        "sample_indices": [
+          71,
+          151,
+          75,
+          147
+        ],
+        "frame_or_start": [
+          3,
+          13,
+          7,
+          9
+        ],
+        "physical_microbatch": 4,
+        "phase_key": "H10",
+        "phase_updates": 79,
+        "effective_batch_pending": 0,
+        "geometry_weight": 1.0,
+        "phase_learning_rates": [
+          {
+            "role": "vision",
+            "lr": 1e-05
+          },
+          {
+            "role": "other",
+            "lr": 0.0001
+          }
+        ]
+      },
+      "phase_updates": {
+        "grounding": 5000,
+        "H1": 100,
+        "H5": 100,
+        "H10": 79
+      },
+      "rejected_samples": 13,
+      "last_gradient_evidence": {
+        "vision": {
+          "tensors": 14,
+          "nonzero_gradient_tensors": 14,
+          "changed_tensors": 14,
+          "gradient_abs_max": 83.72183227539062
+        },
+        "graph": {
+          "tensors": 20,
+          "nonzero_gradient_tensors": 20,
+          "changed_tensors": 20,
+          "gradient_abs_max": 0.21719567477703094
+        },
+        "fusion": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 0.1064344123005867
+        },
+        "posterior": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 0.0003106286167167127
+        },
+        "imagination": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 0.4833831787109375
+        },
+        "contact_head": {
+          "tensors": 2,
+          "nonzero_gradient_tensors": 2,
+          "changed_tensors": 2,
+          "gradient_abs_max": 0.7093920707702637
+        },
+        "event_head": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 1.5546956062316895
+        },
+        "reward_head": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 0.41072455048561096
+        },
+        "uncertainty_head": {
+          "tensors": 2,
+          "nonzero_gradient_tensors": 2,
+          "changed_tensors": 2,
+          "gradient_abs_max": 0.19918611645698547
+        },
+        "residual_head": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 1.6309585571289062
+        },
+        "orientation_head": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 7.346592903137207
+        },
+        "visibility_head": {
+          "tensors": 2,
+          "nonzero_gradient_tensors": 2,
+          "changed_tensors": 2,
+          "gradient_abs_max": 0.09207252413034439
+        },
+        "node_roi_project": {
+          "tensors": 2,
+          "nonzero_gradient_tensors": 2,
+          "changed_tensors": 2,
+          "gradient_abs_max": 1.095232605934143
+        },
+        "edge_roi_project": {
+          "tensors": 2,
+          "nonzero_gradient_tensors": 2,
+          "changed_tensors": 2,
+          "gradient_abs_max": 0.000750143954064697
+        },
+        "node_prior": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 0.13454881310462952
+        },
+        "edge_prior": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 0.00017112446948885918
+        },
+        "measurement_visibility_head": {
+          "tensors": 2,
+          "nonzero_gradient_tensors": 2,
+          "changed_tensors": 2,
+          "gradient_abs_max": 2.1388425827026367
+        },
+        "residual_load_adapter": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 3.141521453857422
+        }
+      }
+    },
+    "runs/M0/seed0/H10/status.json": {
+      "phase": "backward",
+      "pid": 534655,
+      "actual_optimizer_updates_this_block": 7,
+      "actual_motion_updates_this_block": 7,
+      "formal": true,
+      "complete": false,
+      "elapsed_s": 3369.938602231443,
+      "GPU_preflight": "GPU-bd40624f-4248-fb1b-e9b1-000ca511251b, 1186078, 5100 MiB\n",
+      "current": {
+        "attempt": 122,
+        "epoch": 3,
+        "episode_id": [
+          "2026112004",
+          "2026111412",
+          "2026111903",
+          "2026111405"
+        ],
+        "sample_indices": [
+          149,
+          37,
+          78,
+          19
+        ],
+        "frame_or_start": [
+          11,
+          1,
+          10,
+          3
+        ],
+        "physical_microbatch": 4,
+        "phase_key": "H10",
+        "phase_updates": 69,
+        "effective_batch_pending": 0,
+        "geometry_weight": 1.0,
+        "phase_learning_rates": [
+          {
+            "role": "vision",
+            "lr": 1e-05
+          },
+          {
+            "role": "other",
+            "lr": 0.0001
+          }
+        ],
+        "stats": {
+          "frame": 3,
+          "H": 10,
+          "image_support": [
+            {
+              "COM_reference_visible": 4,
+              "corner_reference_visible": 19,
+              "uncertainty_calibration": {
+                "count": 4,
+                "ellipse_68_count": 3,
+                "ellipse_95_count": 3
+              },
+              "visibility_known": [
+                4,
+                8
+              ],
+              "object_visibility_unknown": 4,
+              "visible_colour_but_COM_reference_unknown": 4
+            },
+            {
+              "COM_reference_visible": 4,
+              "corner_reference_visible": 20,
+              "uncertainty_calibration": {
+                "count": 4,
+                "ellipse_68_count": 3,
+                "ellipse_95_count": 4
+              },
+              "visibility_known": [
+                4,
+                8
+              ],
+              "object_visibility_unknown": 4,
+              "visible_colour_but_COM_reference_unknown": 4
+            },
+            {
+              "COM_reference_visible": 6,
+              "corner_reference_visible": 29,
+              "uncertainty_calibration": {
+                "count": 6,
+                "ellipse_68_count": 5,
+                "ellipse_95_count": 5
+              },
+              "visibility_known": [
+                6,
+                8
+              ],
+              "object_visibility_unknown": 2,
+              "visible_colour_but_COM_reference_unknown": 2
+            },
+            {
+              "COM_reference_visible": 4,
+              "corner_reference_visible": 20,
+              "uncertainty_calibration": {
+                "count": 4,
+                "ellipse_68_count": 3,
+                "ellipse_95_count": 3
+              },
+              "visibility_known": [
+                4,
+                8
+              ],
+              "object_visibility_unknown": 4,
+              "visible_colour_but_COM_reference_unknown": 4
+            }
+          ],
+          "neural_geometry_valid": [
+            [
+              true,
+              true
+            ],
+            [
+              true,
+              true
+            ],
+            [
+              true,
+              true
+            ],
+            [
+              true,
+              true
+            ]
+          ],
+          "velocity_valid": [
+            [
+              true
+            ],
+            [
+              true
+            ],
+            [
+              true
+            ],
+            [
+              true
+            ]
+          ],
+          "offsets": [
+            {
+              "offset": 1,
+              "physics_and_QA_valid": [
+                true,
+                true,
+                true,
+                true
+              ],
+              "COM_reference_views": 8,
+              "corner_reference_points": 40,
+              "event_support": {
+                "weighted_support": 2.913254499435425,
+                "known_slots": 6,
+                "positive": [
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ]
+                ],
+                "negative": [
+                  [
+                    1,
+                    1,
+                    1
+                  ],
+                  [
+                    1,
+                    1,
+                    1
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              },
+              "uncertainty_calibration": {
+                "count": 8,
+                "ellipse_68_count": 7,
+                "ellipse_95_count": 7
+              },
+              "future_posterior_used_as_stopgradient_target": true
+            },
+            {
+              "offset": 2,
+              "physics_and_QA_valid": [
+                true,
+                true,
+                true,
+                true
+              ],
+              "COM_reference_views": 8,
+              "corner_reference_points": 40,
+              "event_support": {
+                "weighted_support": 2.913198947906494,
+                "known_slots": 6,
+                "positive": [
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ]
+                ],
+                "negative": [
+                  [
+                    1,
+                    1,
+                    1
+                  ],
+                  [
+                    1,
+                    1,
+                    1
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              },
+              "uncertainty_calibration": {
+                "count": 8,
+                "ellipse_68_count": 7,
+                "ellipse_95_count": 7
+              },
+              "future_posterior_used_as_stopgradient_target": true
+            },
+            {
+              "offset": 3,
+              "physics_and_QA_valid": [
+                true,
+                true,
+                true,
+                true
+              ],
+              "COM_reference_views": 8,
+              "corner_reference_points": 39,
+              "event_support": {
+                "weighted_support": 3.368626832962036,
+                "known_slots": 10,
+                "positive": [
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ]
+                ],
+                "negative": [
+                  [
+                    2,
+                    2,
+                    1
+                  ],
+                  [
+                    2,
+                    2,
+                    1
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              },
+              "uncertainty_calibration": {
+                "count": 8,
+                "ellipse_68_count": 6,
+                "ellipse_95_count": 7
+              },
+              "future_posterior_used_as_stopgradient_target": true
+            },
+            {
+              "offset": 4,
+              "physics_and_QA_valid": [
+                true,
+                true,
+                true,
+                true
+              ],
+              "COM_reference_views": 8,
+              "corner_reference_points": 39,
+              "event_support": {
+                "weighted_support": 4.682770729064941,
+                "known_slots": 12,
+                "positive": [
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ]
+                ],
+                "negative": [
+                  [
+                    2,
+                    2,
+                    2
+                  ],
+                  [
+                    2,
+                    2,
+                    2
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              },
+              "uncertainty_calibration": {
+                "count": 8,
+                "ellipse_68_count": 6,
+                "ellipse_95_count": 7
+              },
+              "future_posterior_used_as_stopgradient_target": true
+            },
+            {
+              "offset": 5,
+              "physics_and_QA_valid": [
+                true,
+                true,
+                true,
+                true
+              ],
+              "COM_reference_views": 4,
+              "corner_reference_points": 20,
+              "event_support": {
+                "weighted_support": 2.977780342102051,
+                "known_slots": 6,
+                "positive": [
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ]
+                ],
+                "negative": [
+                  [
+                    1,
+                    1,
+                    1
+                  ],
+                  [
+                    1,
+                    1,
+                    1
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              },
+              "uncertainty_calibration": {
+                "count": 4,
+                "ellipse_68_count": 3,
+                "ellipse_95_count": 4
+              },
+              "future_posterior_used_as_stopgradient_target": true
+            },
+            {
+              "offset": 6,
+              "physics_and_QA_valid": [
+                true,
+                true,
+                true,
+                true
+              ],
+              "COM_reference_views": 6,
+              "corner_reference_points": 29,
+              "event_support": {
+                "weighted_support": 3.0548839569091797,
+                "known_slots": 6,
+                "positive": [
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ]
+                ],
+                "negative": [
+                  [
+                    1,
+                    1,
+                    1
+                  ],
+                  [
+                    1,
+                    1,
+                    1
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              },
+              "uncertainty_calibration": {
+                "count": 6,
+                "ellipse_68_count": 4,
+                "ellipse_95_count": 5
+              },
+              "future_posterior_used_as_stopgradient_target": true
+            },
+            {
+              "offset": 7,
+              "physics_and_QA_valid": [
+                true,
+                true,
+                true,
+                true
+              ],
+              "COM_reference_views": 6,
+              "corner_reference_points": 29,
+              "event_support": {
+                "weighted_support": 3.151291847229004,
+                "known_slots": 6,
+                "positive": [
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ]
+                ],
+                "negative": [
+                  [
+                    1,
+                    1,
+                    1
+                  ],
+                  [
+                    1,
+                    1,
+                    1
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              },
+              "uncertainty_calibration": {
+                "count": 6,
+                "ellipse_68_count": 4,
+                "ellipse_95_count": 4
+              },
+              "future_posterior_used_as_stopgradient_target": true
+            },
+            {
+              "offset": 8,
+              "physics_and_QA_valid": [
+                true,
+                true,
+                true,
+                true
+              ],
+              "COM_reference_views": 8,
+              "corner_reference_points": 39,
+              "event_support": {
+                "weighted_support": 5.269763946533203,
+                "known_slots": 10,
+                "positive": [
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ]
+                ],
+                "negative": [
+                  [
+                    2,
+                    2,
+                    1
+                  ],
+                  [
+                    2,
+                    2,
+                    1
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              },
+              "uncertainty_calibration": {
+                "count": 8,
+                "ellipse_68_count": 6,
+                "ellipse_95_count": 6
+              },
+              "future_posterior_used_as_stopgradient_target": true
+            },
+            {
+              "offset": 9,
+              "physics_and_QA_valid": [
+                true,
+                true,
+                true,
+                true
+              ],
+              "COM_reference_views": 8,
+              "corner_reference_points": 39,
+              "event_support": {
+                "weighted_support": 6.417559623718262,
+                "known_slots": 12,
+                "positive": [
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ]
+                ],
+                "negative": [
+                  [
+                    2,
+                    2,
+                    2
+                  ],
+                  [
+                    2,
+                    2,
+                    2
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              },
+              "uncertainty_calibration": {
+                "count": 8,
+                "ellipse_68_count": 6,
+                "ellipse_95_count": 6
+              },
+              "future_posterior_used_as_stopgradient_target": true
+            },
+            {
+              "offset": 10,
+              "physics_and_QA_valid": [
+                true,
+                true,
+                true,
+                true
+              ],
+              "COM_reference_views": 8,
+              "corner_reference_points": 39,
+              "event_support": {
+                "weighted_support": 6.532507419586182,
+                "known_slots": 12,
+                "positive": [
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ]
+                ],
+                "negative": [
+                  [
+                    2,
+                    2,
+                    2
+                  ],
+                  [
+                    2,
+                    2,
+                    2
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              },
+              "uncertainty_calibration": {
+                "count": 8,
+                "ellipse_68_count": 6,
+                "ellipse_95_count": 6
+              },
+              "future_posterior_used_as_stopgradient_target": true
+            }
+          ],
+          "motion_reference_views": 72,
+          "motion_row_support": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "terms": {
+            "heatmap": 2.8836159706115723,
+            "coordinate": 8.718404769897461,
+            "visibility": 0.19946862757205963,
+            "current_corners": 0.00038536288775503635,
+            "current_uncertainty_nll": 2.8353710174560547,
+            "raw_neural_CAD_nonpenetration": 0.008658486418426037,
+            "motion_COM": 3.0782229900360107,
+            "motion_corners": 0.0005421880050562322,
+            "public_robot": 6.480106407025232e-08,
+            "visible_events": 0.001355351647362113,
+            "reward": 0.0036384493578225374,
+            "belief_consistency": 3.6237664222717285,
+            "residual_regularization": 0.23399734497070312,
+            "future_uncertainty_nll": 3.3772361278533936,
+            "future_measurement_availability": 0.5136098265647888
+          },
+          "geometry_input": "learned dual RGB COM/orientation; offline fitter is target-only",
+          "future_input_boundary": "all image-free rollout steps computed before detached future posterior targets"
+        }
+      },
+      "phase_updates": {
+        "grounding": 5000,
+        "H1": 100,
+        "H5": 100,
+        "H10": 69
+      },
+      "rejected_samples": 5,
+      "last_gradient_evidence": {
+        "vision": {
+          "tensors": 14,
+          "nonzero_gradient_tensors": 14,
+          "changed_tensors": 14,
+          "gradient_abs_max": 106.98580169677734
+        },
+        "graph": {
+          "tensors": 36,
+          "nonzero_gradient_tensors": 36,
+          "changed_tensors": 36,
+          "gradient_abs_max": 2.327760696411133
+        },
+        "fusion": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 0.030239108949899673
+        },
+        "posterior": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 0.011074264533817768
+        },
+        "imagination": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 0.9084585905075073
+        },
+        "contact_head": {
+          "tensors": 2,
+          "nonzero_gradient_tensors": 2,
+          "changed_tensors": 2,
+          "gradient_abs_max": 0.11240949481725693
+        },
+        "event_head": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 0.4673016369342804
+        },
+        "reward_head": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 0.4109989404678345
+        },
+        "uncertainty_head": {
+          "tensors": 2,
+          "nonzero_gradient_tensors": 2,
+          "changed_tensors": 2,
+          "gradient_abs_max": 0.00018525902123656124
+        },
+        "residual_head": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 0.2560528814792633
+        },
+        "orientation_head": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 92.77913665771484
+        },
+        "visibility_head": {
+          "tensors": 2,
+          "nonzero_gradient_tensors": 2,
+          "changed_tensors": 2,
+          "gradient_abs_max": 0.11742749810218811
+        },
+        "node_roi_project": {
+          "tensors": 2,
+          "nonzero_gradient_tensors": 2,
+          "changed_tensors": 2,
+          "gradient_abs_max": 1.0882868766784668
+        },
+        "edge_roi_project": {
+          "tensors": 2,
+          "nonzero_gradient_tensors": 2,
+          "changed_tensors": 2,
+          "gradient_abs_max": 0.4134395122528076
+        },
+        "node_prior": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 0.7262917160987854
+        },
+        "edge_prior": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 0.07239970564842224
+        },
+        "measurement_visibility_head": {
+          "tensors": 2,
+          "nonzero_gradient_tensors": 2,
+          "changed_tensors": 2,
+          "gradient_abs_max": 0.9312575459480286
+        },
+        "residual_load_adapter": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 1.298177719116211
+        }
+      }
+    }
+  },
+  "campaign_dirs": [
+    "formal-M0-v16-progress-receipt-v1",
+    "matched-contact-campaign-v3",
+    "matched-contact-campaign-v4-margin2",
+    "matched-contact-campaign-v5-visual-reference"
+  ],
+  "owned_processes": [
+    {
+      "pid": 536892,
+      "cmd": "/opt/qawm-contact/envs/train/bin/python -u /opt/qawm-contact/round11/full-task-fixed10-matched-v1/fixed10_training_owner.py 0 "
+    },
+    {
+      "pid": 536893,
+      "cmd": "/opt/qawm-contact/envs/train/bin/python -u /opt/qawm-contact/round11/full-task-fixed10-matched-v1/fixed10_training_owner.py 1 "
+    },
+    {
+      "pid": 536894,
+      "cmd": "/opt/qawm-contact/envs/train/bin/python -u /opt/qawm-contact/round11/canonical-runtime-v18-stable-RGB-contact-likelihood/run_canonical_backend.py /opt/qawm-contact/round11/full-task-fixed10-matched-v1/entry/train_full_joint.py --model-source /opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference/source --model-source-sha 7bd396b268362556aa4ee292730128de95715b1e2e9a8f60cf77ca8e1cc56021 --runtime /opt/qawm-contact/round11/integrated-release-v7-margin2 --runtime-sha 794f46c9485326fcd61e96a3075dbafc6ddafd028435dbef9316431001393624 --seed 0 --device cuda --gpu 1 --phase joint --horizon 1 --burn-in 3 --variant A2 --output /opt/qawm-contact/round11/full-task-fixed10-matched-v1/runs/A2/H1 --max-seconds 6900 --development-only --development-updates 100 --development-batch 4 --variant-source /opt/qawm-contact/round11/full-task-fixed10-matched-v1/ablation_variants.py --variant-sha 8f8b3f0aac880178d3e1d8387c9babb322502df051ea3725b2a7bc9a1975070f --dataset /opt/qawm-contact/round11/full-task-fixed10-matched-v1/dataset/manifest.json --dataset-sha 709d58e5bc6ff041223facf1d8eeebd34ece815b47a8aa676f0f86044893e7e3 --labels /opt/qawm-contact/round11/full-task-fixed10-matched-v1/labels/manifest.json --labels-sha aede0f7f2876c3b4dc3cb0deeaacc4ed3a31745b9dd0f5f96dbc2f2b33f54582 --quality /opt/qawm-contact/round11/full-task-fixed10-matched-v1/dataset/transition-quality-mask.json --quality-sha 01cfcbe5aa92261adc211cf8142b1142a793d91acab75fcd94c6fe01057510ee --events /opt/qawm-contact/round11/full-task-fixed10-matched-v1/events/manifest.json --events-sha b9e695bb0dc5e8b5b7552fd31178a89c544cb87649acc2743fbf59f1032a7e53 --initialize-from /opt/qawm-contact/round11/full-task-fixed10-matched-v1/initializers/A2/checkpoint.pt --initialize-from-sha df4dd34f9133afe926ff8c0597af9d226ee55ea80b09e1fe0dd7f86c49987ecd "
+    },
+    {
+      "pid": 536895,
+      "cmd": "/opt/qawm-contact/envs/train/bin/python -u /opt/qawm-contact/round11/canonical-runtime-v18-stable-RGB-contact-likelihood/run_canonical_backend.py /opt/qawm-contact/round11/full-task-fixed10-matched-v1/entry/train_full_joint.py --model-source /opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference/source --model-source-sha 7bd396b268362556aa4ee292730128de95715b1e2e9a8f60cf77ca8e1cc56021 --runtime /opt/qawm-contact/round11/integrated-release-v7-margin2 --runtime-sha 794f46c9485326fcd61e96a3075dbafc6ddafd028435dbef9316431001393624 --seed 0 --device cuda --gpu 0 --phase joint --horizon 1 --burn-in 3 --variant M0 --output /opt/qawm-contact/round11/full-task-fixed10-matched-v1/runs/M0/H1 --max-seconds 6900 --development-only --development-updates 100 --development-batch 4 --dataset /opt/qawm-contact/round11/full-task-fixed10-matched-v1/dataset/manifest.json --dataset-sha 709d58e5bc6ff041223facf1d8eeebd34ece815b47a8aa676f0f86044893e7e3 --labels /opt/qawm-contact/round11/full-task-fixed10-matched-v1/labels/manifest.json --labels-sha aede0f7f2876c3b4dc3cb0deeaacc4ed3a31745b9dd0f5f96dbc2f2b33f54582 --quality /opt/qawm-contact/round11/full-task-fixed10-matched-v1/dataset/transition-quality-mask.json --quality-sha 01cfcbe5aa92261adc211cf8142b1142a793d91acab75fcd94c6fe01057510ee --events /opt/qawm-contact/round11/full-task-fixed10-matched-v1/events/manifest.json --events-sha b9e695bb0dc5e8b5b7552fd31178a89c544cb87649acc2743fbf59f1032a7e53 --initialize-from /opt/qawm-contact/round11/full-task-fixed10-matched-v1/initializers/M0/checkpoint.pt --initialize-from-sha 58056e61b327ba4cab3ccd857dbd6d50a4ccfe1a296ada07d3ea717c163ec2a8 "
+    },
+    {
+      "pid": 536919,
+      "cmd": "python3 -c from pathlib import Path\nimport json,time\nkind='a100'\ndef read(p):\n try:return json.loads(Path(p).read_text())\n except Exception as e:return {'read_error':repr(e)}\nresult={'kind':kind,'epoch':time.time()}\nif kind=='a100':\n B=Path('/opt/qawm-contact/round11');D=B/'full-task-600Hz-snapshot9-stage1-v1';T=B/'matched-contact-campaign-v5-visual-reference'\n result['snapshot9_training']=read(D/'TRAINING_STATUS.json')\n result['snapshot9_live']=read(D/'runs/H1/status.json')\n result['snap9_ids']=[x['episode_id'] for x in read(D/'SNAPSHOT9.json')['episodes']]\n index=read(B/'full-task-RGB-servo-dataset-v3/DATASET_INDEX.json')\n result['train600']=[{k:e.get(k) for k in ['episode_id','collection_ended_epoch','actual_actions','original_RGB_frames','public_shard']} for e in index['episodes'] if e.get('eligible_for_training') and e.get('native_physics_hz')==600]\n result['old_training']={str(p.relative_to(T)):read(p) for p in (T/'runs').glob('*/seed0/H10/status.json')}\n result['campaign_dirs']=[p.name for p in B.iterdir() if p.is_dir() and ('campaign' in p.name or 'formal' in p.name)]\nelse:\n R=Path('/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11')\n D=R/'full-task-60substep-cohort-v3-io-recovery'\n result['collector']=read(D/'STATUS.json')\n result['worker_controls']={str(p.parent.name):read(p) for p in D.glob('worker*/STATUS.json')}\n result['latest_native_dirs']=sorted([dict(name=p.name,mtime=p.stat().st_mtime) for p in R.iterdir() if p.is_dir()],key=lambda x:x['mtime'])[-22:]\n result['owner_source']=(D/'parallel_full_task_collection_owner.py').read_text()\n result['reference_plan']=read(R/'registered-variant-native-factory-v2/base-plan.json')\nresult['owned_processes']=[]\nfor p in Path('/proc').iterdir():\n if not p.name.isdigit():continue\n try:\n  raw=(p/'cmdline').read_bytes();args=raw.replace(bytes([0]),b' ').decode(errors='replace')\n  if ('python' in args or 'bash -lc' in args) and ('qawm-contact/round11/' in args or 'campaign-20261029-v2/round11/' in args):result['owned_processes'].append(dict(pid=int(p.name),cmd=args))\n except OSError:pass\nprint(json.dumps(result))\n "
+    }
+  ]
+}

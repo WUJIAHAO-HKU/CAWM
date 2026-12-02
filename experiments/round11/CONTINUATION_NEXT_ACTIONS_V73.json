@@ -1,0 +1,28 @@
+{
+  "goal_status": "active",
+  "required_package": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-static-clearance-v68",
+    "sha256": "0262e45a9c005aa093f340cb7cc2b412a4cb89cc4dd62817714e7f556c79afd2"
+  },
+  "local_controllers": {
+    "epoch": 1793650787,
+    "superseded_pids": [
+      15276,
+      46956
+    ],
+    "started": {
+      "relay_qat_deployments_v73": 15972,
+      "paper_results_goal_monitor_v73": 50972
+    }
+  },
+  "next_actions": [
+    "Inspect live old-package development attempt completion; let automatic owner select the new static-CAD development job.",
+    "Verify the new native run records declared_tool_static_clearance and the actual returned MPPI mean is checked.",
+    "Both registered development trials must complete with at least1full300-step success before publishing final32 per float variant.",
+    "Keep actual paired ordinary/contact QAT running to300commits each; future exports/6precision profiles are gated until the four float cohorts complete.",
+    "Speed work should target many small physical kernels/host synchronizations while preserving complete equations and checks, rather than reusing the rejected no-benefit deferral.",
+    "A100 currently has no C/C++ compiler or apt package lists; toolchain preparation for fusion is outstanding, no runtime libraries were changed.",
+    "No formal result or >80percent success claim exists yet; retain every failure and warm-start/source/data lineage."
+  ],
+  "epoch": 1793650872.602841
+}

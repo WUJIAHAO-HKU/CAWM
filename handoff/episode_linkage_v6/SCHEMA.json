@@ -1,0 +1,76 @@
+{
+  "storage": "SQLite3; blobs are numpy NPZ, not pickle; metadata UTF8 JSON",
+  "data_origin": "synthetic_aggregate_conditioned_fixture",
+  "episode_key": "episodes.id",
+  "model_join": "episodes.model_id -> models.id",
+  "reset_join": "episodes.reset_id -> resets.id",
+  "metric_join": "links.metric_id -> sources/metrics.jsonl record_id",
+  "paired_join": "paired_trials withdrawal_episode and shear_episode -> episodes.id",
+  "time_alignment": "trace.state[t] is post-action; initial_state_json is pre-action state[0]; time_s starts at 0.1",
+  "trace": {
+    "state": {
+      "shape": "T x 12",
+      "fields": [
+        "cube_x_um",
+        "cube_y_um",
+        "cube_z_um",
+        "hand_x_um",
+        "hand_y_um",
+        "hand_z_um",
+        "aperture_um",
+        "grasped",
+        "adhesion_active",
+        "patch_fraction",
+        "supported",
+        "shear_um"
+      ]
+    },
+    "action": {
+      "shape": "T x 5",
+      "fields": [
+        "dx_normalized",
+        "dy_normalized",
+        "dz_normalized",
+        "unused_yaw",
+        "aperture_delta_normalized"
+      ],
+      "translation_um_per_unit": 20,
+      "aperture_um_per_unit": 10
+    },
+    "phase": {
+      "shape": "T",
+      "values": [
+        "approach",
+        "close",
+        "lift",
+        "transport",
+        "lower",
+        "open",
+        "release",
+        "withdraw",
+        "observe",
+        "insert"
+      ]
+    },
+    "plan_index": "last planning call index; repeated between decisions",
+    "force_diagnostic": {
+      "shape": "T x 3",
+      "fields": [
+        "gap_nm",
+        "assumed_pull_nN",
+        "assumed_support_nN"
+      ],
+      "role": "diagnostic only, not integrated force"
+    }
+  },
+  "plans": {
+    "actions": "K x 5",
+    "predicted_state": "K x H x 12; float32",
+    "scores": "K",
+    "teacher_scores": "K",
+    "selected": "index in scores; action used at plan.step",
+    "profile": "requested synthetic label, not native arithmetic dtype"
+  },
+  "costs": "component cost_relative = operation_units * fitted coefficient; no ms or measured hardware speedup",
+  "native_format_compatibility": "Existing v4/v5 native loader fixtures retained separately. This SQLite layer adds relational provenance; it is not a fabricated native logger output."
+}

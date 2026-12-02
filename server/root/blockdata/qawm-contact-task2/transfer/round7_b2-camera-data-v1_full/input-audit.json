@@ -1,0 +1,45 @@
+{
+  "schema": "qawm-trusted-rerender-input-audit-v1",
+  "source_dataset_manifest_sha256": "de0f2fc3805fee0038ff1ee40f322342103a2a407ba2a413fb8db022daff6e1e",
+  "camera_condition_sha256": "7142e70e8bf69529ef11b7c708c4fe40c1115b7474b3f55a34b15708816502db",
+  "episodes": [
+    {
+      "episode_id": "202610601",
+      "frames": 33,
+      "actions": 32,
+      "source_shard_sha256": "d009fda2545fe2c432d678b260f86884f08dda89e9a9d00a7e1c5576833f9862",
+      "private_endpoint_source_sha256": "91bb37ac72f9aaffc744ab00785fdcef1c4118a7e86b4630a8d4bd534f0f6cc4",
+      "private_pose_complete": true,
+      "initial_zero_tick_assignment": true
+    },
+    {
+      "episode_id": "202610602",
+      "frames": 20,
+      "actions": 19,
+      "source_shard_sha256": "3f84b69e92d3c9904fd2d3a6cf994dfac3403da5ae2e869a3524d06c79ef6677",
+      "private_endpoint_source_sha256": "b0321a9be957619925ee35fd6ebb58c98aecb28c37d3d1e6ac15876ae3c942cd",
+      "private_pose_complete": true,
+      "initial_zero_tick_assignment": true
+    },
+    {
+      "episode_id": "202610603",
+      "frames": 33,
+      "actions": 32,
+      "source_shard_sha256": "b070bdaa509b888daf355c2f061d3b26b2711d317cfe63958612dd667989df32",
+      "private_endpoint_source_sha256": "2ba2331081bcce350152709c012a8a7f1928286ef751549fcd4d9d192f8c08fe",
+      "private_pose_complete": true,
+      "initial_zero_tick_assignment": true
+    },
+    {
+      "episode_id": "202610604",
+      "frames": 15,
+      "actions": 14,
+      "source_shard_sha256": "be993661c6ed27cc2856b6af5eb2619fe10ff8b6ddc91d2b6484ccd1583a5d52",
+      "private_endpoint_source_sha256": "80667907b616100e8ef16d615e64bd6a164f4cdb4b73e5c943f3d512d4adeb1d",
+      "private_pose_complete": true,
+      "initial_zero_tick_assignment": true
+    }
+  ],
+  "private_pose_exported": false,
+  "training_object_truth_targets": false
+}

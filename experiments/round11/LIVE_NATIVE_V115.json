@@ -1,0 +1,68 @@
+{
+  "epoch": 1793667438.899173,
+  "active": {
+    "schema": "qawm-active-immutable-evaluation-family-control-v93",
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/memory-safe-executor-v114",
+    "package": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-memory-safe-executor-v114",
+      "sha256": "8d49bff948b4df032c73479802b43265be6cafa6b3e3aeef212714656d875561"
+    },
+    "static_constraint": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/memory-safe-executor-v114/CONSTRAINT_CONTRACT.json",
+      "sha256": "8b40625f447136f0c95bf1611a700d48a47475ace138adb32a1d69f52baa1327"
+    },
+    "development_job": "M0-memory-safe-executor-v114-development-H10",
+    "formal_job_names": {
+      "M0": "M0-memory-safe-executor-v114-H10",
+      "A1": "A1-memory-safe-executor-v114-H10",
+      "A2": "A2-memory-safe-executor-v114-H10",
+      "A3": "A3-memory-safe-executor-v114-H10"
+    },
+    "epoch": 1793667423.7208464
+  },
+  "memory_start": {
+    "epoch": 1793667423.773404,
+    "publisher_pid": 8533,
+    "active_family": {
+      "schema": "qawm-active-immutable-evaluation-family-control-v93",
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/memory-safe-executor-v114",
+      "package": {
+        "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-memory-safe-executor-v114",
+        "sha256": "8d49bff948b4df032c73479802b43265be6cafa6b3e3aeef212714656d875561"
+      },
+      "static_constraint": {
+        "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/memory-safe-executor-v114/CONSTRAINT_CONTRACT.json",
+        "sha256": "8b40625f447136f0c95bf1611a700d48a47475ace138adb32a1d69f52baa1327"
+      },
+      "development_job": "M0-memory-safe-executor-v114-development-H10",
+      "formal_job_names": {
+        "M0": "M0-memory-safe-executor-v114-H10",
+        "A1": "A1-memory-safe-executor-v114-H10",
+        "A2": "A2-memory-safe-executor-v114-H10",
+        "A3": "A3-memory-safe-executor-v114-H10"
+      },
+      "epoch": 1793667423.7208464
+    },
+    "CPU_proof": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/memory-safe-executor-v114/FULL_MODEL_CPU_INTEGRATION.json",
+      "sha256": "bbe83f6d37c86604fa2585c85a36a63fb3bfc2e1c7884d65697b5adc1c85b547"
+    },
+    "old_assigned_development_trials_interrupted": false,
+    "migrated_unassigned_quantized_plans": [
+      "M0-PTQ-FP16-H10",
+      "M0-PTQ-W8A8-H10"
+    ],
+    "formal_SR": null,
+    "actual_native_memory_and_task_success_still_to_be_measured": true
+  },
+  "memory_preparation_log": "{\"epoch\": 1793667423.773404, \"publisher_pid\": 8533, \"active_family\": {\"schema\": \"qawm-active-immutable-evaluation-family-control-v93\", \"path\": \"/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/memory-safe-executor-v114\", \"package\": {\"path\": \"/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-memory-safe-executor-v114\", \"sha256\": \"8d49bff948b4df032c73479802b43265be6cafa6b3e3aeef212714656d875561\"}, \"static_constraint\": {\"path\": \"/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/memory-safe-executor-v114/CONSTRAINT_CONTRACT.json\", \"sha256\": \"8b40625f447136f0c95bf1611a700d48a47475ace138adb32a1d69f52baa1327\"}, \"development_job\": \"M0-memory-safe-executor-v114-development-H10\", \"formal_job_names\": {\"M0\": \"M0-memory-safe-executor-v114-H10\", \"A1\": \"A1-memory-safe-executor-v114-H10\", \"A2\": \"A2-memory-safe-executor-v114-H10\", \"A3\": \"A3-memory-safe-executor-v114-H10\"}, \"epoch\": 1793667423.7208464}, \"CPU_proof\": {\"path\": \"/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/memory-safe-executor-v114/FULL_MODEL_CPU_INTEGRATION.json\", \"sha256\": \"bbe83f6d37c86604fa2585c85a36a63fb3bfc2e1c7884d65697b5adc1c85b547\"}, \"old_assigned_development_trials_interrupted\": false, \"migrated_unassigned_quantized_plans\": [\"M0-PTQ-FP16-H10\", \"M0-PTQ-W8A8-H10\"], \"formal_SR\": null, \"actual_native_memory_and_task_success_still_to_be_measured\": true}\n",
+  "hardware_correction": {
+    "epoch": 1793667438.9015927,
+    "server": "Native4090",
+    "cgroup_quota_us": 2000000,
+    "cgroup_period_us": 100000,
+    "actual_CPU_quota_cores": 20.0,
+    "authoritative_source": "Actual runtime cgroup files",
+    "correction": "CPU_quota_cores=2 in the frozen v94 proof was a literal copied from the A100 qualifier; it is not a measured Native quota. Native quota is20; A100 remains2. Numeric proof and timing data are unchanged."
+  }
+}

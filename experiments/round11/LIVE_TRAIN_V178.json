@@ -1,0 +1,192 @@
+{
+  "epoch": 1793731269.9093587,
+  "owner": {
+    "pid": 675633,
+    "phase": "running_float",
+    "epoch": 1793731256.1847513,
+    "worker_pid": 679620,
+    "variant": "A3",
+    "H": 5,
+    "float_counts": {
+      "M0": {
+        "grounding": 0,
+        "H1": 200,
+        "H5": 100,
+        "H10": 100
+      },
+      "A2": {
+        "grounding": 0,
+        "H1": 200,
+        "H5": 100,
+        "H10": 100
+      },
+      "A1": {
+        "grounding": 0,
+        "H1": 200,
+        "H5": 100,
+        "H10": 100
+      },
+      "A3": {
+        "grounding": 0,
+        "H1": 200,
+        "H5": 100,
+        "H10": 100
+      }
+    },
+    "actual_status": {
+      "phase": "forward",
+      "pid": 679620,
+      "complete": false,
+      "phase_updates": {
+        "grounding": 0,
+        "H1": 200,
+        "H5": 101,
+        "H10": 100
+      },
+      "actual_optimizer_updates_this_block": 1,
+      "elapsed_s": 32.41283369064331
+    },
+    "actual_QAT": {
+      "phase": "bounded_incomplete",
+      "pid": 677444,
+      "complete": false,
+      "actual_qat_optimizer_updates": {
+        "ordinary": 173,
+        "contact": 173
+      },
+      "profile_updates": {
+        "ordinary": {
+          "FP16": 173,
+          "W8A8": 173
+        },
+        "contact": {
+          "FP16": 173,
+          "W8A8": 173
+        }
+      },
+      "elapsed_s": 1808.6590777859092
+    },
+    "cycle": 1,
+    "output": "/opt/qawm-contact/round11/continuation600-v175/runs/A3/H5"
+  },
+  "QAT_old": {
+    "phase": "bounded_incomplete",
+    "actual_qat_optimizer_updates": {
+      "ordinary": 169,
+      "contact": 169
+    },
+    "complete": false,
+    "elapsed_s": 6934.1295204386115
+  },
+  "QAT600": {
+    "phase": "bounded_incomplete",
+    "actual_qat_optimizer_updates": {
+      "ordinary": 173,
+      "contact": 173
+    },
+    "complete": false,
+    "elapsed_s": 1808.6590777859092
+  },
+  "float_runs": {
+    "runs/A1/H5/status.json": {
+      "phase": "bounded_incomplete",
+      "phase_updates": {
+        "grounding": 0,
+        "H1": 200,
+        "H5": 172,
+        "H10": 100
+      },
+      "actual_optimizer_updates_this_block": 72,
+      "complete": false,
+      "elapsed_s": 1801.913392432034
+    },
+    "runs/A1/H1/status.json": {
+      "phase": "complete",
+      "phase_updates": {
+        "grounding": 0,
+        "H1": 200,
+        "H5": 100,
+        "H10": 100
+      },
+      "actual_optimizer_updates_this_block": 100,
+      "complete": true,
+      "elapsed_s": 603.7439628913999
+    },
+    "runs/A2/H5/status.json": {
+      "phase": "bounded_incomplete",
+      "phase_updates": {
+        "grounding": 0,
+        "H1": 200,
+        "H5": 158,
+        "H10": 100
+      },
+      "actual_optimizer_updates_this_block": 58,
+      "complete": false,
+      "elapsed_s": 1805.310224674642
+    },
+    "runs/A2/H1/status.json": {
+      "phase": "complete",
+      "phase_updates": {
+        "grounding": 0,
+        "H1": 200,
+        "H5": 100,
+        "H10": 100
+      },
+      "actual_optimizer_updates_this_block": 100,
+      "complete": true,
+      "elapsed_s": 1037.8049423918128
+    },
+    "runs/A3/H5/status.json": {
+      "phase": "optimizer_completed",
+      "phase_updates": {
+        "grounding": 0,
+        "H1": 200,
+        "H5": 102,
+        "H10": 100
+      },
+      "actual_optimizer_updates_this_block": 2,
+      "complete": false,
+      "elapsed_s": 57.28883574903011
+    },
+    "runs/A3/H1/status.json": {
+      "phase": "complete",
+      "phase_updates": {
+        "grounding": 0,
+        "H1": 200,
+        "H5": 100,
+        "H10": 100
+      },
+      "actual_optimizer_updates_this_block": 100,
+      "complete": true,
+      "elapsed_s": 773.710690766573
+    },
+    "runs/M0/H5/status.json": {
+      "phase": "bounded_incomplete",
+      "phase_updates": {
+        "grounding": 0,
+        "H1": 200,
+        "H5": 110,
+        "H10": 100
+      },
+      "actual_optimizer_updates_this_block": 10,
+      "complete": false,
+      "elapsed_s": 1811.0395626798272
+    },
+    "runs/M0/H1/status.json": {
+      "phase": "complete",
+      "phase_updates": {
+        "grounding": 0,
+        "H1": 200,
+        "H5": 100,
+        "H10": 100
+      },
+      "actual_optimizer_updates_this_block": 100,
+      "complete": true,
+      "elapsed_s": 723.8255156949162
+    }
+  },
+  "log_tail": "Traceback (most recent call last):\n  File \"/opt/qawm-contact/round11/continuation600-v175/owner.py\", line 77, in <module>\n    base_QAT=read(Q/'OWNER_STATUS.json')['command']\n             ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^\nKeyError: 'command'\n",
+  "worker_tail": "",
+  "owner_alive": true,
+  "worker_alive": true
+}

@@ -1,0 +1,25 @@
+{
+  "files": [
+    {
+      "name": "status.json",
+      "bytes": 527
+    },
+    {
+      "name": "public-policy-calls.jsonl",
+      "bytes": 88019759
+    },
+    {
+      "name": "bridge-control-times.jsonl",
+      "bytes": 31391
+    },
+    {
+      "name": "hardware-and-parameters.json",
+      "bytes": 2835
+    },
+    {
+      "name": "ATTEMPT_STARTED.json",
+      "bytes": 299
+    }
+  ],
+  "source": "6 from diagnostic_policy import diagnostic_execution_receipt,DiagnosticPolicy,import_file,sha,verify_file,verify_source\n30         readiness=diagnostic_execution_receipt(plan)\n55         call_log=(out/'public-policy-calls.jsonl').open('w')\n57         def recorded_act(observation):\n58             index=len(package.records)\n61             torch.save({k:v.detach().cpu().clone() for k,v in values.items()},out/('public-observation-%03d.pt'%index))\n63                 action,record=real_act(observation)\n64                 call_log.write(json.dumps(dict(index=len(package.records)-1,action=action.detach().cpu().tolist(),record=record))+'\\n');call_log.flush()\n65                 return action,record\n67                 call_log.write(json.dumps(dict(index=len(package.records)-1,failed=True,error=repr(error),\n68                     timing=getattr(error,'policy_timing',None),planning_record=getattr(error,'record',None)))+'\\n');call_log.flush()\n70         package.act=recorded_act\n78         # Native600Hz dynamics are unchanged; private geometry is sampled at\n88             diagnostic=bridge.env.step(value)\n94             row=dict(diagnostic)\n105             bridge.last_diagnostic=row;bridge.last_qa=qa\n106             atomic(bridge.episode_dir/('private-control-%03d.json'%bridge.control),row)\n108         def recorded_step(action):\n112             with (out/'bridge-control-times.jsonl').open('a') as timing_file:\n113                 timing_file.write(json.dumps(dict(control=bridge.control,sim_and_full_rate_QA_wall_s=time.perf_counter()-bridge_started,physics_hz=600,full_rate_QA=False,geometry_diagnostic_sample_hz=10))+'\\n')\n116         bridge.step=recorded_step\n117         endpoint=import_file('measured_development_endpoint',plan['endpoint_evaluator'])\n118         protocol=endpoint.CubeEndpointProtocol(**plan['endpoint_protocol'])\n120         def evaluator(rows,**context):return endpoint.evaluate_cube_episode(rows,protocol=protocol,**context)\n121         record=run_episode(bridge,package,evaluator,seed=a.seed,decisions=300)\n122         with gzip.open(out/'attempt.json.gz','wt') as f:json.dump(record,f)\n123         calls=list(package.records);timed=[r for r in calls if r.get('policy_ms') is not None]\n132             standalone_deployment_latency_claim=True,worker_PID=os.getpid(),physics_hz=600,geometry_diagnostic_hz=10))\n133         save('complete_diagnostic_attempt',executed_controls=record['executed_controls'],\n134             success=record['success'],outcome=record['outcome'],formal_SR=None)\n136         save('diagnostic_failure',error=repr(e),traceback=traceback.format_exc(),"
+}

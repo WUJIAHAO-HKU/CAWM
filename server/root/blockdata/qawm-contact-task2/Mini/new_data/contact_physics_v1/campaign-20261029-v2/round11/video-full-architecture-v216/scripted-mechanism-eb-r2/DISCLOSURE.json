@@ -1,0 +1,22 @@
+{
+  "type": "SCRIPTED_PHYSICS_DEMONSTRATION_NOT_MODEL_RESULT",
+  "learned_policy_used": false,
+  "learned_allocator_used": false,
+  "scene": {
+    "condition": "task2-persistent-right-pad-v1.2",
+    "nominal_plan": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v213-final_test-H10/plan.json",
+    "native_scene": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/task2-baseline-sticky-v1/native-scene-r3",
+      "sha256": "b0240e89e8d375c24626dfa84988521a0a2f01c6927254e487e4b31c3613c36c"
+    },
+    "parent": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/full-task-60substep-data-v1/native-scene",
+      "sha256": "54b981679800004eecce4276f204194a47a9edcf6ce690e0ced7f2e1e45315c9"
+    }
+  },
+  "seed": 2026112101,
+  "script": "Qualified approach replay + scripted goal transport + authored opening/shearing/withdrawal",
+  "simulator_position_used_by_script": true,
+  "goal_transport_enabled": false,
+  "source_model_video_is_not_being_relabelled": true
+}

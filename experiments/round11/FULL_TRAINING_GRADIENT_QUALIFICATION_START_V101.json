@@ -1,0 +1,19 @@
+{
+  "pid": 599400,
+  "epoch": 1793657341.5528333,
+  "command": [
+    "/opt/qawm-contact/envs/train/bin/python",
+    "-u",
+    "/opt/qawm-contact/round11/canonical-runtime-v44-multi-model/run_canonical_backend.py",
+    "/opt/qawm-contact/round11/full-training-gradient-qualification-v101/qualify_full_training_gradients_v101.py",
+    "--model-source",
+    "/opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference/source",
+    "--runtime",
+    "/opt/qawm-contact/round11/integrated-release-v7-margin2",
+    "--output",
+    "/opt/qawm-contact/round11/full-training-gradient-qualification-v101/canonical-output"
+  ],
+  "actual_optimizer_updates": 0,
+  "live_QAT_worker_changed": false,
+  "training_admitted": false
+}

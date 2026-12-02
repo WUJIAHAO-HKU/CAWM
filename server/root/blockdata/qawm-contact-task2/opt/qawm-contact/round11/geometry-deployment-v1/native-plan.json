@@ -1,0 +1,162 @@
+{
+  "schema": "qawm-task2-development-native-plan-v1",
+  "variant": "M0",
+  "fitting_seed": 0,
+  "expected_architecture": "qawm-contact-full-neural-visual-graph-state-v5",
+  "budget": {
+    "horizon": 10,
+    "candidates": 16,
+    "iterations": 1,
+    "noise_std": 0.35,
+    "temperature": 1.0,
+    "discount": 0.99,
+    "profile": "FP32"
+  },
+  "decisions": 300,
+  "stable_tail_controls": 10,
+  "early_success_stop": false,
+  "scripted_action_fallback": false,
+  "declared_stationary_reset_prior": true,
+  "inference_backend": "cudagraph",
+  "compile_geometry": false,
+  "training_protocol": {
+    "path": "/root/blockdata/qawm-contact-task2/opt/qawm-contact/round9/task2-nonrealtime-execution-v3/TASK2_TRAINING_PROTOCOL.json",
+    "sha256": "1ab18af84e2aad73f91520562c1b5b28dbd68f154212540ef89d223beb2ea30f"
+  },
+  "campaign_manifest": {
+    "path": "/root/blockdata/qawm-contact-task2/opt/qawm-contact/formal-main-campaign-v6/contract-manifest.json",
+    "sha256": "66201c407195f90c6bbd29b4e8eee2866389fee11fe4c33016381a2eb7a00ed5"
+  },
+  "model_source": {
+    "path": "/root/blockdata/qawm-contact-task2/opt/qawm-contact/round8/full-joint-neural-release-v10-world-prior",
+    "sha256": "917a376a631cb4f365731f9703c5a59fab5a8c9166f262508a9296f7e028fb44"
+  },
+  "runtime": {
+    "path": "/root/blockdata/qawm-contact-task2/opt/qawm-contact/round5/integrated-release-v6",
+    "sha256": "71e25cbb823d8b196dde180a526fb6015bc2881209ab0873716eaee79594fb38"
+  },
+  "sensor_contract": {
+    "path": "/root/blockdata/qawm-contact-task2/opt/qawm-contact/round7/b2-camera-data-v1/sensor-contract.json",
+    "sha256": "7142e70e8bf69529ef11b7c708c4fe40c1115b7474b3f55a34b15708816502db"
+  },
+  "planner": {
+    "path": "/root/blockdata/qawm-contact-task2/opt/qawm-contact/round11/complete-k16-package/formal_mppi.py",
+    "sha256": "0f00c0b028f300269385655a24db5ce0516df28f1ffe99ad03fe027a28afc683"
+  },
+  "ablation_helper": {
+    "path": "/root/blockdata/qawm-contact-task2/opt/qawm-contact/formal-main-campaign-v1/ablation_variants.py",
+    "sha256": "8f8b3f0aac880178d3e1d8387c9babb322502df051ea3725b2a7bc9a1975070f"
+  },
+  "endpoint_evaluator": {
+    "path": "/root/blockdata/qawm-contact-task2/opt/qawm-contact/round11/complete-k16-package/isolated_endpoint_v2.py",
+    "sha256": "1908f73a5b388e238cc0971cdea7fdc8ba57043074e9d13e4e14bcb18070a480"
+  },
+  "native_bridge": {
+    "path": "/root/blockdata/qawm-contact-task2/opt/qawm-contact/round11/complete-k16-package/native_bridge.py",
+    "sha256": "7bc8399d7a2809c658f5f407afbfe9e4667ce4f4e9d4a63c0850eafb331bfd2a"
+  },
+  "phase_geometry_reference": {
+    "path": "/root/blockdata/qawm-contact-task2/opt/qawm-contact/round7/independent-evaluation-v2-context/phase_geometry_qa_reference.py",
+    "sha256": "e76ab586e45a48c70f334c10fc96a291d095cba5f400bb2e0c85d69de3e0f991"
+  },
+  "native_scene": {
+    "path": "/root/blockdata/qawm-contact-task2/opt/qawm-contact/round7/b2-camera-data-v1",
+    "sha256": "67490eb4bfc3f1f7d7cdc662d355640ffc44b2a4bbc131734f03a78ce40253cc"
+  },
+  "native_queue_lock": "/root/blockdata/qawm-contact-task2/opt/qawm-contact/round9/task2-nonrealtime-execution-v3/task2-dev.lock",
+  "native_project_root": "/root/miniconda3",
+  "native_physics_reference": {
+    "path": "/root/blockdata/qawm-contact-task2/opt/qawm-contact/round5/integrated-release-v6/full-condition.json",
+    "sha256": "ca2e409ae65fed99b1c97cd902b786f94467a4c85ffe751cb0f5b80f756c902a"
+  },
+  "declared_robot_CAD": {
+    "path": "/root/blockdata/qawm-contact-task2/opt/qawm-contact/round5/integrated-release-v6/declared-robot-colliders.json",
+    "sha256": "a499c5d85762693bcf77d85e0d2e649eab7194e63b84bd7997f89e73885d7624"
+  },
+  "full_native_condition_sha256": "a029561d56524fa8c1d85ba27eda13ffeec05dc4b650356f64674167d7148da8",
+  "reset_catalogue": {
+    "path": "/root/blockdata/qawm-contact-task2/opt/qawm-contact/round8/b2-blind-validation-v2/reset-catalogue.json",
+    "sha256": "0ae0fff68188b6400db6a90bf71092a8f3d02b9959041a0ed3294ccc6a85399c"
+  },
+  "reset_contract": {
+    "path": "/root/blockdata/qawm-contact-task2/opt/qawm-contact/round8/b2-blind-validation-v2/reset-contract.json",
+    "sha256": "a61bece6b6c7fc5c50fc6b0da6de9ed7996e558063c27c2ca54009c13562e0a4"
+  },
+  "validation_condition_receipt": {
+    "path": null,
+    "sha256": null
+  },
+  "checkpoint": {
+    "path": "/root/blockdata/qawm-contact-task2/opt/qawm-contact/round9/contact-adaptation-full-model-v2/M0-seed0-fixedH10-checkpoint.pt",
+    "sha256": "40b0d1d61a09269d9e4c56bea1cf6e97d47b2151fb57adb48bcd0959fdeeb239"
+  },
+  "endpoint_protocol": {
+    "control_hz": 10,
+    "decisions": 300,
+    "stable_steps": 10,
+    "xy_tolerance_m": 5e-06,
+    "max_window_drift_m": 2e-06,
+    "support_gap_tolerance_m": 5e-07,
+    "penetration_tolerance_m": 1e-07,
+    "speed_tolerance_m_s": 2e-06,
+    "angular_speed_tolerance_rad_s": 0.05,
+    "tool_clearance_m": 2e-05,
+    "lift_threshold_m": 2e-05,
+    "require_lift": true,
+    "metric_version": "cube-lift-place-v2"
+  },
+  "split": "development",
+  "episode_seeds": [
+    202610901,
+    202610902
+  ],
+  "component_readiness": {
+    "path": null,
+    "sha256": null
+  },
+  "allow_observer_migration": true,
+  "framework": {
+    "path": "/root/blockdata/qawm-contact-task2/opt/qawm-contact/source-v4-kernel5",
+    "sha256": "04d27c930862ed2ba3d47913a73226f874794951131502cc0868b658c087bb78"
+  },
+  "development_source": {
+    "path": "/root/blockdata/qawm-contact-task2/opt/qawm-contact/round11/geometry-deployment-v1/package",
+    "sha256": "b20e8dc96078e7039b99a7fb89b6226830f7aa26f2bb451a00e3ddc55ca2c51b"
+  },
+  "readiness_source": {
+    "path": "/opt/qawm-contact/round8/component-readiness-v1",
+    "sha256": null
+  },
+  "readiness_rules": {
+    "path": "/opt/qawm-contact/round8/component-readiness-v1/readiness-rules.json",
+    "sha256": null
+  },
+  "formal_SR_authorized": false,
+  "formal_qualification": false,
+  "hardware_or_search_budget_reduced": false,
+  "bind_before_execute": "Root measured component decision=allow and its three actual receipts; frozen repaired model/source/checkpoint",
+  "per_trial_hard_timeout_s": 21600,
+  "one_trial_per_SDK_process": true,
+  "package": {
+    "path": "/root/blockdata/qawm-contact-task2/opt/qawm-contact/round11/geometry-deployment-v1/package",
+    "sha256": "b20e8dc96078e7039b99a7fb89b6226830f7aa26f2bb451a00e3ddc55ca2c51b"
+  },
+  "diagnostic_protocol": {
+    "path": "/root/blockdata/qawm-contact-task2/opt/qawm-contact/round9/task2-nonrealtime-execution-v3/protocol.json",
+    "sha256": "c319cc662b513dc7c7476e4ba85315d3ec6a398c16e0e9262e0354090e6ab9c6"
+  },
+  "diagnostic_execution_receipt": {
+    "path": "/root/blockdata/qawm-contact-task2/opt/qawm-contact/round11/geometry-deployment-v1/package/diagnostic_policy.py",
+    "sha256": "18abcbb175bd4bc16dbe08aeba145fceda89388316f9423453fa2fc5a9d41c7a"
+  },
+  "output_root": "/root/blockdata/qawm-contact-task2/opt/qawm-contact/round9/task2-nonrealtime-execution-v3/task2-dev-results",
+  "signed_path_remap": {},
+  "user_budget_amendment": {
+    "candidates": 16,
+    "iterations": 1,
+    "horizon": 10,
+    "architecture_unchanged": true
+  },
+  "developer_return_normalization": true,
+  "geometry_event_log": "/root/blockdata/qawm-contact-task2/opt/qawm-contact/round11/geometry-deployment-v1/geometry-events.jsonl"
+}

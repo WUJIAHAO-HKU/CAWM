@@ -1,0 +1,398 @@
+{
+  "schema": "qawm-exclusive-GPU-support-QP-comparison-v185",
+  "cases": 48,
+  "all_passed": true,
+  "device": "NVIDIA A100-SXM4-80GB",
+  "GPU_uuid": "GPU-bd40624f-4248-fb1b-e9b1-000ca511251b",
+  "reference_s": 0.3458574116230011,
+  "candidate_s": 0.20386464893817902,
+  "speedup": 1.6965050754232565,
+  "peak_allocated_bytes": 47073280,
+  "details": [
+    {
+      "case": "0-0",
+      "passed": true,
+      "max_displacement_error": 0.0,
+      "active_sets_equal": true,
+      "reference_s": 0.00725208967924118,
+      "candidate_s": 0.00539301335811615
+    },
+    {
+      "case": "0-1",
+      "passed": true,
+      "max_displacement_error": 0.0,
+      "active_sets_equal": true,
+      "reference_s": 0.007285326719284058,
+      "candidate_s": 0.005361907184123993
+    },
+    {
+      "case": "0-2",
+      "passed": true,
+      "max_displacement_error": 0.0,
+      "active_sets_equal": true,
+      "reference_s": 0.0071672722697257996,
+      "candidate_s": 0.005306072533130646
+    },
+    {
+      "case": "1-0",
+      "passed": true,
+      "max_displacement_error": 0.0,
+      "active_sets_equal": true,
+      "reference_s": 0.00732816755771637,
+      "candidate_s": 0.005408100783824921
+    },
+    {
+      "case": "1-1",
+      "passed": true,
+      "max_displacement_error": 0.0,
+      "active_sets_equal": true,
+      "reference_s": 0.007330484688282013,
+      "candidate_s": 0.005428329110145569
+    },
+    {
+      "case": "1-2",
+      "passed": true,
+      "max_displacement_error": 0.0,
+      "active_sets_equal": true,
+      "reference_s": 0.007215119898319244,
+      "candidate_s": 0.004157796502113342
+    },
+    {
+      "case": "2-0",
+      "passed": true,
+      "max_displacement_error": 0.0,
+      "active_sets_equal": true,
+      "reference_s": 0.007212355732917786,
+      "candidate_s": 0.0052796825766563416
+    },
+    {
+      "case": "2-1",
+      "passed": true,
+      "max_displacement_error": 0.0,
+      "active_sets_equal": true,
+      "reference_s": 0.007142908871173859,
+      "candidate_s": 0.003132946789264679
+    },
+    {
+      "case": "2-2",
+      "passed": true,
+      "max_displacement_error": 0.0,
+      "active_sets_equal": true,
+      "reference_s": 0.007134273648262024,
+      "candidate_s": 0.004114754498004913
+    },
+    {
+      "case": "3-0",
+      "passed": true,
+      "max_displacement_error": 0.0,
+      "active_sets_equal": true,
+      "reference_s": 0.007133707404136658,
+      "candidate_s": 0.005288302898406982
+    },
+    {
+      "case": "3-1",
+      "passed": true,
+      "max_displacement_error": 0.0,
+      "active_sets_equal": true,
+      "reference_s": 0.0071516260504722595,
+      "candidate_s": 0.005267798900604248
+    },
+    {
+      "case": "3-2",
+      "passed": true,
+      "max_displacement_error": 0.0,
+      "active_sets_equal": true,
+      "reference_s": 0.0071519240736961365,
+      "candidate_s": 0.005303800106048584
+    },
+    {
+      "case": "4-0",
+      "passed": true,
+      "max_displacement_error": 0.0,
+      "active_sets_equal": true,
+      "reference_s": 0.007189050316810608,
+      "candidate_s": 0.003123857080936432
+    },
+    {
+      "case": "4-1",
+      "passed": true,
+      "max_displacement_error": 0.0,
+      "active_sets_equal": true,
+      "reference_s": 0.007186040282249451,
+      "candidate_s": 0.004078522324562073
+    },
+    {
+      "case": "4-2",
+      "passed": true,
+      "max_displacement_error": 0.0,
+      "active_sets_equal": true,
+      "reference_s": 0.007172048091888428,
+      "candidate_s": 0.004101507365703583
+    },
+    {
+      "case": "5-0",
+      "passed": true,
+      "max_displacement_error": 0.0,
+      "active_sets_equal": true,
+      "reference_s": 0.007161222398281097,
+      "candidate_s": 0.0014805719256401062
+    },
+    {
+      "case": "5-1",
+      "passed": true,
+      "max_displacement_error": 0.0,
+      "active_sets_equal": true,
+      "reference_s": 0.0071713924407958984,
+      "candidate_s": 0.0014699473977088928
+    },
+    {
+      "case": "5-2",
+      "passed": true,
+      "max_displacement_error": 0.0,
+      "active_sets_equal": true,
+      "reference_s": 0.007147610187530518,
+      "candidate_s": 0.0014594197273254395
+    },
+    {
+      "case": "6-0",
+      "passed": true,
+      "max_displacement_error": 0.0,
+      "active_sets_equal": true,
+      "reference_s": 0.007149793207645416,
+      "candidate_s": 0.005266100168228149
+    },
+    {
+      "case": "6-1",
+      "passed": true,
+      "max_displacement_error": 0.0,
+      "active_sets_equal": true,
+      "reference_s": 0.007089667022228241,
+      "candidate_s": 0.0052457451820373535
+    },
+    {
+      "case": "6-2",
+      "passed": true,
+      "max_displacement_error": 0.0,
+      "active_sets_equal": true,
+      "reference_s": 0.007154718041419983,
+      "candidate_s": 0.005282022058963776
+    },
+    {
+      "case": "7-0",
+      "passed": true,
+      "max_displacement_error": 0.0,
+      "active_sets_equal": true,
+      "reference_s": 0.007191106677055359,
+      "candidate_s": 0.005345337092876434
+    },
+    {
+      "case": "7-1",
+      "passed": true,
+      "max_displacement_error": 0.0,
+      "active_sets_equal": true,
+      "reference_s": 0.007174663245677948,
+      "candidate_s": 0.00527537614107132
+    },
+    {
+      "case": "7-2",
+      "passed": true,
+      "max_displacement_error": 0.0,
+      "active_sets_equal": true,
+      "reference_s": 0.0071234330534935,
+      "candidate_s": 0.0022258609533309937
+    },
+    {
+      "case": "8-0",
+      "passed": true,
+      "max_displacement_error": 0.0,
+      "active_sets_equal": true,
+      "reference_s": 0.007133692502975464,
+      "candidate_s": 0.005254969000816345
+    },
+    {
+      "case": "8-1",
+      "passed": true,
+      "max_displacement_error": 0.0,
+      "active_sets_equal": true,
+      "reference_s": 0.0071212053298950195,
+      "candidate_s": 0.0031202659010887146
+    },
+    {
+      "case": "8-2",
+      "passed": true,
+      "max_displacement_error": 0.0,
+      "active_sets_equal": true,
+      "reference_s": 0.00712207704782486,
+      "candidate_s": 0.0030917003750801086
+    },
+    {
+      "case": "9-0",
+      "passed": true,
+      "max_displacement_error": 0.0,
+      "active_sets_equal": true,
+      "reference_s": 0.007171258330345154,
+      "candidate_s": 0.005251482129096985
+    },
+    {
+      "case": "9-1",
+      "passed": true,
+      "max_displacement_error": 0.0,
+      "active_sets_equal": true,
+      "reference_s": 0.00712498277425766,
+      "candidate_s": 0.002277165651321411
+    },
+    {
+      "case": "9-2",
+      "passed": true,
+      "max_displacement_error": 0.0,
+      "active_sets_equal": true,
+      "reference_s": 0.0071718767285346985,
+      "candidate_s": 0.003195814788341522
+    },
+    {
+      "case": "10-0",
+      "passed": true,
+      "max_displacement_error": 0.0,
+      "active_sets_equal": true,
+      "reference_s": 0.0072433724999427795,
+      "candidate_s": 0.004119321703910828
+    },
+    {
+      "case": "10-1",
+      "passed": true,
+      "max_displacement_error": 0.0,
+      "active_sets_equal": true,
+      "reference_s": 0.007172316312789917,
+      "candidate_s": 0.0031532123684883118
+    },
+    {
+      "case": "10-2",
+      "passed": true,
+      "max_displacement_error": 0.0,
+      "active_sets_equal": true,
+      "reference_s": 0.007143124938011169,
+      "candidate_s": 0.005261704325675964
+    },
+    {
+      "case": "11-0",
+      "passed": true,
+      "max_displacement_error": 0.0,
+      "active_sets_equal": true,
+      "reference_s": 0.007169000804424286,
+      "candidate_s": 0.005291089415550232
+    },
+    {
+      "case": "11-1",
+      "passed": true,
+      "max_displacement_error": 0.0,
+      "active_sets_equal": true,
+      "reference_s": 0.007173016667366028,
+      "candidate_s": 0.0052805095911026
+    },
+    {
+      "case": "11-2",
+      "passed": true,
+      "max_displacement_error": 0.0,
+      "active_sets_equal": true,
+      "reference_s": 0.007190920412540436,
+      "candidate_s": 0.0059976279735565186
+    },
+    {
+      "case": "12-0",
+      "passed": true,
+      "max_displacement_error": 0.0,
+      "active_sets_equal": true,
+      "reference_s": 0.008704230189323425,
+      "candidate_s": 0.006226256489753723
+    },
+    {
+      "case": "12-1",
+      "passed": true,
+      "max_displacement_error": 0.0,
+      "active_sets_equal": true,
+      "reference_s": 0.007333315908908844,
+      "candidate_s": 0.005307294428348541
+    },
+    {
+      "case": "12-2",
+      "passed": true,
+      "max_displacement_error": 0.0,
+      "active_sets_equal": true,
+      "reference_s": 0.007194720208644867,
+      "candidate_s": 0.005265101790428162
+    },
+    {
+      "case": "13-0",
+      "passed": true,
+      "max_displacement_error": 0.0,
+      "active_sets_equal": true,
+      "reference_s": 0.007175013422966003,
+      "candidate_s": 0.005257748067378998
+    },
+    {
+      "case": "13-1",
+      "passed": true,
+      "max_displacement_error": 0.0,
+      "active_sets_equal": true,
+      "reference_s": 0.007118619978427887,
+      "candidate_s": 0.005285270512104034
+    },
+    {
+      "case": "13-2",
+      "passed": true,
+      "max_displacement_error": 0.0,
+      "active_sets_equal": true,
+      "reference_s": 0.007140211760997772,
+      "candidate_s": 0.0022209584712982178
+    },
+    {
+      "case": "14-0",
+      "passed": true,
+      "max_displacement_error": 0.0,
+      "active_sets_equal": true,
+      "reference_s": 0.0071348100900650024,
+      "candidate_s": 0.0030918121337890625
+    },
+    {
+      "case": "14-1",
+      "passed": true,
+      "max_displacement_error": 0.0,
+      "active_sets_equal": true,
+      "reference_s": 0.007120437920093536,
+      "candidate_s": 0.0007850378751754761
+    },
+    {
+      "case": "14-2",
+      "passed": true,
+      "max_displacement_error": 0.0,
+      "active_sets_equal": true,
+      "reference_s": 0.007114894688129425,
+      "candidate_s": 0.0007380247116088867
+    },
+    {
+      "case": "15-0",
+      "passed": true,
+      "max_displacement_error": 0.0,
+      "active_sets_equal": true,
+      "reference_s": 0.007159091532230377,
+      "candidate_s": 0.005256809294223785
+    },
+    {
+      "case": "15-1",
+      "passed": true,
+      "max_displacement_error": 0.0,
+      "active_sets_equal": true,
+      "reference_s": 0.007167942821979523,
+      "candidate_s": 0.005237579345703125
+    },
+    {
+      "case": "15-2",
+      "passed": true,
+      "max_displacement_error": 0.0,
+      "active_sets_equal": true,
+      "reference_s": 0.007141277194023132,
+      "candidate_s": 0.004101119935512543
+    }
+  ],
+  "scope": "Captured training inputs with two small perturbations, isolated QP only; no full planner speed claim"
+}

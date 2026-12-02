@@ -1,0 +1,360 @@
+{
+  "schema": "qawm-goal-actual-training-and-QAT-progress-v62",
+  "recorded_at_Asia_Shanghai": "2026-11-03T02:49:56+08:00",
+  "goal_status": "active",
+  "goal_complete": false,
+  "training_phase_counts": {
+    "M0": {
+      "grounding": 0,
+      "H1": 100,
+      "H5": 100,
+      "H10": 100
+    },
+    "A1": {
+      "grounding": 0,
+      "H1": 100,
+      "H5": 100,
+      "H10": 100
+    },
+    "A2": {
+      "grounding": 0,
+      "H1": 100,
+      "H5": 100,
+      "H10": 100
+    },
+    "A3": {
+      "grounding": 0,
+      "H1": 100,
+      "H5": 100,
+      "H10": 82
+    }
+  },
+  "active_training_owners": {
+    "0": {
+      "pid": 570064,
+      "phase": "full_joint_training",
+      "variant": "A3",
+      "H": 10,
+      "error": null
+    },
+    "1": {
+      "pid": 567271,
+      "phase": "all_assigned_fixed10_variants_trained",
+      "variant": "A1",
+      "H": 10,
+      "error": null
+    }
+  },
+  "QAT": {
+    "pid": 581269,
+    "phase": "QAT_full_task_fit_running",
+    "gpu": 1,
+    "stage": "fit",
+    "worker_pid": 581855,
+    "epoch": 1793645388.279597,
+    "error": null,
+    "actual": {
+      "phase": "full_task_or_candidate_backward",
+      "actual_qat_optimizer_updates": {
+        "ordinary": 2,
+        "contact": 2
+      },
+      "profile_updates": {
+        "ordinary": {
+          "FP16": 2,
+          "W8A8": 2
+        },
+        "contact": {
+          "FP16": 2,
+          "W8A8": 2
+        }
+      },
+      "calibration_accepted": null,
+      "complete": false,
+      "mechanism_support_complete": null,
+      "error": null
+    },
+    "teacher": {
+      "path": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/exports/M0/H10/checkpoint.pt",
+      "sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082"
+    }
+  },
+  "first_checkpoint_verified_QAT_commit": {
+    "epoch": 1793644357.3416107,
+    "checkpoint": {
+      "path": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/fit/paired-resume.pt",
+      "sha256": "7bd82ab788f611e07ebca93b25f47a4a1b48416c0d48ca9c77ae973b4d94160e"
+    },
+    "keys": [
+      "qat_training_protocol",
+      "models",
+      "optimizers",
+      "pending_gradients",
+      "resume"
+    ],
+    "actual_paired_commits": 1,
+    "profile_counts": {
+      "ordinary": {
+        "FP16": 1,
+        "W8A8": 1
+      },
+      "contact": {
+        "FP16": 1,
+        "W8A8": 1
+      }
+    },
+    "counters": {
+      "ordinary": {
+        "optimizer_steps": 5669,
+        "world_optimizer_steps": 620,
+        "perception_optimizer_steps": 5048,
+        "qat_optimizer_steps": 1
+      },
+      "contact": {
+        "optimizer_steps": 5669,
+        "world_optimizer_steps": 620,
+        "perception_optimizer_steps": 5048,
+        "qat_optimizer_steps": 1
+      }
+    },
+    "rank_support": {
+      "ordinary": {
+        "optimizer_updates_with_rank_pairs": 0,
+        "trained_pairs_seen": 0,
+        "optimizer_updates_with_nonzero_rank_gradient": 0
+      },
+      "contact": {
+        "optimizer_updates_with_rank_pairs": 1,
+        "trained_pairs_seen": 46,
+        "optimizer_updates_with_nonzero_rank_gradient": 1
+      }
+    },
+    "mechanism_counts": {
+      "ordinary": {
+        "physics_valid_windows": 8,
+        "physics_valid_controls": 8,
+        "finger_near_offsets": 6,
+        "event_positive": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "event_negative": [
+          [
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            2
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "event_unknown": [
+          [
+            6,
+            6,
+            6
+          ],
+          [
+            6,
+            6,
+            6
+          ],
+          [
+            8,
+            8,
+            8
+          ]
+        ]
+      },
+      "contact": {
+        "physics_valid_windows": 8,
+        "physics_valid_controls": 8,
+        "finger_near_offsets": 6,
+        "event_positive": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "event_negative": [
+          [
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            2
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "event_unknown": [
+          [
+            6,
+            6,
+            6
+          ],
+          [
+            6,
+            6,
+            6
+          ],
+          [
+            8,
+            8,
+            8
+          ]
+        ]
+      }
+    },
+    "effective_batch": 4,
+    "microbatch": 4,
+    "teacher_sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082",
+    "actual_training_source_sha256": "c3a806c0637283d73101d6d76fcbd63277434f9f235abe63667396dbfcd14ee7",
+    "registered_fixed10_study": true,
+    "formal_success_rate": null,
+    "CUDA_started": false
+  },
+  "calibration_accepted": {
+    "1": 4,
+    "5": 4,
+    "10": 4
+  },
+  "calibration_and_rejection_evidence": {
+    "epoch": 1793644922.4409215,
+    "calibration": {
+      "1": {
+        "attempts": 7,
+        "accepted": 4,
+        "rejections": {
+          "teacher_neural_geometry_or_velocity_invalid": 3
+        }
+      },
+      "5": {
+        "attempts": 7,
+        "accepted": 4,
+        "rejections": {
+          "teacher_neural_geometry_or_velocity_invalid": 3
+        }
+      },
+      "10": {
+        "attempts": 6,
+        "accepted": 4,
+        "rejections": {
+          "teacher_neural_geometry_or_velocity_invalid": 1,
+          "teacher_full_physical_chain_invalid": 1
+        }
+      }
+    },
+    "fit": {
+      "phase": "full_task_or_candidate_backward",
+      "elapsed_s": 938.4278774559498,
+      "H": 10,
+      "attempts": 28,
+      "pending_component_cursor": 3,
+      "actual_qat_optimizer_updates": {
+        "ordinary": 2,
+        "contact": 2
+      },
+      "profile_updates": {
+        "ordinary": {
+          "FP16": 2,
+          "W8A8": 2
+        },
+        "contact": {
+          "FP16": 2,
+          "W8A8": 2
+        }
+      },
+      "error": null
+    },
+    "last_rejection": {
+      "attempt": 27,
+      "H": 10,
+      "rejected_for_every_recipe": "teacher_neural_geometry_or_velocity_invalid",
+      "details": {},
+      "already_computed_components": 0,
+      "actual_paired_optimizer_updates": 2
+    }
+  },
+  "PTQ_native_plan_exports": {
+    "phase": "measured_exports_staged_and_native_plans_published",
+    "source": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/QAT-staging/source-89c1dbea917929d7",
+      "sha256": "89c1dbea917929d72b1199c021e0d24ddec79390dbd2d87a7f0faa245ace08eb"
+    },
+    "new_recipes": [],
+    "published": [
+      "M0-PTQ-FP16-H10",
+      "M0-PTQ-W8A8-H10"
+    ],
+    "formal_QAT_success_rate": null,
+    "native_precision_execution_not_started_by_relay": true,
+    "pid": 58448,
+    "epoch": 1793645337.7705843
+  },
+  "Task2": {
+    "pid": 11147,
+    "phase": "learned_model_closed_loop_running",
+    "job": "M0-release-pruning-v42-development-H10",
+    "variant": "M0",
+    "split": "development",
+    "seed": 2026112101,
+    "worker_pid": 41140,
+    "error": null,
+    "controls": 56
+  },
+  "independent_SR": null,
+  "main_above80_not_yet_established": true,
+  "next_steps": {
+    "training": "Keep A3 and the two paired QAT recipes running; no architecture/data/optimizer-budget change",
+    "execution": "Preserve current assigned native development trial; native-diagnostics-v55 replay owner44038 is waiting on the same shared GPU lease",
+    "inference": "deferred-sync-qualification-v62 owner47187 compares actual installed solver source/closure/bytecode and complete outputs; no optimization admitted yet",
+    "evaluation": "Complete/fix development before consuming fresh matched32 final seeds; no main-model SR claim from a partial or prefix window",
+    "deployment": "W8A8 remains arithmetic emulation; real integer engine and standalone deployment evidence are still outstanding"
+  },
+  "auxiliary_qualification_prior_failures": [
+    "v57 CPU/CUDA backend mismatch",
+    "v58 mid-episode context invalid",
+    "v59 missing public camera context",
+    "v60 dynamic source unavailable",
+    "v61 class/free-variable reconstruction mismatch"
+  ],
+  "all_failed_outputs_preserved": true
+}

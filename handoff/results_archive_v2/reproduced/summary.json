@@ -1,0 +1,629 @@
+{
+  "data_origin": "synthetic",
+  "status": "NOT_MEASURED",
+  "policy_comparison": [
+    {
+      "method": "Strong RGB policy (hyp.)",
+      "values": [
+        {
+          "condition": "task1_insertion",
+          "metric": "episode_success_percent",
+          "value": 90,
+          "unit": "percent"
+        },
+        {
+          "condition": "task2_nominal",
+          "metric": "episode_success_percent",
+          "value": 88,
+          "unit": "percent"
+        },
+        {
+          "condition": "task2_persistent",
+          "metric": "episode_success_percent",
+          "value": 60,
+          "unit": "percent"
+        }
+      ],
+      "persistent_minus_nominal_pp": -28
+    },
+    {
+      "method": "Visual world model (hyp.)",
+      "values": [
+        {
+          "condition": "task1_insertion",
+          "metric": "episode_success_percent",
+          "value": 86,
+          "unit": "percent"
+        },
+        {
+          "condition": "task2_nominal",
+          "metric": "episode_success_percent",
+          "value": 83,
+          "unit": "percent"
+        },
+        {
+          "condition": "task2_persistent",
+          "metric": "episode_success_percent",
+          "value": 68,
+          "unit": "percent"
+        }
+      ],
+      "persistent_minus_nominal_pp": -15
+    },
+    {
+      "method": "QAWM adaptive (hyp.)",
+      "values": [
+        {
+          "condition": "task1_insertion",
+          "metric": "episode_success_percent",
+          "value": 90,
+          "unit": "percent"
+        },
+        {
+          "condition": "task2_nominal",
+          "metric": "episode_success_percent",
+          "value": 87,
+          "unit": "percent"
+        },
+        {
+          "condition": "task2_persistent",
+          "metric": "episode_success_percent",
+          "value": 81,
+          "unit": "percent"
+        }
+      ],
+      "persistent_minus_nominal_pp": -6
+    }
+  ],
+  "ablation": [
+    {
+      "method": "M0 full\nFP32 fixed",
+      "values": [
+        {
+          "condition": "task2_nominal",
+          "metric": "episode_success_percent",
+          "value": 88,
+          "unit": "percent"
+        },
+        {
+          "condition": "task2_persistent",
+          "metric": "episode_success_percent",
+          "value": 82,
+          "unit": "percent"
+        },
+        {
+          "condition": "unspecified",
+          "metric": "H10_position_error",
+          "value": 3.1,
+          "unit": "um"
+        }
+      ],
+      "persistent_minus_nominal_pp": -6
+    },
+    {
+      "method": "A1\nNo history",
+      "values": [
+        {
+          "condition": "task2_nominal",
+          "metric": "episode_success_percent",
+          "value": 79,
+          "unit": "percent"
+        },
+        {
+          "condition": "task2_persistent",
+          "metric": "episode_success_percent",
+          "value": 65,
+          "unit": "percent"
+        },
+        {
+          "condition": "unspecified",
+          "metric": "H10_position_error",
+          "value": 5.9,
+          "unit": "um"
+        }
+      ],
+      "persistent_minus_nominal_pp": -14
+    },
+    {
+      "method": "A2\nPooled relations",
+      "values": [
+        {
+          "condition": "task2_nominal",
+          "metric": "episode_success_percent",
+          "value": 80,
+          "unit": "percent"
+        },
+        {
+          "condition": "task2_persistent",
+          "metric": "episode_success_percent",
+          "value": 67,
+          "unit": "percent"
+        },
+        {
+          "condition": "unspecified",
+          "metric": "H10_position_error",
+          "value": 5.4,
+          "unit": "um"
+        }
+      ],
+      "persistent_minus_nominal_pp": -13
+    },
+    {
+      "method": "A3\nResidual off",
+      "values": [
+        {
+          "condition": "task2_nominal",
+          "metric": "episode_success_percent",
+          "value": 76,
+          "unit": "percent"
+        },
+        {
+          "condition": "task2_persistent",
+          "metric": "episode_success_percent",
+          "value": 60,
+          "unit": "percent"
+        },
+        {
+          "condition": "unspecified",
+          "metric": "H10_position_error",
+          "value": 6.8,
+          "unit": "um"
+        }
+      ],
+      "persistent_minus_nominal_pp": -16
+    }
+  ],
+  "qat": [
+    {
+      "method": "FP32\nReference",
+      "values": [
+        {
+          "condition": "task2_nominal",
+          "metric": "episode_success_percent",
+          "value": 88,
+          "unit": "percent"
+        },
+        {
+          "condition": "task2_nominal",
+          "metric": "order_reversal_percent",
+          "value": 0,
+          "unit": "percent"
+        },
+        {
+          "condition": "task2_nominal",
+          "metric": "relative_latency",
+          "value": 1,
+          "unit": "ratio"
+        }
+      ]
+    },
+    {
+      "method": "FP16\nShared\nQAT",
+      "values": [
+        {
+          "condition": "task2_nominal",
+          "metric": "episode_success_percent",
+          "value": 87,
+          "unit": "percent"
+        },
+        {
+          "condition": "task2_nominal",
+          "metric": "order_reversal_percent",
+          "value": 1.6,
+          "unit": "percent"
+        },
+        {
+          "condition": "task2_nominal",
+          "metric": "relative_latency",
+          "value": 0.91,
+          "unit": "ratio"
+        }
+      ]
+    },
+    {
+      "method": "INT8\nPTQ",
+      "values": [
+        {
+          "condition": "task2_nominal",
+          "metric": "episode_success_percent",
+          "value": 73,
+          "unit": "percent"
+        },
+        {
+          "condition": "task2_nominal",
+          "metric": "order_reversal_percent",
+          "value": 20,
+          "unit": "percent"
+        },
+        {
+          "condition": "task2_nominal",
+          "metric": "relative_latency",
+          "value": 0.87,
+          "unit": "ratio"
+        }
+      ]
+    },
+    {
+      "method": "INT8\nOrdinary\nQAT",
+      "values": [
+        {
+          "condition": "task2_nominal",
+          "metric": "episode_success_percent",
+          "value": 83,
+          "unit": "percent"
+        },
+        {
+          "condition": "task2_nominal",
+          "metric": "order_reversal_percent",
+          "value": 9,
+          "unit": "percent"
+        },
+        {
+          "condition": "task2_nominal",
+          "metric": "relative_latency",
+          "value": 0.87,
+          "unit": "ratio"
+        }
+      ]
+    },
+    {
+      "method": "INT8\nContact\nQAT",
+      "values": [
+        {
+          "condition": "task2_nominal",
+          "metric": "episode_success_percent",
+          "value": 87,
+          "unit": "percent"
+        },
+        {
+          "condition": "task2_nominal",
+          "metric": "order_reversal_percent",
+          "value": 3,
+          "unit": "percent"
+        },
+        {
+          "condition": "task2_nominal",
+          "metric": "relative_latency",
+          "value": 0.87,
+          "unit": "ratio"
+        }
+      ]
+    }
+  ],
+  "allocation": [
+    {
+      "method": "Fixed low",
+      "values": [
+        {
+          "condition": "task2_nominal",
+          "metric": "episode_success_percent",
+          "value": 76,
+          "unit": "percent"
+        },
+        {
+          "condition": "task2_nominal",
+          "metric": "relative_total_latency",
+          "value": 0.42,
+          "unit": "ratio"
+        }
+      ]
+    },
+    {
+      "method": "Fixed medium",
+      "values": [
+        {
+          "condition": "task2_nominal",
+          "metric": "episode_success_percent",
+          "value": 84,
+          "unit": "percent"
+        },
+        {
+          "condition": "task2_nominal",
+          "metric": "relative_total_latency",
+          "value": 0.68,
+          "unit": "ratio"
+        }
+      ]
+    },
+    {
+      "method": "Fixed high",
+      "values": [
+        {
+          "condition": "task2_nominal",
+          "metric": "episode_success_percent",
+          "value": 88,
+          "unit": "percent"
+        },
+        {
+          "condition": "task2_nominal",
+          "metric": "relative_total_latency",
+          "value": 1.0,
+          "unit": "ratio"
+        }
+      ]
+    },
+    {
+      "method": "Rule allocator",
+      "values": [
+        {
+          "condition": "task2_nominal",
+          "metric": "episode_success_percent",
+          "value": 83,
+          "unit": "percent"
+        },
+        {
+          "condition": "task2_nominal",
+          "metric": "relative_total_latency",
+          "value": 0.56,
+          "unit": "ratio"
+        }
+      ]
+    },
+    {
+      "method": "Learned allocator",
+      "values": [
+        {
+          "condition": "task2_nominal",
+          "metric": "episode_success_percent",
+          "value": 87,
+          "unit": "percent"
+        },
+        {
+          "condition": "task2_nominal",
+          "metric": "relative_total_latency",
+          "value": 0.54,
+          "unit": "ratio"
+        }
+      ]
+    }
+  ],
+  "paired_release": [
+    {
+      "method": "Full model",
+      "splits": [
+        {
+          "schema_version": "1.0",
+          "data_origin": "synthetic",
+          "execution_source": "authored_counts",
+          "method": "Full model",
+          "split": "held-out attraction strength",
+          "n_pairs": 64,
+          "counts": {
+            "both correct": 47,
+            "withdrawal member only": 8,
+            "shear member only": 6,
+            "neither correct": 3
+          },
+          "pair_ids": null,
+          "snapshot_ids": null,
+          "source_file": "source_snapshot/qawm-contact-paper-cvpr2026/data/SYNTHETIC_ONLY_release_pairs.json"
+        },
+        {
+          "schema_version": "1.0",
+          "data_origin": "synthetic",
+          "execution_source": "authored_counts",
+          "method": "Full model",
+          "split": "held-out pad-cube friction",
+          "n_pairs": 64,
+          "counts": {
+            "both correct": 44,
+            "withdrawal member only": 9,
+            "shear member only": 8,
+            "neither correct": 3
+          },
+          "pair_ids": null,
+          "snapshot_ids": null,
+          "source_file": "source_snapshot/qawm-contact-paper-cvpr2026/data/SYNTHETIC_ONLY_release_pairs.json"
+        }
+      ],
+      "pairs_correct": 91,
+      "n_pairs": 128,
+      "states_correct": 213,
+      "n_states": 256,
+      "pair_percent": 71.09375,
+      "state_percent": 83.203125
+    },
+    {
+      "method": "Single time step",
+      "splits": [
+        {
+          "schema_version": "1.0",
+          "data_origin": "synthetic",
+          "execution_source": "authored_counts",
+          "method": "Single time step",
+          "split": "held-out attraction strength",
+          "n_pairs": 64,
+          "counts": {
+            "both correct": 22,
+            "withdrawal member only": 16,
+            "shear member only": 18,
+            "neither correct": 8
+          },
+          "pair_ids": null,
+          "snapshot_ids": null,
+          "source_file": "source_snapshot/qawm-contact-paper-cvpr2026/data/SYNTHETIC_ONLY_release_pairs.json"
+        },
+        {
+          "schema_version": "1.0",
+          "data_origin": "synthetic",
+          "execution_source": "authored_counts",
+          "method": "Single time step",
+          "split": "held-out pad-cube friction",
+          "n_pairs": 64,
+          "counts": {
+            "both correct": 21,
+            "withdrawal member only": 18,
+            "shear member only": 16,
+            "neither correct": 9
+          },
+          "pair_ids": null,
+          "snapshot_ids": null,
+          "source_file": "source_snapshot/qawm-contact-paper-cvpr2026/data/SYNTHETIC_ONLY_release_pairs.json"
+        }
+      ],
+      "pairs_correct": 43,
+      "n_pairs": 128,
+      "states_correct": 154,
+      "n_states": 256,
+      "pair_percent": 33.59375,
+      "state_percent": 60.15625
+    },
+    {
+      "method": "Robot/action history",
+      "splits": [
+        {
+          "schema_version": "1.0",
+          "data_origin": "synthetic",
+          "execution_source": "authored_counts",
+          "method": "Robot/action history",
+          "split": "held-out attraction strength",
+          "n_pairs": 64,
+          "counts": {
+            "both correct": 19,
+            "withdrawal member only": 25,
+            "shear member only": 14,
+            "neither correct": 6
+          },
+          "pair_ids": null,
+          "snapshot_ids": null,
+          "source_file": "source_snapshot/qawm-contact-paper-cvpr2026/data/SYNTHETIC_ONLY_release_pairs.json"
+        },
+        {
+          "schema_version": "1.0",
+          "data_origin": "synthetic",
+          "execution_source": "authored_counts",
+          "method": "Robot/action history",
+          "split": "held-out pad-cube friction",
+          "n_pairs": 64,
+          "counts": {
+            "both correct": 18,
+            "withdrawal member only": 24,
+            "shear member only": 15,
+            "neither correct": 7
+          },
+          "pair_ids": null,
+          "snapshot_ids": null,
+          "source_file": "source_snapshot/qawm-contact-paper-cvpr2026/data/SYNTHETIC_ONLY_release_pairs.json"
+        }
+      ],
+      "pairs_correct": 37,
+      "n_pairs": 128,
+      "states_correct": 152,
+      "n_states": 256,
+      "pair_percent": 28.90625,
+      "state_percent": 59.375
+    },
+    {
+      "method": "Past contact masked",
+      "splits": [
+        {
+          "schema_version": "1.0",
+          "data_origin": "synthetic",
+          "execution_source": "authored_counts",
+          "method": "Past contact masked",
+          "split": "held-out attraction strength",
+          "n_pairs": 64,
+          "counts": {
+            "both correct": 28,
+            "withdrawal member only": 16,
+            "shear member only": 13,
+            "neither correct": 7
+          },
+          "pair_ids": null,
+          "snapshot_ids": null,
+          "source_file": "source_snapshot/qawm-contact-paper-cvpr2026/data/SYNTHETIC_ONLY_release_pairs.json"
+        },
+        {
+          "schema_version": "1.0",
+          "data_origin": "synthetic",
+          "execution_source": "authored_counts",
+          "method": "Past contact masked",
+          "split": "held-out pad-cube friction",
+          "n_pairs": 64,
+          "counts": {
+            "both correct": 26,
+            "withdrawal member only": 17,
+            "shear member only": 13,
+            "neither correct": 8
+          },
+          "pair_ids": null,
+          "snapshot_ids": null,
+          "source_file": "source_snapshot/qawm-contact-paper-cvpr2026/data/SYNTHETIC_ONLY_release_pairs.json"
+        }
+      ],
+      "pairs_correct": 54,
+      "n_pairs": 128,
+      "states_correct": 167,
+      "n_states": 256,
+      "pair_percent": 42.1875,
+      "state_percent": 65.234375
+    },
+    {
+      "method": "Always withdraw",
+      "splits": [
+        {
+          "schema_version": "1.0",
+          "data_origin": "synthetic",
+          "execution_source": "authored_counts",
+          "method": "Always withdraw",
+          "split": "held-out attraction strength",
+          "n_pairs": 64,
+          "counts": {
+            "both correct": 0,
+            "withdrawal member only": 64,
+            "shear member only": 0,
+            "neither correct": 0
+          },
+          "pair_ids": null,
+          "snapshot_ids": null,
+          "source_file": "source_snapshot/qawm-contact-paper-cvpr2026/data/SYNTHETIC_ONLY_release_pairs.json"
+        },
+        {
+          "schema_version": "1.0",
+          "data_origin": "synthetic",
+          "execution_source": "authored_counts",
+          "method": "Always withdraw",
+          "split": "held-out pad-cube friction",
+          "n_pairs": 64,
+          "counts": {
+            "both correct": 0,
+            "withdrawal member only": 64,
+            "shear member only": 0,
+            "neither correct": 0
+          },
+          "pair_ids": null,
+          "snapshot_ids": null,
+          "source_file": "source_snapshot/qawm-contact-paper-cvpr2026/data/SYNTHETIC_ONLY_release_pairs.json"
+        }
+      ],
+      "pairs_correct": 0,
+      "n_pairs": 128,
+      "states_correct": 128,
+      "n_states": 256,
+      "pair_percent": 0.0,
+      "state_percent": 50.0
+    }
+  ],
+  "latency_breakdown": {
+    "Fixed high": {
+      "components": {
+        "Observation": 0.07,
+        "Physics": 0.7,
+        "Neural rollout": 0.18,
+        "Allocator": 0.0,
+        "Other": 0.05
+      },
+      "total": 1.0
+    },
+    "Learned allocator": {
+      "components": {
+        "Observation": 0.07,
+        "Physics": 0.35,
+        "Neural rollout": 0.075,
+        "Allocator": 0.005,
+        "Other": 0.04
+      },
+      "total": 0.54
+    }
+  }
+}

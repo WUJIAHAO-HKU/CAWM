@@ -1,0 +1,73 @@
+{
+  "schema": "qawm-complete-main-model-runtime-v6",
+  "full_condition_sha256": "a029561d56524fa8c1d85ba27eda13ffeec05dc4b650356f64674167d7148da8",
+  "components": {
+    "pressure": {
+      "receipt": "component-pressure-manifest.json",
+      "sha256": "6db0584a9acbf1be1ca0768d452d50b50fbcda6f2420f8af5ba3275342bbd1b6"
+    },
+    "position": {
+      "receipt": "component-position-manifest.json",
+      "sha256": "9976b8b05a6e14eaf983e21733e56a5d88a244dbf0e24589dd8e63d191a8fffe"
+    },
+    "residual": {
+      "receipt": "component-residual-manifest.json",
+      "sha256": "eee0020c5fd0cf51e2a7c5be0e34bff06ad3575404ab41b485d427d1f10f98c9"
+    },
+    "force_profile": {
+      "receipt": "component-force_profile-manifest.json",
+      "sha256": "0f72d1c9b4c1fdf46fb0c771fe32e2565a3c7681c491bf883cc9d50f5c57643e"
+    },
+    "CAD_base": {
+      "receipt": "component-CAD_base-manifest.json",
+      "sha256": "b37dc9d673685ca8fbe82c23b012c3b97a7d17b8a86417d449af750509258c02"
+    },
+    "residual_callback": {
+      "receipt": "component-residual-hook-manifest.json",
+      "sha256": "c1fc17db6b85ec1f0b7657e79df225bc58ffc0e940b1299850f52c015d855713"
+    }
+  },
+  "runtime_derivation": "Existing30n motor / separate3u reaction normal completion+load-aware residual+unchanged guards, explicit physics-conditioned residual callable, drift-free declared-CAD tip original from public hand/R/q and absolute observation-anchored yaw. No physics/residual/constraints/actions removed.",
+  "qualification_promoted": false,
+  "optimizer_updates": 0,
+  "micro_H1_validation": "pending_explicit_actual_gates",
+  "files": {
+    "cad_contact_physics.py": "7eb5fdbd14a8146ff599d817c2e066fca60f7d7794c3874b887f3c69fce5e565",
+    "cad_needle_physics.py": "657f4d6c6ed92d3655a9704938380c8a60001cf00db9cc2e93c78f86cdb2156c",
+    "component-CAD_base-manifest.json": "b37dc9d673685ca8fbe82c23b012c3b97a7d17b8a86417d449af750509258c02",
+    "component-force_profile-manifest.json": "0f72d1c9b4c1fdf46fb0c771fe32e2565a3c7681c491bf883cc9d50f5c57643e",
+    "component-position-manifest.json": "9976b8b05a6e14eaf983e21733e56a5d88a244dbf0e24589dd8e63d191a8fffe",
+    "component-pressure-manifest.json": "6db0584a9acbf1be1ca0768d452d50b50fbcda6f2420f8af5ba3275342bbd1b6",
+    "component-residual-hook-manifest.json": "c1fc17db6b85ec1f0b7657e79df225bc58ffc0e940b1299850f52c015d855713",
+    "component-residual-manifest.json": "eee0020c5fd0cf51e2a7c5be0e34bff06ad3575404ab41b485d427d1f10f98c9",
+    "contact_block_qp_solver.py": "d92e6809a60bafc7dd9b14f61e60840d5ad82a986ccae8cdc75872f1f672284e",
+    "contact_math_kernel.py": "53442699bcbbfb78e87e6675795e308279cb9a970b3da366821a599e84a321d4",
+    "continuous_position.py": "28678d96b3350ae1fc663a631b7baf86e71d44394fd57d4fd65081ebe9b5de69",
+    "coupled_normal_completion.py": "a5d2055580ad45f9955483566cdb019ce85825f9e8e15a714d4aef283b11f96c",
+    "coupled_repair.py": "2cb4c80a1cc7f216ea6069b330613aaf61f352ed88aad34d1c9c96e071b3a230",
+    "cuda_graph_kernel.py": "0b85dd5b20de6f6416176a1c73c3e2e01579c26b84737959edf313f85ba0daf3",
+    "declared-robot-colliders.json": "a499c5d85762693bcf77d85e0d2e649eab7194e63b84bd7997f89e73885d7624",
+    "fast_predictor.py": "b064bb545d34652ad3570566de16b8aa9586234acf474c7c848e0138c7d74fae",
+    "full-condition.json": "ca2e409ae65fed99b1c97cd902b786f94467a4c85ffe751cb0f5b80f756c902a",
+    "implicit_drive.py": "0d31fe6599abb6085944ca4079b642cc710f4ab377fbb63a2cdad0c081010315",
+    "integrated_entry.py": "415b24d817348387275a5c998aa2ade039042c98416117dac1de6dcfd3ce96ee",
+    "integrated_force_profile.py": "3839f952be912f2e36476f9e6b4c1124861ee1f94a5654ed6707d9c35892ddd9",
+    "load_aware_residual.py": "6a41cb3499d06f3b5a42147cf5a74f95888a023a59152b845de1f057f11fdc73",
+    "load_aware_step.py": "f13b5dfa8d954614654a88e2e99f0d480b71a2964f47d252d4623e36478fc093",
+    "normal_feasibility.py": "9152f085f7b9dc42d6f2bb3a17183900a28f52e3afcf811d0e5081446cf26d37",
+    "parent-position-v1-manifest.json": "482ea2a507a1b5bed56f7cccb54fafd0f66770853c8026d2583cc9cab1dfcb6a",
+    "pressure_lower_bound.py": "9b513a353818d4cdddac646a3d5ecf9405395f2c5da950d464f0349a1d34ee44",
+    "pressure_selection.py": "5ac6b9d513f056f003c58b90f1eeef7732d7ff5f3af57a6308fc72bdc1b16c1c",
+    "robot_geometry.py": "5a9cb15095e624685ce3982f4c953943225162066dce1c94010ea6784f104a97",
+    "small_position_qp.py": "e53186a3bdaa30fff4a78fcce8ff63563b8940c788f7398e77b51d64812a2c5b",
+    "tiny_qp_tensors.py": "b12715c33b0850c5075984a940c05180a113baceaa00fa43524f470a685b4fe2",
+    "torch_finger_normal_qp.py": "e115652f7dde2abb43ee91453e264c630d4a0d180f0309a7ac218959ba733ab4",
+    "torch_floor_normal_qp.py": "b697ea0b50fe8924a64ff679b4fa8f72480ac8973a373215451e1944bd4b7c08"
+  },
+  "parent_release_manifest_sha256": "e41c2913c8ac18ecfc204b0c19d09a417df900fde90c2a42c7395f955d7db3d2",
+  "direct_forward_repair": "On an originally failed normal base solve, remove legacy corrective normals/record from current input plus existing drive and tangent; solve total corrective normal QP once, same-resultant floor existing-tangent lower bound, then original complete normal/cone/guard/complementarity/finite and normal-energy audits. Failed rows remain invalid; no threshold or legacy iteration-count change. Usable returned baseline is explicit.",
+  "validation": "Direct measured failed hold504/window1 H1 F/B pending in a separate report; existing parent evidence preserved.",
+  "fit_protocol_ancestor_release_manifest_sha256": "5c92647442dc6e851189b7b92635192953c8e920c66ae67b3d8ad6019aae7b84",
+  "cone_arithmetic_contract": "Both baseline cone test and disk identity branch use eps*32*(norm(T)+radius), which vanishes for zero operands; outward beyond arithmetic envelope projects to the original physical radius. Final original eps64 cone/force/work audits unchanged. No physical threshold or learned straight-through gradient.",
+  "residual_callback_contract": "step(...,local_impulse=Tensor|callable); callable(live_solution,dt)->control-budget Ns[B,3,3] same physical dtype/device. Runtime alone multiplies dt/control_period once. No external force reapplied."
+}

@@ -1,0 +1,734 @@
+{
+  "schema": "qawm-active-three-part-goal-monitor-v45",
+  "pid": 32152,
+  "epoch": 1793645498.6703684,
+  "user_target_SR_strictly_above": 0.8,
+  "app_goal_resume_pending_at_registration": false,
+  "training": {
+    "epoch": 1793645498.836582,
+    "variants": {
+      "M0": {
+        "stages": {
+          "H1": {
+            "phase": "complete",
+            "phase_updates": {
+              "grounding": 0,
+              "H1": 100,
+              "H5": 10,
+              "H10": 10
+            },
+            "actual_optimizer_updates_this_block": 90,
+            "complete": true,
+            "error": null,
+            "elapsed_s": 1154.6886678040028,
+            "process_alive": false
+          },
+          "H5": {
+            "phase": "complete",
+            "phase_updates": {
+              "grounding": 0,
+              "H1": 100,
+              "H5": 100,
+              "H10": 10
+            },
+            "actual_optimizer_updates_this_block": 90,
+            "complete": true,
+            "error": null,
+            "elapsed_s": 3809.381635695696,
+            "process_alive": false
+          },
+          "H10": {
+            "phase": "complete",
+            "phase_updates": {
+              "grounding": 0,
+              "H1": 100,
+              "H5": 100,
+              "H10": 100
+            },
+            "actual_optimizer_updates_this_block": 2,
+            "complete": true,
+            "error": null,
+            "elapsed_s": 156.4735607802868,
+            "process_alive": false
+          }
+        },
+        "final_exports": {
+          "H10": {
+            "checkpoint": {
+              "path": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/exports/M0/H10/checkpoint.pt",
+              "sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082"
+            },
+            "actual_new_data_phase_updates": {
+              "grounding": 0,
+              "H1": 100,
+              "H5": 100,
+              "H10": 100
+            },
+            "logical_parameters": 1098888,
+            "snapshot_sha256": "0f8d5cb542d58be49687c50bf6c221dd1dbfbb8f83a425efb6aad284ac112b17"
+          }
+        }
+      },
+      "A1": {
+        "stages": {
+          "H1": {
+            "phase": "complete",
+            "phase_updates": {
+              "grounding": 0,
+              "H1": 100,
+              "H5": 10,
+              "H10": 10
+            },
+            "actual_optimizer_updates_this_block": 90,
+            "complete": true,
+            "error": null,
+            "elapsed_s": 920.4722298309207,
+            "process_alive": false
+          },
+          "H5": {
+            "phase": "complete",
+            "phase_updates": {
+              "grounding": 0,
+              "H1": 100,
+              "H5": 100,
+              "H10": 10
+            },
+            "actual_optimizer_updates_this_block": 90,
+            "complete": true,
+            "error": null,
+            "elapsed_s": 3928.1637578979135,
+            "process_alive": false
+          },
+          "H10": {
+            "phase": "complete",
+            "phase_updates": {
+              "grounding": 0,
+              "H1": 100,
+              "H5": 100,
+              "H10": 100
+            },
+            "actual_optimizer_updates_this_block": 90,
+            "complete": true,
+            "error": null,
+            "elapsed_s": 6729.495496533811,
+            "process_alive": false
+          }
+        },
+        "final_exports": {
+          "H10": {
+            "checkpoint": {
+              "path": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/exports/A1/H10/checkpoint.pt",
+              "sha256": "610d31dcfdf91a3a8823a2ee9e971ca1b1894e978e82ecf1c0fe4e388999215a"
+            },
+            "actual_new_data_phase_updates": {
+              "grounding": 0,
+              "H1": 100,
+              "H5": 100,
+              "H10": 100
+            },
+            "logical_parameters": 1098888,
+            "snapshot_sha256": "0f8d5cb542d58be49687c50bf6c221dd1dbfbb8f83a425efb6aad284ac112b17"
+          }
+        }
+      },
+      "A2": {
+        "stages": {
+          "H1": {
+            "phase": "complete",
+            "phase_updates": {
+              "grounding": 0,
+              "H1": 100,
+              "H5": 10,
+              "H10": 10
+            },
+            "actual_optimizer_updates_this_block": 90,
+            "complete": true,
+            "error": null,
+            "elapsed_s": 941.8205000758171,
+            "process_alive": false
+          },
+          "H5": {
+            "phase": "complete",
+            "phase_updates": {
+              "grounding": 0,
+              "H1": 100,
+              "H5": 100,
+              "H10": 10
+            },
+            "actual_optimizer_updates_this_block": 90,
+            "complete": true,
+            "error": null,
+            "elapsed_s": 3851.169007718563,
+            "process_alive": false
+          },
+          "H10": {
+            "phase": "complete",
+            "phase_updates": {
+              "grounding": 0,
+              "H1": 100,
+              "H5": 100,
+              "H10": 100
+            },
+            "actual_optimizer_updates_this_block": 9,
+            "complete": true,
+            "error": null,
+            "elapsed_s": 722.5618163570762,
+            "process_alive": false
+          }
+        },
+        "final_exports": {
+          "H10": {
+            "checkpoint": {
+              "path": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/exports/A2/H10/checkpoint.pt",
+              "sha256": "482f1815172b135eda43622b68a55fc92b017b58928fb9dc7dedf352eb8b9031"
+            },
+            "actual_new_data_phase_updates": {
+              "grounding": 0,
+              "H1": 100,
+              "H5": 100,
+              "H10": 100
+            },
+            "logical_parameters": 988136,
+            "snapshot_sha256": "0f8d5cb542d58be49687c50bf6c221dd1dbfbb8f83a425efb6aad284ac112b17"
+          }
+        }
+      },
+      "A3": {
+        "stages": {
+          "H1": {
+            "phase": "complete",
+            "phase_updates": {
+              "grounding": 0,
+              "H1": 100,
+              "H5": 10,
+              "H10": 10
+            },
+            "actual_optimizer_updates_this_block": 90,
+            "complete": true,
+            "error": null,
+            "elapsed_s": 1138.8600151091814,
+            "process_alive": false
+          },
+          "H5": {
+            "phase": "complete",
+            "phase_updates": {
+              "grounding": 0,
+              "H1": 100,
+              "H5": 100,
+              "H10": 10
+            },
+            "actual_optimizer_updates_this_block": 90,
+            "complete": true,
+            "error": null,
+            "elapsed_s": 3551.0673075392842,
+            "process_alive": false
+          },
+          "H10": {
+            "phase": "backward",
+            "phase_updates": {
+              "grounding": 0,
+              "H1": 100,
+              "H5": 100,
+              "H10": 82
+            },
+            "actual_optimizer_updates_this_block": 72,
+            "complete": false,
+            "error": null,
+            "elapsed_s": 6742.219653509557,
+            "process_alive": true
+          }
+        },
+        "final_exports": {}
+      }
+    },
+    "active_owners": {
+      "0": {
+        "pid": 570064,
+        "phase": "full_joint_training",
+        "variant": "A3",
+        "H": 10,
+        "error": null
+      },
+      "1": {
+        "pid": 567271,
+        "phase": "all_assigned_fixed10_variants_trained",
+        "variant": "A1",
+        "H": 10,
+        "error": null
+      }
+    },
+    "QAT": {
+      "pid": 581269,
+      "phase": "QAT_full_task_fit_running",
+      "gpu": 1,
+      "stage": "fit",
+      "worker_pid": 581855,
+      "epoch": 1793645498.300339,
+      "error": null,
+      "actual": {
+        "phase": "full_task_or_candidate_backward",
+        "actual_qat_optimizer_updates": {
+          "ordinary": 2,
+          "contact": 2
+        },
+        "profile_updates": {
+          "ordinary": {
+            "FP16": 2,
+            "W8A8": 2
+          },
+          "contact": {
+            "FP16": 2,
+            "W8A8": 2
+          }
+        },
+        "calibration_accepted": null,
+        "complete": false,
+        "mechanism_support_complete": null,
+        "error": null
+      },
+      "teacher": {
+        "path": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/exports/M0/H10/checkpoint.pt",
+        "sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082"
+      }
+    }
+  },
+  "evaluation": {
+    "epoch": 1793645498.8942287,
+    "jobs": {
+      "A2-synchronous-H10": {
+        "variant": "A2",
+        "seeds": [
+          2026111701,
+          2026111702,
+          2026111703,
+          2026111704,
+          2026111705,
+          2026111706,
+          2026111707,
+          2026111708,
+          2026111709,
+          2026111710,
+          2026111711,
+          2026111712,
+          2026111713,
+          2026111714,
+          2026111715,
+          2026111716,
+          2026111717,
+          2026111718,
+          2026111719,
+          2026111720,
+          2026111721,
+          2026111722,
+          2026111723,
+          2026111724,
+          2026111725,
+          2026111726,
+          2026111727,
+          2026111728,
+          2026111729,
+          2026111730,
+          2026111731,
+          2026111732
+        ],
+        "completed": 0,
+        "successes": 0,
+        "complete": false,
+        "SR": null,
+        "checkpoint": {
+          "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/A2-synchronous-H10/checkpoint.pt",
+          "sha256": "482f1815172b135eda43622b68a55fc92b017b58928fb9dc7dedf352eb8b9031"
+        },
+        "data_snapshot": {
+          "initial_checkpoint": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/initializers/A2/checkpoint.pt",
+          "sha256": "d423781fae6984897280994787beb00c644e158881fcf488579d1968b96f5a1e",
+          "variant": "A2",
+          "inherited_same_phase_counts": {
+            "grounding": 0,
+            "H1": 100,
+            "H5": 10,
+            "H10": 10
+          },
+          "same_visual_auxiliary_updates": 48,
+          "auxiliary_episode": 202611030002,
+          "auxiliary_steps_not_world_updates": true,
+          "formal_result": false
+        },
+        "actual_counts": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 100,
+          "H10": 100
+        },
+        "attempts": [],
+        "source_package": {
+          "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-repaired-training-v24",
+          "sha256": "91d97101691b51ef866798a6cd249036bbb5be049a888dd115fe12becdb8a1f3"
+        },
+        "budget": {
+          "horizon": 5,
+          "candidates": 16,
+          "iterations": 1,
+          "noise_std": 0.35,
+          "temperature": 1.0,
+          "discount": 0.99,
+          "profile": "FP32"
+        },
+        "endpoint_protocol": {
+          "control_hz": 10,
+          "decisions": 300,
+          "stable_steps": 10,
+          "xy_tolerance_m": 5e-06,
+          "max_window_drift_m": 2e-06,
+          "support_gap_tolerance_m": 5e-07,
+          "penetration_tolerance_m": 1e-07,
+          "speed_tolerance_m_s": 2e-06,
+          "angular_speed_tolerance_rad_s": 0.05,
+          "tool_clearance_m": 2e-05,
+          "lift_threshold_m": 2e-05,
+          "require_lift": true,
+          "metric_version": "cube-lift-place-v2"
+        },
+        "formal_qualification": false,
+        "plan_sha256": "921d8999549606d3fe780fc9d50857405c93f14a0a6ffa8886eb6129ca5ea55d"
+      },
+      "M0-PTQ-FP16-H10": {
+        "variant": "M0",
+        "seeds": [
+          2026112501,
+          2026112502,
+          2026112503,
+          2026112504,
+          2026112505,
+          2026112506,
+          2026112507,
+          2026112508,
+          2026112509,
+          2026112510,
+          2026112511,
+          2026112512,
+          2026112513,
+          2026112514,
+          2026112515,
+          2026112516,
+          2026112517,
+          2026112518,
+          2026112519,
+          2026112520,
+          2026112521,
+          2026112522,
+          2026112523,
+          2026112524,
+          2026112525,
+          2026112526,
+          2026112527,
+          2026112528,
+          2026112529,
+          2026112530,
+          2026112531,
+          2026112532
+        ],
+        "completed": 0,
+        "successes": 0,
+        "complete": false,
+        "SR": null,
+        "checkpoint": {
+          "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/QAT-staging/PTQ/checkpoint.pt",
+          "sha256": "faa6552c796c58ec4f0cedc6b0e08f270723366b25c3ad827be309badfb29b09"
+        },
+        "data_snapshot": {
+          "initial_checkpoint": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/initializers/M0/checkpoint.pt",
+          "sha256": "4e0ff7eafae368bf56dd713f1e3e867dd2268d7cd73ca641e3f8c4fe63dc27a2",
+          "variant": "M0",
+          "inherited_same_phase_counts": {
+            "grounding": 0,
+            "H1": 100,
+            "H5": 10,
+            "H10": 10
+          },
+          "same_visual_auxiliary_updates": 48,
+          "auxiliary_episode": 202611030002,
+          "auxiliary_steps_not_world_updates": true,
+          "formal_result": false
+        },
+        "actual_counts": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 100,
+          "H10": 100
+        },
+        "attempts": [],
+        "source_package": {
+          "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-QAT-deployment-v48",
+          "sha256": "ab1edc0e13d93200524de643b71fa2b50eee70c5a6d80244a5a99317eb6f7505"
+        },
+        "budget": {
+          "horizon": 5,
+          "candidates": 16,
+          "iterations": 1,
+          "noise_std": 0.35,
+          "temperature": 1.0,
+          "discount": 0.99,
+          "profile": "FP16"
+        },
+        "endpoint_protocol": {
+          "control_hz": 10,
+          "decisions": 300,
+          "stable_steps": 10,
+          "xy_tolerance_m": 5e-06,
+          "max_window_drift_m": 2e-06,
+          "support_gap_tolerance_m": 5e-07,
+          "penetration_tolerance_m": 1e-07,
+          "speed_tolerance_m_s": 2e-06,
+          "angular_speed_tolerance_rad_s": 0.05,
+          "tool_clearance_m": 2e-05,
+          "lift_threshold_m": 2e-05,
+          "require_lift": true,
+          "metric_version": "cube-lift-place-v2"
+        },
+        "formal_qualification": false,
+        "plan_sha256": "c838d0e4a1244fda34498966bb50768815e6ded04e922f23d4e470bb4b1be0c1"
+      },
+      "M0-PTQ-W8A8-H10": {
+        "variant": "M0",
+        "seeds": [
+          2026112501,
+          2026112502,
+          2026112503,
+          2026112504,
+          2026112505,
+          2026112506,
+          2026112507,
+          2026112508,
+          2026112509,
+          2026112510,
+          2026112511,
+          2026112512,
+          2026112513,
+          2026112514,
+          2026112515,
+          2026112516,
+          2026112517,
+          2026112518,
+          2026112519,
+          2026112520,
+          2026112521,
+          2026112522,
+          2026112523,
+          2026112524,
+          2026112525,
+          2026112526,
+          2026112527,
+          2026112528,
+          2026112529,
+          2026112530,
+          2026112531,
+          2026112532
+        ],
+        "completed": 0,
+        "successes": 0,
+        "complete": false,
+        "SR": null,
+        "checkpoint": {
+          "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/QAT-staging/PTQ/checkpoint.pt",
+          "sha256": "faa6552c796c58ec4f0cedc6b0e08f270723366b25c3ad827be309badfb29b09"
+        },
+        "data_snapshot": {
+          "initial_checkpoint": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/initializers/M0/checkpoint.pt",
+          "sha256": "4e0ff7eafae368bf56dd713f1e3e867dd2268d7cd73ca641e3f8c4fe63dc27a2",
+          "variant": "M0",
+          "inherited_same_phase_counts": {
+            "grounding": 0,
+            "H1": 100,
+            "H5": 10,
+            "H10": 10
+          },
+          "same_visual_auxiliary_updates": 48,
+          "auxiliary_episode": 202611030002,
+          "auxiliary_steps_not_world_updates": true,
+          "formal_result": false
+        },
+        "actual_counts": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 100,
+          "H10": 100
+        },
+        "attempts": [],
+        "source_package": {
+          "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-QAT-deployment-v48",
+          "sha256": "ab1edc0e13d93200524de643b71fa2b50eee70c5a6d80244a5a99317eb6f7505"
+        },
+        "budget": {
+          "horizon": 5,
+          "candidates": 16,
+          "iterations": 1,
+          "noise_std": 0.35,
+          "temperature": 1.0,
+          "discount": 0.99,
+          "profile": "W8A8"
+        },
+        "endpoint_protocol": {
+          "control_hz": 10,
+          "decisions": 300,
+          "stable_steps": 10,
+          "xy_tolerance_m": 5e-06,
+          "max_window_drift_m": 2e-06,
+          "support_gap_tolerance_m": 5e-07,
+          "penetration_tolerance_m": 1e-07,
+          "speed_tolerance_m_s": 2e-06,
+          "angular_speed_tolerance_rad_s": 0.05,
+          "tool_clearance_m": 2e-05,
+          "lift_threshold_m": 2e-05,
+          "require_lift": true,
+          "metric_version": "cube-lift-place-v2"
+        },
+        "formal_qualification": false,
+        "plan_sha256": "f467a6e63752b0e414b2c9dbfc854a09c3432a4144d46a7fe707f2c2a8e4b89f"
+      },
+      "M0-synchronous-H10": {
+        "variant": "M0",
+        "seeds": [
+          2026111701,
+          2026111702,
+          2026111703,
+          2026111704,
+          2026111705,
+          2026111706,
+          2026111707,
+          2026111708,
+          2026111709,
+          2026111710,
+          2026111711,
+          2026111712,
+          2026111713,
+          2026111714,
+          2026111715,
+          2026111716,
+          2026111717,
+          2026111718,
+          2026111719,
+          2026111720,
+          2026111721,
+          2026111722,
+          2026111723,
+          2026111724,
+          2026111725,
+          2026111726,
+          2026111727,
+          2026111728,
+          2026111729,
+          2026111730,
+          2026111731,
+          2026111732
+        ],
+        "completed": 1,
+        "successes": 0,
+        "complete": false,
+        "SR": null,
+        "checkpoint": {
+          "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-synchronous-H10/checkpoint.pt",
+          "sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082"
+        },
+        "data_snapshot": {
+          "initial_checkpoint": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/initializers/M0/checkpoint.pt",
+          "sha256": "4e0ff7eafae368bf56dd713f1e3e867dd2268d7cd73ca641e3f8c4fe63dc27a2",
+          "variant": "M0",
+          "inherited_same_phase_counts": {
+            "grounding": 0,
+            "H1": 100,
+            "H5": 10,
+            "H10": 10
+          },
+          "same_visual_auxiliary_updates": 48,
+          "auxiliary_episode": 202611030002,
+          "auxiliary_steps_not_world_updates": true,
+          "formal_result": false
+        },
+        "actual_counts": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 100,
+          "H10": 100
+        },
+        "attempts": [
+          {
+            "episode_seed": 2026111701,
+            "success": false,
+            "outcome": "planning_or_perception_failure",
+            "executed_controls": 75,
+            "checkpoint_sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082",
+            "worker_exit_code": 0
+          }
+        ],
+        "source_package": {
+          "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-repaired-training-v24",
+          "sha256": "91d97101691b51ef866798a6cd249036bbb5be049a888dd115fe12becdb8a1f3"
+        },
+        "budget": {
+          "horizon": 5,
+          "candidates": 16,
+          "iterations": 1,
+          "noise_std": 0.35,
+          "temperature": 1.0,
+          "discount": 0.99,
+          "profile": "FP32"
+        },
+        "endpoint_protocol": {
+          "control_hz": 10,
+          "decisions": 300,
+          "stable_steps": 10,
+          "xy_tolerance_m": 5e-06,
+          "max_window_drift_m": 2e-06,
+          "support_gap_tolerance_m": 5e-07,
+          "penetration_tolerance_m": 1e-07,
+          "speed_tolerance_m_s": 2e-06,
+          "angular_speed_tolerance_rad_s": 0.05,
+          "tool_clearance_m": 2e-05,
+          "lift_threshold_m": 2e-05,
+          "require_lift": true,
+          "metric_version": "cube-lift-place-v2"
+        },
+        "formal_qualification": false,
+        "plan_sha256": "3f11b7ad437a0483b7d0a468c6dd6cce213a2adac07edb804efe0d4ff2805f79"
+      }
+    },
+    "active": {
+      "pid": 11147,
+      "phase": "learned_model_closed_loop_running",
+      "job": "M0-release-pruning-v42-development-H10",
+      "variant": "M0",
+      "split": "development",
+      "seed": 2026112101,
+      "worker_pid": 41140,
+      "error": null,
+      "controls": 58
+    },
+    "release_pipeline": {
+      "schema": "qawm-release-score-test-publisher-v41",
+      "pid": 37870,
+      "epoch": 1793645479.0019062,
+      "development_complete": 0,
+      "development_required": 2,
+      "published": [],
+      "formal_SR": null,
+      "phase": "waiting_prespecified_full_development_trials"
+    }
+  },
+  "completion_check": {
+    "selected_formal_jobs_complete": false,
+    "main_model_SR": null,
+    "main_model_meets_target": false,
+    "candidate_evidence_complete": false,
+    "requires_source_metric_comparability_and_readiness_review_before_goal_completion": true
+  },
+  "actionable_errors": [],
+  "active_goal_thread_id": "01a19d22-17c4-7450-84d5-190bd858f8fa",
+  "three_part_requirements": {
+    "full_float_and_ablation_independent_results_ready": false,
+    "paired_QAT_training_complete": false,
+    "QAT_independent_and_deployment_evidence_ready": false,
+    "all_requirements_candidate_ready": false,
+    "source_and_metric_review_still_required": true
+  }
+}

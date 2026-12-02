@@ -1,0 +1,153 @@
+{
+  "phase": "frozen_intermediate_transferred_and_owner_started",
+  "export": {
+    "phase": "frozen_intermediate_full_architecture_development",
+    "checkpoint_sha256": "a33600858276a8115fa02cf41f4d34c1e952d9ac60df3934a123874d5335872a",
+    "source_manifest_sha256": "7bd396b268362556aa4ee292730128de95715b1e2e9a8f60cf77ca8e1cc56021",
+    "runtime_manifest_sha256": "794f46c9485326fcd61e96a3075dbafc6ddafd028435dbef9316431001393624",
+    "native_condition_sha256": "7ec8f4cefdb991423d0cd9cb6c3955edf2f9df72ff353f73d54e891c5abe67d0",
+    "phase_updates": {
+      "grounding": 5000,
+      "H1": 100,
+      "H5": 0,
+      "H10": 0
+    },
+    "proof": {
+      "phase": "fixed_H1_milestone_training_receipt",
+      "checkpoint_sha256": "a33600858276a8115fa02cf41f4d34c1e952d9ac60df3934a123874d5335872a",
+      "phase_updates": {
+        "grounding": 5000,
+        "H1": 100,
+        "H5": 0,
+        "H10": 0
+      },
+      "all18_groups_finite_nonzero_and_changed": true,
+      "gradient_evidence": {
+        "vision": {
+          "tensors": 14,
+          "nonzero_gradient_tensors": 14,
+          "changed_tensors": 14,
+          "gradient_abs_max": 121.76927185058594
+        },
+        "graph": {
+          "tensors": 36,
+          "nonzero_gradient_tensors": 36,
+          "changed_tensors": 36,
+          "gradient_abs_max": 12.610758781433105
+        },
+        "fusion": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 0.1531977504491806
+        },
+        "posterior": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 1.28236985206604
+        },
+        "imagination": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 1.7777327299118042
+        },
+        "contact_head": {
+          "tensors": 2,
+          "nonzero_gradient_tensors": 2,
+          "changed_tensors": 2,
+          "gradient_abs_max": 2.4107738375023224e-12
+        },
+        "event_head": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 1.6130454610907563e-11
+        },
+        "reward_head": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 0.14418089389801025
+        },
+        "uncertainty_head": {
+          "tensors": 2,
+          "nonzero_gradient_tensors": 2,
+          "changed_tensors": 2,
+          "gradient_abs_max": 1.6857698881267424e-07
+        },
+        "residual_head": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 0.17678260803222656
+        },
+        "orientation_head": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 22.942745208740234
+        },
+        "visibility_head": {
+          "tensors": 2,
+          "nonzero_gradient_tensors": 2,
+          "changed_tensors": 2,
+          "gradient_abs_max": 0.088218092918396
+        },
+        "node_roi_project": {
+          "tensors": 2,
+          "nonzero_gradient_tensors": 2,
+          "changed_tensors": 2,
+          "gradient_abs_max": 0.9594054818153381
+        },
+        "edge_roi_project": {
+          "tensors": 2,
+          "nonzero_gradient_tensors": 2,
+          "changed_tensors": 2,
+          "gradient_abs_max": 0.6967636346817017
+        },
+        "node_prior": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 0.4677305221557617
+        },
+        "edge_prior": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 0.1432224065065384
+        },
+        "measurement_visibility_head": {
+          "tensors": 2,
+          "nonzero_gradient_tensors": 2,
+          "changed_tensors": 2,
+          "gradient_abs_max": 0.11352609097957611
+        },
+        "residual_load_adapter": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 1.0915437936782837
+        }
+      },
+      "full_training_curriculum_completed": false,
+      "selected_fixed_curriculum_milestone_not_final_outcome": true,
+      "formal_SR": null,
+      "epoch": 1793541061.1011748
+    },
+    "selected_before_this_native_outcome": true,
+    "full_training_curriculum_completed": false,
+    "formal_SR": null
+  },
+  "development_budget": {
+    "H": 5,
+    "K": 16,
+    "I": 1
+  },
+  "native_owner_log": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/operations/intermediate-native-v18-owner.log",
+  "epoch": 1793541073.4952803,
+  "pid": 42220,
+  "formal_SR": null
+}

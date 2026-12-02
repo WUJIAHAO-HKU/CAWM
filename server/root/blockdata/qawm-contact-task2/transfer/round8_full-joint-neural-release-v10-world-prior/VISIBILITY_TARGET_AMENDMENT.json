@@ -1,0 +1,19 @@
+{
+  "schema": "visibility-target-priority-amendment-v1",
+  "pre_amendment_source_manifest_sha256": "ac9e15a1dcf5c8df1fb71991e841ea4388a584b02a774066a1359506db46e78b",
+  "pre_amendment_training_updates": 0,
+  "reason": "A reliable COM projection must not simultaneously receive a visibility negative because a colour component is absent. Reliable fit evidence takes precedence; unsupported visible regions remain unknown.",
+  "object_counts": {
+    "fixed_detail": {
+      "positive": 58,
+      "negative": 2,
+      "unknown": 41
+    },
+    "wrist": {
+      "positive": 58,
+      "negative": 15,
+      "unknown": 28
+    }
+  },
+  "budget_or_model_change": false
+}

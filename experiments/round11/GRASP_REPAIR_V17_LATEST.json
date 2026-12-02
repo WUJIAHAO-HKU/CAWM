@@ -1,0 +1,199 @@
+{
+  "scope": "Full model, saved TRAIN grasp, inference repair check; not native SR",
+  "tests": [
+    {
+      "label": "neural",
+      "mode": "hybrid",
+      "substep_s": 0.002,
+      "validity": [
+        [
+          true
+        ]
+      ],
+      "displacement_um": [
+        [
+          -5.443347454071045,
+          -3.6742823123931885,
+          -16.38906478881836
+        ]
+      ],
+      "final_gaps_m": [
+        [
+          8.012102625798434e-08,
+          5.004159902455285e-06,
+          0.0
+        ]
+      ],
+      "maximum_position_correction_um": [
+        0.35759079546982403
+      ],
+      "maximum_rotation_correction_rad": null,
+      "final_aperture_m": [
+        4.1079292714130133e-05
+      ],
+      "audits": {
+        "feasible": [
+          true
+        ],
+        "baseline": [
+          true
+        ],
+        "position": [
+          true
+        ],
+        "residual": [
+          true
+        ]
+      },
+      "wall_s": 9.836261680000462
+    },
+    {
+      "label": "RGB_fit_diagnostic",
+      "mode": "physics_only",
+      "substep_s": 0.002,
+      "validity": [
+        [
+          false
+        ]
+      ],
+      "displacement_um": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "final_gaps_m": [
+        [
+          1.1368683772161603e-12,
+          -1.8189894035458565e-12,
+          1.7160113202407956e-05
+        ]
+      ],
+      "maximum_position_correction_um": [
+        1765.4453366150515
+      ],
+      "maximum_rotation_correction_rad": null,
+      "final_aperture_m": [
+        5.0320195441599935e-05
+      ],
+      "audits": {
+        "feasible": [
+          false
+        ],
+        "baseline": [
+          false
+        ],
+        "position": [
+          false
+        ],
+        "residual": [
+          false
+        ]
+      },
+      "wall_s": 10.807507293997332
+    },
+    {
+      "label": "neural_mixed_bank",
+      "validity": [
+        [
+          true
+        ],
+        [
+          true
+        ],
+        [
+          true
+        ]
+      ],
+      "displacement_um": [
+        [
+          -5.443347454071045,
+          -3.6742823123931885,
+          -16.38906478881836
+        ],
+        [
+          -6.427988529205322,
+          -3.669888973236084,
+          -16.38906478881836
+        ],
+        [
+          -5.939276695251465,
+          -6.0821003913879395,
+          -16.38935661315918
+        ]
+      ],
+      "audits": {
+        "feasible": [
+          true,
+          true,
+          true
+        ],
+        "baseline": [
+          true,
+          true,
+          true
+        ],
+        "position": [
+          true,
+          true,
+          true
+        ],
+        "residual": [
+          true,
+          true,
+          true
+        ]
+      }
+    }
+  ],
+  "repairs": {
+    "boxes": {
+      "schema": "qawm-per-candidate-collapsed-contact-box-v7",
+      "changed": [
+        "finger_normal_tensors",
+        "finger_normal_prepared"
+      ],
+      "thresholds_or_physical_laws_changed": false,
+      "source_sha256": "c017903b4a092209156761f9642bbe952f762061268aef189334485f4f706059"
+    },
+    "pose": {
+      "schema": "qawm-initial-visual-contact-geometry-offset-v12",
+      "maximum_offset_m": 2e-05,
+      "scope": "Predictor geometric approximation, not native physical slack or independent pose accuracy",
+      "offset_constant_along_rollout": true,
+      "raw_robot_telemetry_unchanged": true,
+      "native_success_criteria_unchanged": true,
+      "source_sha256": "4739269a0be365cca855a8ade924922b6db9d3066023b77a8b8a57c34c620861"
+    },
+    "precision": {
+      "schema": "qawm-FP64-SI-contact-state-v8",
+      "NN_precision_changed": false,
+      "physical_state_and_contact_math_dtype": "float64",
+      "returned_state_dtype": "original NN dtype",
+      "physical_limits_or_validity_bits_changed": false,
+      "source_sha256": "ee77623507ac5bfb67c6b4f7f5774e9fea8785fe834e08012d08870a973c6891"
+    },
+    "tracking": {
+      "schema": "qawm-persistent-prismatic-target-tracking-v9",
+      "target": "declared commanded aperture /2",
+      "tracking_error": "target minus actual public finger joint q",
+      "original_speed_stroke_force_limits_retained": true,
+      "no_contact_truth_or_scripted_grasp": true,
+      "source_sha256": "0514ba4a182f0deab3e2c09b92cecf0ff62cd5fa879adb6e332a2ec5db6812c8"
+    },
+    "sticking_floor": {
+      "schema": "qawm-sticking-candidate-floor-feasibility-v13",
+      "original_traction_force_moment_and_normal_checks_retained": true,
+      "free_fall_does_not_preempt_supported_grasp": true,
+      "source_sha256": "dfb6b8f768670290513d5f2c961d01bfdfbabecdd0f5721b427958478f20fb39"
+    },
+    "contact_travel": {
+      "schema": "qawm-unilateral-prismatic-travel-v17",
+      "command_and_stiffness_and_force_limits_unchanged": true,
+      "actual_motion_limited_by_model_geometry": true,
+      "source_sha256": "afcd2ba79afd1adb295470456ce9acabdf098da1d9cdc2145aa1185c5788cfe6"
+    }
+  },
+  "parameters": 1098888
+}

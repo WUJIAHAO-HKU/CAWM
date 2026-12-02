@@ -1,0 +1,10 @@
+{
+  "date": "2026-11-01",
+  "user_instruction": "你可以把那边的GPU任务直接停了，现在我们的优先级最高",
+  "scope": "Task2 native RTX4090 donor219.223.181.7:25118; prioritize QAWM mainline over competing jobs on this GPU",
+  "explicit_priority_authorization": true,
+  "prefer_graceful_exit": true,
+  "identify_target_command_before_each_signal": true,
+  "A100_training_kept_running": true,
+  "goal_active": true
+}

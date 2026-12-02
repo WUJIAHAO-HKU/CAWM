@@ -1,0 +1,84 @@
+{
+  "schema": "qawm-first-formal-task2-attempt-result-v174",
+  "epoch": 1793713749.8271954,
+  "main_completed_attempts": 1,
+  "main_planned_attempts": 32,
+  "main_successes": 0,
+  "main_failures": 1,
+  "main_first_seed": 2026112501,
+  "outcome": "task_timeout",
+  "executed_controls": 300,
+  "observation_controls": 0,
+  "cohort_SR": null,
+  "current_owner": {
+    "epoch": 1793713749.5043488,
+    "phase": "learned_model_closed_loop_running",
+    "job": "A2-resilient-transport-v147-H10",
+    "variant": "A2",
+    "seed": 2026112501,
+    "worker_pid": 5028,
+    "current": {
+      "scope": "fixed10_paired_final_test",
+      "phase": "full_learned_policy_running",
+      "PID": 5028,
+      "SDK_started": true,
+      "executed_controls": 0,
+      "formal_SR": null,
+      "formal_qualification": false,
+      "optimizer_updates": 0,
+      "plan_sha256": "55730be1c90448bbd919bccaa246519e5e2c9f881067ee7f3bd3828ccf3e0ea4",
+      "episode_seed": 2026112501,
+      "updated_epoch": 1793713744.212461,
+      "SDK_start_requested": true,
+      "started_policy_call": 0,
+      "policy_call_started_epoch": 1793713744.2124581
+    },
+    "error": null
+  },
+  "last_public_monitor": {
+    "control": 299,
+    "valid": true,
+    "eligible": false,
+    "trigger": false,
+    "input": "Same-frame dualRGB, optical calibration, declared support/CAD and robot telemetry only",
+    "private_diagnostics_or_policy_prediction_used": false,
+    "estimated_object_position_m": [
+      0.003998054633088158,
+      8.34557887200464e-06,
+      0.0003541329615665265
+    ],
+    "RGB_target_position_m": [
+      0.003987633617799704,
+      7.471216449108638e-08,
+      0.0003552771074231714
+    ],
+    "estimated_xy_error_m": 1.3304314929212252e-05,
+    "estimated_bottom_gap_m": -2.3029636088255682e-06,
+    "conservative_tool_clearance_m": 7.995151323695566e-06,
+    "peak_observed_public_lift_m": 4.8210609476442176e-05,
+    "consecutive_public_confirmations": 0,
+    "RGB_fit": {
+      "measured": true,
+      "box_RMS_px": 0.8769167589658716,
+      "triangulation": {
+        "ray_angle_deg": 53.56955475780026,
+        "ray_condition": 4.924246608878525
+      }
+    },
+    "monitor_ms": 31.976126978406683
+  },
+  "independent_endpoint_scoring_only": {
+    "control": 300,
+    "xy_error_um": 13.152960171254078,
+    "support_gap_um": -0.00010578208049631145,
+    "tool_minimum_surface_gap_um": 8.705431398789665
+  },
+  "QAT_actual_optimizer_updates": {
+    "ordinary": 151,
+    "contact": 151
+  },
+  "full_model_and_frozen_protocol_unchanged": true,
+  "failed_attempt_preserved": true,
+  "checkpoint_sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082",
+  "source_sha256": "7acd4be02dfeb95a45077ddfc33a7cec5fa3f68b85455ff87888cc67ca76780c"
+}

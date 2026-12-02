@@ -1,0 +1,144 @@
+{
+  "phase": "CPU_real_pressure_regression_passed",
+  "pid": 61132,
+  "epoch": 1793702179.5577748,
+  "cases": [
+    {
+      "dtype": "torch.float32",
+      "batch": 1,
+      "normal_velocity": -2e-05,
+      "validity_equal": true,
+      "max_abs_errors": [
+        0.0,
+        0.0
+      ],
+      "all_outputs_bitwise_equal": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 1,
+      "normal_velocity": 0.0,
+      "validity_equal": true,
+      "max_abs_errors": [
+        0.0,
+        0.0
+      ],
+      "all_outputs_bitwise_equal": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 1,
+      "normal_velocity": 2e-05,
+      "validity_equal": true,
+      "max_abs_errors": [
+        0.0,
+        0.0
+      ],
+      "all_outputs_bitwise_equal": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 16,
+      "normal_velocity": -2e-05,
+      "validity_equal": true,
+      "max_abs_errors": [
+        0.0,
+        0.0
+      ],
+      "all_outputs_bitwise_equal": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 16,
+      "normal_velocity": 0.0,
+      "validity_equal": true,
+      "max_abs_errors": [
+        0.0,
+        0.0
+      ],
+      "all_outputs_bitwise_equal": true
+    },
+    {
+      "dtype": "torch.float32",
+      "batch": 16,
+      "normal_velocity": 2e-05,
+      "validity_equal": true,
+      "max_abs_errors": [
+        0.0,
+        0.0
+      ],
+      "all_outputs_bitwise_equal": true
+    },
+    {
+      "dtype": "torch.float64",
+      "batch": 1,
+      "normal_velocity": -2e-05,
+      "validity_equal": true,
+      "max_abs_errors": [
+        0.0,
+        0.0
+      ],
+      "all_outputs_bitwise_equal": true
+    },
+    {
+      "dtype": "torch.float64",
+      "batch": 1,
+      "normal_velocity": 0.0,
+      "validity_equal": true,
+      "max_abs_errors": [
+        0.0,
+        0.0
+      ],
+      "all_outputs_bitwise_equal": true
+    },
+    {
+      "dtype": "torch.float64",
+      "batch": 1,
+      "normal_velocity": 2e-05,
+      "validity_equal": true,
+      "max_abs_errors": [
+        0.0,
+        0.0
+      ],
+      "all_outputs_bitwise_equal": true
+    },
+    {
+      "dtype": "torch.float64",
+      "batch": 16,
+      "normal_velocity": -2e-05,
+      "validity_equal": true,
+      "max_abs_errors": [
+        0.0,
+        0.0
+      ],
+      "all_outputs_bitwise_equal": true
+    },
+    {
+      "dtype": "torch.float64",
+      "batch": 16,
+      "normal_velocity": 0.0,
+      "validity_equal": true,
+      "max_abs_errors": [
+        0.0,
+        0.0
+      ],
+      "all_outputs_bitwise_equal": true
+    },
+    {
+      "dtype": "torch.float64",
+      "batch": 16,
+      "normal_velocity": 2e-05,
+      "validity_equal": true,
+      "max_abs_errors": [
+        0.0,
+        0.0
+      ],
+      "all_outputs_bitwise_equal": true
+    }
+  ],
+  "full_pressure_supports_retained": 256,
+  "CUDA_started": false,
+  "model_weights_loaded": false,
+  "actual_full_world_GPU_qualification_still_required": true,
+  "production_speedup_claim": false
+}

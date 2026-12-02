@@ -1,0 +1,162 @@
+{
+  "publisher": {
+    "pid": 25018,
+    "epoch": 1793754037.2124135,
+    "formal_SR": null,
+    "phase": "waiting_all_four_actual600_native_exports",
+    "waiting_variants": [
+      "M0",
+      "A1",
+      "A2",
+      "A3"
+    ],
+    "found_final600_variants": []
+  },
+  "process_state": "S",
+  "process_command": "/opt/data/private/qawm_assembly/envs/isaac-glibc235/bin/python -u /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/final-evaluation-publisher-v197/publisher.py --serve ",
+  "epoch": 1793754056.5187187,
+  "completed": {
+    "2026112101": {
+      "PAIRED_ATTEMPT.json": {
+        "episode_seed": 2026112101,
+        "success": true,
+        "outcome": "success",
+        "executed_controls": 77,
+        "actual_status": {
+          "scope": "fixed10_paired_development",
+          "phase": "complete_diagnostic_attempt",
+          "PID": 16276,
+          "SDK_started": true,
+          "executed_controls": 77,
+          "formal_SR": null,
+          "formal_qualification": false,
+          "optimizer_updates": 0,
+          "plan_sha256": "11183ddb29358e057aa2412d9757ceeab037ededfc546bfa1df4eac10c71dd9f",
+          "episode_seed": 2026112101,
+          "updated_epoch": 1793742047.353818,
+          "SDK_start_requested": true,
+          "started_policy_call": 66,
+          "policy_call_started_epoch": 1793742005.0268767,
+          "started_control": 77,
+          "success": true,
+          "outcome": "success",
+          "termination_protocol": "public-completion-fixed1s-v126",
+          "task_controls": 67,
+          "observation_controls": 10,
+          "trigger_control": 67
+        },
+        "worker_pid": 16276,
+        "worker_exit_code": 0,
+        "started_epoch": 1793739505.4029949,
+        "ended_epoch": 1793742052.6202538,
+        "checkpoint_sha256": "a36d890acbca91f2aff195046cf5457ecffdd4376a9019c70b5362d306f589c1",
+        "maximum_controls": 300,
+        "termination_protocol": "public-completion-fixed1s-v126",
+        "task_controls": 67,
+        "observation_controls": 10,
+        "trigger_control": 67,
+        "hidden_truth_used_by_policy": false,
+        "teacher_actions_used": false
+      },
+      "episode-timing.json": {
+        "wall_s": 2398.9405692639994,
+        "simulated_s": 7.7,
+        "executed_controls": 77,
+        "actual_model_calls": 67,
+        "task_controls": 67,
+        "observation_controls": 10,
+        "completion_monitor_ms": {
+          "n": 78,
+          "mean": 51.32993679487696,
+          "p50": 42.69852449942846,
+          "p95": 97.31475618755212,
+          "p99": 123.15755443123643
+        },
+        "post_task_observation_is_not_a_model_call": true
+      },
+      "json_files": [
+        "termination_record.json",
+        "status.json",
+        "episode-timing.json",
+        "evaluation_metrics.json",
+        "public-completion-monitor-contract.json",
+        "hardware-and-parameters.json",
+        "PAIRED_ATTEMPT.json",
+        "executor-agreement-first-plan.json",
+        "ATTEMPT_STARTED.json",
+        "VIDEO_RENDER_QUEUED.json"
+      ]
+    },
+    "2026112102": {
+      "PAIRED_ATTEMPT.json": {
+        "episode_seed": 2026112102,
+        "success": true,
+        "outcome": "success",
+        "executed_controls": 136,
+        "actual_status": {
+          "scope": "fixed10_paired_development",
+          "phase": "complete_diagnostic_attempt",
+          "PID": 18390,
+          "SDK_started": true,
+          "executed_controls": 136,
+          "formal_SR": null,
+          "formal_qualification": false,
+          "optimizer_updates": 0,
+          "plan_sha256": "11183ddb29358e057aa2412d9757ceeab037ededfc546bfa1df4eac10c71dd9f",
+          "episode_seed": 2026112102,
+          "updated_epoch": 1793747129.0682325,
+          "SDK_start_requested": true,
+          "started_policy_call": 125,
+          "policy_call_started_epoch": 1793747053.3448043,
+          "started_control": 136,
+          "success": true,
+          "outcome": "success",
+          "termination_protocol": "public-completion-fixed1s-v126",
+          "task_controls": 126,
+          "observation_controls": 10,
+          "trigger_control": 126
+        },
+        "worker_pid": 18390,
+        "worker_exit_code": 0,
+        "started_epoch": 1793742053.1981852,
+        "ended_epoch": 1793747133.3716698,
+        "checkpoint_sha256": "a36d890acbca91f2aff195046cf5457ecffdd4376a9019c70b5362d306f589c1",
+        "maximum_controls": 300,
+        "termination_protocol": "public-completion-fixed1s-v126",
+        "task_controls": 126,
+        "observation_controls": 10,
+        "trigger_control": 126,
+        "hidden_truth_used_by_policy": false,
+        "teacher_actions_used": false
+      },
+      "episode-timing.json": {
+        "wall_s": 4951.688328506978,
+        "simulated_s": 13.6,
+        "executed_controls": 136,
+        "actual_model_calls": 126,
+        "task_controls": 126,
+        "observation_controls": 10,
+        "completion_monitor_ms": {
+          "n": 137,
+          "mean": 54.32060128460251,
+          "p50": 49.29165297653526,
+          "p95": 100.35730781964955,
+          "p99": 129.68906110618255
+        },
+        "post_task_observation_is_not_a_model_call": true
+      },
+      "json_files": [
+        "termination_record.json",
+        "status.json",
+        "episode-timing.json",
+        "evaluation_metrics.json",
+        "public-completion-monitor-contract.json",
+        "hardware-and-parameters.json",
+        "PAIRED_ATTEMPT.json",
+        "executor-agreement-first-plan.json",
+        "ATTEMPT_STARTED.json",
+        "VIDEO_RENDER_QUEUED.json"
+      ]
+    }
+  }
+}

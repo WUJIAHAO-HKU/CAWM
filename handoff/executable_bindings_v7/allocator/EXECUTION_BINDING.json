@@ -1,0 +1,21 @@
+{
+  "allocator_sha256": "dd9bff75975ec4696442c13594c3a6230827daf9f3cfa8b1fd07c649b9c471dc",
+  "qat_sha256": "afeef0bf153df77a976e2c93910a3bf081d93b357148ba6bc1264779f020c58d",
+  "native_regressor": "learned_allocator.UtilityRegressor",
+  "native_selection": "learned_allocator.LearnedAllocator.select",
+  "loader": "synthetic_allocator_loader.SyntheticExecutionAllocator",
+  "source": "explicit synthetic fixture adapter; production label guard unchanged",
+  "fit_cases": 48,
+  "validation_cases": 16,
+  "matched_trials": 384,
+  "updates": 300,
+  "decisions_executed": 16,
+  "selection_counts": {
+    "FP16-H3-K8": 0,
+    "FP16-H5-K16": 0,
+    "FP16-H10-K16": 11,
+    "W8A8-H3-K8": 5,
+    "W8A8-H5-K16": 0,
+    "W8A8-H10-K16": 0
+  }
+}

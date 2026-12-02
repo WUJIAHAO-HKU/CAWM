@@ -1,0 +1,34 @@
+{
+  "OWNER_STATUS.json": {
+    "phase": "requires_repair",
+    "error": "RuntimeError('Numerical comparison failed; inspect CPU.log')",
+    "traceback": "Traceback (most recent call last):\n  File \"/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/deferred-sync-qualification-v61/deferred_qualification_owner_v57.py\", line 38, in <module>\n    if code:raise RuntimeError('Numerical comparison failed; inspect '+tag+'.log')\nRuntimeError: Numerical comparison failed; inspect CPU.log\n",
+    "pid": 46928,
+    "epoch": 1793645160.2121713,
+    "formal_SR": null
+  },
+  "CPU_RESULT.json": {
+    "pid": 46929,
+    "device": "cpu",
+    "engineering_only": true,
+    "formal_SR": null,
+    "actual_optimizer_updates": 0,
+    "standalone_publication_timing_claimed": false,
+    "CPU_reference_backend": "tensor; full model and physical equations retained",
+    "comparison_frames": [
+      0
+    ],
+    "phase": "requires_repair",
+    "frames_processed": 1,
+    "rows": [
+      {
+        "frame": 0,
+        "baseline_s": 10.021416630013846,
+        "baseline_tensor_count": 111
+      }
+    ],
+    "epoch": 1793645158.3581166,
+    "error": "RuntimeError('Recorded source does not reproduce the actual installed solver bytecode')",
+    "traceback": "Traceback (most recent call last):\n  File \"/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/deferred-sync-qualification-v61/qualify_deferred_residual_v57.py\", line 112, in main\n    stats=install(model.physics)\n          ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/deferred-sync-qualification-v61/deferred_residual_finite_candidate_v57.py\", line 49, in install\n    raise RuntimeError('Recorded source does not reproduce the actual installed solver bytecode')\nRuntimeError: Recorded source does not reproduce the actual installed solver bytecode\n"
+  }
+}

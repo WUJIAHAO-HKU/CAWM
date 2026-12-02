@@ -1,0 +1,19 @@
+{
+  "imported_as_measured_results": false,
+  "server": "ssh-cn-huabei1.ebcloud.com:32914",
+  "records": [
+    {
+      "path": "/root/blockdata/qawm-video-v225",
+      "kind": "scripted RGB with offline frozen-model diagnostics",
+      "linked_to_synthetic_metrics": false,
+      "limitation": "not end-to-end learned success; 28.76 um final center error exceeds 10 um criterion"
+    },
+    {
+      "path": "/root/blockdata/qawm-task2-vdw-eval-v226",
+      "kind": "evaluation scenario and mechanics qualification",
+      "linked_to_synthetic_metrics": false,
+      "limitation": "qualification is not model SR"
+    }
+  ],
+  "archival_task1": "Existing historical measured Task1 CSVs remain in paper/data; not relabeled synthetic or current QAWM results."
+}

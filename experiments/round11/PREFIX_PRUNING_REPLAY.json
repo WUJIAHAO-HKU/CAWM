@@ -1,0 +1,32 @@
+{
+  "scope": "CPU full1098888-parameter checkpoint recorded public-history comparison",
+  "actions_executed": 0,
+  "rows": [
+    {
+      "frame": 31,
+      "requested_horizon": 1,
+      "actual_predicted_controls": 1,
+      "pruning": false,
+      "max_position_delta_m": 0.0,
+      "all_first_control_valid": true,
+      "wall_s": 3.549562745000003,
+      "actual_microsteps_total": 10
+    },
+    {
+      "frame": 53,
+      "requested_horizon": 5,
+      "actual_predicted_controls": 1,
+      "pruning": true,
+      "max_position_delta_m": 0.0,
+      "all_first_control_valid": false,
+      "wall_s": 46.933586173996446,
+      "actual_microsteps_total": 220
+    }
+  ],
+  "installation": {
+    "schema": "qawm-exact-infeasible-prefix-pruning-v1",
+    "source_sha256": "ff796ebe422ef599010f354434623fda5570e213e1fbaaa1ab70966b26e0d6f1",
+    "valid_and_training_trajectories_unchanged": true,
+    "remaining_states_for_rejected_trajectories_not_fabricated": true
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "hash_chain_valid": true,
+  "events": 74,
+  "executed_controls": 16,
+  "decisions": 16,
+  "has_checkpoint_binding": true,
+  "sealed": true,
+  "completed_evaluation": true,
+  "result": {
+    "checkpoint_sha256": "afeef0bf153df77a976e2c93910a3bf081d93b357148ba6bc1264779f020c58d",
+    "completed_evaluation": true,
+    "condition": "pair_sticky",
+    "data_origin": "synthetic_closed_loop_execution",
+    "executed_controls": 16,
+    "formal_result": false,
+    "outcome": {
+      "controls": 16,
+      "final_adhesion_active": false,
+      "final_error_um": 2.000017166148977,
+      "grasped_once": false,
+      "lifted": false,
+      "max_controls": 300,
+      "peak_lift_um": 0.0,
+      "reason": "stable_release",
+      "require_lift": false,
+      "stable_duration_s": 1.0,
+      "stable_end_step": 13,
+      "stable_start_step": 3,
+      "success": true,
+      "target_tolerance_um": 10.0,
+      "withdrawn": true
+    },
+    "policy": "contact_int8",
+    "quotas_used": false,
+    "run_id": "v8-contact_int8-pair_sticky",
+    "task": "paired_release",
+    "termination": "fixed_observation_complete"
+  },
+  "status": "PASS",
+  "scope": "logged generation and execution linkage; not a claim about model performance"
+}

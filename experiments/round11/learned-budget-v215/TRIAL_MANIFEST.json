@@ -1,0 +1,108 @@
+{
+  "schema": "matched-utility-pilot-v215",
+  "qat_sha256": "1ba405c4b96e48d84395c785d082aaf7d667765e10cdd27b1bede5e08295bdc7",
+  "catalogue": [
+    {
+      "id": "FP16-H3-K8",
+      "profile": "FP16",
+      "horizon": 3,
+      "candidates": 8,
+      "iterations": 1
+    },
+    {
+      "id": "FP16-H3-K16",
+      "profile": "FP16",
+      "horizon": 3,
+      "candidates": 16,
+      "iterations": 1
+    },
+    {
+      "id": "FP16-H5-K8",
+      "profile": "FP16",
+      "horizon": 5,
+      "candidates": 8,
+      "iterations": 1
+    },
+    {
+      "id": "FP16-H5-K16",
+      "profile": "FP16",
+      "horizon": 5,
+      "candidates": 16,
+      "iterations": 1
+    },
+    {
+      "id": "W8A8-H3-K8",
+      "profile": "W8A8",
+      "horizon": 3,
+      "candidates": 8,
+      "iterations": 1
+    },
+    {
+      "id": "W8A8-H3-K16",
+      "profile": "W8A8",
+      "horizon": 3,
+      "candidates": 16,
+      "iterations": 1
+    },
+    {
+      "id": "W8A8-H5-K8",
+      "profile": "W8A8",
+      "horizon": 5,
+      "candidates": 8,
+      "iterations": 1
+    },
+    {
+      "id": "W8A8-H5-K16",
+      "profile": "W8A8",
+      "horizon": 5,
+      "candidates": 16,
+      "iterations": 1
+    },
+    {
+      "id": "FP32-H3-K8",
+      "profile": "FP32",
+      "horizon": 3,
+      "candidates": 8,
+      "iterations": 1
+    },
+    {
+      "id": "FP32-H3-K16",
+      "profile": "FP32",
+      "horizon": 3,
+      "candidates": 16,
+      "iterations": 1
+    },
+    {
+      "id": "FP32-H5-K8",
+      "profile": "FP32",
+      "horizon": 5,
+      "candidates": 8,
+      "iterations": 1
+    },
+    {
+      "id": "FP32-H5-K16",
+      "profile": "FP32",
+      "horizon": 5,
+      "candidates": 16,
+      "iterations": 1
+    }
+  ],
+  "fit_seeds": [
+    2026112101
+  ],
+  "validation_seeds": [
+    2026112102
+  ],
+  "prefixes": [
+    0,
+    20
+  ],
+  "window_controls": 3,
+  "utility_fit_seed": 215,
+  "trial_deadline_seconds": 1800.0,
+  "memory_budget_bytes": 24696061952,
+  "utility": "discounted actual simulator potential differences; XY target progress, transport lift, final support",
+  "nominal_adhesion": true,
+  "persistent_stress_bond": false,
+  "formal_results_eligible": false
+}

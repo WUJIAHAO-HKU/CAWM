@@ -1,0 +1,22 @@
+{
+  "data_origin": "synthetic",
+  "execution_source": "synthetic_generator",
+  "paper_metric_source": false,
+  "recipe_label": "A3_residual_off",
+  "updates": 600,
+  "model": "toy_quadratic_32D",
+  "can_resume_qawm": false,
+  "initial_rng_seed": 4103,
+  "dataset": "analytic quadratic, no robot samples",
+  "warning": "Recipe names are parser fixtures, not training evidence or QAT optimization",
+  "files": [
+    {
+      "path": "toy_parameter_history.h5",
+      "sha256": "56699ca8cd93583ec7c1ed4831e48f32a389020b29ff9001cbc3058aaa07d7b1"
+    },
+    {
+      "path": "updates.jsonl",
+      "sha256": "176a21939719f62121fc2b60c57154b2e0d289aafa3a9df2c33d8fc3084f707d"
+    }
+  ]
+}

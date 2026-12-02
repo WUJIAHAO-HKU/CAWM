@@ -1,0 +1,22 @@
+{
+  "data_origin": "synthetic",
+  "execution_source": "synthetic_generator",
+  "paper_metric_source": false,
+  "recipe_label": "A1_no_history",
+  "updates": 600,
+  "model": "toy_quadratic_32D",
+  "can_resume_qawm": false,
+  "initial_rng_seed": 4101,
+  "dataset": "analytic quadratic, no robot samples",
+  "warning": "Recipe names are parser fixtures, not training evidence or QAT optimization",
+  "files": [
+    {
+      "path": "toy_parameter_history.h5",
+      "sha256": "9468431796df794bda2a59a60c24140b7163ac000a8c6a5377b3c473d7019176"
+    },
+    {
+      "path": "updates.jsonl",
+      "sha256": "02f04bc921c88c927092f940d8b3713fe365cb1ad445ca5ec3fe638c3fc16348"
+    }
+  ]
+}

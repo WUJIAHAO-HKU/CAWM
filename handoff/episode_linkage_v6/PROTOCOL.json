@@ -1,0 +1,27 @@
+{
+  "schema_version": "6.0",
+  "data_origin": "synthetic_aggregate_conditioned_fixture",
+  "all_evaluation_episodes_included": true,
+  "success_denominator": 100,
+  "ranking_denominator": 500,
+  "pairs_per_split": 64,
+  "denominators_origin": "chosen for new fixtures, not recovered from original experiments",
+  "source_files": {
+    "data.json": "65c9835488ac4726815c3b7dc2d65cbb017876f3b22fdf09052328742ae9a371",
+    "metrics.jsonl": "042fa4639bb86a17f20538543a639005e264c18e5740d1feee1ab4d501e9931f",
+    "pairs.json": "12731546bebce821af9ac74a95d03b1ef3c5fb45e9086f2b7826918bd75196ff"
+  },
+  "native_execution": false,
+  "precision_kernel_execution": false,
+  "learned_allocator_execution": false,
+  "success_rule": "Task2 10um error, withdrawal, no adhesion/grasp, 1s stable; Task1 original keypoint detector",
+  "cost_unit": "relative assumed cost per executed synthetic planning call",
+  "cost_fit": "method/component coefficients calibrated to authored aggregate, not measured speedups",
+  "error_probe": "original H10 condition unspecified; new nominal fixtures explicitly chosen, target-conditioned offline forecasts",
+  "force_scope": "diagnostic gap-dependent attraction; not calibrated vdW or integrated contact forces",
+  "training_binding": "native_checkpoint_sha256 and native_training_run_id remain null; v4 loader tests are separate",
+  "causal_scope": "actions drive synthetic transitions; counts, score perturbations, and cost coefficients are aggregate-conditioned",
+  "original_video_binding": "v5 frame index retained as original source; no v225 frame reclassified as a new episode",
+  "episodes": 3980,
+  "model_definitions": 22
+}

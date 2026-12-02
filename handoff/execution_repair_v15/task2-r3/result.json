@@ -1,0 +1,12 @@
+{
+  "data_origin": "synthetic_weights_native_hybrid_isaac_execution",
+  "formal": false,
+  "previous_aggregate_binding": false,
+  "task": "Task2",
+  "seed": 2026112101,
+  "material_calibrated": false,
+  "outcome": "execution_error",
+  "controls_executed": 0,
+  "error": "FileExistsError(17, 'File exists')",
+  "traceback": "Traceback (most recent call last):\n  File \"/root/qawm-execution-repair-v15-20261108/native_chain.py\", line 126, in main\n    outcome=run_episode(env,Actor(),lambda rows,**kw:ep.evaluate_cube_episode(rows,protocol=cfg,**kw),seed=a.seed,decisions=a.controls,completion_monitor=mon)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-bounded-graph-v213/episode_runner_public_stop_v126.py\", line 20, in run_episode\n    policy.reset(seed);observation=bridge.reset(seed)\n                                   ^^^^^^^^^^^^^^^^^^\n  File \"/root/blockdata/qawm-task2-vdw-eval-v226/evaluate.py\", line 22, in reset\n    obs=self.b.reset(seed);e=self.e\n        ^^^^^^^^^^^^^^^^^^\n  File \"/root/blockdata/qawm-task2-vdw-eval-v226/demo_bridge.py\", line 315, in reset\n    self.episode_dir=self.output/str(seed);self.episode_dir.mkdir(exist_ok=False)\n                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/blockdata/fruit-picking/runtime/conda_envs/isaacsim51/lib/python3.11/pathlib.py\", line 1116, in mkdir\n    os.mkdir(self, mode)\nFileExistsError: [Errno 17] File exists: 'task2-r3/native/2026112101'\n"
+}

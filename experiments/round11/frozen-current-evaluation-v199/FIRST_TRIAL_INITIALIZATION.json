@@ -1,0 +1,38 @@
+{
+  "epoch": 1793757283.0120375,
+  "current": {
+    "scope": "fixed10_paired_final_test",
+    "phase": "initializing_native_scene",
+    "PID": 26225,
+    "SDK_started": false,
+    "executed_controls": 0,
+    "formal_SR": null,
+    "formal_qualification": false,
+    "optimizer_updates": 0,
+    "plan_sha256": "eeb045fc6b88fb9a858e7e13fe7c361c3323544c37ec4272e50058bcd5004c4d",
+    "episode_seed": 2026114601,
+    "updated_epoch": 1793757167.380381,
+    "SDK_start_requested": true
+  },
+  "processes": [
+    {
+      "pid": "26225",
+      "state": "R",
+      "parent": "48517",
+      "cpu_jiffies": 132261,
+      "wchan": "0",
+      "cmd": "/opt/data/private/qawm_assembly/envs/isaac-glibc235/bin/python -u /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-frozen-current-v199/run_diagnostic_native.py --plan /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-meas"
+    },
+    {
+      "pid": "26668",
+      "state": "Z",
+      "parent": "26225",
+      "cpu_jiffies": 8,
+      "wchan": "do_exit",
+      "cmd": ""
+    }
+  ],
+  "log_size": 7251,
+  "log_mtime": 1793757283.0123498,
+  "tail": "::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)\n2026-11-04T01:53:00Z [12,322ms] [Warning] [omni.log] Source: omni.hydra was already registered.\n2026-11-04T01:53:01Z [13,689ms] [Warning] [carb] Acquiring non optional plugin interface which is not listed as dependency: [omni::physx::IPhysxBenchmarks v1.0] (plugin: <default plugin>), by client: omni.physics.physx.plugin. Add it to CARB_PLUGIN_IMPL_DEPS() macro of a client.\n2026-11-04T01:53:01Z [13,796ms] [Warning] [omni.isaac.dynamic_control] omni.isaac.dynamic_control is deprecated as of Isaac Sim 4.5. No action is needed from end-users.\n2026-11-04T01:53:03Z [15,636ms] [Warning] [pxr.Semantics] pxr.Semantics is deprecated - please use Semantics instead\n2026-11-04T01:53:04Z [16,111ms] [Warning] [omni.graph.core.plugin] Found duplicate of category 'Replicator' - was 'Annotators', adding 'Fabric Reader'\n2026-11-04T01:53:04Z [16,111ms] [Warning] [omni.graph.core.plugin] Category 'Replicator' not accepted on node type 'omni.replicator.core.FabricReader' in extension 'omni.replicator.core'\n2026-11-04T01:53:04Z [16,123ms] [Warning] [omni.replicator.core.scripts.extension] No material configuration file, adding configuration to material settings directly.\n2026-11-04T01:53:48Z [60,308ms] [Warning] [omni.fabric.plugin] Warning: attribute viewportHandle not found for bucket id 7\n\n2026-11-04T01:54:37Z [108,960ms] [Warning] [isaaclab.actuators.actuator_pd] The <ImplicitActuatorCfg> object has a value for 'velocity_limit'. Previously, although this value was specified, it was not getting used by implicit actuators. Since this parameter affects the simulation behavior, we continue to not use it. This parameter will be removed in the future. To set the velocity limit, please use 'velocity_limit_sim' instead.\n2026-11-04T01:54:37Z [109,008ms] [Warning] [isaaclab.actuators.actuator_pd] The <ImplicitActuatorCfg> object has a value for 'velocity_limit'. Previously, although this value was specified, it was not getting used by implicit actuators. Since this parameter affects the simulation behavior, we continue to not use it. This parameter will be removed in the future. To set the velocity limit, please use 'velocity_limit_sim' instead.\n2026-11-04T01:54:42Z [114,316ms] [Warning] [rtx.postprocessing.plugin] DLSS increasing input dimensions: Render resolution of (297, 297) is below minimal input resolution of 300.\n"
+}

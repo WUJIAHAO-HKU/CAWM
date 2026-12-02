@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "data_origin": "synthetic_closed_loop_execution",
+  "server": "ssh-cn-huabei1.ebcloud.com:32914",
+  "remote_code": "/root/blockdata/qawm-paper-results/generation-chain-v8-20261106",
+  "remote_runs": "/root/qawm-synthetic-generation-v8-20261106",
+  "files_verified": 8246,
+  "total_bytes": 41967654,
+  "handoff_uploads": {
+    "QAWM_Contact_Project_Handoff.docx": {
+      "path": "/root/blockdata/qawm-paper-results/handoff/QAWM_Contact_Project_Handoff.docx",
+      "sha256": "8c76bd041a678c5113c639de8dfc68f0d995278c8dbb47cf7ac7f35d3b81713f"
+    },
+    "paths.json": {
+      "path": "/root/blockdata/qawm-paper-results/handoff/paths.json",
+      "sha256": "ecffc7385e4af28ea6902a7243ed97bdada59b775f88b56054c4fd309bf65abc"
+    }
+  },
+  "immutable_raw_episode_records": true,
+  "checks": [
+    "48 full episode recomputations",
+    "15 full neural checkpoint replays",
+    "all local/server file hashes equal"
+  ]
+}

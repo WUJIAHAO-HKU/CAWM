@@ -1,0 +1,20 @@
+{
+  "utc": "2026-11-06T01:41:06.179815+00:00",
+  "results": {
+    "recording_contract_tests": {
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ".....\n----------------------------------------------------------------------\nRan 5 tests in 0.276s\n\nOK\n"
+    },
+    "reproduce_figures": {
+      "exit_code": 0,
+      "stdout": "Created four watermarked hypothetical figures, SVGs and explicitly synthetic JSON inputs.\nRecreated four original handoff charts and two current paper figures in reproduced/source_snapshot\n",
+      "stderr": ""
+    },
+    "measured_gate": {
+      "exit_code": 1,
+      "stdout": "{\"status\": \"FAIL\", \"scope\": \"synthetic provenance and aggregate reproduction, NOT experimental validity\", \"n_checks\": 434, \"failures\": [{\"check\": \"eligible as measured results\", \"passed\": false, \"detail\": \"Authored aggregates do not establish real experimental outcomes\"}]}\n",
+      "stderr": ""
+    }
+  }
+}

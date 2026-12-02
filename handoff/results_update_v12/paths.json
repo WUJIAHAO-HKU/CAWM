@@ -1,0 +1,231 @@
+{
+  "local_workspace": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目",
+  "local_paper": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026",
+  "main_pdf": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\main.pdf",
+  "supplementary_pdf": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\supplementary.pdf",
+  "main_tex": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\main.tex",
+  "local_development": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11",
+  "local_QAT_allocator": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\learned-budget-v215",
+  "local_handoff": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-project-handoff-20261104",
+  "remote_round11": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11",
+  "remote_evaluation": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance",
+  "A100_training_root": "/opt/qawm-contact/round11",
+  "main_training_entry": "/opt/qawm-contact/round11/rigid-position600-v182/train_full_joint.py",
+  "training_protocol": "/opt/qawm-contact/round11/rigid-position600-v182/PROTOCOL.json",
+  "formal_job": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v213-final_test-H10",
+  "QAT_allocator_remote": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/learned-budget-v215",
+  "QAT_contact_source": "/opt/qawm-contact/round11/continuation600-v175/qat-fit/contact-checkpoint.pt",
+  "fixed10_data_initial_entry": "/opt/qawm-contact/round11/full-task-fixed10-matched-v1/dataset",
+  "actual_dataset_binding": "Read current PROTOCOL.json and associated dataset manifests",
+  "runtime_bindings": {
+    "checkpoint": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v213-final_test-H10/checkpoint.pt",
+      "sha256": "e7cf453c8c478422b209a03980f067874726da18105f4a13ad90217a110ec6f8"
+    },
+    "model_source": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-transfer-v18/source",
+      "sha256": "7bd396b268362556aa4ee292730128de95715b1e2e9a8f60cf77ca8e1cc56021"
+    },
+    "framework": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/runtime/source-v4-kernel5",
+      "sha256": "04d27c930862ed2ba3d47913a73226f874794951131502cc0868b658c087bb78"
+    },
+    "runtime": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-transfer-v18/runtime",
+      "sha256": "794f46c9485326fcd61e96a3075dbafc6ddafd028435dbef9316431001393624"
+    },
+    "planner": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/M0-H5-success-priority-native-v1/package/visual-task-formal-mppi.py",
+      "sha256": "7ca0756a0988d3c4cc121d81f03652bb2e48b87e3eed57404ca9aab50bdd2a46"
+    },
+    "native_scene": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/full-task-60substep-data-v1/native-scene",
+      "sha256": "54b981679800004eecce4276f204194a47a9edcf6ce690e0ced7f2e1e45315c9"
+    },
+    "native_bridge": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/native_bridge_unique_runtime_v2.py",
+      "sha256": "5ae8a91ae64d886c456e2824f07e8f7d0d1dced28a8e69164c23fb6266745134"
+    }
+  },
+  "latest_video_recording": {
+    "directory": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\edge-placement-v225",
+    "recording_sources": {
+      "pipeline.sh": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\edge-placement-v225\\pipeline.sh",
+      "capture.py": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\edge-placement-v225\\capture.py",
+      "encode.py": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\edge-placement-v225\\encode.py",
+      "belief.py": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\edge-placement-v225\\belief.py",
+      "design.py": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\edge-placement-v225\\design.py",
+      "m0_forecast.py": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\edge-placement-v225\\m0_forecast.py",
+      "search.cpp": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\edge-placement-v225\\search.cpp",
+      "qat_belief.py": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\edge-placement-v225\\qat_belief.py",
+      "qat_probe.py": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\edge-placement-v225\\qat_probe.py",
+      "film.py": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\edge-placement-v225\\film.py"
+    },
+    "outputs": [
+      "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\edge-placement-v225\\native-r1\\full_dual_rgb.mp4",
+      "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\edge-placement-v225\\01_contact_graph.mp4",
+      "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\edge-placement-v225\\02_candidate_futures.mp4",
+      "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\edge-placement-v225\\03_QAT_precision_atlas.mp4"
+    ],
+    "paper": {
+      "main.pdf": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\main.pdf",
+      "main.tex": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\main.tex",
+      "supplementary.pdf": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\supplementary.pdf",
+      "supplementary.tex": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\supplementary.tex"
+    },
+    "archive": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\edge-placement-v225\\three_videos_v225.zip",
+    "remote_directory": "/root/blockdata/qawm-video-v225"
+  },
+  "task2_baseline_vdw": {
+    "host": "ssh -p 32914 root@ssh-cn-huabei1.ebcloud.com",
+    "remote": "/root/blockdata/qawm-task2-vdw-eval-v226",
+    "entry": "launch.sh",
+    "local": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\task2-baseline-vdw-v226",
+    "guide": "task2_baseline_v226/HANDOFF_zh.md"
+  },
+  "reconstructed_results_archive": {
+    "local": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-project-handoff-20261104\\results_archive_v1",
+    "server": "ssh-cn-huabei1.ebcloud.com:32914",
+    "remote": "qawm-source:SRC0076",
+    "origin": "reconstructed",
+    "validation": "python3 scripts/validate.py",
+    "recompute": "python3 scripts/recompute.py",
+    "missing": "reports/missing_real_records.json",
+    "specification": "specifications/recording_contract.json"
+  },
+  "reconstructed_test_package_v2": {
+    "local": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-project-handoff-20261104\\results_archive_v2",
+    "server": "ssh-cn-huabei1.ebcloud.com:32914",
+    "remote": "qawm-source:SRC0079",
+    "origin": "reconstructed",
+    "paper_metric_source": "original aggregates only; full_records are separate format tests",
+    "guide": "TEST_PACKAGE_GUIDE_zh.txt"
+  },
+  "visual_evidence_v3": {
+    "local": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-project-handoff-20261104\\visual_evidence_v3",
+    "remote": "/root/blockdata/qawm-paper-results/visual-evidence-v3-20261106",
+    "registry": "PAPER_ASSET_REGISTRY.json",
+    "compatibility_scope": "v225 belief and m0 JSON layouts only",
+    "full_experimental_equivalence": false
+  },
+  "training_compat_v4": {
+    "local": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-project-handoff-20261104\\training_compat_v4",
+    "remote": "/root/blockdata/qawm-paper-results/training-compat-v4-20261106",
+    "server": "ssh-cn-huabei1.ebcloud.com:32914",
+    "validation": "verify_training.py",
+    "report": "validation.json",
+    "tests_passed": 27,
+    "parameter_count": 1098888,
+    "origin": "reconstructed",
+    "scope": "M0 and paired QAT checkpoint/resume, native curve parsing, CPU operator loading"
+  },
+  "unified_compat_v5": {
+    "local": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-project-handoff-20261104\\unified_compat_v5",
+    "remote": "/root/blockdata/qawm-paper-results/unified-compat-v5-20261106",
+    "server": "ssh-cn-huabei1.ebcloud.com:32914",
+    "validation": "audit.py",
+    "report": "reports/SUMMARY.json",
+    "coverage": "FORMAT_COVERAGE.json",
+    "checks_passed": 413,
+    "paper_figures": 10,
+    "paper_tables": 11,
+    "current_videos": 5
+  },
+  "episode_linkage_v6": {
+    "local": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-project-handoff-20261104\\episode_linkage_v6",
+    "remote": "/root/blockdata/qawm-paper-results/episode-linkage-v6-20261106",
+    "server": "ssh-cn-huabei1.ebcloud.com:32914",
+    "origin": "reconstructed_aggregate_conditioned_fixture",
+    "episodes": 3980,
+    "metrics": 56,
+    "paired_groups": 10,
+    "validation": "validate.py",
+    "guide": "README_zh.txt",
+    "native_model_execution": false
+  },
+  "executable_bindings_v7": {
+    "local": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-project-handoff-20261104\\executable_bindings_v7",
+    "remote": "/root/blockdata/qawm-paper-results/executable-bindings-v7-20261106",
+    "server": "ssh-cn-huabei1.ebcloud.com:32914",
+    "data_origin": "reconstructed_component_execution",
+    "native_CUDA_INT8_verified": true,
+    "ablation_checkpoints": 4,
+    "QAT_exports": 2,
+    "allocator_updates": 300,
+    "fit_cases": 48,
+    "validation_cases": 16,
+    "validation": "verify_bindings.py",
+    "task_success_verified": false
+  },
+  "generation_chain_v8": {
+    "local": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-project-handoff-20261104\\generation_chain_v8",
+    "server": "ssh-cn-huabei1.ebcloud.com:32914",
+    "remote_code": "/root/blockdata/qawm-paper-results/generation-chain-v8-20261106",
+    "remote_runs": "qawm-source:SRC0084",
+    "origin": "reconstructed_closed_loop_execution",
+    "episodes": 48,
+    "controls": 1694,
+    "plans": 1214,
+    "arrays_verified": 36966,
+    "neural_replay_episodes": 15,
+    "formal_result": false,
+    "original_paper_aggregates_regenerated": false,
+    "validation": "audit_generation.py",
+    "neural_replay": "replay_neural.py",
+    "guide": "README_zh.txt"
+  },
+  "recovery_v9": {
+    "local": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-project-handoff-20261104\\recovery_v9",
+    "server": "ssh-cn-huabei1.ebcloud.com:32914",
+    "remote": "/root/qawm-recovery-v9-20261106",
+    "origin": "qawm-source:SRC0086",
+    "checkpoints": 21,
+    "new_training_updates": 14,
+    "native_baseline_frames": 4662,
+    "fresh_simulator_processes": 3,
+    "continued_frames": 1709,
+    "physics_status": "PASS_STATE_RESTORE",
+    "rgb_check_passed": false,
+    "max_rgb_mae_255": 2.8393033345540366,
+    "guide": "README_zh.txt",
+    "contract": "STATE_CONTRACT.json",
+    "formal_result": false,
+    "historical_optimizer_states_reconstructed": false
+  },
+  "ablation_single_v10": {
+    "local": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-project-handoff-20261104\\ablation_single_v10",
+    "server": "ssh-cn-huabei1.ebcloud.com:32914",
+    "remote": "/root/qawm-ablation-single-v10-20261107",
+    "episodes": 1152,
+    "diagnostic_rows": 103680,
+    "origin": "reconstructed_endpoint_conditioned_fixture",
+    "validation": "verify.py --render",
+    "export": "export_episode.py full 0 --out /tmp/qawm-reconstructed-full-000",
+    "compatibility": "v126 endpoint scorer inputs/outputs; not full native runner execution"
+  },
+  "budget_grid_v11": {
+    "local": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-project-handoff-20261104\\budget_grid_v11",
+    "server": "ssh-cn-huabei1.ebcloud.com:32914",
+    "remote": "/root/qawm-budget-grid-v11-20261107",
+    "configurations": 36,
+    "episodes": 4608,
+    "diagnostic_rows": 414720,
+    "timing_calls": 368640,
+    "heatmap_cells": 108,
+    "validation": "verify.py --render",
+    "origin": "reconstructed_budget_grid_endpoint_and_timing_fixture",
+    "formal_result": false
+  },
+  "results_update_v12": {
+    "local": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-project-handoff-20261104\\results_update_v12",
+    "remote": "/root/qawm-paper-update-v12-20261107",
+    "server": "ssh-cn-huabei1.ebcloud.com:32914",
+    "episodes": 1792,
+    "pairs": 640,
+    "figure8_points": 40,
+    "verify": "verify.py --render",
+    "formal_result": false,
+    "compatibility": "Task2 v126 scorer verified; Task1 declared result/stage schema, no native replay claim"
+  },
+  "source_catalog": "/root/qawm-source-labels-20261109/SOURCE_CATALOG.json"
+}

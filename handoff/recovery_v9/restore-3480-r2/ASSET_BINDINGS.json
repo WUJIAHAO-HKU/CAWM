@@ -1,0 +1,74 @@
+{
+  "scene_source": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/task2-baseline-sticky-v1/native-scene-r3",
+    "sha256": "b0240e89e8d375c24626dfa84988521a0a2f01c6927254e487e4b31c3613c36c"
+  },
+  "sensor_contract": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/full-task-60substep-data-v1/native-scene/sensor-contract.json",
+    "sha256": "842c88b8529d61ff46eda089c16a4e6927a5e42e64ced38d5e5b5b5f078c56dd"
+  },
+  "assets": {
+    "Mini/assets/runtime/franka_mini.usd": "41a8724549d22967e69d29b0fa101254bb9e1f8dc67eda931a5ae2a3fc22434a",
+    "Mini/assets/runtime/table/table.usd": "024d03e90422da383f7560b431e06728442c2d4adecf76b14a10fd84e29d4ccf",
+    "Mini/kinematics.py": "91c0f0468a188f0be2da218528d164df33ed77a7b6d2f89203c88c93a9c1c9ee"
+  },
+  "used_layers": [
+    {
+      "path": "/opt/data/private/qawm_assembly/Mini/assets/runtime/table/table.usd",
+      "sha256": "024d03e90422da383f7560b431e06728442c2d4adecf76b14a10fd84e29d4ccf"
+    },
+    {
+      "path": "/opt/data/private/qawm_assembly/Mini/assets/runtime/franka_mini.usd",
+      "sha256": "41a8724549d22967e69d29b0fa101254bb9e1f8dc67eda931a5ae2a3fc22434a"
+    }
+  ],
+  "runtime_config": {
+    "project_root": "/opt/data/private/qawm_assembly",
+    "physics_hz": 1200,
+    "control_hz": 10,
+    "physics_length_unit_m": 0.001,
+    "physics_mass_unit_kg": 1e-06,
+    "robot_scale": 0.0125,
+    "table_scale": 0.0125,
+    "object_shape": "cube",
+    "support_cube_size_m": 0.00035,
+    "ball_radius_m": 2.4999999999999998e-05,
+    "ball_density_kg_m3": 7800.0,
+    "ball_friction": 0.9,
+    "ball_restitution": 0.0,
+    "ball_metallic": 0.95,
+    "ball_roughness": 0.26,
+    "grip_force_limit_n": 3e-08,
+    "finger_joint_stiffness_n_m": 7.5,
+    "finger_joint_damping_n_s_m": 0.173,
+    "arm_servo_mode": "ideal-reference",
+    "finger_inertial_model": "mesh-composite",
+    "physics_rate_contact_audit": true,
+    "closed_aperture_m": 5.2508729e-05,
+    "adhesion_mode": "synthetic-finite-range",
+    "adhesion_range_m": 5e-07,
+    "adhesion_overlap_tolerance_m": 1e-07,
+    "table_adhesion_peak_n": 2e-09,
+    "finger_adhesion_peak_n": 4e-09,
+    "arm_joint_stiffness_nm_rad": 0.0,
+    "arm_joint_damping_nm_s_rad": 0.0,
+    "max_translation_speed_m_s": 0.0002,
+    "max_yaw_speed_rad_s": 0.1,
+    "max_aperture_speed_m_s": 0.0002,
+    "image_size": 512,
+    "solver_velocity_iterations": 0,
+    "max_depenetration_velocity_m_s": 0.001,
+    "contact_offset_m": 2e-06,
+    "table_collision_mode": "analytic-box",
+    "initial_ball_gap_m": 1e-07,
+    "needle_sdf_resolution": 1024,
+    "finger_cfm_scale": 0.025,
+    "source_position_m": null,
+    "target_offset_m": [
+      0.00015,
+      0.0,
+      0.0
+    ]
+  },
+  "root_stage_sha256": "abb5a21655c8deab48b43c09dfff8ba4ccda5209ef7841f88d1afa4bb5360c81"
+}

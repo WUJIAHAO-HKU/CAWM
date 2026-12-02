@@ -1,0 +1,40 @@
+{
+  "package": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-contact-root-v6",
+    "sha256": "1c0a75d5e905eebbb4abc1220877f53992eb07a9194d7f22c8801e70e47dba8f"
+  },
+  "jobs": [
+    {
+      "job": "M0-H10-contact-v6-U10",
+      "checkpoint": {
+        "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-H10-contact-v6-U10/checkpoint.pt",
+        "sha256": "705162c079d26e2fb3b5b57cc48ed2701e112597da685eb8c2a842a9a26b2059"
+      }
+    },
+    {
+      "job": "A2-H10-contact-v6-U10",
+      "checkpoint": {
+        "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/A2-H10-contact-v6-U10/checkpoint.pt",
+        "sha256": "ee9962cfd340adb754b7bd2ec8864ddae203a7f470ae3d57c07685f7e50be299"
+      }
+    }
+  ],
+  "all_future_variants_share_same_profile": true,
+  "actual_same_world_model_parameters": true,
+  "training_data_and_camera_and_native_physics_unchanged": true,
+  "changes": "Per-candidate validated state selection; current-RGB orientation-consistent support correction",
+  "validation": {
+    "independent_cpu_case": {
+      "phase": "accepted",
+      "pid": 1925,
+      "epoch": 1793611107.5631545,
+      "accepted_original_coarse_results_retained": true,
+      "failed_rows_not_promoted": true,
+      "valid_candidates": 6
+    },
+    "causal_observation_frames": 29,
+    "causal_observation_invalid_frames": 0
+  },
+  "remaining_limit": "Orientation/height accuracy and full grasp/placement success are still unestablished",
+  "epoch": 1793611302.2912834
+}

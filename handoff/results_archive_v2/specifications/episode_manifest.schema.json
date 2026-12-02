@@ -1,0 +1,116 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "data_origin",
+    "execution_source",
+    "episode_id",
+    "seed",
+    "checkpoint_sha256",
+    "code_sha256",
+    "config_sha256",
+    "dataset_manifest_sha256",
+    "dimensions",
+    "joint_names",
+    "reward_term_names",
+    "action_scaling",
+    "criteria",
+    "files"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "data_origin": {
+      "enum": [
+        "simulation",
+        "hardware",
+        "synthetic"
+      ]
+    },
+    "execution_source": {
+      "enum": [
+        "model_closed_loop",
+        "scripted_control",
+        "offline_replay",
+        "synthetic_generator"
+      ]
+    },
+    "episode_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "seed": {
+      "type": "integer"
+    },
+    "checkpoint_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "code_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "config_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "dataset_manifest_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "dimensions": {
+      "type": "object",
+      "required": [
+        "T",
+        "Q",
+        "J"
+      ],
+      "additionalProperties": {
+        "type": "integer",
+        "minimum": 1
+      }
+    },
+    "joint_names": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "reward_term_names": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "action_scaling": {
+      "type": "object"
+    },
+    "criteria": {
+      "type": "object"
+    },
+    "files": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "path",
+          "sha256"
+        ],
+        "properties": {
+          "path": {
+            "type": "string"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "schema": "qawm-verified-status-v121",
+  "epoch": 1793673134.7385728,
+  "app_goal_last_reported_status": "blocked",
+  "server_jobs_running": true,
+  "native": {
+    "epoch": 1793673058.1392329,
+    "active_family": {
+      "schema": "qawm-active-immutable-evaluation-family-control-v93",
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/memory-safe-executor-v114",
+      "package": {
+        "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-memory-safe-executor-v114",
+        "sha256": "8d49bff948b4df032c73479802b43265be6cafa6b3e3aeef212714656d875561"
+      },
+      "static_constraint": {
+        "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/memory-safe-executor-v114/CONSTRAINT_CONTRACT.json",
+        "sha256": "8b40625f447136f0c95bf1611a700d48a47475ace138adb32a1d69f52baa1327"
+      },
+      "development_job": "M0-memory-safe-executor-v114-development-H10",
+      "formal_job_names": {
+        "M0": "M0-memory-safe-executor-v114-H10",
+        "A1": "A1-memory-safe-executor-v114-H10",
+        "A2": "A2-memory-safe-executor-v114-H10",
+        "A3": "A3-memory-safe-executor-v114-H10"
+      },
+      "epoch": 1793667423.7208464
+    },
+    "publisher": {
+      "schema": "qawm-task-precision-matched-publisher-v90",
+      "pid": 8533,
+      "epoch": 1793673037.925875,
+      "development_complete": 0,
+      "development_required": 2,
+      "published": [],
+      "formal_SR": null,
+      "phase": "waiting_prespecified_full_development_trials"
+    },
+    "development": {
+      "seed2026112101": {
+        "status": {
+          "scope": "fixed10_paired_development",
+          "phase": "full_learned_policy_running",
+          "PID": 11769,
+          "SDK_started": true,
+          "executed_controls": 63,
+          "formal_SR": null,
+          "formal_qualification": false,
+          "optimizer_updates": 0,
+          "plan_sha256": "0e97f6b32652a7592decea441f6ba0bed09a9a247922676c9962497de5096ed7",
+          "episode_seed": 2026112101,
+          "updated_epoch": 1793673043.027535,
+          "SDK_start_requested": true,
+          "started_policy_call": 63,
+          "policy_call_started_epoch": 1793673043.0275328,
+          "started_control": 63
+        },
+        "attempt": null,
+        "controls": 64
+      }
+    },
+    "formal": {
+      "M0": {
+        "tag": "M0-memory-safe-executor-v114-H10",
+        "assigned": 0,
+        "results": {},
+        "running": {}
+      },
+      "A1": {
+        "tag": "A1-memory-safe-executor-v114-H10",
+        "assigned": 0,
+        "results": {},
+        "running": {}
+      },
+      "A2": {
+        "tag": "A2-memory-safe-executor-v114-H10",
+        "assigned": 0,
+        "results": {},
+        "running": {}
+      },
+      "A3": {
+        "tag": "A3-memory-safe-executor-v114-H10",
+        "assigned": 0,
+        "results": {},
+        "running": {}
+      }
+    },
+    "GPU": "61844, 16560 MiB\n"
+  },
+  "A100": {
+    "epoch": 1793673058.1053755,
+    "owner": {
+      "pid": 610240,
+      "phase": "QAT_full_task_fit_running",
+      "worker_pid": 614625,
+      "gpu": 1,
+      "stage": "fit",
+      "error": null
+    },
+    "QAT": {
+      "pid": 614625,
+      "phase": "full_task_or_candidate_backward",
+      "actual_qat_optimizer_updates": {
+        "ordinary": 50,
+        "contact": 50
+      },
+      "profile_updates": {
+        "ordinary": {
+          "FP16": 50,
+          "W8A8": 50
+        },
+        "contact": {
+          "FP16": 50,
+          "W8A8": 50
+        }
+      },
+      "rank_support": {
+        "ordinary": {
+          "optimizer_updates_with_rank_pairs": 0,
+          "trained_pairs_seen": 0,
+          "optimizer_updates_with_nonzero_rank_gradient": 0
+        },
+        "contact": {
+          "optimizer_updates_with_rank_pairs": 50,
+          "trained_pairs_seen": 1913,
+          "optimizer_updates_with_nonzero_rank_gradient": 50
+        }
+      },
+      "complete": false,
+      "error": null,
+      "traceback": null,
+      "elapsed_s": 1377.0947597548366,
+      "H": 10,
+      "current_component": {
+        "recipe": "contact",
+        "profile": "FP16",
+        "kind": "ranking",
+        "start": 2,
+        "end": 3
+      }
+    },
+    "handoff": {
+      "phase": "clean_original_block_completed_ready_for_qualified_resume",
+      "error": null,
+      "GPU_worker_interrupted": false
+    },
+    "GPU": "GPU-bd40624f-4248-fb1b-e9b1-000ca511251b, 358965, 2558 MiB\n",
+    "live": {
+      "owner": "/opt/qawm-contact/envs/train/bin/python -u /opt/qawm-contact/round11/qualified-QAT-owner-v112/fixed10_qat_owner_qualified_v108.py ",
+      "worker": "/opt/qawm-contact/envs/train/bin/python -u /opt/qawm-contact/round11/qualified-QAT-owner-v112/launch_qualified_qat_v108.py --model-source /opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference/source --model-source-sha 7bd396b268362556aa4ee292730128de95715b1e2e9a8f60cf77ca8e1cc56021 --framework-source /opt/qawm-contact/source-v4-kernel5 --runtime /opt/qawm-contact/round11/integrated-release-v7-margin2 --runtime-sha 794f46c9485326fcd61e96a3075dbafc6ddafd028435dbef9316431001393624 --teacher /opt/qawm-contact/round11/fixed10-grasp-repaired-v2/exports/M0/H10/checkpoint.pt --teacher-sha 5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082 --teacher-training-source /opt/qawm-contact/round11/fixed10-grasp-repaired-v2/entry --teacher-training-source-sha 30bbd2311f4bbc3504435ac7707f68c5198ee948de11b02460b90a22e6d2a6b7 --campaign /opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/campaign --score-source /opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/source-chain-contract-v56/planning_score.py --score-sha 7ca0756a0988d3c4cc121d81f03652bb2e48b87e3eed57404ca9aab50bdd2a46 --seed 0 --device cuda --gpu 1 --max-seconds 6900 --microbatch 4 --recipes ordinary,contact --calibration-windows-per-H 4 --dataset /opt/qawm-contact/round11/full-task-fixed10-matched-v1/dataset/manifest.json --dataset-sha 709d58e5bc6ff041223facf1d8eeebd34ece815b47a8aa676f0f86044893e7e3 --labels /opt/qawm-contact/round11/full-task-fixed10-matched-v1/labels/manifest.json --labels-sha aede0f7f2876c3b4dc3cb0deeaacc4ed3a31745b9dd0f5f96dbc2f2b33f54582 --quality /opt/qawm-contact/round11/full-task-fixed10-matched-v1/dataset/transition-quality-mask.json --quality-sha 01cfcbe5aa92261adc211cf8142b1142a793d91acab75fcd94c6fe01057510ee --events /opt/qawm-contact/round11/full-task-fixed10-matched-v1/events/manifest.json --events-sha b9e695bb0dc5e8b5b7552fd31178a89c544cb87649acc2743fbf59f1032a7e53 --stage fit --output /opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/fit --initialization /opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/calibration/calibrated-initialization.pt --resume /opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/fit/paired-resume.pt "
+    },
+    "owner_log_tail": ""
+  },
+  "development_prefix": {
+    "epoch": 1793673086.6523385,
+    "scope": "Incomplete development prefix; private offline evaluation labels only, never policy input",
+    "controls": 64,
+    "last": {
+      "step": 64,
+      "position_m": [
+        0.003982857801020145,
+        -5.571839210460894e-06,
+        0.0003552771231625229
+      ],
+      "xy_um": 7.41123618159297,
+      "support_um": -0.0001255344109302929,
+      "tool_clear_um": 47.34893879329848,
+      "speed_um_s": 0.1074040824958496,
+      "angular_rad_s": 0.000817879940617958,
+      "contacts": [
+        0,
+        0
+      ],
+      "adhesion_n": [
+        0.0,
+        0.0
+      ]
+    },
+    "peak_lift_from_first_control_um": 47.28138446807861,
+    "last10_XY_within5um": false,
+    "last10_supported": true,
+    "last10_tool_clear": true,
+    "last10_no_contacts": true,
+    "last10_still": true,
+    "full300_success": null,
+    "first_executor_agreement": {
+      "phase": "accepted",
+      "max_action_difference": 0.0,
+      "candidate_and_mean_feasibility_equal": true,
+      "reference_workspace_released_before_accelerated": true,
+      "reference_error": null,
+      "accelerated_error": null
+    }
+  },
+  "formal_results_available": false,
+  "main_independent_SR": null,
+  "goal_requirements_complete": false
+}

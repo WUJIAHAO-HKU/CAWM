@@ -1,0 +1,259 @@
+{
+  "local_read_epoch": 1793601236.925512,
+  "owner": {
+    "pid": 47917,
+    "phase": "learned_model_closed_loop_running",
+    "SR": null,
+    "job": "M0-H1-U10",
+    "variant": "M0",
+    "split": "development",
+    "seed": 2026112101,
+    "worker_pid": 47933,
+    "current": {
+      "scope": "fixed10_paired_development",
+      "phase": "full_learned_policy_running",
+      "PID": 47933,
+      "SDK_started": true,
+      "executed_controls": 48,
+      "formal_SR": null,
+      "formal_qualification": false,
+      "optimizer_updates": 0,
+      "plan_sha256": "5eef53c766499380e7faeae948a108134ef74c0dfc64bb3ce58fb2bebcc35bed",
+      "episode_seed": 2026112101,
+      "updated_epoch": 1793601227.3799164,
+      "SDK_start_requested": true,
+      "started_policy_call": 48,
+      "policy_call_started_epoch": 1793601227.3799155,
+      "started_control": 48
+    },
+    "epoch": 1793601234.8223994
+  },
+  "results": {
+    "schema": "qawm-fixed10-actual-paired-results-v1",
+    "rows": [
+      {
+        "variant": "A2",
+        "stage": 1,
+        "split": "development",
+        "interim_training_progress": true,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 10,
+          "H5": 0,
+          "H10": 0
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 0,
+        "successes": 0,
+        "completed_attempt_SR": null,
+        "Wilson95CI": null,
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "b11cde5697bcdbb3ba3717bc4ee24a6a4425bf7d7092a5d1036bec750d313922",
+        "attempts": []
+      },
+      {
+        "variant": "M0",
+        "stage": 1,
+        "split": "development",
+        "interim_training_progress": true,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 10,
+          "H5": 0,
+          "H10": 0
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 0,
+        "successes": 0,
+        "completed_attempt_SR": null,
+        "Wilson95CI": null,
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "7538995613d1da8f8fc28111b5ad62b95631f0a7e848bd1c4898601a09bb0325",
+        "attempts": []
+      }
+    ],
+    "epoch": 1793600466.6335816
+  },
+  "current_worker": {
+    "scope": "fixed10_paired_development",
+    "phase": "full_learned_policy_running",
+    "PID": 47933,
+    "SDK_started": true,
+    "executed_controls": 48,
+    "formal_SR": null,
+    "formal_qualification": false,
+    "optimizer_updates": 0,
+    "plan_sha256": "5eef53c766499380e7faeae948a108134ef74c0dfc64bb3ce58fb2bebcc35bed",
+    "episode_seed": 2026112101,
+    "updated_epoch": 1793601227.3799164,
+    "SDK_start_requested": true,
+    "started_policy_call": 48,
+    "policy_call_started_epoch": 1793601227.3799155,
+    "started_control": 48
+  },
+  "last_policy_calls": [
+    {
+      "index": 46,
+      "action": [
+        0.45629242062568665,
+        0.5149262547492981,
+        -0.36387330293655396,
+        -0.231246680021286,
+        0.21054106950759888
+      ],
+      "failed": null,
+      "error": null,
+      "timing": {
+        "policy_ms": 43124.55371300166,
+        "observe_ms": 71.11740999971516,
+        "planning_ms": 43053.436303001945,
+        "first_in_episode": false,
+        "batch": 1,
+        "scope": "CUDA-synchronized permitted GPU-ready input to GPU-ready learned-MPPI action; excludes bridge/sim/storage/H2D",
+        "budget": {
+          "horizon": 5,
+          "candidates": 16,
+          "iterations": 1,
+          "noise_std": 0.35,
+          "temperature": 1.0,
+          "discount": 0.99,
+          "profile": "FP32"
+        },
+        "device": "cuda:0",
+        "deadline_ms": 100,
+        "deadline_missed": true,
+        "call_succeeded": true,
+        "development_only": true,
+        "first_only_declared_stationary_reset_prior": false,
+        "later_missing_velocity_zero_filled": false,
+        "executor_agreement_preflight_included": false
+      },
+      "planner_summary": {
+        "horizon": 5
+      }
+    },
+    {
+      "index": 47,
+      "action": [
+        0.602396547794342,
+        -0.301261305809021,
+        -0.45056480169296265,
+        -0.26075080037117004,
+        -0.32262030243873596
+      ],
+      "failed": null,
+      "error": null,
+      "timing": {
+        "policy_ms": 40245.1760959957,
+        "observe_ms": 134.88230798975565,
+        "planning_ms": 40110.29378800595,
+        "first_in_episode": false,
+        "batch": 1,
+        "scope": "CUDA-synchronized permitted GPU-ready input to GPU-ready learned-MPPI action; excludes bridge/sim/storage/H2D",
+        "budget": {
+          "horizon": 5,
+          "candidates": 16,
+          "iterations": 1,
+          "noise_std": 0.35,
+          "temperature": 1.0,
+          "discount": 0.99,
+          "profile": "FP32"
+        },
+        "device": "cuda:0",
+        "deadline_ms": 100,
+        "deadline_missed": true,
+        "call_succeeded": true,
+        "development_only": true,
+        "first_only_declared_stationary_reset_prior": false,
+        "later_missing_velocity_zero_filled": false,
+        "executor_agreement_preflight_included": false
+      },
+      "planner_summary": {
+        "horizon": 5
+      }
+    }
+  ],
+  "last_bridge_times": [
+    {
+      "control": 47,
+      "sim_and_full_rate_QA_wall_s": 2.6124473759991815,
+      "physics_hz": 600,
+      "full_rate_QA": false,
+      "geometry_diagnostic_sample_hz": 10
+    },
+    {
+      "control": 48,
+      "sim_and_full_rate_QA_wall_s": 2.1102450450125616,
+      "physics_hz": 600,
+      "full_rate_QA": false,
+      "geometry_diagnostic_sample_hz": 10
+    }
+  ],
+  "private_offline_task_progress": {
+    "scope": "Read-only task progress, never fed to policy; not fixed300-control success",
+    "actual_recorded_controls": 48,
+    "initial": {
+      "object_position_m": [
+        0.003837961470708251,
+        -8.575772881158628e-06,
+        0.0003553770948201418
+      ],
+      "object_velocity_m_s": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "object_angular_velocity_rad_s": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "support_gap_m": 9.997443476286e-08,
+      "tool_minimum_surface_gap_m": null,
+      "finger_contact_counts": null,
+      "finger_adhesion_forces_n": null,
+      "commanded_position_m": [
+        0.0038425271807418677,
+        -7.723203152744314e-06,
+        0.000682589396554664
+      ],
+      "hand_position_m": null
+    },
+    "last": {
+      "object_position_m": [
+        0.0038377447053790092,
+        2.046094196850312e-12,
+        0.0003552771231625229
+      ],
+      "object_velocity_m_s": [
+        -6.109042516300178e-08,
+        -3.962834327353448e-08,
+        -6.4073630845484786e-09
+      ],
+      "object_angular_velocity_rad_s": [
+        -0.00044700951548293233,
+        -0.0007998062064871192,
+        -3.133276095468318e-06
+      ],
+      "support_gap_m": -9.319655686285469e-11,
+      "tool_minimum_surface_gap_m": 2.3023112273012955e-05,
+      "finger_contact_counts": [
+        0,
+        0
+      ],
+      "finger_adhesion_forces_n": [
+        0.0,
+        0.0
+      ],
+      "commanded_position_m": [
+        0.0038560508623527046,
+        1.974171550911882e-05,
+        0.0004532236243222633
+      ],
+      "hand_position_m": null
+    },
+    "peak_vertical_object_displacement_um": -0.09997165761888027
+  }
+}

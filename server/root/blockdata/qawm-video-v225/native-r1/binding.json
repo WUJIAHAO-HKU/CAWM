@@ -1,0 +1,30 @@
+{
+  "source_scene": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/task2-baseline-sticky-v1/native-scene-r3",
+    "sha256": "b0240e89e8d375c24626dfa84988521a0a2f01c6927254e487e4b31c3613c36c"
+  },
+  "sensor_contract": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/full-task-60substep-data-v1/native-scene/sensor-contract.json",
+    "sha256": "842c88b8529d61ff46eda089c16a4e6927a5e42e64ced38d5e5b5b5f078c56dd"
+  },
+  "geometry": "Native flat platform, cube, arm, fixed and wrist camera; two 3.9 um spherical contact-pad visuals at distal needles",
+  "integration": "Native measured jaw mount poses drive v219 custom contact backend live. Backend owns cube and compliant pad dynamics. Original arm uses prescribed symmetric kinematics.",
+  "fixed_rate_Hz": 120,
+  "contact_substeps_per_rgb": 32000,
+  "contact_A_J": 6e-20,
+  "d0_nm": 1,
+  "origin_m": [
+    0.003987744649393527,
+    0.0,
+    0.00033027712038537893
+  ],
+  "initial_um": [
+    -149.95640468415482,
+    -1.716095084702829,
+    25.099974434762856
+  ],
+  "old_cube_trajectory_input": false,
+  "solver_sha": "53a483e0ea62e3eab276515852be91eab176634069086f8f62196322bc2180b4",
+  "binary_sha": "cc8dc2c1a59d2a66286fdeaa92f631bfe20e2a99467ca664c1a432c5563f5b3f",
+  "command_sha": "ec975d5bb6af550968f8ff707f87f3472aaa9f549f2aa175daed9e66f4c714ca"
+}

@@ -1,0 +1,14 @@
+{
+  "scope": "Isolated scripted demonstration; not formal evaluation",
+  "formal_parent_match": false,
+  "solver_type": "TGS",
+  "solver_velocity_iterations": 0,
+  "physics_hz": 1200,
+  "finger_cfm_scale": 0.025,
+  "original_finger_cfm_scale": 0.0,
+  "collision_representation": "Original SDF tips; convex slab proxy disabled",
+  "finger_inertial_model": "mesh-composite",
+  "arm_actuation": "Bounded prescribed joint motion; redundant arm drives disabled",
+  "reason": "Remove competing stiff arm drives from the existing ideal-reference servo; retain physical fingers, particle and adhesion",
+  "original_solver_velocity_iterations": 1
+}

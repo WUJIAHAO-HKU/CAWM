@@ -1,0 +1,18 @@
+{
+  "backend": "canonical-tensor-CUDAgraph-recomputed-autograd-v2",
+  "calls": 1,
+  "reference_fallback_calls": 0,
+  "checks": {
+    "(4, 0.0005, True)": {
+      "accepted": false,
+      "batch": 4,
+      "dt": 0.0005,
+      "grad_enabled": true,
+      "capture_or_comparison_error": "RuntimeError('captures_underway.empty() INTERNAL ASSERT FAILED at \"/pytorch/c10/cuda/CUDACachingAllocator.cpp\":3089, please report a bug to PyTorch. ')"
+    }
+  },
+  "fused_algebra": false,
+  "neural_architecture_changed": false,
+  "physical_iterations_changed": false,
+  "recurrent_backward": "Saved inputs replayed before each captured backward; per-call input/output/gradient storage owned"
+}

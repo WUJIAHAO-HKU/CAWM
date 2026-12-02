@@ -1,0 +1,43 @@
+{
+  "epoch": 1793639681.8702996,
+  "owner": {
+    "pid": 11147,
+    "job": "M0-release-aligned-v39-development-H10",
+    "seed": 2026112101,
+    "worker_pid": 31759,
+    "phase": "learned_model_closed_loop_running",
+    "error": null,
+    "owner_live": true,
+    "worker_live": true,
+    "controls": 129
+  },
+  "release-pruning-v42": {
+    "pid": 37870,
+    "phase": "waiting_prespecified_full_development_trials",
+    "development_complete": 0,
+    "published": [],
+    "error": null,
+    "live": true
+  },
+  "release-aligned-v39": {
+    "pid": 31095,
+    "phase": "waiting_prespecified_full_development_trials",
+    "development_complete": 0,
+    "published": [],
+    "error": null,
+    "live": false
+  },
+  "development_prefix_only": {
+    "success": false,
+    "stages": {
+      "lifted": true,
+      "reached_target": false,
+      "tool_withdrawn": true,
+      "stable_placement": false
+    },
+    "peak_lift_m": 3.2164796721190214e-05,
+    "final_xy_error_m": 1.2410274379197315e-05,
+    "last_window_drift_m": 4.759202665103682e-06,
+    "controls": 129
+  }
+}

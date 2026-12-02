@@ -1,0 +1,11 @@
+{
+  "epoch": 1793543954.5529096,
+  "current_effective_training_supervision": "Existing frozen RGB-derived image/visible-event/temporal-co-motion supervision plus declared scalar reward feedback",
+  "user_latest_question": "Whether continuing RGB supervision is more competitive for CVPR",
+  "simulator_contact_training_labels_authorized": false,
+  "current_M0_A2_QAT_recipe_changed": false,
+  "decision": "Continue existing frozen RGB supervision; no simulator contact labels added without an explicit decision and a separate versioned/matched protocol",
+  "independent_contact_ground_truth_evaluation": "Permitted by existing Mini instructions; never policy input",
+  "constraint": "Unresolved/occluded visual events remain masked, never fabricate positive or negative labels",
+  "next_action": "Repair actual projection caller routing and continue Task2; prepare RGB contact/release data independently of this supervision choice"
+}

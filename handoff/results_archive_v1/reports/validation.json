@@ -1,0 +1,2173 @@
+{
+  "status": "PASS",
+  "scope": "synthetic provenance and aggregate reproduction, NOT experimental validity",
+  "n_checks": 433,
+  "failures": [],
+  "checks": [
+    {
+      "check": "required file README_zh.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "required file specifications/recording_contract.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "required file specifications/episode_manifest.schema.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "required file specifications/paper_protocol.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "required file specifications/figure_sources.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "required file reports/missing_real_records.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "required file templates/episode_manifest.NOT_A_RECORD.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "required file scripts/validate_episode.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "package explicitly synthetic",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "metric count",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unique metric IDs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0001 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0001 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0001 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0001 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0001 percent range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0002 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0002 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0002 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0002 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0002 percent range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0003 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0003 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0003 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0003 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0003 percent range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0004 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0004 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0004 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0004 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0004 percent range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0005 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0005 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0005 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0005 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0005 percent range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0006 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0006 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0006 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0006 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0006 percent range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0007 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0007 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0007 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0007 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0007 percent range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0008 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0008 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0008 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0008 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0008 percent range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0009 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0009 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0009 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0009 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0009 percent range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0010 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0010 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0010 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0010 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0010 percent range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0011 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0011 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0011 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0011 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0011 percent range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0012 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0012 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0012 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0012 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0012 nonnegative",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0012 unknown error scenario preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0013 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0013 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0013 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0013 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0013 percent range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0014 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0014 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0014 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0014 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0014 percent range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0015 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0015 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0015 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0015 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0015 nonnegative",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0015 unknown error scenario preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0016 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0016 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0016 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0016 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0016 percent range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0017 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0017 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0017 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0017 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0017 percent range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0018 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0018 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0018 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0018 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0018 nonnegative",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0018 unknown error scenario preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0019 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0019 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0019 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0019 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0019 percent range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0020 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0020 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0020 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0020 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0020 percent range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0021 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0021 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0021 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0021 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0021 nonnegative",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0021 unknown error scenario preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0022 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0022 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0022 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0022 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0022 percent range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0022 fixed QAT protocol",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0023 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0023 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0023 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0023 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0023 percent range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0023 fixed QAT protocol",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0024 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0024 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0024 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0024 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0024 nonnegative",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0024 fixed QAT protocol",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0025 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0025 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0025 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0025 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0025 percent range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0025 fixed QAT protocol",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0026 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0026 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0026 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0026 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0026 percent range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0026 fixed QAT protocol",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0027 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0027 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0027 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0027 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0027 nonnegative",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0027 fixed QAT protocol",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0028 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0028 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0028 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0028 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0028 percent range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0028 fixed QAT protocol",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0029 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0029 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0029 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0029 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0029 percent range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0029 fixed QAT protocol",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0030 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0030 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0030 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0030 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0030 nonnegative",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0030 fixed QAT protocol",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0031 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0031 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0031 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0031 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0031 percent range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0031 fixed QAT protocol",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0032 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0032 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0032 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0032 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0032 percent range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0032 fixed QAT protocol",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0033 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0033 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0033 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0033 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0033 nonnegative",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0033 fixed QAT protocol",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0034 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0034 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0034 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0034 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0034 percent range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0034 fixed QAT protocol",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0035 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0035 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0035 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0035 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0035 percent range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0035 fixed QAT protocol",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0036 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0036 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0036 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0036 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0036 nonnegative",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0036 fixed QAT protocol",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0037 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0037 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0037 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0037 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0037 percent range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0037 allocation nominal only",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0038 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0038 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0038 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0038 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0038 nonnegative",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0038 allocation nominal only",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0039 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0039 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0039 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0039 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0039 percent range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0039 allocation nominal only",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0040 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0040 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0040 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0040 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0040 nonnegative",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0040 allocation nominal only",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0041 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0041 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0041 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0041 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0041 percent range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0041 allocation nominal only",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0042 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0042 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0042 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0042 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0042 nonnegative",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0042 allocation nominal only",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0043 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0043 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0043 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0043 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0043 percent range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0043 allocation nominal only",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0044 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0044 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0044 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0044 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0044 nonnegative",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0044 allocation nominal only",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0045 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0045 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0045 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0045 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0045 percent range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0045 allocation nominal only",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0046 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0046 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0046 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0046 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0046 nonnegative",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0046 allocation nominal only",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0047 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0047 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0047 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0047 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0047 nonnegative",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0047 allocation nominal only",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0048 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0048 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0048 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0048 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0048 nonnegative",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0048 allocation nominal only",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0049 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0049 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0049 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0049 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0049 nonnegative",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0049 allocation nominal only",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0050 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0050 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0050 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0050 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0050 nonnegative",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0050 allocation nominal only",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0051 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0051 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0051 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0051 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0051 nonnegative",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0051 allocation nominal only",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0052 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0052 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0052 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0052 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0052 nonnegative",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0052 allocation nominal only",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0053 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0053 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0053 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0053 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0053 nonnegative",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0053 allocation nominal only",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0054 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0054 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0054 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0054 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0054 nonnegative",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0054 allocation nominal only",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0055 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0055 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0055 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0055 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0055 nonnegative",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0055 allocation nominal only",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0056 provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0056 no invented denominator or checkpoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0056 source exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0056 numeric finite",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0056 nonnegative",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "syn-0056 allocation nominal only",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "all pair methods/splits present",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Full model/held-out attraction strength pair counts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Full model/held-out attraction strength synthetic pair provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Full model/held-out pad-cube friction pair counts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Full model/held-out pad-cube friction synthetic pair provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Single time step/held-out attraction strength pair counts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Single time step/held-out attraction strength synthetic pair provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Single time step/held-out pad-cube friction pair counts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Single time step/held-out pad-cube friction synthetic pair provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Robot/action history/held-out attraction strength pair counts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Robot/action history/held-out attraction strength synthetic pair provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Robot/action history/held-out pad-cube friction pair counts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Robot/action history/held-out pad-cube friction synthetic pair provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Past contact masked/held-out attraction strength pair counts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Past contact masked/held-out attraction strength synthetic pair provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Past contact masked/held-out pad-cube friction pair counts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Past contact masked/held-out pad-cube friction synthetic pair provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Always withdraw/held-out attraction strength pair counts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Always withdraw/held-out attraction strength synthetic pair provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Always withdraw/held-out pad-cube friction pair counts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Always withdraw/held-out pad-cube friction synthetic pair provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "paper 91/128 pairs and 213/256 states",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Fixed high latency component sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Learned allocator latency component sum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "main table RGB policy",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "main table Visual world model",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "main table Adaptive QAWM",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "main ablation Full model",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "supp ablation Full model",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "main ablation No history",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "supp ablation No history",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "main ablation Pooled relations",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "supp ablation Pooled relations",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "main ablation Residual off",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "supp ablation Residual off",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "supp QAT FP32 reference",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "supp QAT FP16 shared QAT",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "supp QAT INT8 PTQ",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "supp QAT INT8 ordinary QAT",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "supp QAT INT8 contact QAT",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "supp budget Fixed low",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "supp budget Fixed medium",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "supp budget Fixed high",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "supp budget Rule allocator",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "supp budget Learned allocator",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "supp paired table Full QAWM-Contact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "supp paired table Single time step",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "supp paired table Robot and action history",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "supp paired table Past contact regions masked",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "supp paired table Always withdraw",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "paired source copies match",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "immutable file inventory exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "hash measured/EXTERNAL_RECORD_INDEX.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "hash PACKAGE.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "hash README_zh.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "hash reports/missing_real_records.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "hash reports/MISSING_REAL_RECORDS.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "hash scripts/create_specifications.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "hash scripts/recompute.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "hash scripts/reproduce_figures.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "hash scripts/test_episode_contract.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "hash scripts/test_validation.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "hash scripts/validate.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "hash scripts/validate_episode.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "hash source_snapshot/qawm-contact-paper-cvpr2026/data/SYNTHETIC_ONLY_release_pairs.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "hash source_snapshot/qawm-contact-paper-cvpr2026/data/task1_geometry_success.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "hash source_snapshot/qawm-contact-paper-cvpr2026/data/task2_current_scene_protocol.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "hash source_snapshot/qawm-contact-paper-cvpr2026/figures/SYNTHETIC_ONLY_release_pairs.pdf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "hash source_snapshot/qawm-contact-paper-cvpr2026/figures/SYNTHETIC_ONLY_task2_controls.pdf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "hash source_snapshot/qawm-contact-paper-cvpr2026/main.pdf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "hash source_snapshot/qawm-contact-paper-cvpr2026/main.tex",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "hash source_snapshot/qawm-contact-paper-cvpr2026/scripts/plot_synthetic_pairs.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "hash source_snapshot/qawm-contact-paper-cvpr2026/scripts/plot_synthetic_task2_controls.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "hash source_snapshot/qawm-contact-paper-cvpr2026/sec/4_experiments.tex",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "hash source_snapshot/qawm-contact-paper-cvpr2026/sec/paired_release_protocol.tex",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "hash source_snapshot/qawm-contact-paper-cvpr2026/sec/results_tables/synthetic_task2_controls.tex",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "hash source_snapshot/qawm-contact-paper-cvpr2026/sec/results_tables/synthetic_task2_main.tex",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "hash source_snapshot/qawm-contact-paper-cvpr2026/supplementary.pdf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "hash source_snapshot/qawm-contact-paper-cvpr2026/supplementary.tex",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "hash source_snapshot/qawm-project-handoff-20261104/synthetic/render_synthetic.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "hash source_snapshot/qawm-project-handoff-20261104/synthetic/SYNTHETIC_ONLY_01_task_results.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "hash source_snapshot/qawm-project-handoff-20261104/synthetic/SYNTHETIC_ONLY_01_task_results.svg",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "hash source_snapshot/qawm-project-handoff-20261104/synthetic/SYNTHETIC_ONLY_02_ablation.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "hash source_snapshot/qawm-project-handoff-20261104/synthetic/SYNTHETIC_ONLY_02_ablation.svg",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "hash source_snapshot/qawm-project-handoff-20261104/synthetic/SYNTHETIC_ONLY_03_QAT.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "hash source_snapshot/qawm-project-handoff-20261104/synthetic/SYNTHETIC_ONLY_03_QAT.svg",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "hash source_snapshot/qawm-project-handoff-20261104/synthetic/SYNTHETIC_ONLY_04_budget.png",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "hash source_snapshot/qawm-project-handoff-20261104/synthetic/SYNTHETIC_ONLY_04_budget.svg",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "hash source_snapshot/qawm-project-handoff-20261104/synthetic/SYNTHETIC_ONLY_data.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "hash source_snapshot/qawm-project-handoff-20261104/synthetic/SYNTHETIC_ONLY_manifest.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "hash source_snapshot/qawm-project-handoff-20261104/synthetic/SYNTHETIC_ONLY_release_pairs.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "hash specifications/episode_manifest.schema.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "hash specifications/figure_sources.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "hash specifications/paper_protocol.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "hash specifications/recording_contract.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "hash synthetic/aggregates/metrics.jsonl",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "hash synthetic/pairs/counts.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "hash synthetic/pairs/illustrative_branch_outcomes.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "hash synthetic/video_context/ILLUSTRATIVE_BUDGET_SCHEDULE.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "hash synthetic/video_context/PROVENANCE.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "hash templates/control_step.NOT_A_RECORD.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "hash templates/episode_manifest.NOT_A_RECORD.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "hash templates/outcome.NOT_A_RECORD.json",
+      "passed": true,
+      "detail": ""
+    }
+  ]
+}

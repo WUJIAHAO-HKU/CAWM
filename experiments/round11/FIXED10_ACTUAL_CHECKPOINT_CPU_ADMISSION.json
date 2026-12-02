@@ -1,0 +1,68 @@
+{
+  "scope": "Actual newly trained full M0/A2 checkpoint constructor/source-binding admission",
+  "results": [
+    {
+      "variant": "M0",
+      "inventory": {
+        "variant": "M0",
+        "model_class": "FullVisualQAWMContact",
+        "graph_class": "VisualContactGraph",
+        "posterior_class": "GRUCell",
+        "neural_parameters": 1098888,
+        "trained_active_parameters": 1098888,
+        "actual_training_updates": {
+          "grounding": 0,
+          "H1": 6,
+          "H5": 0,
+          "H10": 0
+        },
+        "variant_helper_sha256": "8f8b3f0aac880178d3e1d8387c9babb322502df051ea3725b2a7bc9a1975070f",
+        "checkpoint_not_relabelled": true,
+        "ablation_definition": null
+      },
+      "actual_new_data_updates": {
+        "grounding": 0,
+        "H1": 6,
+        "H5": 0,
+        "H10": 0
+      },
+      "expected_parameter_count": 1098888,
+      "finite_weights": true,
+      "CPU_only": true,
+      "no_task_actions_or_success_rate_measured": true
+    },
+    {
+      "variant": "A2",
+      "inventory": {
+        "variant": "A2",
+        "model_class": "FullVisualQAWMContact",
+        "graph_class": "PooledRelationMLP",
+        "posterior_class": "GRUCell",
+        "neural_parameters": 988136,
+        "trained_active_parameters": 988136,
+        "actual_training_updates": {
+          "grounding": 0,
+          "H1": 9,
+          "H5": 0,
+          "H10": 0
+        },
+        "variant_helper_sha256": "8f8b3f0aac880178d3e1d8387c9babb322502df051ea3725b2a7bc9a1975070f",
+        "checkpoint_not_relabelled": true,
+        "ablation_definition": {
+          "change": "pooled relation MLP replaces message passing",
+          "interpretation": "same visual/geometric inputs and node/edge output dimensions"
+        }
+      },
+      "actual_new_data_updates": {
+        "grounding": 0,
+        "H1": 9,
+        "H5": 0,
+        "H10": 0
+      },
+      "expected_parameter_count": 988136,
+      "finite_weights": true,
+      "CPU_only": true,
+      "no_task_actions_or_success_rate_measured": true
+    }
+  ]
+}

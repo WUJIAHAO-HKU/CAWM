@@ -1,0 +1,245 @@
+{
+  "schema": "qawm-full-H10-graph-proof-and-release-diagnostics-v196",
+  "date": "2026-11-04T06:20:42.415491+08:00",
+  "goal_status": "active",
+  "turn_classification": "progress",
+  "full_H10_proof": {
+    "schema": "qawm-position-graph-full-H10-GPU-v190-r4",
+    "validity_identical": true,
+    "loss_close": true,
+    "reference_loss": 221.3387908935547,
+    "candidate_loss": 221.3387908935547,
+    "reference_seconds": 45.09070412069559,
+    "candidate_seconds": 43.692861653864384,
+    "fields": {
+      "object_position_m": {
+        "maximum_absolute_error": 0.0,
+        "atol": 1e-10,
+        "rtol": 1e-05,
+        "passed": true,
+        "bitwise_equal": true
+      },
+      "object_velocity_m_s": {
+        "maximum_absolute_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-05,
+        "passed": true,
+        "bitwise_equal": true
+      },
+      "object_quaternion_wxyz": {
+        "maximum_absolute_error": 0.0,
+        "atol": 1e-05,
+        "rtol": 1e-05,
+        "passed": true,
+        "bitwise_equal": true
+      },
+      "object_angular_velocity_rad_s": {
+        "maximum_absolute_error": 0.0,
+        "atol": 1e-05,
+        "rtol": 1e-05,
+        "passed": true,
+        "bitwise_equal": true
+      },
+      "finger_tip_m": {
+        "maximum_absolute_error": 0.0,
+        "atol": 1e-10,
+        "rtol": 1e-05,
+        "passed": true,
+        "bitwise_equal": true
+      },
+      "finger_velocity_m_s": {
+        "maximum_absolute_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-05,
+        "passed": true,
+        "bitwise_equal": true
+      },
+      "contact_probability": {
+        "maximum_absolute_error": 0.0,
+        "atol": 1e-05,
+        "rtol": 1e-05,
+        "passed": true,
+        "bitwise_equal": true
+      }
+    },
+    "all_passed": true,
+    "native_admitted": false,
+    "optimizer_updates": 0,
+    "device_uuid": "GPU-bd40624f-4248-fb1b-e9b1-000ca511251b",
+    "scope": "Fixed training B4 H10 window; contains cold graph construction and capture; not full MPPI latency"
+  },
+  "observed_full_H10_speed_ratio": 1.0319924677377494,
+  "whole_policy_speedup_established": false,
+  "native_deployed": false,
+  "native_qualification": {
+    "pid": 20224,
+    "formal_SR": null,
+    "phase": "waiting_current_episode_shared_GPU_lease",
+    "epoch": 1793744404.9539287
+  },
+  "training_counts": {
+    "A1": {
+      "grounding": 0,
+      "H1": 200,
+      "H5": 103,
+      "H10": 100
+    },
+    "A2": {
+      "grounding": 0,
+      "H1": 200,
+      "H5": 131,
+      "H10": 100
+    },
+    "A3": {
+      "grounding": 0,
+      "H1": 200,
+      "H5": 100,
+      "H10": 100
+    },
+    "M0": {
+      "grounding": 0,
+      "H1": 200,
+      "H5": 133,
+      "H10": 100
+    }
+  },
+  "training_owner": {
+    "state": "S",
+    "command": "/opt/qawm-contact/envs/train/bin/python -u /opt/qawm-contact/round11/rigid-position600-v182/owner.py "
+  },
+  "training_worker": {
+    "state": "R",
+    "command": "/opt/qawm-contact/envs/train/bin/python -u /opt/qawm-contact/round11/rigid-position600-v182/launch.py float /opt/qawm-contact/round11/fixed10-grasp-repaired-v2/entry/train_full_joint.py --model-source /opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference/source --model-source-sha 7bd396b268362556aa4ee292730128de95715b1e2e9a8f60cf77ca8e1cc56021 --runtime /opt/qawm-contact/round11/integrated-release-v7-margin2 --runtime-sha 794f46c9485326fcd61e96a3075dbafc6ddafd028435dbef9316431001393624 --seed 0 --device cuda --gpu 1 --phase joint --horizon 5 --burn-in 3 --variant A1 --output /opt/qawm-contact/round11/rigid-position600-v182/runs/A1/H5 --max-seconds 1200 --development-only --development-updates 200 --development-batch 4 --resume /opt/qawm-contact/round11/rigid-position600-v182/runs/A1/H1/checkpoint.pt --variant-source /opt/qawm-contact/round11/fixed10-grasp-repaired-v2/ablation_variants.py --variant-sha 8f8b3f0aac880178d3e1d8387c9babb322502df051ea3725b2a7bc9a1975070f --dataset /opt/qawm-contact/round11/full-task-fixed10-matched-v1/dataset/manifest.json --dataset-sha 709d58e5bc6ff041223facf1d8eeebd34ece815b47a8aa676f0f86044893e7e3 --labels /opt/qawm-contact/round11/full-task-fixed10-matched-v1/labels/manifest.json --labels-sha aede0f7f2876c3b4dc3cb0deeaacc4ed3a31745b9dd0f5f96dbc2f2b33f54582 --quality /opt/qawm-contact/round11/full-task-fixed10-matched-v1/dataset/transition-quality-mask.json --quality-sha 01cfcbe5aa92261adc211cf8142b1142a793d91acab75fcd94c6fe01057510ee --events /opt/qawm-contact/round11/full-task-fixed10-matched-v1/events/manifest.json --events-sha b9e695bb0dc5e8b5b7552fd31178a89c544cb87649acc2743fbf59f1032a7e53 "
+  },
+  "training_snapshot_epoch": 1793744411.1019278,
+  "native_current": {
+    "epoch": 1793744411.3155844,
+    "active": {
+      "phase": "learned_model_closed_loop_running",
+      "pid": 48517,
+      "worker_pid": 18390,
+      "job": "M0-rigid-position-v186-development-H1",
+      "variant": "M0",
+      "split": "development",
+      "seed": 2026112102,
+      "error": null
+    },
+    "current": {
+      "scope": "fixed10_paired_development",
+      "phase": "full_learned_policy_running",
+      "PID": 18390,
+      "SDK_started": true,
+      "executed_controls": 77,
+      "formal_SR": null,
+      "formal_qualification": false,
+      "optimizer_updates": 0,
+      "plan_sha256": "11183ddb29358e057aa2412d9757ceeab037ededfc546bfa1df4eac10c71dd9f",
+      "episode_seed": 2026112102,
+      "updated_epoch": 1793744381.670821,
+      "SDK_start_requested": true,
+      "started_policy_call": 77,
+      "policy_call_started_epoch": 1793744381.6708152,
+      "started_control": 77
+    },
+    "episode_directory": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-rigid-position-v186-development-H1/seed2026112102"
+  },
+  "QAT_new_teacher_actual_updates": 0,
+  "QAT_old_teacher_updates": {
+    "ordinary": 178,
+    "contact": 178
+  },
+  "release_diagnostics": {
+    "seed": 2026112102,
+    "model": "immutable repaired400 M0",
+    "episode_still_running": true,
+    "comparison_controls": [
+      {
+        "control": "69",
+        "posterior_position_error_um": "9.365595819994729",
+        "posterior_XY_error_um": "4.296964599985479",
+        "posterior_abs_Z_error_um": "8.321687346324325",
+        "one_step_position_error_um": "9.522938538143874",
+        "one_step_XY_error_um": "4.52238996582075",
+        "one_step_abs_Z_error_um": "8.380593499168754",
+        "posterior_raw_orientation_error_deg": "14.090742119507386",
+        "one_step_raw_orientation_error_deg": "14.49174927435584",
+        "posterior_cube_orientation_error_deg": "14.09074211950743",
+        "one_step_cube_orientation_error_deg": "14.491749274355794",
+        "current_diagnostic_sha256": "ebab719dace639da31025d7e2424539a98a0d21b49c1b5f0d4198ecd1a9ae58b",
+        "next_diagnostic_sha256": "8c215d17985220d3326f71483bf5d10701b1ec3ff19d713b12ac7dd593c42330",
+        "geometric_belief_valid": "True",
+        "planned_horizon": "5",
+        "validated_sequence_matches": "1",
+        "capture_sha256": "62d9e41f20a537909b2d0dced780f75dfa4a95f572084431e8474612092f90b2"
+      },
+      {
+        "control": "70",
+        "posterior_position_error_um": "9.489545407559184",
+        "posterior_XY_error_um": "3.951648723445804",
+        "posterior_abs_Z_error_um": "8.62762681208551",
+        "one_step_position_error_um": "40.09959029868396",
+        "one_step_XY_error_um": "9.048789202395467",
+        "one_step_abs_Z_error_um": "39.06528581865132",
+        "posterior_raw_orientation_error_deg": "14.511176567015486",
+        "one_step_raw_orientation_error_deg": "29.392916465485882",
+        "posterior_cube_orientation_error_deg": "14.511176567015454",
+        "one_step_cube_orientation_error_deg": "29.392916465485865",
+        "current_diagnostic_sha256": "8c215d17985220d3326f71483bf5d10701b1ec3ff19d713b12ac7dd593c42330",
+        "next_diagnostic_sha256": "60967767a9f6ed4e1bd1a76b801292cf33f54c4cbf3b441d89ad56f18891a296",
+        "geometric_belief_valid": "True",
+        "planned_horizon": "5",
+        "validated_sequence_matches": "1",
+        "capture_sha256": "0c8b3a5c79263356d821341931d40dd6c3ec0f4fef8b7626b6ce327437a5f930"
+      },
+      {
+        "control": "71",
+        "posterior_position_error_um": "13.47891542140592",
+        "posterior_XY_error_um": "7.070986850218527",
+        "posterior_abs_Z_error_um": "11.475291103124619",
+        "one_step_position_error_um": "26.788610661913115",
+        "one_step_XY_error_um": "26.788610646720116",
+        "one_step_abs_Z_error_um": "0.0009022187441587448",
+        "posterior_raw_orientation_error_deg": "29.377868139316416",
+        "one_step_raw_orientation_error_deg": "8.127982924773688",
+        "posterior_cube_orientation_error_deg": "29.377868139316377",
+        "one_step_cube_orientation_error_deg": "8.127982924773441",
+        "current_diagnostic_sha256": "60967767a9f6ed4e1bd1a76b801292cf33f54c4cbf3b441d89ad56f18891a296",
+        "next_diagnostic_sha256": "3614ea68e968c3f4a28402c0063fffcc8f67b95651362aec18f2a71364fce9b8",
+        "geometric_belief_valid": "True",
+        "planned_horizon": "5",
+        "validated_sequence_matches": "1",
+        "capture_sha256": "937cc90ac6b8d90cea7f58f3244f948a58d3aef036838d217cfae6b2c5b87a5d"
+      },
+      {
+        "control": "72",
+        "posterior_position_error_um": "3.5890669494650385",
+        "posterior_XY_error_um": "1.2334606763364362",
+        "posterior_abs_Z_error_um": "3.3704563975334167",
+        "one_step_position_error_um": "1.285396489414733",
+        "one_step_XY_error_um": "1.2853961727813947",
+        "one_step_abs_Z_error_um": "0.0009022187441587448",
+        "posterior_raw_orientation_error_deg": "8.13714026347451",
+        "one_step_raw_orientation_error_deg": "8.131144847037797",
+        "posterior_cube_orientation_error_deg": "8.13714026347453",
+        "one_step_cube_orientation_error_deg": "8.131144847037758",
+        "current_diagnostic_sha256": "3614ea68e968c3f4a28402c0063fffcc8f67b95651362aec18f2a71364fce9b8",
+        "next_diagnostic_sha256": "36a4243cd9940c57e42b172ebab0c9ae9eb4514a0aa81e2352f41fc4058d995c",
+        "geometric_belief_valid": "True",
+        "planned_horizon": "5",
+        "validated_sequence_matches": "1",
+        "capture_sha256": "ed58b8ea57d7f7e57c350cb2d49f7cbba36fb360a77887bb091cee9db76d9074"
+      }
+    ],
+    "interpretation": "A release-stage prediction discrepancy exists: at control70 next-Z error39.07um, at control71 next-XY error26.79um. This is not solely an RGB completion-monitor artifact. Perception, contact mode and physical transition contributions are not yet isolated.",
+    "ground_truth": "Separate offline labels only; no training input, planner input, or live stopping change",
+    "prospective_action": "Keep the current episode and uniform600 training intact. Reassess release predictions with the fixed600 checkpoint before changing any matched training recipe or task cost."
+  },
+  "final32_started": false,
+  "formal_SR": null,
+  "next_actions": [
+    "Finish current development episode and preserve its complete outcome.",
+    "Native owner20224 runs sequential reference/candidate whole-MPPI replay after the episode releases the GPU; admit only an equivalent useful acceleration.",
+    "Continue uniform600 float training; new600 M0 triggers fresh calibrated paired600 QAT automatically.",
+    "Freeze runtime/checkpoints before publishing the new32-seed common-condition final cohort."
+  ]
+}

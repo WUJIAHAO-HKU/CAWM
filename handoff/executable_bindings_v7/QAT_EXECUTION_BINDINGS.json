@@ -1,0 +1,30 @@
+[
+  {
+    "recipe": "ordinary",
+    "checkpoint_sha256": "e64fdc7b8236cd0181eb8e37b4292a6b472783ae020371e31019ba02889b762e",
+    "native_loader": "qat_export.load_qat",
+    "native_executor": "qat_export.QATExecutor",
+    "integer_calls": 35,
+    "profile_updates": {
+      "FP16": 4,
+      "W8A8": 4
+    },
+    "new_synthetic_QAT_updates": 2,
+    "full_task_updates": 0,
+    "source_sha256": "78b946272cbb070534b7adf4de69d736e93d86cf9bedc834f62768c3259a3af9"
+  },
+  {
+    "recipe": "contact",
+    "checkpoint_sha256": "afeef0bf153df77a976e2c93910a3bf081d93b357148ba6bc1264779f020c58d",
+    "native_loader": "qat_export.load_qat",
+    "native_executor": "qat_export.QATExecutor",
+    "integer_calls": 35,
+    "profile_updates": {
+      "FP16": 4,
+      "W8A8": 4
+    },
+    "new_synthetic_QAT_updates": 2,
+    "full_task_updates": 0,
+    "source_sha256": "78b946272cbb070534b7adf4de69d736e93d86cf9bedc834f62768c3259a3af9"
+  }
+]

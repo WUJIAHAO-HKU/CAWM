@@ -1,0 +1,191 @@
+{
+  "samples": 18823,
+  "duration_s": 15.685833333333335,
+  "distinct_tick_count": 18823,
+  "max_tick_displacement_um": 0.002125027912678702,
+  "max_speed_um_s": 14.595635358806344,
+  "max_position_velocity_residual_um": 0.014274273655507754,
+  "max_angular_velocity_rad_s": 0.2664538359460403,
+  "minimum_support_gap_um": -0.0009262983077107248,
+  "largest_steps": [
+    {
+      "tick": 921,
+      "stage": "GRASP",
+      "time_s": 0.7675000000000001,
+      "displacement_um": 0.002125027912678702,
+      "velocity_residual_um": 0.014274273655507754
+    },
+    {
+      "tick": 4787,
+      "stage": "OPENING STILL ADHERES",
+      "time_s": 3.9891666666666667,
+      "displacement_um": 0.0013821108755923271,
+      "velocity_residual_um": 0.0040959453840962575
+    },
+    {
+      "tick": 4855,
+      "stage": "OPENING STILL ADHERES",
+      "time_s": 4.045833333333333,
+      "displacement_um": 0.0013464747305146753,
+      "velocity_residual_um": 0.002586386187078435
+    },
+    {
+      "tick": 4894,
+      "stage": "OPENING STILL ADHERES",
+      "time_s": 4.078333333333334,
+      "displacement_um": 0.001334189844755116,
+      "velocity_residual_um": 0.0023349353234130544
+    },
+    {
+      "tick": 4782,
+      "stage": "OPENING STILL ADHERES",
+      "time_s": 3.9850000000000003,
+      "displacement_um": 0.0012638469314714194,
+      "velocity_residual_um": 0.0008879222398300296
+    },
+    {
+      "tick": 5431,
+      "stage": "SUPPORTED RELEASE",
+      "time_s": 4.525833333333334,
+      "displacement_um": 0.0011478131380239498,
+      "velocity_residual_um": 0.0006890507063696783
+    },
+    {
+      "tick": 4797,
+      "stage": "OPENING STILL ADHERES",
+      "time_s": 3.9975,
+      "displacement_um": 0.001010214857590813,
+      "velocity_residual_um": 0.0018579260448795948
+    },
+    {
+      "tick": 4819,
+      "stage": "OPENING STILL ADHERES",
+      "time_s": 4.015833333333334,
+      "displacement_um": 0.0009700969606097834,
+      "velocity_residual_um": 0.003914019283289866
+    },
+    {
+      "tick": 4780,
+      "stage": "OPENING STILL ADHERES",
+      "time_s": 3.9833333333333334,
+      "displacement_um": 0.0009195089474777365,
+      "velocity_residual_um": 0.001797362131601352
+    },
+    {
+      "tick": 4803,
+      "stage": "OPENING STILL ADHERES",
+      "time_s": 4.0025,
+      "displacement_um": 0.0008654221847457769,
+      "velocity_residual_um": 0.002403082936589544
+    }
+  ],
+  "interpretation": "Large finite-step displacement is not by itself proof of teleportation. Residual compares displacement to post-step velocity; contact stabilization can also contribute.",
+  "stages": {
+    "APPROACH": {
+      "samples": 480,
+      "max_tick_displacement_um": 4.669675688403606e-05,
+      "max_speed_um_s": 1.991616898606286
+    },
+    "GRASP": {
+      "samples": 960,
+      "max_tick_displacement_um": 0.002125027912678702,
+      "max_speed_um_s": 14.595635358806344
+    },
+    "OPENING STILL ADHERES": {
+      "samples": 3495,
+      "max_tick_displacement_um": 0.0013821108755923271,
+      "max_speed_um_s": 5.850147699375042
+    },
+    "SUPPORTED RELEASE": {
+      "samples": 7343,
+      "max_tick_displacement_um": 0.0011478131380239498,
+      "max_speed_um_s": 3.6990967116387523
+    },
+    "WITHDRAW": {
+      "samples": 5345,
+      "max_tick_displacement_um": 4.8119730422513385e-05,
+      "max_speed_um_s": 2.659925518703859
+    },
+    "STABLE OBSERVATION": {
+      "samples": 1200,
+      "max_tick_displacement_um": 4.550848586859502e-05,
+      "max_speed_um_s": 2.258661056374221
+    }
+  },
+  "max_fingertip_tick_displacement_um": 0.0807103759325377,
+  "max_finger_fixture_contact_force_nN": 0.0,
+  "minimum_contact_separation_um": {
+    "support": -0.0009816140122964612,
+    "left_finger": -0.01206454580682248,
+    "right_finger": -0.012464434817616166
+  },
+  "bond_events": [
+    {
+      "tick": 922,
+      "time_s": 0.7683333333333334,
+      "stage": "GRASP",
+      "before": [
+        {
+          "active": false,
+          "formed": 0,
+          "broken": 0
+        },
+        {
+          "active": false,
+          "formed": 0,
+          "broken": 0
+        }
+      ],
+      "after": [
+        {
+          "active": false,
+          "formed": 0,
+          "broken": 0
+        },
+        {
+          "active": true,
+          "formed": 1,
+          "broken": 0
+        }
+      ],
+      "window_peak_speed_um_s": 14.595635358806344,
+      "window_peak_adhesive_force_nN": 4.000000000000001
+    },
+    {
+      "tick": 9809,
+      "time_s": 8.174166666666666,
+      "stage": "SUPPORTED RELEASE",
+      "before": [
+        {
+          "active": false,
+          "formed": 0,
+          "broken": 0
+        },
+        {
+          "active": true,
+          "formed": 1,
+          "broken": 0
+        }
+      ],
+      "after": [
+        {
+          "active": false,
+          "formed": 0,
+          "broken": 0
+        },
+        {
+          "active": false,
+          "formed": 1,
+          "broken": 1
+        }
+      ],
+      "window_peak_speed_um_s": 1.6669037427153655,
+      "window_peak_adhesive_force_nN": 26.940688900121163
+    }
+  ],
+  "open_probe_last_0p2s": {
+    "left_contact_peak_nN": 0.0,
+    "adhesive_right_bond_active_fraction": 1.0,
+    "minimum_tip_distance_um": 114.94365852236656
+  }
+}

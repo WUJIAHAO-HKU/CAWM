@@ -1,0 +1,825 @@
+{
+  "status": "PASS",
+  "data_origin": "synthetic_component_execution",
+  "checks_passed": 204,
+  "checks": [
+    {
+      "name": "M0_checkpoint_hash",
+      "passed": true
+    },
+    {
+      "name": "M0_strict_load",
+      "passed": true
+    },
+    {
+      "name": "M0_update_ledger",
+      "passed": true
+    },
+    {
+      "name": "A1_checkpoint_hash",
+      "passed": true
+    },
+    {
+      "name": "A1_strict_load",
+      "passed": true
+    },
+    {
+      "name": "A1_update_ledger",
+      "passed": true
+    },
+    {
+      "name": "A2_checkpoint_hash",
+      "passed": true
+    },
+    {
+      "name": "A2_strict_load",
+      "passed": true
+    },
+    {
+      "name": "A2_update_ledger",
+      "passed": true
+    },
+    {
+      "name": "A3_checkpoint_hash",
+      "passed": true
+    },
+    {
+      "name": "A3_strict_load",
+      "passed": true
+    },
+    {
+      "name": "A3_update_ledger",
+      "passed": true
+    },
+    {
+      "name": "ordinary_probe_checkpoint_binding",
+      "passed": true
+    },
+    {
+      "name": "ordinary_graph.node_input.0_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_graph.node_input.0_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_graph.node_input.2_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_graph.node_input.2_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_graph.edge_input.0_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_graph.edge_input.0_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_graph.edge_input.2_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_graph.edge_input.2_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_graph.node_condition_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_graph.node_condition_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_graph.edge_condition_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_graph.edge_condition_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_graph.edge_updates.0.0_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_graph.edge_updates.0.0_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_graph.edge_updates.0.2_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_graph.edge_updates.0.2_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_graph.edge_updates.1.0_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_graph.edge_updates.1.0_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_graph.edge_updates.1.2_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_graph.edge_updates.1.2_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_graph.messages.0.0_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_graph.messages.0.0_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_graph.messages.0.2_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_graph.messages.0.2_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_graph.messages.1.0_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_graph.messages.1.0_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_graph.messages.1.2_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_graph.messages.1.2_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_graph.updates.0.input_linear_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_graph.updates.0.input_linear_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_graph.updates.0.hidden_linear_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_graph.updates.0.hidden_linear_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_graph.updates.1.input_linear_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_graph.updates.1.input_linear_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_graph.updates.1.hidden_linear_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_graph.updates.1.hidden_linear_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_imagination.input_linear_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_imagination.input_linear_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_imagination.hidden_linear_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_imagination.hidden_linear_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_contact_head_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_contact_head_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_event_head.0_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_event_head.0_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_event_head.2_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_event_head.2_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_reward_head.0_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_reward_head.0_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_reward_head.2_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_reward_head.2_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_uncertainty_head_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_uncertainty_head_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_residual_head.0_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_residual_head.0_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_residual_head.2_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_residual_head.2_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_node_prior.input_linear_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_node_prior.input_linear_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_node_prior.hidden_linear_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_node_prior.hidden_linear_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_edge_prior.input_linear_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_edge_prior.input_linear_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_edge_prior.hidden_linear_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_edge_prior.hidden_linear_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_measurement_visibility_head_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_measurement_visibility_head_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_residual_load_adapter.0_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_residual_load_adapter.0_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_residual_load_adapter.2_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_residual_load_adapter.2_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "ordinary_raw_integer_tensor_hashes",
+      "passed": true
+    },
+    {
+      "name": "contact_probe_checkpoint_binding",
+      "passed": true
+    },
+    {
+      "name": "contact_graph.node_input.0_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_graph.node_input.0_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_graph.node_input.2_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_graph.node_input.2_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_graph.edge_input.0_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_graph.edge_input.0_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_graph.edge_input.2_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_graph.edge_input.2_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_graph.node_condition_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_graph.node_condition_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_graph.edge_condition_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_graph.edge_condition_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_graph.edge_updates.0.0_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_graph.edge_updates.0.0_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_graph.edge_updates.0.2_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_graph.edge_updates.0.2_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_graph.edge_updates.1.0_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_graph.edge_updates.1.0_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_graph.edge_updates.1.2_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_graph.edge_updates.1.2_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_graph.messages.0.0_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_graph.messages.0.0_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_graph.messages.0.2_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_graph.messages.0.2_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_graph.messages.1.0_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_graph.messages.1.0_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_graph.messages.1.2_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_graph.messages.1.2_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_graph.updates.0.input_linear_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_graph.updates.0.input_linear_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_graph.updates.0.hidden_linear_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_graph.updates.0.hidden_linear_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_graph.updates.1.input_linear_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_graph.updates.1.input_linear_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_graph.updates.1.hidden_linear_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_graph.updates.1.hidden_linear_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_imagination.input_linear_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_imagination.input_linear_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_imagination.hidden_linear_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_imagination.hidden_linear_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_contact_head_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_contact_head_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_event_head.0_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_event_head.0_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_event_head.2_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_event_head.2_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_reward_head.0_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_reward_head.0_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_reward_head.2_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_reward_head.2_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_uncertainty_head_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_uncertainty_head_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_residual_head.0_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_residual_head.0_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_residual_head.2_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_residual_head.2_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_node_prior.input_linear_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_node_prior.input_linear_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_node_prior.hidden_linear_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_node_prior.hidden_linear_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_edge_prior.input_linear_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_edge_prior.input_linear_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_edge_prior.hidden_linear_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_edge_prior.hidden_linear_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_measurement_visibility_head_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_measurement_visibility_head_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_residual_load_adapter.0_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_residual_load_adapter.0_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_residual_load_adapter.2_INT8_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_residual_load_adapter.2_FP16_replay",
+      "passed": true
+    },
+    {
+      "name": "contact_raw_integer_tensor_hashes",
+      "passed": true
+    },
+    {
+      "name": "syn6-episode-00949_learned_selection_replay",
+      "passed": true
+    },
+    {
+      "name": "syn6-episode-00949_actual_kernel_binding",
+      "passed": true
+    },
+    {
+      "name": "syn6-episode-00950_learned_selection_replay",
+      "passed": true
+    },
+    {
+      "name": "syn6-episode-00950_actual_kernel_binding",
+      "passed": true
+    },
+    {
+      "name": "syn6-episode-00951_learned_selection_replay",
+      "passed": true
+    },
+    {
+      "name": "syn6-episode-00951_actual_kernel_binding",
+      "passed": true
+    },
+    {
+      "name": "syn6-episode-00952_learned_selection_replay",
+      "passed": true
+    },
+    {
+      "name": "syn6-episode-00952_actual_kernel_binding",
+      "passed": true
+    },
+    {
+      "name": "syn6-episode-00953_learned_selection_replay",
+      "passed": true
+    },
+    {
+      "name": "syn6-episode-00953_actual_kernel_binding",
+      "passed": true
+    },
+    {
+      "name": "syn6-episode-00954_learned_selection_replay",
+      "passed": true
+    },
+    {
+      "name": "syn6-episode-00954_actual_kernel_binding",
+      "passed": true
+    },
+    {
+      "name": "syn6-episode-00955_learned_selection_replay",
+      "passed": true
+    },
+    {
+      "name": "syn6-episode-00955_actual_kernel_binding",
+      "passed": true
+    },
+    {
+      "name": "syn6-episode-00956_learned_selection_replay",
+      "passed": true
+    },
+    {
+      "name": "syn6-episode-00956_actual_kernel_binding",
+      "passed": true
+    },
+    {
+      "name": "syn6-episode-00957_learned_selection_replay",
+      "passed": true
+    },
+    {
+      "name": "syn6-episode-00957_actual_kernel_binding",
+      "passed": true
+    },
+    {
+      "name": "syn6-episode-00958_learned_selection_replay",
+      "passed": true
+    },
+    {
+      "name": "syn6-episode-00958_actual_kernel_binding",
+      "passed": true
+    },
+    {
+      "name": "syn6-episode-00959_learned_selection_replay",
+      "passed": true
+    },
+    {
+      "name": "syn6-episode-00959_actual_kernel_binding",
+      "passed": true
+    },
+    {
+      "name": "syn6-episode-00960_learned_selection_replay",
+      "passed": true
+    },
+    {
+      "name": "syn6-episode-00960_actual_kernel_binding",
+      "passed": true
+    },
+    {
+      "name": "syn6-episode-00961_learned_selection_replay",
+      "passed": true
+    },
+    {
+      "name": "syn6-episode-00961_actual_kernel_binding",
+      "passed": true
+    },
+    {
+      "name": "syn6-episode-00962_learned_selection_replay",
+      "passed": true
+    },
+    {
+      "name": "syn6-episode-00962_actual_kernel_binding",
+      "passed": true
+    },
+    {
+      "name": "syn6-episode-00963_learned_selection_replay",
+      "passed": true
+    },
+    {
+      "name": "syn6-episode-00963_actual_kernel_binding",
+      "passed": true
+    },
+    {
+      "name": "syn6-episode-00964_learned_selection_replay",
+      "passed": true
+    },
+    {
+      "name": "syn6-episode-00964_actual_kernel_binding",
+      "passed": true
+    },
+    {
+      "name": "syn6-episode-00949_transition_replay",
+      "passed": true
+    },
+    {
+      "name": "syn6-episode-00950_transition_replay",
+      "passed": true
+    },
+    {
+      "name": "syn6-episode-00951_transition_replay",
+      "passed": true
+    },
+    {
+      "name": "syn6-episode-00952_transition_replay",
+      "passed": true
+    },
+    {
+      "name": "syn6-episode-00953_transition_replay",
+      "passed": true
+    },
+    {
+      "name": "syn6-episode-00954_transition_replay",
+      "passed": true
+    },
+    {
+      "name": "syn6-episode-00955_transition_replay",
+      "passed": true
+    },
+    {
+      "name": "syn6-episode-00956_transition_replay",
+      "passed": true
+    },
+    {
+      "name": "syn6-episode-00957_transition_replay",
+      "passed": true
+    },
+    {
+      "name": "syn6-episode-00958_transition_replay",
+      "passed": true
+    },
+    {
+      "name": "syn6-episode-00959_transition_replay",
+      "passed": true
+    },
+    {
+      "name": "syn6-episode-00960_transition_replay",
+      "passed": true
+    },
+    {
+      "name": "syn6-episode-00961_transition_replay",
+      "passed": true
+    },
+    {
+      "name": "syn6-episode-00962_transition_replay",
+      "passed": true
+    },
+    {
+      "name": "syn6-episode-00963_transition_replay",
+      "passed": true
+    },
+    {
+      "name": "syn6-episode-00964_transition_replay",
+      "passed": true
+    }
+  ],
+  "native_kernel_replayed": true,
+  "old_v6_performance_reattributed": false
+}

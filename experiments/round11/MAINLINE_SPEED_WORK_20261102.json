@@ -1,0 +1,76 @@
+{
+  "schema": "qawm-mainline-numerical-speed-work-v2",
+  "recorded_at": "2026-11-02T02:34:08.785763+08:00",
+  "full_architecture_retained": true,
+  "data_cutoff_unchanged": true,
+  "formal_update_budgets_unchanged": true,
+  "simulator_truth_added_to_inputs_or_training_targets": false,
+  "substep_sweep": {
+    "root": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/predictor-substep-sweep-v2",
+    "phase": "complete_H5_image_free_prediction",
+    "native_simulation_unchanged": true,
+    "control_period_s": 0.1,
+    "near_substep_candidates_s": [
+      0.0005,
+      0.001,
+      0.002
+    ],
+    "solver_iterations_unchanged": true,
+    "scope": "TRAIN-only numerical prediction experiment; not admitted"
+  },
+  "no_FMA_candidate": {
+    "root": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/combined-native-core-no-fma-v4",
+    "phase": "queued_after_numerical_resolution_sweep",
+    "strict_action_tolerance_unchanged": 5e-06,
+    "fresh_compiler_caches": true
+  },
+  "launch_failure": {
+    "original_roots": [
+      "predictor-substep-sweep-v1",
+      "combined-native-core-no-fma-v3"
+    ],
+    "reason": "Launcher queue.py shadowed the Python standard-library queue during torch import; both original sources and stop receipts retained; replacement launchers have unique names"
+  },
+  "optional_acquisition_deferred": {
+    "phase": "deferred_optional_acquisition_for_mainline_prediction",
+    "reason": "User prioritizes completed experiments; H10 RGB data are already frozen at413 frames and158 windows. This optional episode and remaining1912 are outside that cutoff.",
+    "original_status": {
+      "schema": "qawm-B2-reserved-native-episode-v1",
+      "status": "running",
+      "phase": "SDK_starting",
+      "pid": 51067,
+      "episode_id": "2026111911",
+      "started_epoch": 1793557760.9304786,
+      "actual_actions": 0,
+      "safe_transitions": 0,
+      "training_allowed": true,
+      "SDK_start_requested": true,
+      "SDK_started": false,
+      "updated_epoch": 1793557761.0133607,
+      "split": "train"
+    },
+    "owner_argv": [
+      "/opt/data/private/qawm_assembly/envs/isaac-glibc235/bin/python",
+      "-u",
+      "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/operations/cohort-io-resume-v3/resume_fixed_rgb_cohorts.py"
+    ],
+    "worker_argv": [
+      "/opt/data/private/qawm_assembly/envs/isaac-glibc235/bin/python",
+      "-u",
+      "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/operations/cohort-io-resume-v3/retry_cohort_io.py",
+      "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/contact-wide-aperture-train-v1/training_runner.py",
+      "--root",
+      "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/contact-wide-aperture-train-v1",
+      "--project",
+      "/opt/data/private/qawm_assembly",
+      "--episode",
+      "2026111911"
+    ],
+    "epoch": 1793557842.0213895,
+    "original_attempts_retained": true,
+    "selection_by_success_or_accuracy": false,
+    "A100_training_interrupted": false
+  },
+  "Task2_formal_success_rate": null,
+  "formal_QAT_updates": 0
+}

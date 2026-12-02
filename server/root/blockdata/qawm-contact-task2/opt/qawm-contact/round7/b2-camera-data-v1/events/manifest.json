@@ -1,0 +1,420 @@
+{
+  "schema": "qawm-RGB-observable-events-v1",
+  "source_dataset_manifest_sha256": "9bc1df685c62f95506f2cb798983d1ed6de58c7638c657ef1c982f0a3bf0d4c4",
+  "source_fit_manifest_sha256": "15a050e880d5b7a8a2067476fa777a91da325adad5655597c66136f0d6296d38",
+  "quality_mask_sha256": "9d1c9b570677481dd79a562d0b7331e9c4f1112f563f5ec8f3562d091e52b502",
+  "declared_robot_CAD_sha256": "a499c5d85762693bcf77d85e0d2e649eab7194e63b84bd7997f89e73885d7624",
+  "source_generator_sha256": "a455db475eae3601398029a313ed4db052eddffc32c50715f2adfbfa845adca8",
+  "edge_order": [
+    "LO",
+    "RO",
+    "OS"
+  ],
+  "event_order": [
+    "contact",
+    "slip",
+    "visible_separation"
+  ],
+  "episodes": [
+    {
+      "episode_id": "202610601",
+      "split": "train",
+      "shard": "episode-202610601-events.pt",
+      "sha256": "5c2e567afa4d01040f4464e725af01a727b5d088fbb9b06a40a3d160ad1cacd8",
+      "source_shard_sha256": "552985dcea14914be139e789f6dba9498ec6e874b9880f3acd2bce337e501c20",
+      "observations": 33,
+      "transitions": 32,
+      "counts_positive_negative_unknown": [
+        [
+          [
+            0,
+            0,
+            32
+          ],
+          [
+            0,
+            0,
+            32
+          ],
+          [
+            0,
+            0,
+            32
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            32
+          ],
+          [
+            0,
+            0,
+            32
+          ],
+          [
+            0,
+            0,
+            32
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            32
+          ],
+          [
+            0,
+            0,
+            32
+          ],
+          [
+            0,
+            0,
+            32
+          ]
+        ]
+      ],
+      "weighted_support": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "episode_id": "202610602",
+      "split": "train",
+      "shard": "episode-202610602-events.pt",
+      "sha256": "c696d7ec82d1ef0fbf439671ce6cabe6f1f04b7587d8b4da33227c4406da909b",
+      "source_shard_sha256": "36c9264c2fcc8edebd3742adbaca07d7f1f97e3035ea93f456cced9549880cec",
+      "observations": 20,
+      "transitions": 19,
+      "counts_positive_negative_unknown": [
+        [
+          [
+            0,
+            0,
+            19
+          ],
+          [
+            0,
+            0,
+            19
+          ],
+          [
+            0,
+            0,
+            19
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            19
+          ],
+          [
+            0,
+            0,
+            19
+          ],
+          [
+            0,
+            0,
+            19
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            19
+          ],
+          [
+            0,
+            0,
+            19
+          ],
+          [
+            0,
+            0,
+            19
+          ]
+        ]
+      ],
+      "weighted_support": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "episode_id": "202610603",
+      "split": "train",
+      "shard": "episode-202610603-events.pt",
+      "sha256": "7294cc329a996a2c921d703d5b03ceffc97d23170dd641d732c589c603e9163f",
+      "source_shard_sha256": "816fd43fb6bf1030eeeb2474fd3f7efe8b163fc551ce648833f23116addebbb5",
+      "observations": 33,
+      "transitions": 32,
+      "counts_positive_negative_unknown": [
+        [
+          [
+            0,
+            0,
+            32
+          ],
+          [
+            0,
+            0,
+            32
+          ],
+          [
+            0,
+            0,
+            32
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            32
+          ],
+          [
+            0,
+            0,
+            32
+          ],
+          [
+            0,
+            0,
+            32
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            32
+          ],
+          [
+            0,
+            0,
+            32
+          ],
+          [
+            0,
+            0,
+            32
+          ]
+        ]
+      ],
+      "weighted_support": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "episode_id": "202610604",
+      "split": "train",
+      "shard": "episode-202610604-events.pt",
+      "sha256": "4429c795ab72f58992542808b7ae964c03cee0e711c8cc9096d4d3fdd4249135",
+      "source_shard_sha256": "d2770280ed3d0b6b95254e105cfc1cf21f80ab51837bc90f4ee0718ce41ba66b",
+      "observations": 15,
+      "transitions": 14,
+      "counts_positive_negative_unknown": [
+        [
+          [
+            0,
+            0,
+            14
+          ],
+          [
+            0,
+            0,
+            14
+          ],
+          [
+            0,
+            0,
+            14
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            14
+          ],
+          [
+            0,
+            0,
+            14
+          ],
+          [
+            0,
+            0,
+            14
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            14
+          ],
+          [
+            0,
+            0,
+            14
+          ],
+          [
+            0,
+            0,
+            14
+          ]
+        ]
+      ],
+      "weighted_support": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    }
+  ],
+  "ground_truth_used": false,
+  "future_frames_used": false,
+  "input_to_model": false,
+  "temporal_semantics": "event[t]targetfromobs[t]->obs[t+1],causalatlabeltimet+1;nevertargetinputtoimaginationt",
+  "contact_or_slip_positives_fabricated": false,
+  "contact_slip_positive_support": "Noautomaticpositivesfromsubpixelproximity; near-interfacecontact/slipunknown",
+  "visible_separation_semantics": "Image-supportednear/unresolvedtoresolvedgapwithoutwardrelativemotion,nottruephysicaldetachment",
+  "uncertainty_margin": "Conservativedeclared8-degreeorientationambiguity+3pixel-derivedpositionmargin;notcalibratedtrue3Duncertainty",
+  "counts_positive_negative_unknown": [
+    [
+      [
+        0,
+        0,
+        97
+      ],
+      [
+        0,
+        0,
+        97
+      ],
+      [
+        0,
+        0,
+        97
+      ]
+    ],
+    [
+      [
+        0,
+        0,
+        97
+      ],
+      [
+        0,
+        0,
+        97
+      ],
+      [
+        0,
+        0,
+        97
+      ]
+    ],
+    [
+      [
+        0,
+        0,
+        97
+      ],
+      [
+        0,
+        0,
+        97
+      ],
+      [
+        0,
+        0,
+        97
+      ]
+    ]
+  ],
+  "two_class_supervision_ready": [
+    [
+      false,
+      false,
+      false
+    ],
+    [
+      false,
+      false,
+      false
+    ],
+    [
+      false,
+      false,
+      false
+    ]
+  ],
+  "camera_condition_sha256": "7142e70e8bf69529ef11b7c708c4fe40c1115b7474b3f55a34b15708816502db",
+  "full_native_condition_sha256": "a029561d56524fa8c1d85ba27eda13ffeec05dc4b650356f64674167d7148da8",
+  "data_admission_contract_sha256": "3f0cc9c6cf251715fa3b1080930a292e66b93c45ea3f32e313038a11cc4cbaf3",
+  "metadata_binding_source_sha256": "3b6c9393d0e6f5efde6efc59ecd0170b933f81715e42630e96b82d1de17192ad",
+  "transition_label_reads_next_safe_frame": true,
+  "target_frame_is_model_observation_input": false
+}

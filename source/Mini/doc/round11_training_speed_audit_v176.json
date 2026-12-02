@@ -1,0 +1,49 @@
+{
+  "timestamp_Asia_Shanghai": "2026-11-03T23:12:00.044458+08:00",
+  "scope": "Read-only live QAT throughput audit, four registered faulthandler SIGUSR1 stack samples; no weights or training protocol changed",
+  "pair_update_wall_intervals_seconds": {
+    "1": {
+      "n": 6,
+      "min": 73.77712163329124,
+      "median": 80.57242479547858,
+      "max": 113.88772210478783
+    },
+    "5": {
+      "n": 5,
+      "min": 324.77125310897827,
+      "median": 342.55448892712593,
+      "max": 359.17688646167517
+    },
+    "10": {
+      "n": 5,
+      "min": 627.3048608675599,
+      "median": 663.6409753337502,
+      "max": 748.2099554091692
+    }
+  },
+  "interval_caveat": "Includes rejected attempts and bookkeeping between commits; excludes negative elapsed deltas at worker restarts. Not a standalone operator benchmark.",
+  "QAT_components_per_pair_update": 12,
+  "last200_log_records": {
+    "records": 200,
+    "commits": 38,
+    "reasons": {
+      "teacher_neural_geometry_or_velocity_invalid": 162
+    }
+  },
+  "GPU1_samples": [
+    "100 %, 0 %, 2931 MiB, 89.60 W",
+    "36 %, 0 %, 2931 MiB, 88.05 W",
+    "38 %, 0 %, 2931 MiB, 77.56 W",
+    "38 %, 0 %, 2931 MiB, 77.91 W"
+  ],
+  "CPU_quota_cores": 2,
+  "CPU_throttled_time_delta_seconds": 0.040396951,
+  "interpretation": "Serial contact geometry/projection and backward observed; low sustained GPU use. CPU quota limits parallelism but short-sample quota throttling was modest, so cannot attribute total slowdown to quota alone. Rejection record count is not time fraction.",
+  "scheduling": "GPU0 baseline; GPU1 QAT. Float600 continuation queued behind current block, not multi-GPU DDP.",
+  "next_optimization_candidates": [
+    "Batch ranking contexts with unchanged loss and gradients",
+    "Fuse/cache repeated exact geometry computation",
+    "Reduce CPU-GPU synchronization and Python dispatch",
+    "Teacher-valid sampling cache with preserved declared sampling semantics"
+  ]
+}

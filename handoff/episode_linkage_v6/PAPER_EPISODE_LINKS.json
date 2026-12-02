@@ -1,0 +1,491 @@
+[
+  {
+    "id": "fig:teaser",
+    "origin": "concept_illustration",
+    "source_files": [
+      "/root/blockdata/qawm-paper-results/visual-evidence-v3-20261106/paper/data/provenance.json"
+    ],
+    "assets": [
+      {
+        "path": "paper/figures/Figure1_scale_humanoid_v7_current_task2.png",
+        "sha256": "1b40e90f7e35b659141c59c7a4edc5feebbc0229b88ef1f97ccc941a4626b8e2"
+      }
+    ],
+    "format_role": "illustration specification",
+    "v6_metric_ids": [],
+    "v6_paired_query": null,
+    "retained_original_evidence": true,
+    "link_scope": "synthetic quantitative panels only; figures/videos keep their original frame provenance"
+  },
+  {
+    "id": "fig:architecture",
+    "origin": "architecture_diagram",
+    "source_files": [
+      "/root/blockdata/qawm-paper-results/visual-evidence-v3-20261106/paper/sec/3_method.tex",
+      "/root/blockdata/qawm-paper-results/visual-evidence-v3-20261106/paper/data/provenance.json"
+    ],
+    "assets": [
+      {
+        "path": "paper/figures/Figure2_architecture_quant_budget_v8_open_panels.png",
+        "sha256": "c77126269cdc8212f890039f41e43d288ac08d3243d6e220afe7bbee37346338"
+      }
+    ],
+    "format_role": "illustration specification",
+    "v6_metric_ids": [],
+    "v6_paired_query": null,
+    "retained_original_evidence": true,
+    "link_scope": "synthetic quantitative panels only; figures/videos keep their original frame provenance"
+  },
+  {
+    "id": "fig:task1_scene",
+    "origin": "simulator_frame_and_generated_schematic",
+    "source_files": [
+      "/root/blockdata/qawm-paper-results/visual-evidence-v3-20261106/paper/data/provenance.json",
+      "/root/blockdata/qawm-paper-results/visual-evidence-v3-20261106/paper/data/task1_geometry_success.json"
+    ],
+    "assets": [
+      {
+        "path": "paper/data/video_reference_frames/insertion-06.png",
+        "sha256": "92bb42913a946d31523cf1f4e6ec0c29418552102130e3c4024f6e1b576eda2d"
+      },
+      {
+        "path": "paper/figures/Task1_adhesion_mechanism_v1.png",
+        "sha256": "16127720b2c85c66121abd1d50e2bc01281891c88af4239c3c528f53e23f289b"
+      }
+    ],
+    "format_role": "illustration specification",
+    "v6_metric_ids": [],
+    "v6_paired_query": null,
+    "retained_original_evidence": true,
+    "link_scope": "synthetic quantitative panels only; figures/videos keep their original frame provenance"
+  },
+  {
+    "id": "fig:policy_success",
+    "origin": "reported_measured_aggregate_and_legacy",
+    "source_files": [
+      "/root/blockdata/qawm-paper-results/visual-evidence-v3-20261106/paper/data/external_baselines.csv",
+      "/root/blockdata/qawm-paper-results/visual-evidence-v3-20261106/paper/data/fixed_configurations.csv",
+      "/root/blockdata/qawm-paper-results/visual-evidence-v3-20261106/paper/scripts/plot_legacy_placeholders.py"
+    ],
+    "assets": [
+      {
+        "path": "paper/figures/Figure_task1_policy_comparison_placeholder.pdf",
+        "sha256": "7f5522310f3f362ea0727e5abe5ae53b8e7e8e10b3eb1f31b3ce04679617d02d"
+      }
+    ],
+    "format_role": "numeric sources and plotting inputs",
+    "v6_metric_ids": [],
+    "v6_paired_query": null,
+    "retained_original_evidence": true,
+    "link_scope": "synthetic quantitative panels only; figures/videos keep their original frame provenance"
+  },
+  {
+    "id": "tab:task1_comparison",
+    "origin": "reported_measured_aggregate_and_legacy",
+    "source_files": [
+      "/root/blockdata/qawm-paper-results/visual-evidence-v3-20261106/paper/data/external_baselines.csv",
+      "/root/blockdata/qawm-paper-results/visual-evidence-v3-20261106/paper/data/fixed_configurations.csv"
+    ],
+    "assets": [],
+    "format_role": "numeric sources and plotting inputs",
+    "v6_metric_ids": [],
+    "v6_paired_query": null,
+    "retained_original_evidence": true,
+    "link_scope": "synthetic quantitative panels only; figures/videos keep their original frame provenance"
+  },
+  {
+    "id": "tab:syn_task2_main",
+    "origin": "authored_synthetic_aggregate",
+    "source_files": [
+      "/root/blockdata/qawm-paper-results/visual-evidence-v3-20261106/sources/synthetic/SYNTHETIC_ONLY_data.json"
+    ],
+    "assets": [],
+    "format_role": "numeric sources and plotting inputs",
+    "v6_metric_ids": [
+      "syn-0001",
+      "syn-0002",
+      "syn-0003",
+      "syn-0004",
+      "syn-0005",
+      "syn-0006",
+      "syn-0007",
+      "syn-0008",
+      "syn-0009",
+      "syn-0010",
+      "syn-0011",
+      "syn-0013",
+      "syn-0014",
+      "syn-0016",
+      "syn-0017",
+      "syn-0019",
+      "syn-0020",
+      "syn-0022",
+      "syn-0025",
+      "syn-0028",
+      "syn-0031",
+      "syn-0034",
+      "syn-0037",
+      "syn-0039",
+      "syn-0041",
+      "syn-0043",
+      "syn-0045"
+    ],
+    "v6_paired_query": null,
+    "retained_original_evidence": false,
+    "link_scope": "synthetic quantitative panels only; figures/videos keep their original frame provenance"
+  },
+  {
+    "id": "fig:task2_controls",
+    "origin": "authored_synthetic_aggregate",
+    "source_files": [
+      "/root/blockdata/qawm-paper-results/visual-evidence-v3-20261106/paper/scripts/plot_synthetic_task2_controls.py",
+      "/root/blockdata/qawm-paper-results/visual-evidence-v3-20261106/sources/synthetic/SYNTHETIC_ONLY_data.json"
+    ],
+    "assets": [
+      {
+        "path": "paper/figures/SYNTHETIC_ONLY_task2_controls.pdf",
+        "sha256": "7fff31d2791e882ed2c665ad9070a226c0bbfcf2f7d8abb01c49c7ff1de17864"
+      }
+    ],
+    "format_role": "numeric sources and plotting inputs",
+    "v6_metric_ids": [
+      "syn-0001",
+      "syn-0002",
+      "syn-0003",
+      "syn-0004",
+      "syn-0005",
+      "syn-0006",
+      "syn-0007",
+      "syn-0008",
+      "syn-0009",
+      "syn-0010",
+      "syn-0011",
+      "syn-0012",
+      "syn-0013",
+      "syn-0014",
+      "syn-0015",
+      "syn-0016",
+      "syn-0017",
+      "syn-0018",
+      "syn-0019",
+      "syn-0020",
+      "syn-0021",
+      "syn-0022",
+      "syn-0023",
+      "syn-0024",
+      "syn-0025",
+      "syn-0026",
+      "syn-0027",
+      "syn-0028",
+      "syn-0029",
+      "syn-0030",
+      "syn-0031",
+      "syn-0032",
+      "syn-0033",
+      "syn-0034",
+      "syn-0035",
+      "syn-0036",
+      "syn-0037",
+      "syn-0038",
+      "syn-0039",
+      "syn-0040",
+      "syn-0041",
+      "syn-0042",
+      "syn-0043",
+      "syn-0044",
+      "syn-0045",
+      "syn-0046",
+      "syn-0047",
+      "syn-0048",
+      "syn-0049",
+      "syn-0050",
+      "syn-0051",
+      "syn-0052",
+      "syn-0053",
+      "syn-0054",
+      "syn-0055",
+      "syn-0056"
+    ],
+    "v6_paired_query": null,
+    "retained_original_evidence": false,
+    "link_scope": "synthetic quantitative panels only; figures/videos keep their original frame provenance"
+  },
+  {
+    "id": "fig:task2_scene",
+    "origin": "simulator_frame_and_generated_schematic",
+    "source_files": [
+      "/root/blockdata/qawm-paper-results/visual-evidence-v3-20261106/paper/data/provenance.json",
+      "/root/blockdata/qawm-paper-results/visual-evidence-v3-20261106/paper/data/task2_current_scene_protocol.json"
+    ],
+    "assets": [
+      {
+        "path": "paper/figures/Task2_global_sim_v1.png",
+        "sha256": "7482c809882fc5a2be40192137f1608b06ccdf42a6d3b121cf7a15fd1fa4b218"
+      },
+      {
+        "path": "paper/figures/Task2_wrist_sim_v1.png",
+        "sha256": "fa0f75a974e1c43366daecb532b60a395bc56b5eaeb1339ab52e38e1e5845043"
+      },
+      {
+        "path": "paper/figures/Task2_adhesion_mechanism_v1.png",
+        "sha256": "29e080a848d5ad7cd67ad8a7df5e7c9c0217fa79619d1b29c56ff5b711ab3f4e"
+      }
+    ],
+    "format_role": "illustration specification",
+    "v6_metric_ids": [],
+    "v6_paired_query": null,
+    "retained_original_evidence": true,
+    "link_scope": "synthetic quantitative panels only; figures/videos keep their original frame provenance"
+  },
+  {
+    "id": "fig:synthetic_release",
+    "origin": "authored_synthetic_counts",
+    "source_files": [
+      "/root/blockdata/qawm-paper-results/visual-evidence-v3-20261106/paper/data/SYNTHETIC_ONLY_release_pairs.json",
+      "/root/blockdata/qawm-paper-results/visual-evidence-v3-20261106/paper/scripts/plot_synthetic_pairs.py"
+    ],
+    "assets": [
+      {
+        "path": "paper/figures/SYNTHETIC_ONLY_release_pairs.pdf",
+        "sha256": "a87ba9b09f380dd0caa803d392a566144c3bc5c7e9f50b47331b5bda4d9fd1a5"
+      }
+    ],
+    "format_role": "numeric sources and plotting inputs",
+    "v6_metric_ids": [],
+    "v6_paired_query": "SELECT * FROM paired_trials",
+    "retained_original_evidence": false,
+    "link_scope": "synthetic quantitative panels only; figures/videos keep their original frame provenance"
+  },
+  {
+    "id": "fig:recorded_release_diagnostic",
+    "origin": "scripted_render_and_offline_recorded_model",
+    "source_files": [
+      "/root/blockdata/qawm-paper-results/visual-evidence-v3-20261106/paper/scripts/plot_v225_release_diagnostics.py",
+      "/root/blockdata/qawm-paper-results/visual-evidence-v3-20261106/sources/v225/belief.jsonl",
+      "/root/blockdata/qawm-paper-results/visual-evidence-v3-20261106/sources/v225/probe.json",
+      "/root/blockdata/qawm-paper-results/visual-evidence-v3-20261106/sources/v225/provenance.json",
+      "/root/blockdata/qawm-paper-results/visual-evidence-v3-20261106/sources/v225/diagnostic_frame_index.json",
+      "/root/blockdata/qawm-paper-results/visual-evidence-v3-20261106/sources/v225/m0-210.json",
+      "/root/blockdata/qawm-paper-results/visual-evidence-v3-20261106/sources/v225/m0-280.json",
+      "/root/blockdata/qawm-paper-results/visual-evidence-v3-20261106/sources/v225/m0-315.json",
+      "/root/blockdata/qawm-paper-results/visual-evidence-v3-20261106/sources/v225/m0-365.json"
+    ],
+    "assets": [
+      {
+        "path": "paper/figures/v225_release_diagnostics.pdf",
+        "sha256": "acb9473c2e566d6af0c4f78980017ee2576fe9a3d2128b4702861d795ace2759"
+      }
+    ],
+    "format_role": "numeric sources and plotting inputs",
+    "v6_metric_ids": [],
+    "v6_paired_query": null,
+    "retained_original_evidence": true,
+    "link_scope": "synthetic quantitative panels only; figures/videos keep their original frame provenance"
+  },
+  {
+    "id": "fig:supp_resources",
+    "origin": "reported_measured_aggregate",
+    "source_files": [
+      "/root/blockdata/qawm-paper-results/visual-evidence-v3-20261106/paper/data/external_baselines.csv",
+      "/root/blockdata/qawm-paper-results/visual-evidence-v3-20261106/paper/scripts/plot_results.py"
+    ],
+    "assets": [
+      {
+        "path": "paper/figures/FigureS1_policy_resources.pdf",
+        "sha256": "1b681bab385a5de5f7aa884a754784f05720c3004f8709904657057968bf6e8c"
+      }
+    ],
+    "format_role": "numeric sources and plotting inputs",
+    "v6_metric_ids": [],
+    "v6_paired_query": null,
+    "retained_original_evidence": true,
+    "link_scope": "synthetic quantitative panels only; figures/videos keep their original frame provenance"
+  },
+  {
+    "id": "tab:task1_geometry",
+    "origin": "user_supplied_geometry",
+    "source_files": [
+      "/root/blockdata/qawm-paper-results/visual-evidence-v3-20261106/paper/data/task1_geometry_success.json"
+    ],
+    "assets": [],
+    "format_role": "numeric sources and plotting inputs",
+    "v6_metric_ids": [],
+    "v6_paired_query": null,
+    "retained_original_evidence": true,
+    "link_scope": "synthetic quantitative panels only; figures/videos keep their original frame provenance"
+  },
+  {
+    "id": "tab:external_success",
+    "origin": "reported_measured_aggregate",
+    "source_files": [
+      "/root/blockdata/qawm-paper-results/visual-evidence-v3-20261106/paper/data/external_baselines.csv"
+    ],
+    "assets": [],
+    "format_role": "numeric sources and plotting inputs",
+    "v6_metric_ids": [],
+    "v6_paired_query": null,
+    "retained_original_evidence": true,
+    "link_scope": "synthetic quantitative panels only; figures/videos keep their original frame provenance"
+  },
+  {
+    "id": "tab:external_resources",
+    "origin": "reported_measured_aggregate",
+    "source_files": [
+      "/root/blockdata/qawm-paper-results/visual-evidence-v3-20261106/paper/data/external_baselines.csv"
+    ],
+    "assets": [],
+    "format_role": "numeric sources and plotting inputs",
+    "v6_metric_ids": [],
+    "v6_paired_query": null,
+    "retained_original_evidence": true,
+    "link_scope": "synthetic quantitative panels only; figures/videos keep their original frame provenance"
+  },
+  {
+    "id": "fig:precision_allocation",
+    "origin": "historical_measured_aggregate",
+    "source_files": [
+      "/root/blockdata/qawm-paper-results/visual-evidence-v3-20261106/paper/data/fixed_configurations.csv",
+      "/root/blockdata/qawm-paper-results/visual-evidence-v3-20261106/paper/data/selectors.csv",
+      "/root/blockdata/qawm-paper-results/visual-evidence-v3-20261106/paper/scripts/plot_legacy_placeholders.py"
+    ],
+    "assets": [
+      {
+        "path": "paper/figures/Figure_legacy_precision_placeholder.pdf",
+        "sha256": "f03de09066b2d36460669f19aa23adf845cbfbc77ae93cfde5b7e3c0304c3841"
+      }
+    ],
+    "format_role": "numeric sources and plotting inputs",
+    "v6_metric_ids": [],
+    "v6_paired_query": null,
+    "retained_original_evidence": true,
+    "link_scope": "synthetic quantitative panels only; figures/videos keep their original frame provenance"
+  },
+  {
+    "id": "tab:fixed_results",
+    "origin": "historical_measured_aggregate",
+    "source_files": [
+      "/root/blockdata/qawm-paper-results/visual-evidence-v3-20261106/paper/data/fixed_configurations.csv"
+    ],
+    "assets": [],
+    "format_role": "numeric sources and plotting inputs",
+    "v6_metric_ids": [],
+    "v6_paired_query": null,
+    "retained_original_evidence": true,
+    "link_scope": "synthetic quantitative panels only; figures/videos keep their original frame provenance"
+  },
+  {
+    "id": "tab:selector_results",
+    "origin": "historical_measured_aggregate",
+    "source_files": [
+      "/root/blockdata/qawm-paper-results/visual-evidence-v3-20261106/paper/data/selectors.csv"
+    ],
+    "assets": [],
+    "format_role": "numeric sources and plotting inputs",
+    "v6_metric_ids": [],
+    "v6_paired_query": null,
+    "retained_original_evidence": true,
+    "link_scope": "synthetic quantitative panels only; figures/videos keep their original frame provenance"
+  },
+  {
+    "id": "tab:synthetic_release_pairs",
+    "origin": "authored_synthetic_counts",
+    "source_files": [
+      "/root/blockdata/qawm-paper-results/visual-evidence-v3-20261106/paper/data/SYNTHETIC_ONLY_release_pairs.json"
+    ],
+    "assets": [],
+    "format_role": "numeric sources and plotting inputs",
+    "v6_metric_ids": [],
+    "v6_paired_query": "SELECT * FROM paired_trials",
+    "retained_original_evidence": false,
+    "link_scope": "synthetic quantitative panels only; figures/videos keep their original frame provenance"
+  },
+  {
+    "id": "tab:syn_abl",
+    "origin": "authored_synthetic_aggregate",
+    "source_files": [
+      "/root/blockdata/qawm-paper-results/visual-evidence-v3-20261106/sources/synthetic/SYNTHETIC_ONLY_data.json"
+    ],
+    "assets": [],
+    "format_role": "numeric sources and plotting inputs",
+    "v6_metric_ids": [
+      "syn-0010",
+      "syn-0011",
+      "syn-0012",
+      "syn-0013",
+      "syn-0014",
+      "syn-0015",
+      "syn-0016",
+      "syn-0017",
+      "syn-0018",
+      "syn-0019",
+      "syn-0020",
+      "syn-0021"
+    ],
+    "v6_paired_query": null,
+    "retained_original_evidence": false,
+    "link_scope": "synthetic quantitative panels only; figures/videos keep their original frame provenance"
+  },
+  {
+    "id": "tab:syn_qat",
+    "origin": "authored_synthetic_aggregate",
+    "source_files": [
+      "/root/blockdata/qawm-paper-results/visual-evidence-v3-20261106/sources/synthetic/SYNTHETIC_ONLY_data.json"
+    ],
+    "assets": [],
+    "format_role": "numeric sources and plotting inputs",
+    "v6_metric_ids": [
+      "syn-0022",
+      "syn-0023",
+      "syn-0024",
+      "syn-0025",
+      "syn-0026",
+      "syn-0027",
+      "syn-0028",
+      "syn-0029",
+      "syn-0030",
+      "syn-0031",
+      "syn-0032",
+      "syn-0033",
+      "syn-0034",
+      "syn-0035",
+      "syn-0036"
+    ],
+    "v6_paired_query": null,
+    "retained_original_evidence": false,
+    "link_scope": "synthetic quantitative panels only; figures/videos keep their original frame provenance"
+  },
+  {
+    "id": "tab:syn_alloc",
+    "origin": "authored_synthetic_aggregate",
+    "source_files": [
+      "/root/blockdata/qawm-paper-results/visual-evidence-v3-20261106/sources/synthetic/SYNTHETIC_ONLY_data.json"
+    ],
+    "assets": [],
+    "format_role": "numeric sources and plotting inputs",
+    "v6_metric_ids": [
+      "syn-0037",
+      "syn-0038",
+      "syn-0039",
+      "syn-0040",
+      "syn-0041",
+      "syn-0042",
+      "syn-0043",
+      "syn-0044",
+      "syn-0045",
+      "syn-0046",
+      "syn-0047",
+      "syn-0048",
+      "syn-0049",
+      "syn-0050",
+      "syn-0051",
+      "syn-0052",
+      "syn-0053",
+      "syn-0054",
+      "syn-0055",
+      "syn-0056"
+    ],
+    "v6_paired_query": null,
+    "retained_original_evidence": false,
+    "link_scope": "synthetic quantitative panels only; figures/videos keep their original frame provenance"
+  }
+]

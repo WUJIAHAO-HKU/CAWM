@@ -1,0 +1,182 @@
+{
+  "phase": "complete",
+  "pid": 51368,
+  "optimizer_updates": 0,
+  "formal_result": true,
+  "epoch": 1793534460.2885592,
+  "elapsed_s": 45.28628945350647,
+  "rows": [
+    {
+      "episode_id": "2026111401",
+      "start": 0
+    },
+    {
+      "episode_id": "2026111401",
+      "start": 1
+    },
+    {
+      "episode_id": "2026111401",
+      "start": 2
+    },
+    {
+      "episode_id": "2026111401",
+      "start": 3
+    },
+    {
+      "episode_id": "2026111402",
+      "start": 0
+    },
+    {
+      "episode_id": "2026111402",
+      "start": 1
+    },
+    {
+      "episode_id": "2026111402",
+      "start": 2
+    },
+    {
+      "episode_id": "2026111402",
+      "start": 3
+    },
+    {
+      "episode_id": "2026111404",
+      "start": 0
+    },
+    {
+      "episode_id": "2026111404",
+      "start": 1
+    },
+    {
+      "episode_id": "2026111404",
+      "start": 2
+    },
+    {
+      "episode_id": "2026111404",
+      "start": 3
+    }
+  ],
+  "batch": 12,
+  "parent_phase_updates": {
+    "grounding": 5000,
+    "H1": 22,
+    "H5": 0,
+    "H10": 0
+  },
+  "checkpoint_sha256": "88515b47cdf8c765bc45cf8dc724abff8ae214c46656f5b8767b98dbfee7a663",
+  "records": [
+    {
+      "name": "reference",
+      "microsteps": 200,
+      "wall_s": 40.89543607272208,
+      "validity": [
+        [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true
+        ]
+      ],
+      "partial": null
+    },
+    {
+      "name": "early",
+      "microsteps": 2,
+      "wall_s": 1.65877116471529,
+      "validity": [
+        [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          true
+        ]
+      ],
+      "partial": {
+        "partial_control_index": 1,
+        "partial_microstep": 2,
+        "computed_complete_controls": 0,
+        "computed_prefix_validity": [
+          [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            true,
+            true,
+            true,
+            true
+          ]
+        ],
+        "failed_monotone_audits": {
+          "baseline": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            true,
+            true,
+            true,
+            true
+          ],
+          "last_position_audit": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "last_load_aware_residual_audit": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "last_mask_semantics": "Computed partial-control prefix only; true rows are unqualified for remaining substeps",
+        "uncomputed_substeps_treated_as_valid": false
+      }
+    }
+  ],
+  "partial_microsteps": 2,
+  "reference_microsteps": 200,
+  "partial_true_rows_not_claimed_full_valid": true,
+  "scope": "Rejected-window computation count comparison; not deployed planning latency"
+}

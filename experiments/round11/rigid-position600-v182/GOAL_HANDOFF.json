@@ -1,0 +1,3519 @@
+{
+  "schema": "qawm-active-paper-goal-handoff-v199-training-paused",
+  "date": "2026-11-04 Asia/Shanghai",
+  "goal_status": "active",
+  "performance_target": "Main Task2 success rate above80percent on a frozen common-condition independent cohort; report all outcomes and uncertainty",
+  "qualification": {
+    "repaired_full_H10_GPU_updates": 1,
+    "actual_B4": true,
+    "elapsed_s": 63.56511354446411,
+    "QAT_old_teacher_updates": {
+      "ordinary": 178,
+      "contact": 178
+    }
+  },
+  "training": {
+    "owner_pid": 681930,
+    "owner": "/opt/qawm-contact/round11/rigid-position600-v182/owner.py",
+    "status": "/opt/qawm-contact/round11/rigid-position600-v182/OWNER_STATUS.json",
+    "phase": "user_paused_training_for_frozen_current_evaluation",
+    "old_owner": "/opt/qawm-contact/round11/continuation600-v175/owner.py",
+    "old_branch_preserved": true,
+    "checkpoint_parents": "Each immutable300-update variant, full optimizer/RNG resume",
+    "target": {
+      "H1": 200,
+      "H5": 200,
+      "H10": 200
+    },
+    "protocol_sha256": "b338ec7d7b5b11beb440942b08793ded9bd07d3c7db09578bbe2096cc60b8316",
+    "variants": [
+      "M0",
+      "A2",
+      "A1",
+      "A3"
+    ],
+    "QAT_next": "/opt/qawm-contact/round11/rigid-position600-v182/FORMAL_QAT_READY.json",
+    "latest_verified_counts": {
+      "A1": {
+        "grounding": 0,
+        "H1": 200,
+        "H5": 184,
+        "H10": 100,
+        "total": 484
+      },
+      "A2": {
+        "grounding": 0,
+        "H1": 200,
+        "H5": 186,
+        "H10": 100,
+        "total": 486
+      },
+      "A3": {
+        "grounding": 0,
+        "H1": 200,
+        "H5": 174,
+        "H10": 100,
+        "total": 474
+      },
+      "M0": {
+        "grounding": 0,
+        "H1": 200,
+        "H5": 200,
+        "H10": 100,
+        "total": 500
+      }
+    },
+    "snapshot_epoch": 1793753941.6530569,
+    "owner_temporarily_paused_for_qualification": false,
+    "live_worker_pid": null
+  },
+  "native_package": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-bounded-graph-v213",
+    "sha256": "e83709821974e70ad33a5d37f72bd5a0cf5b31e771f3d55d9f0d1a501c2eb183"
+  },
+  "monitor_actions": [
+    "Do not restart float training, ablations, QAT,600 relay or600-only publisher; latest user instruction pauses training.",
+    "Count actual assigned outcomes with Wilson intervals; do not report0/32 while no episodes completed. Preserve technical attempts separately and retain all task failures.",
+    "The500-development interruption at98 controls is an explicit user-priority handoff, not a completed SR episode; original records retained.400 development2/2 remains separate.",
+    "No test-outcome-based retraining, calibration or checkpoint selection on this cohort. A later resumed training study needs a prospective fresh final cohort.",
+    "Use frozen-current-evaluation-v199/read_live.py, which follows ACTIVE_EVALUATION_FAMILY for the current M0 job and retains prior technical interruption disclosure.",
+    "Training and QAT remain user-paused; none of the optimization/activation owners may restart them.",
+    "Original aggregate rejected-impulse diagnostic gate remains false and disclosed; all5 state/mask comparisons pass. User authorized a separately recorded runtime study, not result fabrication. Preserve all outcomes, same success criterion, and prior user-cancelled v205 attempt.",
+    "Training and QAT remain user-paused. Monitor actual per-call selective_refinement_runtime.enabled and adaptive_integration counters; do not infer measured speedup or complete SR from startup.",
+    "Follow the active bounded-graph v213 M0 frozen520 package. Preserve all earlier v211 trial records separately. Check per-call graph_budget_v213, real refinement and terminal outcomes. Training and QAT remain paused.",
+    "Online precision/candidate allocator v214 passed development RGB replay on EBCloud. M0 formal v213 continues its original registered budget. New adaptive closed-loop study needs its own prospectively frozen condition and outcome ledger. W8A8 implementation here is dynamic PTQ, not a QAT result."
+  ],
+  "notifications": "Report meaningful completion, failure or needed user action; no repetitive unchanged status",
+  "goal_complete": false,
+  "latest_verified_success": {
+    "model": "original frozen300 full M0",
+    "seed": 2026112502,
+    "completed_episode_subset": "1 success /2 completed; final32 incomplete",
+    "task_controls": 196,
+    "stable_controls": 10,
+    "final_XY_error_um": 1.9455591047896383,
+    "video": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\first-M0-success-v183\\M0_Task2_complete_dual_RGB_h264.mp4"
+  },
+  "QAT_new_queue": {
+    "pid": 682454,
+    "owner": "/opt/qawm-contact/round11/qat-rigid600-v184/owner.py",
+    "status": "/opt/qawm-contact/round11/qat-rigid600-v184/OWNER_STATUS.json",
+    "phase": "user_paused_before_calibration",
+    "new_teacher_actual_updates": 0,
+    "target_updates_per_recipe": 600,
+    "profiles": [
+      "FP16",
+      "W8A8"
+    ]
+  },
+  "speed_candidate": {
+    "path": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\qp-active-cache-v189",
+    "CPU_kernel": {
+      "schema": "qawm-certified-active-cache-CPU-v189",
+      "cases": 131,
+      "passed": true,
+      "gradient_equal": true,
+      "cache_statistics": {
+        "calls": 131,
+        "rows": 467,
+        "zero_rows": 228,
+        "certified_rows": 98,
+        "fallback_rows": 141,
+        "gradient_calls": 1
+      },
+      "reference_s": 7.018881611526012,
+      "early_KKT_s": 1.7782872319221497,
+      "cached_s": 0.8266226947307587,
+      "native_admitted": false
+    },
+    "GPU_kernel": {
+      "schema": "qawm-exclusive-active-cache-GPU-v189",
+      "cases": 131,
+      "passed": true,
+      "gradient_equal": true,
+      "cache_statistics": {
+        "calls": 132,
+        "rows": 471,
+        "zero_rows": 229,
+        "certified_rows": 98,
+        "fallback_rows": 144,
+        "gradient_calls": 1
+      },
+      "reference_s": 0.9987641796469688,
+      "early_KKT_s": 0.5084805265069008,
+      "cached_s": 0.681189738214016,
+      "native_admitted": false,
+      "device": "NVIDIA A100-SXM4-80GB",
+      "GPU_uuid": "GPU-bd40624f-4248-fb1b-e9b1-000ca511251b",
+      "peak_allocated_bytes": 64320512
+    },
+    "H10": {
+      "loss": 228.37933349609375,
+      "early_KKT_loss": 228.37930297851562,
+      "validity_equal": true,
+      "saved_physical_states_bitwise_equal": false,
+      "elapsed_s": 121.01409822702408,
+      "early_KKT_elapsed_s": 121.64908269792795,
+      "shared_CPU_timing": true
+    },
+    "admitted": false,
+    "decision": "Do not deploy: slower than current early-KKT solver on GPU; no full-H10 speed gain; keep proof and candidate separately"
+  },
+  "latest_update": "2026-11-04T14:49:39.764733+08:00",
+  "latest_record": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\work\\qawm-contact-experiments-20261029\\source\\Mini\\doc\\experiment_record_v213.json",
+  "relay": {
+    "local_pid": 33256,
+    "entry": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\repaired-native-relay-v187\\relay_v188.py",
+    "status": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\repaired-native-relay-v187\\RELAY_STATUS.json",
+    "scope": "Hash-verified checkpoint/receipt streaming; completed stages into native development queue",
+    "bounded_hours": 12,
+    "streaming_verified_checkpoint_bytes": 13348643,
+    "streaming_seconds": 64.107
+  },
+  "latest_repaired_success": {
+    "variant": "M0",
+    "actual_training_updates": 400,
+    "seed": 2026112101,
+    "success": true,
+    "task_controls": 67,
+    "stable_controls": 10,
+    "total_controls": 77,
+    "checkpoint_sha256": "a36d890acbca91f2aff195046cf5457ecffdd4376a9019c70b5362d306f589c1",
+    "formal_SR": null,
+    "old300_cohort_not_pooled": true,
+    "termination": {
+      "protocol": "public-completion-fixed1s-v126",
+      "maximum_controls": 300,
+      "observation_required": 10,
+      "observation_controls": 10,
+      "task_controls": 67,
+      "trigger_control": 67,
+      "termination_reason": "public_completion_plus_fixed_observation",
+      "trigger_uses_only_public_RGB_and_robot_state": true,
+      "private_truth_changes_neither_trigger_nor_actions": true,
+      "observation_actions": "Zero normalized command increments; standard robot servo, unchanged physics",
+      "public_trigger_evidence": {
+        "control": 67,
+        "valid": true,
+        "eligible": true,
+        "trigger": true,
+        "input": "Same-frame dualRGB, optical calibration, declared support/CAD and robot telemetry only",
+        "private_diagnostics_or_policy_prediction_used": false,
+        "estimated_object_position_m": [
+          0.00399207409038659,
+          -6.582863632756765e-06,
+          0.0003550744597381724
+        ],
+        "RGB_target_position_m": [
+          0.003987498468094786,
+          -8.77397780448666e-08,
+          0.0003552771074231714
+        ],
+        "estimated_xy_error_m": 7.94499548428436e-06,
+        "estimated_bottom_gap_m": -3.404173331442901e-06,
+        "conservative_tool_clearance_m": 2.6887160388189182e-05,
+        "peak_observed_public_lift_m": 4.295687903715908e-05,
+        "consecutive_public_confirmations": 2,
+        "RGB_fit": {
+          "measured": true,
+          "box_RMS_px": 0.8304517215870096,
+          "triangulation": {
+            "ray_angle_deg": 54.96269443334763,
+            "ray_condition": 4.696044622300693
+          }
+        },
+        "monitor_ms": 97.38786300295033
+      }
+    },
+    "timing": {
+      "wall_s": 2398.9405692639994,
+      "simulated_s": 7.7,
+      "executed_controls": 77,
+      "actual_model_calls": 67,
+      "task_controls": 67,
+      "observation_controls": 10,
+      "completion_monitor_ms": {
+        "n": 78,
+        "mean": 51.32993679487696,
+        "p50": 42.69852449942846,
+        "p95": 97.31475618755212,
+        "p99": 123.15755443123643
+      },
+      "post_task_observation_is_not_a_model_call": true
+    },
+    "hardware": {
+      "hardware": {
+        "PID": 16276,
+        "python": "3.11.14 (main, Oct 14 2025, 21:26:53) [Clang 20.1.4 ]",
+        "platform": "Linux-4.4.0-116-generic-x86_64-with-glibc2.35",
+        "torch": "2.7.0+cu128",
+        "cuda": "12.8",
+        "GPU": "NVIDIA GeForce RTX 4090",
+        "idle_preflight": ""
+      },
+      "parameters": {
+        "logical_parameters": 1098888,
+        "resident_PyTorch_parameters": 1098888,
+        "resident_parameter_bytes": 4395552,
+        "resident_buffer_bytes": 27,
+        "per_module": {
+          "vision": 100162,
+          "graph": 222112,
+          "fusion": 353280,
+          "posterior": 150144,
+          "imagination": 125568,
+          "contact_head": 579,
+          "event_head": 28035,
+          "reward_head": 12609,
+          "uncertainty_head": 579,
+          "residual_head": 13257,
+          "orientation_head": 25030,
+          "visibility_head": 1026,
+          "node_roi_project": 4288,
+          "edge_roi_project": 2144,
+          "node_prior": 40512,
+          "edge_prior": 17184,
+          "measurement_visibility_head": 386,
+          "residual_load_adapter": 1993
+        },
+        "precision": "FP32",
+        "batch": 1
+      },
+      "checkpoint_lineage": {
+        "architecture_in_checkpoint": "qawm-contact-full-neural-visual-graph-state-v5",
+        "loaded_architecture": "qawm-contact-full-neural-visual-graph-state-v5",
+        "actual_registered_variant": {
+          "variant": "M0",
+          "model_class": "FullVisualQAWMContact",
+          "graph_class": "VisualContactGraph",
+          "posterior_class": "GRUCell",
+          "neural_parameters": 1098888,
+          "trained_active_parameters": 1098888,
+          "actual_training_updates": {
+            "grounding": 0,
+            "H1": 200,
+            "H5": 100,
+            "H10": 100
+          },
+          "variant_helper_sha256": "8f8b3f0aac880178d3e1d8387c9babb322502df051ea3725b2a7bc9a1975070f",
+          "checkpoint_not_relabelled": true,
+          "ablation_definition": null
+        },
+        "explicit_observer_migration": {
+          "source_architecture": "qawm-contact-full-neural-visual-graph-state-v5",
+          "target_architecture": "qawm-contact-full-neural-visual-graph-state-v5",
+          "explicitly_authorized": true,
+          "neural_tensor_keys_and_shapes_unchanged": true,
+          "optimizer_updates_performed": 0,
+          "qualification_promoted": false
+        },
+        "actual_phase_counts": {
+          "grounding": 0,
+          "H1": 200,
+          "H5": 100,
+          "H10": 100
+        },
+        "completed_training_budget": false,
+        "formal_complete_claimed": false,
+        "diagnostic_execution_receipt_sha256": "606b9953a83694348f72d20a13cdf5eb2939f4e735803af014da75714d53b525",
+        "formal_precision_target_met": false,
+        "known_development_accuracy": null
+      },
+      "checkpoint_sha256": "a36d890acbca91f2aff195046cf5457ecffdd4376a9019c70b5362d306f589c1",
+      "budget": {
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1,
+        "noise_std": 0.35,
+        "temperature": 1.0,
+        "discount": 0.99,
+        "profile": "FP32"
+      }
+    },
+    "artifacts": {
+      "epoch": 1793742311.4885678,
+      "split": "development",
+      "checkpoint_updates": 400,
+      "formal_SR": null,
+      "files": {
+        "PAIRED_ATTEMPT.json": {
+          "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-rigid-position-v186-development-H1/seed2026112101/PAIRED_ATTEMPT.json",
+          "bytes": 1322,
+          "sha256": "2fce7c82932b288ba86c6cea9dec91e772728afbfb725f0b8f651869a125f75c"
+        },
+        "termination_record.json": {
+          "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-rigid-position-v186-development-H1/seed2026112101/termination_record.json",
+          "bytes": 1517,
+          "sha256": "b71f14136b300d77c4baba61e120107b6d09127c2788bef4c6dab4f628a5cc96"
+        },
+        "episode-timing.json": {
+          "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-rigid-position-v186-development-H1/seed2026112101/episode-timing.json",
+          "bytes": 386,
+          "sha256": "1555c1e49b6b86ed2f98723325f77d611f08b7c9869664c3be221f3d926142ce"
+        },
+        "evaluation_metrics.json": {
+          "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-rigid-position-v186-development-H1/seed2026112101/evaluation_metrics.json",
+          "bytes": 167777,
+          "sha256": "ac8b52d1cc248c26c01e7cd7872219e7f1ea104861826a1d27d6cf5b6bf9618f"
+        },
+        "hardware-and-parameters.json": {
+          "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-rigid-position-v186-development-H1/seed2026112101/hardware-and-parameters.json",
+          "bytes": 2836,
+          "sha256": "6c25d4c680f8e82f6543d818b7d724e695f8251a2a3740c5e1780d89bf66dd57"
+        },
+        "VIDEO_READY.json": {
+          "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-rigid-position-v186-development-H1/seed2026112101/visualization-v129/VIDEO_READY.json",
+          "bytes": 2837,
+          "sha256": "02909e7af079db2560eaad575ff46f172a51b9a7a4d8f9c55c80a2ebf7a3e45d"
+        },
+        "dualRGB_GRU_contact_graph.mp4": {
+          "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-rigid-position-v186-development-H1/seed2026112101/visualization-v129/dualRGB_GRU_contact_graph.mp4",
+          "bytes": 5127406,
+          "sha256": "bd8512313669d0f8fd80c2e8299bc851a8f78f835b47e6fbdf64433e50ca7877"
+        },
+        "candidate_trajectories_world_model.mp4": {
+          "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-rigid-position-v186-development-H1/seed2026112101/visualization-v129/candidate_trajectories_world_model.mp4",
+          "bytes": 26549413,
+          "sha256": "bbc9241b85e5a208c33950f132017679eab0906dc6f9808ae2075005146bf8cc"
+        },
+        "metrics.json": {
+          "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/offline-analysis-v190/M0-repaired400-completed-v192/metrics.json",
+          "bytes": 3788,
+          "sha256": "e00fd75a64845801efb456ac0b5fe9dc9d4c4e0f7bbbde45c4c4d3c4d4434542"
+        },
+        "per_control.csv": {
+          "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/offline-analysis-v190/M0-repaired400-completed-v192/per_control.csv",
+          "bytes": 26898,
+          "sha256": "1eeb82b6df91c18e89b47a721f7712e13fdee6c8a3d6c98382ad105565a4ea8b"
+        }
+      }
+    },
+    "model_prediction_metrics": {
+      "schema": "qawm-recorded-model-offline-diagnostics-v191",
+      "evaluator_sha256": "36b37b8d62837b61e12d6265fcf9dec1bc14b4bcde185375739c5ef108a3e368",
+      "episode": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-rigid-position-v186-development-H1/seed2026112101",
+      "split": "development",
+      "complete_episode": true,
+      "observed_controls": 77,
+      "checkpoint": {
+        "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-rigid-position-v186-development-H1/checkpoint.pt",
+        "sha256": "a36d890acbca91f2aff195046cf5457ecffdd4376a9019c70b5362d306f589c1"
+      },
+      "plan_sha256": "11183ddb29358e057aa2412d9757ceeab037ededfc546bfa1df4eac10c71dd9f",
+      "compared_learned_controls": 67,
+      "omitted": [],
+      "metrics": {
+        "posterior_position_error_um": {
+          "count": 67,
+          "mean": 7.936906825037693,
+          "median": 7.68640212456565,
+          "p95": 10.700783535847016,
+          "maximum": 10.74398483004973,
+          "RMSE": 8.209975789326503
+        },
+        "posterior_XY_error_um": {
+          "count": 67,
+          "mean": 2.710703286185778,
+          "median": 2.83444656540715,
+          "p95": 3.9144833057532176,
+          "maximum": 4.206395160863096,
+          "RMSE": 2.836018133197437
+        },
+        "posterior_abs_Z_error_um": {
+          "count": 67,
+          "mean": 7.411264797061015,
+          "median": 6.97947689332068,
+          "p95": 10.30817802529782,
+          "maximum": 10.370975360274315,
+          "RMSE": 7.70458977554955
+        },
+        "one_step_position_error_um": {
+          "count": 67,
+          "mean": 7.25366828136413,
+          "median": 7.751170513474136,
+          "p95": 10.733847435058486,
+          "maximum": 50.76782604555849,
+          "RMSE": 9.640556682830239
+        },
+        "one_step_XY_error_um": {
+          "count": 67,
+          "mean": 3.0314275912535695,
+          "median": 2.8746349359077854,
+          "p95": 5.712798765409305,
+          "maximum": 8.281241323568086,
+          "RMSE": 3.355834097965936
+        },
+        "one_step_abs_Z_error_um": {
+          "count": 67,
+          "mean": 5.849215302810962,
+          "median": 6.606685929000378,
+          "p95": 10.34251763485372,
+          "maximum": 50.172238843515515,
+          "RMSE": 9.037627490762823
+        },
+        "posterior_raw_orientation_error_deg": {
+          "count": 67,
+          "mean": 14.401040147334824,
+          "median": 22.351637058356733,
+          "p95": 23.75040772616133,
+          "maximum": 26.35217366069218,
+          "RMSE": 17.97602884756093
+        },
+        "one_step_raw_orientation_error_deg": {
+          "count": 67,
+          "mean": 14.466361784294524,
+          "median": 22.454289113669915,
+          "p95": 23.73669544704843,
+          "maximum": 26.343806408630407,
+          "RMSE": 18.021346931565727
+        },
+        "posterior_cube_orientation_error_deg": {
+          "count": 67,
+          "mean": 14.401040147336198,
+          "median": 22.35163705835674,
+          "p95": 23.7504077261613,
+          "maximum": 26.35217366069207,
+          "RMSE": 17.97602884756095
+        },
+        "one_step_cube_orientation_error_deg": {
+          "count": 67,
+          "mean": 14.466361784305155,
+          "median": 22.45428911366994,
+          "p95": 23.73669544704841,
+          "maximum": 26.34380640863037,
+          "RMSE": 18.021346931565752
+        }
+      },
+      "ground_truth_role": "Offline evaluation labels only; never policy input, training target or termination trigger",
+      "prediction_alignment": "Recorded returned MPPI sequence at t, first executed action, private state at t+1",
+      "orientation_metric": "Minimum geodesic angle over all24 proper cube rotations; raw angle retained separately",
+      "multi_step_error_claimed": false,
+      "reason": "Later imagined actions differ from later replanned execution",
+      "formal_success_rate": null,
+      "training_or_policy_modified": false
+    },
+    "video_validation": {
+      "candidate_trajectories_world_model.mp4": {
+        "frames": 1080,
+        "fps": 30.0,
+        "width": 1920.0,
+        "height": 1080.0
+      },
+      "dualRGB_GRU_contact_graph.mp4": {
+        "frames": 234,
+        "fps": 30.0,
+        "width": 1920.0,
+        "height": 1080.0
+      }
+    }
+  },
+  "speed_candidate_v190": {
+    "CPU": {
+      "schema": "qawm-capturable-position-CPU-v190",
+      "cases": 72,
+      "all_passed": true,
+      "details": [
+        {
+          "case": "training-derived-0",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-0-1e-06",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-0-0.0001",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "training-derived-1",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-1-1e-06",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-1-0.0001",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "training-derived-2",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-2-1e-06",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-2-0.0001",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "training-derived-3",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-3-1e-06",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-3-0.0001",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "training-derived-4",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-4-1e-06",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-4-0.0001",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "training-derived-5",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-5-1e-06",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-5-0.0001",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "training-derived-6",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-6-1e-06",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-6-0.0001",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "training-derived-7",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-7-1e-06",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-7-0.0001",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "training-derived-8",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-8-1e-06",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-8-0.0001",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "training-derived-9",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-9-1e-06",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-9-0.0001",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "training-derived-10",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-10-1e-06",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-10-0.0001",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "training-derived-11",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-11-1e-06",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-11-0.0001",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "training-derived-12",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-12-1e-06",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-12-0.0001",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "training-derived-13",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-13-1e-06",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-13-0.0001",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "training-derived-14",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-14-1e-06",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-14-0.0001",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "training-derived-15",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-15-1e-06",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-15-0.0001",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "synthetic-1-0",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "synthetic-1-1",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "synthetic-1-2",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "synthetic-1-3",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "synthetic-1-4",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "synthetic-1-5",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "synthetic-1-6",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "synthetic-1-7",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "synthetic-4-0",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "synthetic-4-1",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "synthetic-4-2",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "synthetic-4-3",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "synthetic-4-4",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "synthetic-4-5",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "synthetic-4-6",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "synthetic-4-7",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "synthetic-16-0",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "synthetic-16-1",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "synthetic-16-2",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "synthetic-16-3",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "synthetic-16-4",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "synthetic-16-5",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "synthetic-16-6",
+          "passed": true,
+          "max_displacement_error": 0.0
+        },
+        {
+          "case": "synthetic-16-7",
+          "passed": true,
+          "max_displacement_error": 0.0
+        }
+      ],
+      "native_admitted": false,
+      "scope": "SPD rank certification equivalence; full solver still enumerates every subset"
+    },
+    "GPU": {
+      "schema": "qawm-captured-position-GPU-v190",
+      "cases": 72,
+      "all_passed": true,
+      "reference_s": 0.30790990591049194,
+      "early_KKT_s": 0.21516817808151245,
+      "captured_s": 0.04928474873304367,
+      "cold_graph_setup": [
+        {
+          "shape": [
+            4,
+            5,
+            7
+          ],
+          "seconds": 0.06508897244930267
+        },
+        {
+          "shape": [
+            1,
+            5,
+            7
+          ],
+          "seconds": 0.06837580353021622
+        },
+        {
+          "shape": [
+            4,
+            5,
+            7
+          ],
+          "seconds": 0.087038055062294
+        },
+        {
+          "shape": [
+            16,
+            5,
+            7
+          ],
+          "seconds": 0.055982135236263275
+        }
+      ],
+      "details": [
+        {
+          "case": "training-derived-0",
+          "passed": true,
+          "reference_s": 0.005400367081165314,
+          "early_KKT_s": 0.003786928951740265,
+          "captured_s": 0.000721566379070282,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-0-1e-06",
+          "passed": true,
+          "reference_s": 0.005043528974056244,
+          "early_KKT_s": 0.003762349486351013,
+          "captured_s": 0.0006960108876228333,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-0-0.0001",
+          "passed": true,
+          "reference_s": 0.004848651587963104,
+          "early_KKT_s": 0.003973260521888733,
+          "captured_s": 0.0006986707448959351,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "training-derived-1",
+          "passed": true,
+          "reference_s": 0.0049460530281066895,
+          "early_KKT_s": 0.0037821829319000244,
+          "captured_s": 0.0006935447454452515,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-1-1e-06",
+          "passed": true,
+          "reference_s": 0.004918210208415985,
+          "early_KKT_s": 0.0018955543637275696,
+          "captured_s": 0.0006935149431228638,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-1-0.0001",
+          "passed": true,
+          "reference_s": 0.004949115216732025,
+          "early_KKT_s": 0.004034087061882019,
+          "captured_s": 0.0007055699825286865,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "training-derived-2",
+          "passed": true,
+          "reference_s": 0.005078934133052826,
+          "early_KKT_s": 0.0037312135100364685,
+          "captured_s": 0.0007073953747749329,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-2-1e-06",
+          "passed": true,
+          "reference_s": 0.00499020516872406,
+          "early_KKT_s": 0.0027369558811187744,
+          "captured_s": 0.000703178346157074,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-2-0.0001",
+          "passed": true,
+          "reference_s": 0.005134113132953644,
+          "early_KKT_s": 0.0037323012948036194,
+          "captured_s": 0.0006931275129318237,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "training-derived-3",
+          "passed": true,
+          "reference_s": 0.004941008985042572,
+          "early_KKT_s": 0.00371687114238739,
+          "captured_s": 0.0006924495100975037,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-3-1e-06",
+          "passed": true,
+          "reference_s": 0.004884734749794006,
+          "early_KKT_s": 0.003988973796367645,
+          "captured_s": 0.0006919130682945251,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-3-0.0001",
+          "passed": true,
+          "reference_s": 0.004934370517730713,
+          "early_KKT_s": 0.003775268793106079,
+          "captured_s": 0.0006882399320602417,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "training-derived-4",
+          "passed": true,
+          "reference_s": 0.004930727183818817,
+          "early_KKT_s": 0.0037209317088127136,
+          "captured_s": 0.0006896629929542542,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-4-1e-06",
+          "passed": true,
+          "reference_s": 0.005210310220718384,
+          "early_KKT_s": 0.003683224320411682,
+          "captured_s": 0.0006903186440467834,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-4-0.0001",
+          "passed": true,
+          "reference_s": 0.004938676953315735,
+          "early_KKT_s": 0.0037012994289398193,
+          "captured_s": 0.0006889179348945618,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "training-derived-5",
+          "passed": true,
+          "reference_s": 0.004930265247821808,
+          "early_KKT_s": 0.001879967749118805,
+          "captured_s": 0.0006885305047035217,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-5-1e-06",
+          "passed": true,
+          "reference_s": 0.00512000173330307,
+          "early_KKT_s": 0.0018422529101371765,
+          "captured_s": 0.0006935521960258484,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-5-0.0001",
+          "passed": true,
+          "reference_s": 0.0049089789390563965,
+          "early_KKT_s": 0.0027341917157173157,
+          "captured_s": 0.0006962195038795471,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "training-derived-6",
+          "passed": true,
+          "reference_s": 0.004062160849571228,
+          "early_KKT_s": 0.002930976450443268,
+          "captured_s": 0.0006738752126693726,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-6-1e-06",
+          "passed": true,
+          "reference_s": 0.003873497247695923,
+          "early_KKT_s": 0.00290854275226593,
+          "captured_s": 0.0006742477416992188,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-6-0.0001",
+          "passed": true,
+          "reference_s": 0.0038636773824691772,
+          "early_KKT_s": 0.002916894853115082,
+          "captured_s": 0.0006731152534484863,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "training-derived-7",
+          "passed": true,
+          "reference_s": 0.0038486793637275696,
+          "early_KKT_s": 0.0029121488332748413,
+          "captured_s": 0.0006736665964126587,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-7-1e-06",
+          "passed": true,
+          "reference_s": 0.0038512423634529114,
+          "early_KKT_s": 0.0014333054423332214,
+          "captured_s": 0.0006720274686813354,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-7-0.0001",
+          "passed": true,
+          "reference_s": 0.0038832947611808777,
+          "early_KKT_s": 0.0021763816475868225,
+          "captured_s": 0.0006735250353813171,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "training-derived-8",
+          "passed": true,
+          "reference_s": 0.003860093653202057,
+          "early_KKT_s": 0.0028886795043945312,
+          "captured_s": 0.0006738156080245972,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-8-1e-06",
+          "passed": true,
+          "reference_s": 0.0038844719529151917,
+          "early_KKT_s": 0.002915620803833008,
+          "captured_s": 0.0006726831197738647,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-8-0.0001",
+          "passed": true,
+          "reference_s": 0.0038576796650886536,
+          "early_KKT_s": 0.0028938427567481995,
+          "captured_s": 0.000673152506351471,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "training-derived-9",
+          "passed": true,
+          "reference_s": 0.003880709409713745,
+          "early_KKT_s": 0.0029206648468971252,
+          "captured_s": 0.0006746947765350342,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-9-1e-06",
+          "passed": true,
+          "reference_s": 0.0038604065775871277,
+          "early_KKT_s": 0.0028898268938064575,
+          "captured_s": 0.0006732791662216187,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-9-0.0001",
+          "passed": true,
+          "reference_s": 0.003880508244037628,
+          "early_KKT_s": 0.0029169172048568726,
+          "captured_s": 0.0006732568144798279,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "training-derived-10",
+          "passed": true,
+          "reference_s": 0.003871120512485504,
+          "early_KKT_s": 0.002176642417907715,
+          "captured_s": 0.0006727725267410278,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-10-1e-06",
+          "passed": true,
+          "reference_s": 0.003847949206829071,
+          "early_KKT_s": 0.0029068216681480408,
+          "captured_s": 0.000672563910484314,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-10-0.0001",
+          "passed": true,
+          "reference_s": 0.0038645491003990173,
+          "early_KKT_s": 0.0014386102557182312,
+          "captured_s": 0.0006735846400260925,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "training-derived-11",
+          "passed": true,
+          "reference_s": 0.0038642361760139465,
+          "early_KKT_s": 0.0029097571969032288,
+          "captured_s": 0.0006733685731887817,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-11-1e-06",
+          "passed": true,
+          "reference_s": 0.003846392035484314,
+          "early_KKT_s": 0.0029056519269943237,
+          "captured_s": 0.0006725937128067017,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-11-0.0001",
+          "passed": true,
+          "reference_s": 0.003843046724796295,
+          "early_KKT_s": 0.002896837890148163,
+          "captured_s": 0.0006727054715156555,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "training-derived-12",
+          "passed": true,
+          "reference_s": 0.0038745105266571045,
+          "early_KKT_s": 0.0029306188225746155,
+          "captured_s": 0.0006732121109962463,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-12-1e-06",
+          "passed": true,
+          "reference_s": 0.0038695335388183594,
+          "early_KKT_s": 0.00142756849527359,
+          "captured_s": 0.0006729587912559509,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-12-0.0001",
+          "passed": true,
+          "reference_s": 0.0039015784859657288,
+          "early_KKT_s": 0.0029263347387313843,
+          "captured_s": 0.0006738081574440002,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "training-derived-13",
+          "passed": true,
+          "reference_s": 0.003877416253089905,
+          "early_KKT_s": 0.0029238834977149963,
+          "captured_s": 0.0006828010082244873,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-13-1e-06",
+          "passed": true,
+          "reference_s": 0.004513107240200043,
+          "early_KKT_s": 0.0029540657997131348,
+          "captured_s": 0.0006877854466438293,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-13-0.0001",
+          "passed": true,
+          "reference_s": 0.0038847550749778748,
+          "early_KKT_s": 0.0029042884707450867,
+          "captured_s": 0.0006774812936782837,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "training-derived-14",
+          "passed": true,
+          "reference_s": 0.003868795931339264,
+          "early_KKT_s": 0.0014282986521720886,
+          "captured_s": 0.0006750896573066711,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-14-1e-06",
+          "passed": true,
+          "reference_s": 0.003857925534248352,
+          "early_KKT_s": 0.0021556392312049866,
+          "captured_s": 0.0006734654307365417,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-14-0.0001",
+          "passed": true,
+          "reference_s": 0.003911010921001434,
+          "early_KKT_s": 0.0029494687914848328,
+          "captured_s": 0.0006801411509513855,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "training-derived-15",
+          "passed": true,
+          "reference_s": 0.003886274993419647,
+          "early_KKT_s": 0.002913743257522583,
+          "captured_s": 0.0006734728813171387,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-15-1e-06",
+          "passed": true,
+          "reference_s": 0.0038577914237976074,
+          "early_KKT_s": 0.002912871539592743,
+          "captured_s": 0.0006730332970619202,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "perturbed-15-0.0001",
+          "passed": true,
+          "reference_s": 0.00386897474527359,
+          "early_KKT_s": 0.002950720489025116,
+          "captured_s": 0.0006727948784828186,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "synthetic-1-0",
+          "passed": true,
+          "reference_s": 0.004157714545726776,
+          "early_KKT_s": 0.002935633063316345,
+          "captured_s": 0.0006812512874603271,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "synthetic-1-1",
+          "passed": true,
+          "reference_s": 0.003970019519329071,
+          "early_KKT_s": 0.0021860450506210327,
+          "captured_s": 0.0006745606660842896,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "synthetic-1-2",
+          "passed": true,
+          "reference_s": 0.003921873867511749,
+          "early_KKT_s": 0.0021600574254989624,
+          "captured_s": 0.0006761997938156128,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "synthetic-1-3",
+          "passed": true,
+          "reference_s": 0.003927111625671387,
+          "early_KKT_s": 0.0043866634368896484,
+          "captured_s": 0.0006757974624633789,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "synthetic-1-4",
+          "passed": true,
+          "reference_s": 0.0039537400007247925,
+          "early_KKT_s": 0.0029258280992507935,
+          "captured_s": 0.0006739571690559387,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "synthetic-1-5",
+          "passed": true,
+          "reference_s": 0.00394739955663681,
+          "early_KKT_s": 0.002095147967338562,
+          "captured_s": 0.0007390379905700684,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "synthetic-1-6",
+          "passed": true,
+          "reference_s": 0.004061348736286163,
+          "early_KKT_s": 0.0033877119421958923,
+          "captured_s": 0.000675298273563385,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "synthetic-1-7",
+          "passed": true,
+          "reference_s": 0.004166044294834137,
+          "early_KKT_s": 0.0008205324411392212,
+          "captured_s": 0.0006712302565574646,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "synthetic-4-0",
+          "passed": true,
+          "reference_s": 0.0041631534695625305,
+          "early_KKT_s": 0.003723748028278351,
+          "captured_s": 0.0006710067391395569,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "synthetic-4-1",
+          "passed": true,
+          "reference_s": 0.003930024802684784,
+          "early_KKT_s": 0.004354126751422882,
+          "captured_s": 0.0006722062826156616,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "synthetic-4-2",
+          "passed": true,
+          "reference_s": 0.003915645182132721,
+          "early_KKT_s": 0.002927534282207489,
+          "captured_s": 0.0006782934069633484,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "synthetic-4-3",
+          "passed": true,
+          "reference_s": 0.003934919834136963,
+          "early_KKT_s": 0.00437917560338974,
+          "captured_s": 0.0006760358810424805,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "synthetic-4-4",
+          "passed": true,
+          "reference_s": 0.003928422927856445,
+          "early_KKT_s": 0.0029431432485580444,
+          "captured_s": 0.0006713569164276123,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "synthetic-4-5",
+          "passed": true,
+          "reference_s": 0.003893613815307617,
+          "early_KKT_s": 0.000733792781829834,
+          "captured_s": 0.0006654560565948486,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "synthetic-4-6",
+          "passed": true,
+          "reference_s": 0.0038722455501556396,
+          "early_KKT_s": 0.0029000267386436462,
+          "captured_s": 0.0006677359342575073,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "synthetic-4-7",
+          "passed": true,
+          "reference_s": 0.007589705288410187,
+          "early_KKT_s": 0.003690958023071289,
+          "captured_s": 0.0006678849458694458,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "synthetic-16-0",
+          "passed": true,
+          "reference_s": 0.0058596134185791016,
+          "early_KKT_s": 0.004450738430023193,
+          "captured_s": 0.0007154196500778198,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "synthetic-16-1",
+          "passed": true,
+          "reference_s": 0.003952711820602417,
+          "early_KKT_s": 0.003722772002220154,
+          "captured_s": 0.0007079541683197021,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "synthetic-16-2",
+          "passed": true,
+          "reference_s": 0.00398360937833786,
+          "early_KKT_s": 0.0037357062101364136,
+          "captured_s": 0.0007086619734764099,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "synthetic-16-3",
+          "passed": true,
+          "reference_s": 0.003933906555175781,
+          "early_KKT_s": 0.004355534911155701,
+          "captured_s": 0.0007094666361808777,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "synthetic-16-4",
+          "passed": true,
+          "reference_s": 0.003928273916244507,
+          "early_KKT_s": 0.0037088021636009216,
+          "captured_s": 0.0007147416472434998,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "synthetic-16-5",
+          "passed": true,
+          "reference_s": 0.004006423056125641,
+          "early_KKT_s": 0.0007419884204864502,
+          "captured_s": 0.0007077082991600037,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "synthetic-16-6",
+          "passed": true,
+          "reference_s": 0.00397113710641861,
+          "early_KKT_s": 0.00440070778131485,
+          "captured_s": 0.0007102116942405701,
+          "maximum_displacement_error": 0.0
+        },
+        {
+          "case": "synthetic-16-7",
+          "passed": true,
+          "reference_s": 0.003917604684829712,
+          "early_KKT_s": 0.003708362579345703,
+          "captured_s": 0.0007059201598167419,
+          "maximum_displacement_error": 0.0
+        }
+      ],
+      "native_admitted": false,
+      "device": "NVIDIA A100-SXM4-80GB",
+      "GPU_uuid": "GPU-bd40624f-4248-fb1b-e9b1-000ca511251b",
+      "peak_allocated_bytes": 44099072,
+      "gradient_enabled_calls_use_reference": true
+    },
+    "isolated_speed_ratio_vs_current": 4.365816679861651,
+    "full_H10_comparison": {
+      "schema": "qawm-position-graph-full-H10-GPU-v190-r4",
+      "validity_identical": true,
+      "loss_close": true,
+      "reference_loss": 221.3387908935547,
+      "candidate_loss": 221.3387908935547,
+      "reference_seconds": 45.09070412069559,
+      "candidate_seconds": 43.692861653864384,
+      "fields": {
+        "object_position_m": {
+          "maximum_absolute_error": 0.0,
+          "atol": 1e-10,
+          "rtol": 1e-05,
+          "passed": true,
+          "bitwise_equal": true
+        },
+        "object_velocity_m_s": {
+          "maximum_absolute_error": 0.0,
+          "atol": 1e-08,
+          "rtol": 1e-05,
+          "passed": true,
+          "bitwise_equal": true
+        },
+        "object_quaternion_wxyz": {
+          "maximum_absolute_error": 0.0,
+          "atol": 1e-05,
+          "rtol": 1e-05,
+          "passed": true,
+          "bitwise_equal": true
+        },
+        "object_angular_velocity_rad_s": {
+          "maximum_absolute_error": 0.0,
+          "atol": 1e-05,
+          "rtol": 1e-05,
+          "passed": true,
+          "bitwise_equal": true
+        },
+        "finger_tip_m": {
+          "maximum_absolute_error": 0.0,
+          "atol": 1e-10,
+          "rtol": 1e-05,
+          "passed": true,
+          "bitwise_equal": true
+        },
+        "finger_velocity_m_s": {
+          "maximum_absolute_error": 0.0,
+          "atol": 1e-08,
+          "rtol": 1e-05,
+          "passed": true,
+          "bitwise_equal": true
+        },
+        "contact_probability": {
+          "maximum_absolute_error": 0.0,
+          "atol": 1e-05,
+          "rtol": 1e-05,
+          "passed": true,
+          "bitwise_equal": true
+        }
+      },
+      "all_passed": true,
+      "native_admitted": false,
+      "optimizer_updates": 0,
+      "device_uuid": "GPU-bd40624f-4248-fb1b-e9b1-000ca511251b",
+      "scope": "Fixed training B4 H10 window; contains cold graph construction and capture; not full MPPI latency"
+    },
+    "qualifier": {
+      "phase": "full_H10_GPU_qualification_complete",
+      "proof": {
+        "schema": "qawm-position-graph-full-H10-GPU-v190-r4",
+        "validity_identical": true,
+        "loss_close": true,
+        "reference_loss": 221.3387908935547,
+        "candidate_loss": 221.3387908935547,
+        "reference_seconds": 45.09070412069559,
+        "candidate_seconds": 43.692861653864384,
+        "fields": {
+          "object_position_m": {
+            "maximum_absolute_error": 0.0,
+            "atol": 1e-10,
+            "rtol": 1e-05,
+            "passed": true,
+            "bitwise_equal": true
+          },
+          "object_velocity_m_s": {
+            "maximum_absolute_error": 0.0,
+            "atol": 1e-08,
+            "rtol": 1e-05,
+            "passed": true,
+            "bitwise_equal": true
+          },
+          "object_quaternion_wxyz": {
+            "maximum_absolute_error": 0.0,
+            "atol": 1e-05,
+            "rtol": 1e-05,
+            "passed": true,
+            "bitwise_equal": true
+          },
+          "object_angular_velocity_rad_s": {
+            "maximum_absolute_error": 0.0,
+            "atol": 1e-05,
+            "rtol": 1e-05,
+            "passed": true,
+            "bitwise_equal": true
+          },
+          "finger_tip_m": {
+            "maximum_absolute_error": 0.0,
+            "atol": 1e-10,
+            "rtol": 1e-05,
+            "passed": true,
+            "bitwise_equal": true
+          },
+          "finger_velocity_m_s": {
+            "maximum_absolute_error": 0.0,
+            "atol": 1e-08,
+            "rtol": 1e-05,
+            "passed": true,
+            "bitwise_equal": true
+          },
+          "contact_probability": {
+            "maximum_absolute_error": 0.0,
+            "atol": 1e-05,
+            "rtol": 1e-05,
+            "passed": true,
+            "bitwise_equal": true
+          }
+        },
+        "all_passed": true,
+        "native_admitted": false,
+        "optimizer_updates": 0,
+        "device_uuid": "GPU-bd40624f-4248-fb1b-e9b1-000ca511251b",
+        "scope": "Fixed training B4 H10 window; contains cold graph construction and capture; not full MPPI latency"
+      },
+      "pid": 686602,
+      "epoch": 1793744280.434494
+    },
+    "native_admitted": false,
+    "training_gradient_backend_unchanged": true,
+    "failed_attempts_preserved": [
+      "Initial CUDA capture constant creation",
+      "Second full-H10 harness duplicate mixin installation"
+    ],
+    "current_fix": "R4 complete; full-H10 fields bitwise equal; native replay queued, no deployment yet"
+  },
+  "native_qualification_v193": {
+    "schema": "qawm-native-complete-MPPI-qualification-queue-v193",
+    "date": "2026-11-04T05:53:13.722993+08:00",
+    "goal_status": "active",
+    "local_bridge_pid": 23316,
+    "source_files": {
+      "native_replay_v193.py": "bd0c4b2ad975f780e9ceaaa01f08b003270f892eb1b655f4740df155dae26108",
+      "native_qualification_owner_v193.py": "1d3dc3b954bdf8d7cec5d03dcfdd9393f417a2e507cdd1fdbba3f64420ab67f0",
+      "queue_native_replay_v193.py": "fb96d925ea1a899ad61d7ec8c77a3d4c769b8dd1a3f3b908de6d908766a8a376"
+    },
+    "bridge_status": {
+      "phase": "waiting_bound_full_H10_GPU_proof",
+      "qualifier": {
+        "phase": "waiting_owned_training_transaction",
+        "training_worker": 685408,
+        "pid": 685515,
+        "epoch": 1793742751.2656515
+      },
+      "epoch": 1793742763.9675102,
+      "pid": 23316
+    },
+    "scope": "Full learned observation and MPPI replay on recorded development visual histories, no executed actions or simulator",
+    "frames": [
+      0,
+      30,
+      62
+    ],
+    "same_checkpoint": "a36d890acbca91f2aff195046cf5457ecffdd4376a9019c70b5362d306f589c1",
+    "native_directory": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/position-graph-qualification-v193",
+    "candidate_neural_or_physical_model_change": false,
+    "capture_cache_capacity": 32,
+    "formal_latency_claim": false,
+    "formal_SR": null,
+    "native_current_episode_modified": false,
+    "comparison_requirements": [
+      "Same recorded permitted observations and all bound weights",
+      "Same reset sampler seed per tested frame and same proposal bank",
+      "All candidate and returned feasibility flags match",
+      "Candidate scores within1e-4absolute/1e-5relative; same best sampled index",
+      "Returned actions and sequences within5e-6absolute",
+      "No model-state tensor changes",
+      "Fresh sequential exclusive GPU processes with actual timing scope recorded"
+    ],
+    "superseded_reason": "Upstream r3 harness failed before forecast; no native launch. Preserved as failed queue attempt."
+  },
+  "native_qualification_v194": {
+    "schema": "qawm-wrapped-objective-replay-repair-v194",
+    "date": "2026-11-04T06:01:44.154424+08:00",
+    "goal_status": "active",
+    "turn_classification": "progress",
+    "root_cause": "inspect.getsource followed the decorated base function while cloned globals came from its metadata wrapper; DEFAULT_WEIGHTS was absent",
+    "fix": "Recompile only the unwrapped base objective training-gradient assertion in the offline process; preserve the same base function object, metadata wrappers and every loss term. Validate LOAD_GLOBAL bindings before GPU qualification.",
+    "startup_reference": {
+      "passed": true,
+      "objective": {
+        "wrappers_preserved": true,
+        "grad_assertion_only_removed": true,
+        "checked": [
+          {
+            "name": "full_joint_objective",
+            "code": "/opt/qawm-contact/round11/canonical-runtime-v23-synchronous-grasp/early_failed_training_windows.py",
+            "globals_checked": 3
+          },
+          {
+            "name": "full_joint_objective",
+            "code": "<read-only-base-objective-v194>",
+            "globals_checked": 21
+          }
+        ]
+      },
+      "position_type": "RotationalPositionArithmeticHistoryIntegratedContinuousPositionLoadAwareAcceleratedCAD",
+      "optimizer_updates": 0
+    },
+    "startup_candidate": {
+      "passed": true,
+      "objective": {
+        "wrappers_preserved": true,
+        "grad_assertion_only_removed": true,
+        "checked": [
+          {
+            "name": "full_joint_objective",
+            "code": "/opt/qawm-contact/round11/canonical-runtime-v23-synchronous-grasp/early_failed_training_windows.py",
+            "globals_checked": 3
+          },
+          {
+            "name": "full_joint_objective",
+            "code": "<read-only-base-objective-v194>",
+            "globals_checked": 21
+          }
+        ]
+      },
+      "position_type": "RotationalPositionArithmeticHistoryIntegratedContinuousPositionLoadAwareAcceleratedCAD",
+      "optimizer_updates": 0
+    },
+    "source": {
+      "readonly_objective_v194.py": "7ee32ac04f057ab6d991f91279ab31851143ccaa9a2ad50791dd5641603930b7",
+      "qualification_bootstrap_r4.py": "0cd5803ed16f9fec1685609bc02a6a2948f0d624084aa249bf656d3a4d8c8f80",
+      "replay_readonly_v194.py": "ad77eeab13e9c391b63c9c6c7b45480befc03953de10fdfc5968bd83ad751693",
+      "full_H10_gpu_r4.py": "3853d778df2025dbb3f1a954918ce1de2637cd2f61a6480df1ac9158580c9e0d",
+      "gpu_slot_owner_r4.py": "974f34148080bda4c19d750d1f2e7d0fcfc4291d94e9e6d06c992053c0a1d3b4",
+      "tensor_projection.py": "3b5238a92e5e1d6d8b1f7cbd7d464957f5b6ecd905028ab829b447407c52b42a",
+      "instance_position_graph.py": "5e45948b5c210ef60c55b17a1f0896be7e36de4f165a8656c2d657b98cab02b6"
+    },
+    "GPU_owner": {
+      "phase": "waiting_owned_training_transaction",
+      "training_worker": 686406,
+      "pid": 686602,
+      "epoch": 1793743264.916848
+    },
+    "GPU_owner_process": {
+      "state": "S",
+      "command": "/opt/qawm-contact/envs/train/bin/python -u /opt/qawm-contact/round11/position-graph-v190/gpu_slot_owner_r4.py "
+    },
+    "bridge": {
+      "phase": "waiting_bound_full_H10_GPU_proof",
+      "qualifier": {
+        "phase": "waiting_owned_training_transaction",
+        "training_worker": 686406,
+        "pid": 686602,
+        "epoch": 1793743264.916848
+      },
+      "epoch": 1793743274.3711455,
+      "pid": 48932
+    },
+    "training_counts": {
+      "A1": {
+        "grounding": 0,
+        "H1": 200,
+        "H5": 100,
+        "H10": 100,
+        "total": 400
+      },
+      "A2": {
+        "grounding": 0,
+        "H1": 200,
+        "H5": 108,
+        "H10": 100,
+        "total": 408
+      },
+      "A3": {
+        "grounding": 0,
+        "H1": 200,
+        "H5": 100,
+        "H10": 100,
+        "total": 400
+      },
+      "M0": {
+        "grounding": 0,
+        "H1": 200,
+        "H5": 133,
+        "H10": 100,
+        "total": 433
+      }
+    },
+    "training_snapshot_epoch": 1793743275.0655375,
+    "native_current": {
+      "active": {
+        "phase": "learned_model_closed_loop_running",
+        "pid": 48517,
+        "worker_pid": 18390,
+        "job": "M0-rigid-position-v186-development-H1",
+        "variant": "M0",
+        "split": "development",
+        "seed": 2026112102,
+        "error": null
+      },
+      "current": {
+        "scope": "fixed10_paired_development",
+        "phase": "full_learned_policy_running",
+        "PID": 18390,
+        "SDK_started": true,
+        "executed_controls": 40,
+        "formal_SR": null,
+        "formal_qualification": false,
+        "optimizer_updates": 0,
+        "plan_sha256": "11183ddb29358e057aa2412d9757ceeab037ededfc546bfa1df4eac10c71dd9f",
+        "episode_seed": 2026112102,
+        "updated_epoch": 1793743262.0313773,
+        "SDK_start_requested": true,
+        "started_policy_call": 40,
+        "policy_call_started_epoch": 1793743262.031372,
+        "started_control": 40
+      }
+    },
+    "QAT_new_teacher_updates": 0,
+    "QAT_old_teacher_updates": {
+      "ordinary": 178,
+      "contact": 178
+    },
+    "formal_SR": null,
+    "native_current_package_unchanged": true,
+    "training_objective_or_source_changed": false,
+    "previous_failed_r3_retained": true,
+    "final32_started": false,
+    "next_action": "After live A2 H5 transaction checkpoints, r4 runs reference/candidate full H10 and resumes float scheduler. Passed proof is hash-transferred by48932, then native fresh-process full MPPI replay waits for the episode lease."
+  },
+  "QAT_CPU_preflight_v195": {
+    "schema": "qawm-repaired400-QAT-CPU-startup-preflight-v195-r2",
+    "phase": "complete",
+    "checkpoint": {
+      "path": "/opt/qawm-contact/round11/rigid-position600-v182/exports/M0/H1/checkpoint.pt",
+      "sha256": "a36d890acbca91f2aff195046cf5457ecffdd4376a9019c70b5362d306f589c1"
+    },
+    "actual_teacher_counts": {
+      "grounding": 0,
+      "H1": 200,
+      "H5": 100,
+      "H10": 100
+    },
+    "registered600_teacher_substituted": false,
+    "profiles": {
+      "FP16": {
+        "passed": true,
+        "validity": [
+          [
+            true
+          ],
+          [
+            true
+          ],
+          [
+            true
+          ],
+          [
+            true
+          ]
+        ],
+        "maximum_position_difference_m": 3.725290298461914e-09,
+        "geometry_valid": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "velocity_valid": [
+          [
+            true
+          ],
+          [
+            true
+          ],
+          [
+            true
+          ],
+          [
+            true
+          ]
+        ]
+      },
+      "W8A8": {
+        "passed": true,
+        "validity": [
+          [
+            true
+          ],
+          [
+            true
+          ],
+          [
+            true
+          ],
+          [
+            true
+          ]
+        ],
+        "maximum_position_difference_m": 1.280568540096283e-07,
+        "geometry_valid": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "velocity_valid": [
+          [
+            true
+          ],
+          [
+            true
+          ],
+          [
+            true
+          ],
+          [
+            true
+          ]
+        ]
+      }
+    },
+    "all_profiles_valid": true,
+    "logical_parameters": {
+      "teacher": 1098888,
+      "student": 1098888
+    },
+    "teacher_and_master_weights_unchanged": true,
+    "actual_optimizer_updates": 0,
+    "CUDA_initialized": false,
+    "physical_solver_type": "RotationalPositionArithmeticHistoryIntegratedContinuousPositionLoadAwareAcceleratedCAD",
+    "quantized_operators": [
+      "graph.node_input.0",
+      "graph.node_input.2",
+      "graph.edge_input.0",
+      "graph.edge_input.2",
+      "graph.node_condition",
+      "graph.edge_condition",
+      "graph.edge_updates.0.0",
+      "graph.edge_updates.0.2",
+      "graph.edge_updates.1.0",
+      "graph.edge_updates.1.2",
+      "graph.messages.0.0",
+      "graph.messages.0.2",
+      "graph.messages.1.0",
+      "graph.messages.1.2",
+      "graph.updates.0.input_linear",
+      "graph.updates.0.hidden_linear",
+      "graph.updates.1.input_linear",
+      "graph.updates.1.hidden_linear",
+      "imagination.input_linear",
+      "imagination.hidden_linear",
+      "contact_head",
+      "event_head.0",
+      "event_head.2",
+      "reward_head.0",
+      "reward_head.2",
+      "uncertainty_head",
+      "residual_head.0",
+      "residual_head.2",
+      "node_prior.input_linear",
+      "node_prior.hidden_linear",
+      "edge_prior.input_linear",
+      "edge_prior.hidden_linear",
+      "measurement_visibility_head",
+      "residual_load_adapter.0",
+      "residual_load_adapter.2"
+    ],
+    "calibration_scope": "One existing B4 H1 training window, CPU engineering audit only; not final600-teacher calibration",
+    "cases": [
+      [
+        "202611040002",
+        17
+      ],
+      [
+        "202611040020",
+        33
+      ],
+      [
+        "202611040006",
+        19
+      ],
+      [
+        "202611040001",
+        11
+      ]
+    ],
+    "source_manifest_sha256": "89c1dbea917929d72b1199c021e0d24ddec79390dbd2d87a7f0faa245ace08eb",
+    "numerical_protocol_sha256": "b338ec7d7b5b11beb440942b08793ded9bd07d3c7db09578bbe2096cc60b8316",
+    "elapsed_s": 54.14320945739746,
+    "date": "2026-11-04T06:11:50.947573+08:00",
+    "goal_status": "active",
+    "turn_classification": "progress",
+    "full_evidence_sha256": "c42d526c4add7a8f24bb9d82eb074d8a7df5c1cf3a9a53dc48d13cb105e24948",
+    "quantized_operator_count": 35,
+    "first_auditor_attempt": "Failed because the read-only auditor installed the instance imagine wrapper before quantization; retained separately. Actual registered QAT already uses the correct order.",
+    "corrected_auditor_order": "restore -> prepare_switchable -> matched_observer, identical to the registered QAT source",
+    "formal600_QAT_actual_updates": 0,
+    "next_action": "Keep float600 training and native development running; immutable600 M0 automatically triggers fresh calibration and paired600 QAT. This 400-update engineering audit does not replace that teacher or its calibration."
+  },
+  "latest_full_chain_and_release_v196": {
+    "schema": "qawm-full-H10-graph-proof-and-release-diagnostics-v196",
+    "date": "2026-11-04T06:20:42.415491+08:00",
+    "goal_status": "active",
+    "turn_classification": "progress",
+    "full_H10_proof": {
+      "schema": "qawm-position-graph-full-H10-GPU-v190-r4",
+      "validity_identical": true,
+      "loss_close": true,
+      "reference_loss": 221.3387908935547,
+      "candidate_loss": 221.3387908935547,
+      "reference_seconds": 45.09070412069559,
+      "candidate_seconds": 43.692861653864384,
+      "fields": {
+        "object_position_m": {
+          "maximum_absolute_error": 0.0,
+          "atol": 1e-10,
+          "rtol": 1e-05,
+          "passed": true,
+          "bitwise_equal": true
+        },
+        "object_velocity_m_s": {
+          "maximum_absolute_error": 0.0,
+          "atol": 1e-08,
+          "rtol": 1e-05,
+          "passed": true,
+          "bitwise_equal": true
+        },
+        "object_quaternion_wxyz": {
+          "maximum_absolute_error": 0.0,
+          "atol": 1e-05,
+          "rtol": 1e-05,
+          "passed": true,
+          "bitwise_equal": true
+        },
+        "object_angular_velocity_rad_s": {
+          "maximum_absolute_error": 0.0,
+          "atol": 1e-05,
+          "rtol": 1e-05,
+          "passed": true,
+          "bitwise_equal": true
+        },
+        "finger_tip_m": {
+          "maximum_absolute_error": 0.0,
+          "atol": 1e-10,
+          "rtol": 1e-05,
+          "passed": true,
+          "bitwise_equal": true
+        },
+        "finger_velocity_m_s": {
+          "maximum_absolute_error": 0.0,
+          "atol": 1e-08,
+          "rtol": 1e-05,
+          "passed": true,
+          "bitwise_equal": true
+        },
+        "contact_probability": {
+          "maximum_absolute_error": 0.0,
+          "atol": 1e-05,
+          "rtol": 1e-05,
+          "passed": true,
+          "bitwise_equal": true
+        }
+      },
+      "all_passed": true,
+      "native_admitted": false,
+      "optimizer_updates": 0,
+      "device_uuid": "GPU-bd40624f-4248-fb1b-e9b1-000ca511251b",
+      "scope": "Fixed training B4 H10 window; contains cold graph construction and capture; not full MPPI latency"
+    },
+    "observed_full_H10_speed_ratio": 1.0319924677377494,
+    "whole_policy_speedup_established": false,
+    "native_deployed": false,
+    "native_qualification": {
+      "pid": 20224,
+      "formal_SR": null,
+      "phase": "waiting_current_episode_shared_GPU_lease",
+      "epoch": 1793744404.9539287
+    },
+    "training_counts": {
+      "A1": {
+        "grounding": 0,
+        "H1": 200,
+        "H5": 103,
+        "H10": 100
+      },
+      "A2": {
+        "grounding": 0,
+        "H1": 200,
+        "H5": 131,
+        "H10": 100
+      },
+      "A3": {
+        "grounding": 0,
+        "H1": 200,
+        "H5": 100,
+        "H10": 100
+      },
+      "M0": {
+        "grounding": 0,
+        "H1": 200,
+        "H5": 133,
+        "H10": 100
+      }
+    },
+    "training_owner": {
+      "state": "S",
+      "command": "/opt/qawm-contact/envs/train/bin/python -u /opt/qawm-contact/round11/rigid-position600-v182/owner.py "
+    },
+    "training_worker": {
+      "state": "R",
+      "command": "/opt/qawm-contact/envs/train/bin/python -u /opt/qawm-contact/round11/rigid-position600-v182/launch.py float /opt/qawm-contact/round11/fixed10-grasp-repaired-v2/entry/train_full_joint.py --model-source /opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference/source --model-source-sha 7bd396b268362556aa4ee292730128de95715b1e2e9a8f60cf77ca8e1cc56021 --runtime /opt/qawm-contact/round11/integrated-release-v7-margin2 --runtime-sha 794f46c9485326fcd61e96a3075dbafc6ddafd028435dbef9316431001393624 --seed 0 --device cuda --gpu 1 --phase joint --horizon 5 --burn-in 3 --variant A1 --output /opt/qawm-contact/round11/rigid-position600-v182/runs/A1/H5 --max-seconds 1200 --development-only --development-updates 200 --development-batch 4 --resume /opt/qawm-contact/round11/rigid-position600-v182/runs/A1/H1/checkpoint.pt --variant-source /opt/qawm-contact/round11/fixed10-grasp-repaired-v2/ablation_variants.py --variant-sha 8f8b3f0aac880178d3e1d8387c9babb322502df051ea3725b2a7bc9a1975070f --dataset /opt/qawm-contact/round11/full-task-fixed10-matched-v1/dataset/manifest.json --dataset-sha 709d58e5bc6ff041223facf1d8eeebd34ece815b47a8aa676f0f86044893e7e3 --labels /opt/qawm-contact/round11/full-task-fixed10-matched-v1/labels/manifest.json --labels-sha aede0f7f2876c3b4dc3cb0deeaacc4ed3a31745b9dd0f5f96dbc2f2b33f54582 --quality /opt/qawm-contact/round11/full-task-fixed10-matched-v1/dataset/transition-quality-mask.json --quality-sha 01cfcbe5aa92261adc211cf8142b1142a793d91acab75fcd94c6fe01057510ee --events /opt/qawm-contact/round11/full-task-fixed10-matched-v1/events/manifest.json --events-sha b9e695bb0dc5e8b5b7552fd31178a89c544cb87649acc2743fbf59f1032a7e53 "
+    },
+    "training_snapshot_epoch": 1793744411.1019278,
+    "native_current": {
+      "epoch": 1793744411.3155844,
+      "active": {
+        "phase": "learned_model_closed_loop_running",
+        "pid": 48517,
+        "worker_pid": 18390,
+        "job": "M0-rigid-position-v186-development-H1",
+        "variant": "M0",
+        "split": "development",
+        "seed": 2026112102,
+        "error": null
+      },
+      "current": {
+        "scope": "fixed10_paired_development",
+        "phase": "full_learned_policy_running",
+        "PID": 18390,
+        "SDK_started": true,
+        "executed_controls": 77,
+        "formal_SR": null,
+        "formal_qualification": false,
+        "optimizer_updates": 0,
+        "plan_sha256": "11183ddb29358e057aa2412d9757ceeab037ededfc546bfa1df4eac10c71dd9f",
+        "episode_seed": 2026112102,
+        "updated_epoch": 1793744381.670821,
+        "SDK_start_requested": true,
+        "started_policy_call": 77,
+        "policy_call_started_epoch": 1793744381.6708152,
+        "started_control": 77
+      },
+      "episode_directory": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-rigid-position-v186-development-H1/seed2026112102"
+    },
+    "QAT_new_teacher_actual_updates": 0,
+    "QAT_old_teacher_updates": {
+      "ordinary": 178,
+      "contact": 178
+    },
+    "release_diagnostics": {
+      "seed": 2026112102,
+      "model": "immutable repaired400 M0",
+      "episode_still_running": true,
+      "comparison_controls": [
+        {
+          "control": "69",
+          "posterior_position_error_um": "9.365595819994729",
+          "posterior_XY_error_um": "4.296964599985479",
+          "posterior_abs_Z_error_um": "8.321687346324325",
+          "one_step_position_error_um": "9.522938538143874",
+          "one_step_XY_error_um": "4.52238996582075",
+          "one_step_abs_Z_error_um": "8.380593499168754",
+          "posterior_raw_orientation_error_deg": "14.090742119507386",
+          "one_step_raw_orientation_error_deg": "14.49174927435584",
+          "posterior_cube_orientation_error_deg": "14.09074211950743",
+          "one_step_cube_orientation_error_deg": "14.491749274355794",
+          "current_diagnostic_sha256": "ebab719dace639da31025d7e2424539a98a0d21b49c1b5f0d4198ecd1a9ae58b",
+          "next_diagnostic_sha256": "8c215d17985220d3326f71483bf5d10701b1ec3ff19d713b12ac7dd593c42330",
+          "geometric_belief_valid": "True",
+          "planned_horizon": "5",
+          "validated_sequence_matches": "1",
+          "capture_sha256": "62d9e41f20a537909b2d0dced780f75dfa4a95f572084431e8474612092f90b2"
+        },
+        {
+          "control": "70",
+          "posterior_position_error_um": "9.489545407559184",
+          "posterior_XY_error_um": "3.951648723445804",
+          "posterior_abs_Z_error_um": "8.62762681208551",
+          "one_step_position_error_um": "40.09959029868396",
+          "one_step_XY_error_um": "9.048789202395467",
+          "one_step_abs_Z_error_um": "39.06528581865132",
+          "posterior_raw_orientation_error_deg": "14.511176567015486",
+          "one_step_raw_orientation_error_deg": "29.392916465485882",
+          "posterior_cube_orientation_error_deg": "14.511176567015454",
+          "one_step_cube_orientation_error_deg": "29.392916465485865",
+          "current_diagnostic_sha256": "8c215d17985220d3326f71483bf5d10701b1ec3ff19d713b12ac7dd593c42330",
+          "next_diagnostic_sha256": "60967767a9f6ed4e1bd1a76b801292cf33f54c4cbf3b441d89ad56f18891a296",
+          "geometric_belief_valid": "True",
+          "planned_horizon": "5",
+          "validated_sequence_matches": "1",
+          "capture_sha256": "0c8b3a5c79263356d821341931d40dd6c3ec0f4fef8b7626b6ce327437a5f930"
+        },
+        {
+          "control": "71",
+          "posterior_position_error_um": "13.47891542140592",
+          "posterior_XY_error_um": "7.070986850218527",
+          "posterior_abs_Z_error_um": "11.475291103124619",
+          "one_step_position_error_um": "26.788610661913115",
+          "one_step_XY_error_um": "26.788610646720116",
+          "one_step_abs_Z_error_um": "0.0009022187441587448",
+          "posterior_raw_orientation_error_deg": "29.377868139316416",
+          "one_step_raw_orientation_error_deg": "8.127982924773688",
+          "posterior_cube_orientation_error_deg": "29.377868139316377",
+          "one_step_cube_orientation_error_deg": "8.127982924773441",
+          "current_diagnostic_sha256": "60967767a9f6ed4e1bd1a76b801292cf33f54c4cbf3b441d89ad56f18891a296",
+          "next_diagnostic_sha256": "3614ea68e968c3f4a28402c0063fffcc8f67b95651362aec18f2a71364fce9b8",
+          "geometric_belief_valid": "True",
+          "planned_horizon": "5",
+          "validated_sequence_matches": "1",
+          "capture_sha256": "937cc90ac6b8d90cea7f58f3244f948a58d3aef036838d217cfae6b2c5b87a5d"
+        },
+        {
+          "control": "72",
+          "posterior_position_error_um": "3.5890669494650385",
+          "posterior_XY_error_um": "1.2334606763364362",
+          "posterior_abs_Z_error_um": "3.3704563975334167",
+          "one_step_position_error_um": "1.285396489414733",
+          "one_step_XY_error_um": "1.2853961727813947",
+          "one_step_abs_Z_error_um": "0.0009022187441587448",
+          "posterior_raw_orientation_error_deg": "8.13714026347451",
+          "one_step_raw_orientation_error_deg": "8.131144847037797",
+          "posterior_cube_orientation_error_deg": "8.13714026347453",
+          "one_step_cube_orientation_error_deg": "8.131144847037758",
+          "current_diagnostic_sha256": "3614ea68e968c3f4a28402c0063fffcc8f67b95651362aec18f2a71364fce9b8",
+          "next_diagnostic_sha256": "36a4243cd9940c57e42b172ebab0c9ae9eb4514a0aa81e2352f41fc4058d995c",
+          "geometric_belief_valid": "True",
+          "planned_horizon": "5",
+          "validated_sequence_matches": "1",
+          "capture_sha256": "ed58b8ea57d7f7e57c350cb2d49f7cbba36fb360a77887bb091cee9db76d9074"
+        }
+      ],
+      "interpretation": "A release-stage prediction discrepancy exists: at control70 next-Z error39.07um, at control71 next-XY error26.79um. This is not solely an RGB completion-monitor artifact. Perception, contact mode and physical transition contributions are not yet isolated.",
+      "ground_truth": "Separate offline labels only; no training input, planner input, or live stopping change",
+      "prospective_action": "Keep the current episode and uniform600 training intact. Reassess release predictions with the fixed600 checkpoint before changing any matched training recipe or task cost."
+    },
+    "final32_started": false,
+    "formal_SR": null,
+    "next_actions": [
+      "Finish current development episode and preserve its complete outcome.",
+      "Native owner20224 runs sequential reference/candidate whole-MPPI replay after the episode releases the GPU; admit only an equivalent useful acceleration.",
+      "Continue uniform600 float training; new600 M0 triggers fresh calibrated paired600 QAT automatically.",
+      "Freeze runtime/checkpoints before publishing the new32-seed common-condition final cohort."
+    ]
+  },
+  "latest_repaired_development_results": {
+    "checkpoint_sha256": "a36d890acbca91f2aff195046cf5457ecffdd4376a9019c70b5362d306f589c1",
+    "actual_training_updates": 400,
+    "completed_episodes": 2,
+    "successes": 2,
+    "outcomes": [
+      {
+        "job": "M0-rigid-position-v186-development-H1",
+        "seed": 2026112101,
+        "success": true,
+        "controls": 77,
+        "outcome": "success",
+        "task_controls": 67,
+        "observation_controls": 10
+      },
+      {
+        "job": "M0-rigid-position-v186-development-H1",
+        "seed": 2026112102,
+        "success": true,
+        "controls": 136,
+        "outcome": "success",
+        "task_controls": 126,
+        "observation_controls": 10
+      }
+    ],
+    "final_test_evidence": false,
+    "second_episode_wall_seconds": 4951.688328506978,
+    "release_error_interpretation": "The second episode recovered after the recorded release-stage error and ultimately succeeded at126 task controls plus10 stable controls; the observed prediction mismatch remains a development finding."
+  },
+  "latest_whole_MPPI_speed_qualification": {
+    "passed": true,
+    "tested_histories": 3,
+    "actual_actions_executed": 0,
+    "comparisons": [
+      {
+        "frame": 0,
+        "passed": true,
+        "action_max_difference": 0.0,
+        "reference_policy_seconds": 66.87747109303018,
+        "candidate_policy_seconds": 65.95073643903015
+      },
+      {
+        "frame": 30,
+        "passed": true,
+        "action_max_difference": 0.0,
+        "reference_policy_seconds": 11.44314436800778,
+        "candidate_policy_seconds": 11.006098889978603
+      },
+      {
+        "frame": 62,
+        "passed": true,
+        "action_max_difference": 0.0,
+        "reference_policy_seconds": 39.61878208298003,
+        "candidate_policy_seconds": 35.745323961018585
+      }
+    ],
+    "native_deployed": false,
+    "scope": "Three prerecorded development histories, reset sampler; first call includes reference calibration. No formal latency or closed-loop SR claim",
+    "formal_latency_claim": false
+  },
+  "automatic_final_evaluation_publisher": {
+    "phase": "user_stopped_superseded_by_current520_evaluation",
+    "previous_pid": 25018
+  },
+  "user_training_stop_v199": {
+    "date": "2026-11-04T09:50:16.525115+08:00",
+    "request": "Stop training now; freeze current full main model and run independent formal evaluation",
+    "all_float_and_QAT_training_paused": true,
+    "training_processes_verified_absent": true,
+    "actual_phase_updates": {
+      "grounding": 0,
+      "H1": 200,
+      "H5": 200,
+      "H10": 120
+    },
+    "actual_main_updates": 520,
+    "checkpoint_sha256": "e7cf453c8c478422b209a03980f067874726da18105f4a13ad90217a110ec6f8",
+    "do_not_resume_training_without_user_resuming": true,
+    "old600_QAT_and_publisher_queues_stopped": true,
+    "fresh_main_test_in_preparation": false,
+    "independent_test_published": true,
+    "evaluation_job": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v199-final_test-H10",
+    "publication": {
+      "phase": "frozen520_formal_cohort_published",
+      "job": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v199-final_test-H10",
+      "plan_sha256": "eeb045fc6b88fb9a858e7e13fe7c361c3323544c37ec4272e50058bcd5004c4d",
+      "package": {
+        "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-frozen-current-v199",
+        "sha256": "6e5787d847a08b7a3105c11c975bc4f744076e6b720dcd89ed4152f38a83d14e"
+      },
+      "actual_phase_updates": {
+        "grounding": 0,
+        "H1": 200,
+        "H5": 200,
+        "H10": 120
+      },
+      "assigned_episodes": 32,
+      "formal_SR": null,
+      "SDK_started_by_publisher": false,
+      "epoch": 1793757104.5181692
+    },
+    "current": {
+      "epoch": 1793762783.797423,
+      "job": "M0-frozen-current-v199-final_test-H10",
+      "assigned": 32,
+      "completed": 0,
+      "successes": 0,
+      "attempts": [],
+      "complete_cohort_SR": null,
+      "active": {
+        "phase": "learned_model_closed_loop_running",
+        "job": "M0-frozen-current-v199-final_test-H10",
+        "seed": 2026114601,
+        "worker_pid": 26225
+      },
+      "owner_process": {
+        "state": "S",
+        "command": "/opt/data/private/qawm_assembly/envs/isaac-glibc235/bin/python -u /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/fixed10_native_evaluation_owner_public_stop_v128.py "
+      },
+      "worker_process": {
+        "state": "R",
+        "command": "/opt/data/private/qawm_assembly/envs/isaac-glibc235/bin/python -u /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-frozen-current-v199/run_diagnostic_native.py --plan /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v199-final_test-H10/plan.json --output /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v199-final_test-H10/seed2026114601 --seed 2026114601 --execute "
+      },
+      "current": {
+        "scope": "fixed10_paired_final_test",
+        "phase": "full_learned_policy_running",
+        "PID": 26225,
+        "SDK_started": true,
+        "executed_controls": 106,
+        "formal_SR": null,
+        "formal_qualification": false,
+        "optimizer_updates": 0,
+        "plan_sha256": "eeb045fc6b88fb9a858e7e13fe7c361c3323544c37ec4272e50058bcd5004c4d",
+        "episode_seed": 2026114601,
+        "updated_epoch": 1793762761.5240054,
+        "SDK_start_requested": true,
+        "started_policy_call": 106,
+        "policy_call_started_epoch": 1793762761.5240011,
+        "started_control": 106
+      },
+      "technical_repair": null,
+      "current_seed_status": {
+        "scope": "fixed10_paired_final_test",
+        "phase": "full_learned_policy_running",
+        "PID": 26225,
+        "SDK_started": true,
+        "executed_controls": 106,
+        "formal_SR": null,
+        "formal_qualification": false,
+        "optimizer_updates": 0,
+        "plan_sha256": "eeb045fc6b88fb9a858e7e13fe7c361c3323544c37ec4272e50058bcd5004c4d",
+        "episode_seed": 2026114601,
+        "updated_epoch": 1793762761.5240054,
+        "SDK_start_requested": true,
+        "started_policy_call": 106,
+        "policy_call_started_epoch": 1793762761.5240011,
+        "started_control": 106
+      },
+      "latest_call": {
+        "index": 105,
+        "action": [
+          -0.06771489977836609,
+          0.22355875372886658,
+          -0.2361566424369812,
+          -0.016449367627501488,
+          -0.02038920298218727
+        ],
+        "failed": null,
+        "error": null
+      },
+      "latest_timing": {
+        "policy_ms": 92205.57905000169,
+        "observe_ms": 80.26603795588017,
+        "planning_ms": 92125.31301204581,
+        "first_in_episode": false,
+        "batch": 1,
+        "scope": "CUDA-synchronized permitted GPU-ready input to GPU-ready learned-MPPI action; excludes bridge/sim/storage/H2D",
+        "budget": {
+          "horizon": 5,
+          "candidates": 16,
+          "iterations": 1,
+          "noise_std": 0.35,
+          "temperature": 1.0,
+          "discount": 0.99,
+          "profile": "FP32"
+        },
+        "device": "cuda:0",
+        "deadline_ms": 100,
+        "deadline_missed": true,
+        "call_succeeded": true,
+        "development_only": true,
+        "first_only_declared_stationary_reset_prior": false,
+        "later_missing_velocity_zero_filled": false,
+        "executor_agreement_preflight_included": false,
+        "nominal_budget": {
+          "horizon": 5,
+          "candidates": 16,
+          "iterations": 1,
+          "noise_std": 0.35,
+          "temperature": 1.0,
+          "discount": 0.99,
+          "profile": "FP32"
+        },
+        "budget_allocation": {
+          "schema": "qawm-public-belief-development-budget-v140",
+          "settings": {
+            "default_horizon": 5,
+            "transport_horizon": 3,
+            "minimum_lift_m": 5e-06,
+            "maximum_finger_gap_m": 2e-06,
+            "minimum_target_distance_m": 2.5e-05
+          },
+          "source_sha256": "60a78ef5e5d976f29268f02b4236de2716380f6524f2c691260c5d36075f5e1d",
+          "learned_or_PPO_allocator": false,
+          "all_NN_and_physical_modules_retained": true,
+          "task_actions_or_candidates_overridden": false,
+          "hidden_simulator_input": false,
+          "common_all_float_ablation_and_precision_profiles": true,
+          "selected_horizon": 5,
+          "nominal_budget": {
+            "horizon": 5,
+            "candidates": 16,
+            "iterations": 1,
+            "noise_std": 0.35,
+            "temperature": 1.0,
+            "discount": 0.99,
+            "profile": "FP32"
+          },
+          "selected_budget": {
+            "horizon": 5,
+            "candidates": 16,
+            "iterations": 1,
+            "noise_std": 0.35,
+            "temperature": 1.0,
+            "discount": 0.99,
+            "profile": "FP32"
+          },
+          "estimated_gaps_m": [
+            [
+              1.3350987501326017e-05,
+              1.1237483704462647e-05,
+              6.539892638102174e-06
+            ]
+          ],
+          "visually_estimated_xy_distance_m": [
+            9.589936234988272e-05
+          ]
+        }
+      }
+    }
+  },
+  "latest_current520_evaluation_observation": {
+    "job": "M0-frozen-current-v211-final_test-H10",
+    "completed": 1,
+    "raw_successes": 0,
+    "SR": null,
+    "current_seed": 2026114602,
+    "worker_pid": 33225,
+    "executed_controls": 23,
+    "first_error": "CUDA out of memory at planning call40"
+  },
+  "active_optimization_v201": {
+    "schema": "qawm-selective-refinement-and-cache-progress-v205",
+    "date": "2026-11-04T13:07:46.150760+08:00",
+    "user_request": "Implement selective failed-row fine integration and reduce repeated contact computation/synchronization",
+    "training_and_QAT_user_paused": true,
+    "optimizer_updates": 0,
+    "architecture_parameters": 1098888,
+    "checkpoint_sha256": "e7cf453c8c478422b209a03980f067874726da18105f4a13ad90217a110ec6f8",
+    "selected_coarse_s": 0.002,
+    "fine_s": 0.0005,
+    "candidates": 16,
+    "qualified_exact_changes": [
+      "QP constant cache",
+      "rowwise KKT certified termination",
+      "fused scalar conjunctions",
+      "cached selector functions and policies",
+      "selector decision and diagnostics share one host transfer instead of3",
+      "coarse feasibility copied once for branch/counters"
+    ],
+    "subgroup_candidate": {
+      "implemented": true,
+      "native_formal_enabled": false,
+      "strict_intermediate_failed_cases": 2,
+      "total_retry_inputs": 5,
+      "coarse_accepted_rows_bitwise_retained": true,
+      "feasibility_flags_unchanged": true,
+      "first_divergence": "Position projection uses batch-global SQP stop/fallback decisions; subgroup first projection differs before residual callback. Precise source remains under investigation.",
+      "max_valid_retry_position_difference_m": 1.4901161193847656e-08,
+      "strict_gate_not_relaxed": true
+    },
+    "native_v203": {
+      "all_three_full_MPPI_queries_actions_sequences_scores_ranks_identical": true,
+      "physics_fine_retries": 0,
+      "not_a_selective_branch_admission": true,
+      "steady_planning_reference_s": [
+        14.742710261,
+        27.61604374
+      ],
+      "steady_rowwise_s": [
+        14.436190314,
+        27.150325187
+      ],
+      "steady_selective_candidate_s": [
+        14.023449563,
+        27.265831179
+      ],
+      "scope": "Development replay single sequential run, not standalone publication benchmark or real time"
+    },
+    "GPU_R5": {
+      "all_five_retry_inputs_passed": true,
+      "full_solver_and_learned_residual_retained": true,
+      "retries": 3,
+      "proof": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\selective-refinement-v201\\GPU_ROWWISE_CACHED_COMPARISON_R5.json"
+    },
+    "harness_repairs": [
+      "R4 mode list incorrectly routed rowwise_cached to selective adapter; R4 preserved as failed; R5 explicit receipt assertion and correct branch passed",
+      "v202 replay attempted unregistered development reset; v203 uses registered constructor identifier with development RGB inputs and explicitly seeded sampler",
+      "Prepared package verification initially invoked systemPython3.8, then finalized using declared3.11 interpreter without source rewrite",
+      "Owned waiting activation process replaced to fix duplicate epoch metadata keyword before eligibility switch",
+      "Native v205 first postprocessing required checkpoint path dictionaries equal despite deliberate byte-identical copy. Original failed owner/log preserved; content SHA and actual file bytes verified, all original numerical gates recomputed unchanged in finalize_comparison_v205.py."
+    ],
+    "interrupted_formal_trial": {
+      "job": "M0-frozen-current-v199-final_test-H10",
+      "seed": 2026114601,
+      "executed_controls": 161,
+      "phase": "storage_EIO_technical_abort",
+      "task_SR": null,
+      "records_preserved": true
+    },
+    "storage_repair": {
+      "rename_verification_stat_EIO_stays_in_bounded_retry": true,
+      "injected_fault_tests_Windows_and_native_Linux_passed": 2,
+      "neural_or_metric_change": false
+    },
+    "prepared_v205": {
+      "phase": "prepared_not_activated",
+      "package": {
+        "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-runtime-cache-v205",
+        "sha256": "b4032a695433b45025a1bb1e972d8ea97f241e50a1d7cad709d21199dfcfd55e"
+      },
+      "job": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v205-final_test-H10",
+      "plan": {
+        "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v205-final_test-H10/plan.json",
+        "sha256": "881444c610faa54eb7fc87677f75f019213f4b700967eceac7d91afc91e3430b"
+      },
+      "original_attempt_preserved": true,
+      "selective_fine_enabled": false,
+      "training_updates": 0,
+      "SDK_started": false,
+      "preparation_validation_python": "3.11; system3.8 cannot verify Path.is_relative_to"
+    },
+    "native_final_qualifier": {
+      "complete": true,
+      "all_passed": true,
+      "proof": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\selective-refinement-v201\\NATIVE_CACHE_COMPARISON_V205.json",
+      "checkpoint_SHA_same": true,
+      "input_history_SHA_same": true,
+      "action_and_sequence_difference": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "score_difference": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "intermediate_native_fine_branch_covered": false,
+      "timing_scope": "Recorded development history single sequential replay; no stable whole-loop speedup established",
+      "steady_reference_planning_s": [
+        14.742710261023603,
+        27.616043739952147
+      ],
+      "steady_candidate_planning_s": [
+        14.688337503990624,
+        28.133508244005498
+      ]
+    },
+    "activation_owner": {
+      "completed": true,
+      "entry": "activate_qualified_v205_r3.py",
+      "old_waiters_preserved": true,
+      "training_not_resumed": true
+    },
+    "activation": {
+      "phase": "qualified_runtime_activated",
+      "job": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v205-final_test-H10",
+      "package": {
+        "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-runtime-cache-v205",
+        "sha256": "b4032a695433b45025a1bb1e972d8ea97f241e50a1d7cad709d21199dfcfd55e"
+      },
+      "checkpoint": {
+        "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v205-final_test-H10/checkpoint.pt",
+        "sha256": "e7cf453c8c478422b209a03980f067874726da18105f4a13ad90217a110ec6f8"
+      },
+      "selective_fine_enabled": false,
+      "training_resumed": false,
+      "epoch": 1793767651.096617
+    },
+    "current_evaluation": {
+      "job": "M0-frozen-current-v205-final_test-H10",
+      "active": {
+        "phase": "learned_model_closed_loop_running",
+        "job": "M0-frozen-current-v205-final_test-H10",
+        "seed": 2026114601,
+        "worker_pid": 29063
+      },
+      "current_seed_status": {
+        "scope": "fixed10_paired_final_test",
+        "phase": "initializing_native_scene",
+        "PID": 29063,
+        "SDK_started": false,
+        "executed_controls": 0,
+        "formal_SR": null,
+        "formal_qualification": false,
+        "optimizer_updates": 0,
+        "plan_sha256": "881444c610faa54eb7fc87677f75f019213f4b700967eceac7d91afc91e3430b",
+        "episode_seed": 2026114601,
+        "updated_epoch": 1793767675.0196345,
+        "SDK_start_requested": true
+      },
+      "assigned": 32,
+      "completed": 0,
+      "SR": null
+    },
+    "pending_user_requested_work": [
+      "Selective adapter is implemented; original deployment strict gate still fails only on a rejected-candidate diagnostic impulse. Do not present it as admitted to formal v205.",
+      "Padding NN/geometry fixes the dominant batch-shape discrepancy; preserved old projection output state comparisons now all match strict tolerances on5 inputs. Full formal behavior/generalization beyond these fixtures is not established.",
+      "Selective batching has no demonstrated wall-clock benefit; preserving geometry batch shape adds overhead. Current deployed cache/metadata changes likewise have not demonstrated a stable overall speedup. Further work should target the200-microstep fine loop and repeated small solver launches, without suppressing validity checks or changing success labels."
+    ],
+    "additional_selective_development": {
+      "R6": {
+        "phase": "harness_shape_error_preserved",
+        "reason": "Full-support constraints are2finger+8support+2bounds=12;13 is an allowed maximum, not the actual active-mask width"
+      },
+      "R7": {
+        "per_row_stopping_and_fallback_implemented": true,
+        "all_flags_matched": true,
+        "strict_subgroup_gate_passed": false,
+        "native_deployed": false
+      },
+      "R9": {
+        "geometry_keeps_original_batch_shape": true,
+        "contact_integration_uses_only_failed_subset": true,
+        "NN_callback_keeps_original_batch_shape": true,
+        "all_five_retry_inputs_passed_against_independent_position_reference": true,
+        "reference_is_new_development_numerical_executor": true,
+        "not_an_original_deployment_admission": true,
+        "native_deployed": false
+      },
+      "R10": {
+        "old_deployed_position_algorithm_retained": true,
+        "geometry_padding_plus_failed_subset": true,
+        "all_five_state_and_feasibility_comparisons_match": true,
+        "original_strict_gate_passed": false,
+        "remaining_mismatch": "One rejected candidate control-impulse diagnostic differs by9.83e-17Ns. Raw discrepancy preserved; no change to rejected flag.",
+        "no_measured_speedup": true,
+        "native_deployed": false
+      },
+      "actual_source_files": [
+        "selective_refinement_v209.py",
+        "position_independent_v207.py",
+        "compare_physics_r10.py"
+      ],
+      "no_neural_architecture_or_weight_change": true,
+      "new_training_or_QAT_updates": 0
+    },
+    "stage_profile_v208": {
+      "scope": "Single fixed development transition on A100 GPU1 with event boundaries; diagnostic, not native full-policy or paper latency",
+      "total_s": 75.83646280318499,
+      "coarse_s": 12.8922333984375,
+      "fine_s": 62.94012890625,
+      "coarse_rows": 16,
+      "coarse_failed_rows": 2,
+      "coarse_steps": 50,
+      "fine_steps": 200,
+      "fine_fraction_of_stage_time": 0.829990349678971
+    }
+  },
+  "user_selective_formal_v211": {
+    "schema": "qawm-user-selective-formal-v211",
+    "date": "2026-11-04T13:20:18.234652+08:00",
+    "user_request": "那把按需精算接入正式评测，然后启动评测",
+    "activation": {
+      "phase": "selective_evaluation_activated",
+      "job": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v211-final_test-H10",
+      "package": {
+        "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-selective-runtime-v211",
+        "sha256": "8ad4a8575d8597864cf6139a97ea5aa55e1c25c0dfd35366c03d7ca99412d5b1"
+      },
+      "checkpoint": {
+        "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v211-final_test-H10/checkpoint.pt",
+        "sha256": "e7cf453c8c478422b209a03980f067874726da18105f4a13ad90217a110ec6f8"
+      },
+      "selective_fine_enabled": true,
+      "training_resumed": false,
+      "epoch": 1793769292.2816868
+    },
+    "prepared": {
+      "phase": "selective_package_prepared",
+      "package": {
+        "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-selective-runtime-v211",
+        "sha256": "8ad4a8575d8597864cf6139a97ea5aa55e1c25c0dfd35366c03d7ca99412d5b1"
+      },
+      "job": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v211-final_test-H10",
+      "plan": {
+        "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v211-final_test-H10/plan.json",
+        "sha256": "4c6f2143145f60a7deb096713ae9ac4c1b5f3380aa85d5a3fe6e09b3ccb737d9"
+      },
+      "checkpoint": {
+        "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v211-final_test-H10/checkpoint.pt",
+        "sha256": "e7cf453c8c478422b209a03980f067874726da18105f4a13ad90217a110ec6f8"
+      },
+      "selective_fine_enabled": true,
+      "training_resumed": false,
+      "SDK_started": false
+    },
+    "previous_attempt": {
+      "schema": "qawm-user-runtime-switch-v211",
+      "epoch": 1793769291.7666075,
+      "reason": "User explicitly requested selective integration in formal evaluation and to start it now.",
+      "previous_job": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v205-final_test-H10",
+      "next_job": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v211-final_test-H10",
+      "worker_pid": 29063,
+      "pre_switch_process": {
+        "command": "/opt/data/private/qawm_assembly/envs/isaac-glibc235/bin/python -u /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-runtime-cache-v205/run_diagnostic_native.py --plan /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v205-final_test-H10/plan.json --output /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v205-final_test-H10/seed2026114601 --seed 2026114601 --execute ",
+        "state": "R",
+        "start": "28760871"
+      },
+      "pre_switch_status": {
+        "scope": "fixed10_paired_final_test",
+        "phase": "full_learned_policy_running",
+        "PID": 29063,
+        "SDK_started": true,
+        "executed_controls": 49,
+        "formal_SR": null,
+        "formal_qualification": false,
+        "optimizer_updates": 0,
+        "plan_sha256": "881444c610faa54eb7fc87677f75f019213f4b700967eceac7d91afc91e3430b",
+        "episode_seed": 2026114601,
+        "updated_epoch": 1793769275.3755822,
+        "SDK_start_requested": true,
+        "started_policy_call": 49,
+        "policy_call_started_epoch": 1793769275.3755774,
+        "started_control": 49
+      },
+      "policy": "Preserve all raw observations/actions and completed outcomes. An unfinished user-cancelled attempt is not a completed task-SR result. Separate version results; no task failures are removed.",
+      "checkpoint_unchanged": true,
+      "training_resumed": false
+    },
+    "training_and_QAT_paused": true,
+    "new_optimizer_updates": 0,
+    "full_architecture_parameters": 1098888,
+    "full_architecture_retained": true,
+    "search_budget": {
+      "candidates": 16,
+      "iterations": 1,
+      "allocator_horizons": [
+        3,
+        5
+      ]
+    },
+    "termination": {
+      "timeout_controls": 300,
+      "xy_tolerance_m": 1e-05,
+      "tool_clearance_m": 2e-05,
+      "stable_observation_s": 1
+    },
+    "selective": {
+      "enabled": true,
+      "NN_and_geometry_keep_original_batch": true,
+      "contact_fine_solve_only_coarse_failed_rows": true,
+      "all_constraints_retained": true,
+      "cached_selector_metadata_retained": true,
+      "coarse_accepted_rows_retained": true,
+      "regime_mismatch_full_batch_fallback": true
+    },
+    "validation": {
+      "all_five_development_state_comparisons_and_masks_match": true,
+      "original_aggregate_impulse_gate_passed": false,
+      "rejected_candidate_diagnostic_difference_Ns": 9.830706737480772e-17,
+      "raw_discrepancy_preserved": true,
+      "wall_clock_speedup_not_established": true
+    },
+    "registration": {
+      "assigned": 32,
+      "same_frozen_weights_and_preregistered_seeds": true,
+      "first_reset_previously_partially_executed": true,
+      "old_and_new_runtime_results_separate": true,
+      "no_test_based_weight_reselection": true
+    },
+    "latest": {
+      "status": {
+        "scope": "fixed10_paired_final_test",
+        "phase": "full_learned_policy_running",
+        "PID": 29905,
+        "SDK_started": true,
+        "executed_controls": 5,
+        "formal_SR": null,
+        "formal_qualification": false,
+        "optimizer_updates": 0,
+        "plan_sha256": "4c6f2143145f60a7deb096713ae9ac4c1b5f3380aa85d5a3fe6e09b3ccb737d9",
+        "episode_seed": 2026114601,
+        "updated_epoch": 1793769572.3216562,
+        "SDK_start_requested": true,
+        "started_policy_call": 5,
+        "policy_call_started_epoch": 1793769572.321654,
+        "started_control": 5
+      },
+      "worker_pid": 29905,
+      "latest_call": 4,
+      "runtime": {
+        "enabled": true,
+        "implementation_sha256": "05e118048d656e14d9ad3fc99de147056b87826938724711e1129e21ffd97e88",
+        "schema": "qawm-selective-refinement-v211",
+        "keeps_full_architecture": true,
+        "original_aggregate_diagnostic_gate_passed": false
+      },
+      "stats": {
+        "schema": "qawm-selective-refinement-v211",
+        "controls": 50,
+        "retries": 0,
+        "accepted_coarse_rows": 425,
+        "refined_rows": 0,
+        "coarse_row_microsteps": 21250,
+        "fine_row_microsteps": 0,
+        "full_batch_fine_row_microsteps_avoided": 0,
+        "mode_fallbacks": 0,
+        "selector_metadata_host_copies_per_attempt": 1
+      },
+      "completed": 0,
+      "SR": null
+    },
+    "code_sha256": "05e118048d656e14d9ad3fc99de147056b87826938724711e1129e21ffd97e88",
+    "startup_verified": {
+      "actual_policy_actions_executed": 5,
+      "selective_enabled_in_actual_returned_record": true,
+      "actual_adaptive_schema": "qawm-selective-refinement-v211",
+      "coarse_transition_calls": 50,
+      "fine_retries": 0,
+      "logical_and_resident_parameters": 1098888,
+      "checkpoint_unchanged": true,
+      "optimizer_updates": 0,
+      "first_plan_admission_passed_before_execution": true,
+      "completed_trials": 0,
+      "SR": null
+    },
+    "latest_status_update": {
+      "date": "2026-11-04T13:29:51.661348+08:00",
+      "job": "M0-frozen-current-v211-final_test-H10",
+      "worker_pid": 29905,
+      "worker_live": true,
+      "assigned": 32,
+      "completed": 0,
+      "SR": null,
+      "executed_controls": 24,
+      "selective_counters": {
+        "schema": "qawm-selective-refinement-v211",
+        "controls": 240,
+        "retries": 5,
+        "accepted_coarse_rows": 2035,
+        "refined_rows": 5,
+        "coarse_row_microsteps": 102000,
+        "fine_row_microsteps": 1000,
+        "full_batch_fine_row_microsteps_avoided": 15000,
+        "mode_fallbacks": 0
+      },
+      "last_retry_examples": [
+        {
+          "coarse_feasible": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "coarse_microsteps": 50,
+          "retry": true,
+          "refined_indices": [
+            8
+          ],
+          "fine_batch_size": 1,
+          "fine_microsteps": 200,
+          "full_batch_mode_fallback": false
+        },
+        {
+          "coarse_feasible": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "coarse_microsteps": 50,
+          "retry": true,
+          "refined_indices": [
+            2
+          ],
+          "fine_batch_size": 1,
+          "fine_microsteps": 200,
+          "full_batch_mode_fallback": false
+        }
+      ],
+      "public_completion": {
+        "control": 24,
+        "valid": true,
+        "eligible": false,
+        "trigger": false,
+        "input": "Same-frame dualRGB, optical calibration, declared support/CAD and robot telemetry only",
+        "private_diagnostics_or_policy_prediction_used": false,
+        "estimated_object_position_m": [
+          0.0038747438114043633,
+          4.331966095747321e-06,
+          0.0003569949831506441
+        ],
+        "RGB_target_position_m": [
+          0.0039876201023916575,
+          -1.0991033692915861e-08,
+          0.0003552771074231714
+        ],
+        "estimated_xy_error_m": 0.00011295980853240001,
+        "estimated_bottom_gap_m": -7.147689618622743e-07,
+        "conservative_tool_clearance_m": -1.8214604378308673e-05,
+        "peak_observed_public_lift_m": 0.0,
+        "consecutive_public_confirmations": 0,
+        "RGB_fit": {
+          "measured": true,
+          "box_RMS_px": 0.8789528118240312,
+          "triangulation": {
+            "ray_angle_deg": 54.616796202499835,
+            "ray_condition": 4.7510699867130715
+          }
+        },
+        "monitor_ms": 53.65551699651405
+      },
+      "training_and_QAT_paused": true,
+      "new_error": null,
+      "wall_clock_speedup_not_established": true
+    }
+  },
+  "first_selective_trial_runtime_failure_v211": {
+    "date": "2026-11-04T14:03:20.633793+08:00",
+    "first_trial": {
+      "episode_seed": 2026114601,
+      "success": false,
+      "outcome": "planning_or_perception_failure",
+      "executed_controls": 40,
+      "actual_status": {
+        "scope": "fixed10_paired_final_test",
+        "phase": "complete_diagnostic_attempt",
+        "PID": 29905,
+        "SDK_started": true,
+        "executed_controls": 40,
+        "formal_SR": null,
+        "formal_qualification": false,
+        "optimizer_updates": 0,
+        "plan_sha256": "4c6f2143145f60a7deb096713ae9ac4c1b5f3380aa85d5a3fe6e09b3ccb737d9",
+        "episode_seed": 2026114601,
+        "updated_epoch": 1793771085.2540743,
+        "SDK_start_requested": true,
+        "started_policy_call": 40,
+        "policy_call_started_epoch": 1793771018.671204,
+        "started_control": 40,
+        "success": false,
+        "outcome": "planning_or_perception_failure",
+        "termination_protocol": "public-completion-fixed1s-v126",
+        "task_controls": 40,
+        "observation_controls": 0,
+        "trigger_control": null
+      },
+      "worker_pid": 29905,
+      "worker_exit_code": 0,
+      "started_epoch": 1793769297.855108,
+      "ended_epoch": 1793771088.2723303,
+      "checkpoint_sha256": "e7cf453c8c478422b209a03980f067874726da18105f4a13ad90217a110ec6f8",
+      "maximum_controls": 300,
+      "termination_protocol": "public-completion-fixed1s-v126",
+      "task_controls": 40,
+      "observation_controls": 0,
+      "trigger_control": null,
+      "hidden_truth_used_by_policy": false,
+      "teacher_actions_used": false
+    },
+    "actual_error": "RuntimeError('CUDA error: out of memory\\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\\nCompile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.\\n')",
+    "public_completion": {
+      "control": 40,
+      "valid": true,
+      "eligible": false,
+      "trigger": false,
+      "input": "Same-frame dualRGB, optical calibration, declared support/CAD and robot telemetry only",
+      "private_diagnostics_or_policy_prediction_used": false,
+      "estimated_object_position_m": [
+        0.0038869279326146406,
+        -7.413028827195845e-06,
+        0.0003548513454211859
+      ],
+      "RGB_target_position_m": [
+        0.0039876201023916575,
+        -1.0991033692915861e-08,
+        0.0003552771074231714
+      ],
+      "estimated_xy_error_m": 0.00010096387085438066,
+      "estimated_bottom_gap_m": -1.2692459900315713e-06,
+      "conservative_tool_clearance_m": 7.517912875028312e-06,
+      "peak_observed_public_lift_m": 3.2597235548243494e-06,
+      "consecutive_public_confirmations": 0,
+      "RGB_fit": {
+        "measured": true,
+        "box_RMS_px": 0.9234698434353059,
+        "triangulation": {
+          "ray_angle_deg": 55.097890062176496,
+          "ray_condition": 4.6748203763759
+        }
+      },
+      "monitor_ms": 41.4735859958455
+    },
+    "interpretation": "No completed pick/place success. CUDA OOM stopped planning after40 executed controls; raw outcome planning_or_perception_failure is retained. Distinguish runtime failure from evidence about learned strategy; do not silently exclude or alter its failed raw result.",
+    "cohort_complete": false,
+    "cohort_SR": null,
+    "current_trial": {
+      "phase": "learned_model_closed_loop_running",
+      "job": "M0-frozen-current-v211-final_test-H10",
+      "seed": 2026114602,
+      "worker_pid": 33225
+    },
+    "current_controls": 23,
+    "training_QAT_still_paused": true
+  },
+  "OOM_investigation_v212": {
+    "schema": "qawm-selective-CUDA-capture-OOM-investigation-v212",
+    "date": "2026-11-04T14:16:21.530579+08:00",
+    "scope": "Read-only inspection of immutable failed trials, actual bound runtime sources, current NVML/cgroup counters; no active source or training changes",
+    "confirmed": {
+      "trials": [
+        {
+          "seed": 2026114601,
+          "executed_controls": 40,
+          "outcome": "planning_or_perception_failure",
+          "error": "RuntimeError('CUDA error: out of memory\\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\\nCompile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.\\n')",
+          "failure_location": "cuda_graph_kernel.CapturedContactKernel.__call__ -> torch.cuda.graph -> capture_end",
+          "fine_batch_sizes": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "memory": {
+            "peak_allocated_GPU_bytes": 374773760,
+            "peak_reserved_GPU_bytes": 893386752,
+            "resident_parameter_bytes": null,
+            "inference_backend": "cudagraph"
+          },
+          "normal_graph_signatures": [
+            "(True, 16, 0.002, False, 'torch.float32')",
+            "(True, 1, 0.002, False, 'torch.float32')",
+            "(False, 1, 0.002, False, 'torch.float64')",
+            "(True, 1, 0.0005, False, 'torch.float32')",
+            "(False, 1, 0.0005, False, 'torch.float64')",
+            "(True, 3, 0.0005, False, 'torch.float32')",
+            "(True, 2, 0.0005, False, 'torch.float32')",
+            "(False, 2, 0.002, False, 'torch.float64')",
+            "(True, 4, 0.0005, False, 'torch.float32')"
+          ]
+        },
+        {
+          "seed": 2026114602,
+          "executed_controls": 34,
+          "outcome": "planning_or_perception_failure",
+          "error": "RuntimeError('CUDA error: out of memory\\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\\nCompile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.\\n')",
+          "failure_location": "cuda_graph_kernel.CapturedContactKernel.__call__ -> torch.cuda.graph -> capture_end",
+          "fine_batch_sizes": [
+            1,
+            2,
+            5
+          ],
+          "memory": {
+            "peak_allocated_GPU_bytes": 327805952,
+            "peak_reserved_GPU_bytes": 868220928,
+            "resident_parameter_bytes": null,
+            "inference_backend": "cudagraph"
+          },
+          "normal_graph_signatures": [
+            "(True, 16, 0.002, False, 'torch.float32')",
+            "(True, 1, 0.002, False, 'torch.float32')",
+            "(False, 1, 0.002, False, 'torch.float64')",
+            "(True, 1, 0.0005, False, 'torch.float32')",
+            "(False, 1, 0.0005, False, 'torch.float64')",
+            "(True, 5, 0.0005, False, 'torch.float32')",
+            "(True, 2, 0.0005, False, 'torch.float32')"
+          ]
+        }
+      ],
+      "parameters": 1098888,
+      "weight_bytes": 4395552,
+      "OOM_is_at_graph_capture_end_not_an_NN_weight_allocation": true,
+      "cgroup": {
+        "memory.limit_in_bytes": "68719476736",
+        "memory.usage_in_bytes": "62376218624",
+        "memory.max_usage_in_bytes": "68718714880",
+        "memory.failcnt": "3",
+        "memory.oom_control": "oom_kill_disable 0\nunder_oom 0",
+        "memory.stat": {
+          "cache": "47766540288",
+          "rss": "13425143808",
+          "rss_huge": "1841299456",
+          "mapped_file": "3893952512",
+          "unevictable": "0",
+          "hierarchical_memory_limit": "68719476736",
+          "total_cache": "47766540288",
+          "total_rss": "13425143808",
+          "total_mapped_file": "3893952512",
+          "total_unevictable": "0"
+        },
+        "largest_processes": [
+          {
+            "pid": 33971,
+            "ppid": 48517,
+            "name": "python",
+            "rss_kB": 17509956,
+            "hwm_kB": 17509956
+          },
+          {
+            "pid": 52856,
+            "ppid": 1,
+            "name": "python",
+            "rss_kB": 609408,
+            "hwm_kB": 621360
+          },
+          {
+            "pid": 20,
+            "ppid": 7,
+            "name": "monitor-occupy.",
+            "rss_kB": 26464,
+            "hwm_kB": 27444
+          },
+          {
+            "pid": 48517,
+            "ppid": 1,
+            "name": "python",
+            "rss_kB": 24948,
+            "hwm_kB": 25784
+          },
+          {
+            "pid": 34558,
+            "ppid": 34556,
+            "name": "python3",
+            "rss_kB": 9944,
+            "hwm_kB": 9944
+          },
+          {
+            "pid": 33872,
+            "ppid": 36,
+            "name": "sshd",
+            "rss_kB": 7528,
+            "hwm_kB": 7528
+          },
+          {
+            "pid": 34556,
+            "ppid": 36,
+            "name": "sshd",
+            "rss_kB": 7360,
+            "hwm_kB": 7360
+          },
+          {
+            "pid": 33874,
+            "ppid": 33872,
+            "name": "sftp-server",
+            "rss_kB": 4256,
+            "hwm_kB": 4276
+          },
+          {
+            "pid": 36,
+            "ppid": 19,
+            "name": "sshd",
+            "rss_kB": 4136,
+            "hwm_kB": 7212
+          },
+          {
+            "pid": 7,
+            "ppid": 1,
+            "name": "startup.sh",
+            "rss_kB": 1288,
+            "hwm_kB": 3212
+          },
+          {
+            "pid": 19,
+            "ppid": 7,
+            "name": "ssh-start-chpas",
+            "rss_kB": 1288,
+            "hwm_kB": 3212
+          },
+          {
+            "pid": 1,
+            "ppid": 0,
+            "name": "tini",
+            "rss_kB": 72,
+            "hwm_kB": 72
+          }
+        ]
+      },
+      "current_device_and_process_sample": {
+        "active": {
+          "phase": "learned_model_closed_loop_running",
+          "seed": 2026114603,
+          "worker_pid": 33971
+        },
+        "GPU": "2026/11/04 14:10:34.905, 9791 MiB, 14426 MiB, 1 %\n",
+        "system_memory": {
+          "MemTotal": "924400868 kB",
+          "MemAvailable": "887225556 kB",
+          "SwapTotal": "0 kB",
+          "SwapFree": "0 kB"
+        },
+        "process_memory": {
+          "VmPeak": "150250352 kB",
+          "VmSize": "150250352 kB",
+          "VmLck": "0 kB",
+          "VmHWM": "17498816 kB",
+          "VmRSS": "17498816 kB"
+        },
+        "process_limits": [
+          "Max data size             unlimited            unlimited            bytes     ",
+          "Max locked memory         65536                65536                bytes     ",
+          "Max address space         unlimited            unlimited            bytes     "
+        ],
+        "cgroup": "11:memory:/kubepods/burstable/pod8e9d2bde-2b64-4725-a000-7b958fb773c0/be2dc5fa7a412ae171d1942d48f0e913dae567d589954509b134b81c4b9484b4\n10:net_cls,net_prio:/kubepods/burstable/pod8e9d2bde-2b64-4725-a000-7b958fb773c0/be2dc5fa7a412ae171d1942d48f0e913dae567d589954509b134b81c4b9484b4\n9:freezer:/kubepods/burstable/pod8e9d2bde-2b64-4725-a000-7b958fb773c0/be2dc5fa7a412ae171d1942d48f0e913dae567d589954509b134b81c4b9484b4\n8:pids:/kubepods/burstable/pod8e9d2bde-2b64-4725-a000-7b958fb773c0/be2dc5fa7a412ae171d1942d48f0e913dae567d589954509b134b81c4b9484b4\n7:devices:/kubepods/burstable/pod8e9d2bde-2b64-4725-a000-7b958fb773c0/be2dc5fa7a412ae171d1942d48f0e913dae567d589954509b134b81c4b9484b4\n6:hugetlb:/kubepods/burstable/pod8e9d2bde-2b64-4725-a000-7b958fb773c0/be2dc5fa7a412ae171d1942d48f0e913dae567d589954509b134b81c4b9484b4\n5:cpuset:/kubepods/burstable/pod8e9d2bde-2b64-4725-a000-7b958fb773c0/be2dc5fa7a412ae171d1942d48f0e913dae567d589954509b134b81c4b9484b4\n4:perf_event:/kubepods/burstable/pod8e9d2bde-2b64-4725-a000-7b958fb773c0/be2dc5fa7a412ae171d1942d48f0e913dae567d589954509b134b81c4b9484b4\n3:cpu,cpuacct:/kubepods/burstable/pod8e9d2bde-2b64-4725-a000-7b958fb773c0/be2dc5fa7a412ae171d1942d48f0e913dae567d589954509b134b81c4b9484b4\n2:blkio:/kubepods/burstable/pod8e9d2bde-2b64-4725-a000-7b958fb773c0/be2dc5fa7a412ae171d1942d48f0e913dae567d589954509b134b81c4b9484b4\n1:name=systemd:/kubepods/burstable/pod8e9d2bde-2b64-4725-a000-7b958fb773c0/be2dc5fa7a412ae171d1942d48f0e913dae567d589954509b134b81c4b9484b4\n",
+        "/sys/fs/cgroup/memory/memory.limit_in_bytes": "68719476736",
+        "/sys/fs/cgroup/memory/memory.usage_in_bytes": "62356545536",
+        "/sys/fs/cgroup/memory/memory.failcnt": "3"
+      },
+      "caches_have_per_object_shape_counts_not_a_shared_byte_budget": true,
+      "CapturedContactKernel_default_shape_cap": 8,
+      "normal_projection_per_signature_entries_retained": true
+    },
+    "hypothesis": "Changing failed-row batch sizes creates additional contact/repair/normal/geometry CUDA graph variants. Persistent graph resources plus container host-memory pressure are leading suspects. Exact driver/device/host allocation responsible is not yet isolated.",
+    "limitations": [
+      "No device-wide NVML or driver graph-memory snapshot exists at the first two OOM instants",
+      "PyTorch allocator peaks do not cover all CUDA/Isaac allocations",
+      "Cgroup failcnt and max_usage are historical counters; temporal causality with capture failures is not yet proven",
+      "About44.5GiB of current container accounting is file cache and is at least partly reclaimable; do not treat all cache as an unreclaimable leak"
+    ],
+    "correction": "Previous use of GPU VRAM exhaustion as a definite interpretation of generic CUDA OOM was too strong. Report CUDA graph-capture allocation failure until isolated.",
+    "validation_gap": "Prediction agreement checks and short fixed-batch replays did not cover enough dynamic CUDA graph shapes or long resource stability under the24GB native deployment. The new engine was requested by user, but the missing resource coverage remains an implementation verification gap.",
+    "proposed_fix": [
+      "Version an executor with a shared graph-memory/shape budget and bounded ownership",
+      "Use the same complete contact equations eagerly for uncommon fine-batch signatures instead of recording another graph",
+      "Retain full architecture, frozen weights, physical constraints, candidate validity and endpoint",
+      "Validate on existing development inputs with device-wide and host-memory samples before publishing another immutable runtime"
+    ],
+    "current_evaluation_unchanged": true,
+    "training_QAT_still_paused": true,
+    "official_sources": [
+      "https://docs.pytorch.org/docs/2.7/notes/cuda.html#graph-memory-management",
+      "https://docs.pytorch.org/docs/2.7/torch_cuda_memory.html"
+    ]
+  },
+  "bounded_graph_runtime_v213": {
+    "date": "2026-11-04T14:49:39.764733+08:00",
+    "package": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-bounded-graph-v213",
+      "sha256": "e83709821974e70ad33a5d37f72bd5a0cf5b31e771f3d55d9f0d1a501c2eb183"
+    },
+    "job": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v213-final_test-H10",
+    "plan_sha256": "e9b69507dbec964621f0f342a314bf4cfb2b93f6b9c35af4e12a89c9bd68b087",
+    "development": {
+      "all_state_fields_close": true,
+      "flags_equal": true,
+      "impulses_close": true,
+      "stats": {
+        "max_graphs": 8,
+        "max_per_kernel": 2,
+        "captures": 6,
+        "replays": 3545,
+        "eager_rare": 2554,
+        "eager_budget": 0,
+        "eager_repair": 12,
+        "eager_normal": 200,
+        "pressure_closed": false
+      },
+      "sampled_device_peak_MiB": 1203,
+      "sampled_host_peak_GiB": 45.09
+    },
+    "live_formal_seed": 2026114601,
+    "worker_pid": 35944,
+    "observed_actual_policy_counters": {
+      "captures": 8,
+      "replays": 23482,
+      "eager_budget": 12600,
+      "eager_normal": 2500
+    },
+    "formal_SR": null
+  },
+  "online_budget_v214": {
+    "schema": "qawm-online-joint-budget-v214",
+    "date": "2026-11-04T17:57:22.870499+08:00",
+    "status": "implemented_and_development_replay_passed",
+    "implementation_package": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/online-budget-v214/package-ecdfca2126274a45",
+      "sha256": "3435d08379f51bb14ca14a1bb7ce0dd74932e6d797d9b59c5bc6f05cb46db684"
+    },
+    "source_sha256": "ecdfca2126274a45fe6132c81de62831f85c0089760e3e4837e20a0baa08f946",
+    "checkpoint": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v213-final_test-H10/checkpoint.pt",
+      "sha256": "e7cf453c8c478422b209a03980f067874726da18105f4a13ad90217a110ec6f8"
+    },
+    "current_formal_evaluation_package_switched": false,
+    "training_or_QAT_updates": 0,
+    "allocator": "deterministic public contact belief rule",
+    "deployment_modes": [
+      {
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1,
+        "noise_std": 0.35,
+        "temperature": 1.0,
+        "discount": 0.99,
+        "profile": "FP16"
+      },
+      {
+        "horizon": 3,
+        "candidates": 8,
+        "iterations": 1,
+        "noise_std": 0.35,
+        "temperature": 1.0,
+        "discount": 0.99,
+        "profile": "W8A8"
+      },
+      {
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1,
+        "noise_std": 0.35,
+        "temperature": 1.0,
+        "discount": 0.99,
+        "profile": "FP32"
+      }
+    ],
+    "quantized_layers": 21,
+    "precision_scope": "graph Linear layers and event/contact/reward/uncertainty/visibility heads",
+    "observation_recurrent_residual_and_physics_precision": "FP32",
+    "int8_scheme": "Dynamic per-row activation and per-output symmetric PTQ, int8 CUDA GEMM with int32 accumulators",
+    "QAT_checkpoint_tested": false,
+    "actual_development_replay": {
+      "host": "EBCloud RTX4090D",
+      "episode": 2026112101,
+      "all_three_plans_ready": true,
+      "inputs": "sequential recorded dual RGB and public robot states",
+      "physics_executor": "original complete tensor arithmetic; device-specific fused optimization disabled"
+    },
+    "matched_bank": {
+      "candidates": 8,
+      "horizon": 3,
+      "all_masks_equal": true,
+      "all_orders_equal": true,
+      "timings_seconds": {
+        "FP32": 70.47714221663773,
+        "FP16": 69.94215225800872,
+        "W8A8": 70.6924322489649
+      }
+    },
+    "regression_status": "passed",
+    "full_closed_loop_adaptive_SR": null,
+    "latency_improvement_established": false
+  },
+  "learned_budget_v215": {
+    "requested": "QAT weights with learned utility allocation matching paper, no stage rules",
+    "remote_directory": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/learned-budget-v215",
+    "host": "EBCloud",
+    "owner_log": "owner-r3.log",
+    "owner_pid": 63300,
+    "QAT_actual_updates": 178,
+    "QAT_teacher": "older300, not current520",
+    "exported_quantized_operators": 35,
+    "source_QAT": "outputs\\qawm-contact-paper-cvpr2026\\round11\\learned-budget-v215\\QAT_BINDING.json",
+    "qualification": "outputs\\qawm-contact-paper-cvpr2026\\round11\\learned-budget-v215\\EXPORT_RECEIPT.json",
+    "collection": {
+      "host": "EBCloud RTX 4090 D",
+      "remote_directory": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/learned-budget-v215",
+      "owner_pid": 63300,
+      "trial_pid": 63301,
+      "events": [
+        {
+          "stage": "trial_start",
+          "group": "2026112101:0",
+          "configuration": {
+            "id": "FP16-H3-K8",
+            "profile": "FP16",
+            "horizon": 3,
+            "candidates": 8,
+            "iterations": 1
+          }
+        },
+        {
+          "stage": "executed",
+          "control": 1,
+          "seconds": 291.93172335997224,
+          "return_delta": -0.0006095625410290628
+        },
+        {
+          "stage": "executed",
+          "control": 2,
+          "seconds": 144.25434089824557,
+          "return_delta": 0.0
+        }
+      ],
+      "complete_utility_network_trained": false,
+      "formal_success_rate": null
+    },
+    "automatic_chain": "48 matched actual configuration trials -> utility fit -> adaptive full-planner replay",
+    "formal_v213_unchanged": true,
+    "next": "Check owner log and trial results; no utility.pt exists until collection and fitting complete; never substitute rule or imagined return labels"
+  }
+}

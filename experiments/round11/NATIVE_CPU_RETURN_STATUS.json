@@ -1,0 +1,7 @@
+{
+  "phase": "retrying_or_requires_native_failure_repair",
+  "error": "RuntimeError(\"Native CPU owner failed:KeyboardInterrupt('Native CPU offload owner stopped')\")",
+  "returned": [],
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\\u5434\u5bb6\u8c6a\\Documents\\ChatGPT\\\u6b63\u5728\u8fdb\u884c\u7684\u79d1\u7814\u9879\u76ee\\outputs\\qawm-contact-paper-cvpr2026\\round11\\return_native_CPU_seed_checkpoints.py\", line 29, in main\n    else:raise RuntimeError('Native CPU owner failed:'+str(state.get('error')))\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Native CPU owner failed:KeyboardInterrupt('Native CPU offload owner stopped')\n",
+  "epoch": 1793722004.0232742
+}

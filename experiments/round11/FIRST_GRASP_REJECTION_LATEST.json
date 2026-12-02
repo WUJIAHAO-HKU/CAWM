@@ -1,0 +1,164 @@
+{
+  "scope": "First genuine failure of the demonstrated TRAIN lift, diagnostic only",
+  "tests": [
+    {
+      "substep_s": 0.01,
+      "mode": "hybrid",
+      "microsteps": 10,
+      "completed": true,
+      "final_validity": [
+        [
+          true
+        ]
+      ],
+      "predicted_position_m": [
+        [
+          [
+            0.003867639461532235,
+            -1.2169360161351506e-05,
+            0.00035530157038010657
+          ]
+        ]
+      ],
+      "wall_s": 2.2122775279858615
+    },
+    {
+      "substep_s": 0.01,
+      "mode": "residual_off",
+      "microsteps": 10,
+      "completed": true,
+      "final_validity": [
+        [
+          true
+        ]
+      ],
+      "predicted_position_m": [
+        [
+          [
+            0.0038676883559674025,
+            -1.2241336662555113e-05,
+            0.0003552771231625229
+          ]
+        ]
+      ],
+      "wall_s": 1.7301618350029457
+    },
+    {
+      "substep_s": 0.01,
+      "mode": "physics_only",
+      "microsteps": 10,
+      "completed": true,
+      "final_validity": [
+        [
+          true
+        ]
+      ],
+      "predicted_position_m": [
+        [
+          [
+            0.0038676594849675894,
+            -1.2195084309496451e-05,
+            0.0003552771231625229
+          ]
+        ]
+      ],
+      "wall_s": 2.180922563013155
+    },
+    {
+      "substep_s": 0.0005,
+      "mode": "hybrid",
+      "microsteps": 200,
+      "completed": true,
+      "final_validity": [
+        [
+          true
+        ]
+      ],
+      "predicted_position_m": [
+        [
+          [
+            0.003871767781674862,
+            -2.0591098291333765e-05,
+            0.0003552771231625229
+          ]
+        ]
+      ],
+      "wall_s": 31.164584365993505
+    },
+    {
+      "substep_s": 0.0005,
+      "mode": "residual_off",
+      "microsteps": 200,
+      "completed": true,
+      "final_validity": [
+        [
+          true
+        ]
+      ],
+      "predicted_position_m": [
+        [
+          [
+            0.00387177593074739,
+            -2.0627927369787358e-05,
+            0.0003552771231625229
+          ]
+        ]
+      ],
+      "wall_s": 34.01600150097511
+    },
+    {
+      "substep_s": 0.0005,
+      "mode": "physics_only",
+      "microsteps": 200,
+      "completed": true,
+      "final_validity": [
+        [
+          true
+        ]
+      ],
+      "predicted_position_m": [
+        [
+          [
+            0.0038716732524335384,
+            -2.0372432118165307e-05,
+            0.0003552771231625229
+          ]
+        ]
+      ],
+      "wall_s": 33.62702261999948
+    }
+  ],
+  "environment_controls": 0,
+  "optimizer_updates": 0,
+  "input": {
+    "position_m": [
+      [
+        0.0038422243669629097,
+        -2.237638909718953e-06,
+        0.00037166645051911473
+      ]
+    ],
+    "quaternion": [
+      [
+        0.9558456540107727,
+        -0.190507173538208,
+        0.1410350650548935,
+        0.1737103909254074
+      ]
+    ],
+    "gaps_m": [
+      [
+        -9.2763493739767e-06,
+        -1.0047268006019294e-05,
+        2.9236834961920977e-06
+      ]
+    ],
+    "action": [
+      4.922283096675528e-06,
+      2.142375388203277e-09,
+      0.20000000298023224,
+      0.0,
+      5.052424967288971e-08
+    ]
+  }
+}

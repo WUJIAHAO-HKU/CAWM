@@ -1,0 +1,251 @@
+{
+  "schema": "qawm-fixed10-actual-paired-results-v1",
+  "rows": [
+    {
+      "variant": "M0",
+      "stage": 1,
+      "split": "development",
+      "interim_training_progress": true,
+      "actual_new_data_updates": {
+        "grounding": 0,
+        "H1": 69,
+        "H5": 0,
+        "H10": 0
+      },
+      "assigned_episodes": 2,
+      "completed_attempts": 2,
+      "successes": 0,
+      "completed_attempt_SR": 0.0,
+      "Wilson95CI": [
+        0.0,
+        0.6576197724933469
+      ],
+      "all_assigned_complete": true,
+      "final_paired_SR": null,
+      "checkpoint_sha256": "b2c44f6cbe04919d99af7237e6aa70473ec0c2ed8d572cebd419ed9c381a2999",
+      "attempts": [
+        {
+          "episode_seed": 2026112101,
+          "success": false,
+          "outcome": "planning_or_perception_failure",
+          "executed_controls": 14,
+          "actual_status": {
+            "scope": "fixed10_paired_development",
+            "phase": "complete_diagnostic_attempt",
+            "PID": 49585,
+            "SDK_started": true,
+            "executed_controls": 14,
+            "formal_SR": null,
+            "formal_qualification": false,
+            "optimizer_updates": 0,
+            "plan_sha256": "aa5a4e048efb3a08cda922b084e8731fce36c159e4780622b05179edaa8231c8",
+            "episode_seed": 2026112101,
+            "updated_epoch": 1793601787.0506878,
+            "SDK_start_requested": true,
+            "started_policy_call": 14,
+            "policy_call_started_epoch": 1793601786.6459968,
+            "started_control": 14,
+            "success": false,
+            "outcome": "planning_or_perception_failure"
+          },
+          "worker_pid": 49585,
+          "worker_exit_code": 0,
+          "started_epoch": 1793601525.385094,
+          "ended_epoch": 1793601790.6389773,
+          "checkpoint_sha256": "b2c44f6cbe04919d99af7237e6aa70473ec0c2ed8d572cebd419ed9c381a2999",
+          "full_fixed_horizon_required": 300,
+          "hidden_truth_used_by_policy": false,
+          "teacher_actions_used": false
+        },
+        {
+          "episode_seed": 2026112102,
+          "success": false,
+          "outcome": "planning_or_perception_failure",
+          "executed_controls": 1,
+          "actual_status": {
+            "scope": "fixed10_paired_development",
+            "phase": "complete_diagnostic_attempt",
+            "PID": 50374,
+            "SDK_started": true,
+            "executed_controls": 1,
+            "formal_SR": null,
+            "formal_qualification": false,
+            "optimizer_updates": 0,
+            "plan_sha256": "aa5a4e048efb3a08cda922b084e8731fce36c159e4780622b05179edaa8231c8",
+            "episode_seed": 2026112102,
+            "updated_epoch": 1793601942.4746113,
+            "SDK_start_requested": true,
+            "started_policy_call": 1,
+            "policy_call_started_epoch": 1793601942.1737285,
+            "started_control": 1,
+            "success": false,
+            "outcome": "planning_or_perception_failure"
+          },
+          "worker_pid": 50374,
+          "worker_exit_code": 0,
+          "started_epoch": 1793601790.696932,
+          "ended_epoch": 1793601950.38908,
+          "checkpoint_sha256": "b2c44f6cbe04919d99af7237e6aa70473ec0c2ed8d572cebd419ed9c381a2999",
+          "full_fixed_horizon_required": 300,
+          "hidden_truth_used_by_policy": false,
+          "teacher_actions_used": false
+        }
+      ]
+    },
+    {
+      "variant": "A2",
+      "stage": 1,
+      "split": "development",
+      "interim_training_progress": true,
+      "actual_new_data_updates": {
+        "grounding": 0,
+        "H1": 10,
+        "H5": 0,
+        "H10": 0
+      },
+      "assigned_episodes": 2,
+      "completed_attempts": 0,
+      "successes": 0,
+      "completed_attempt_SR": null,
+      "Wilson95CI": null,
+      "all_assigned_complete": false,
+      "final_paired_SR": null,
+      "checkpoint_sha256": "b11cde5697bcdbb3ba3717bc4ee24a6a4425bf7d7092a5d1036bec750d313922",
+      "attempts": []
+    },
+    {
+      "variant": "M0",
+      "stage": 1,
+      "split": "development",
+      "interim_training_progress": false,
+      "actual_new_data_updates": {
+        "grounding": 0,
+        "H1": 100,
+        "H5": 0,
+        "H10": 0
+      },
+      "assigned_episodes": 2,
+      "completed_attempts": 0,
+      "successes": 0,
+      "completed_attempt_SR": null,
+      "Wilson95CI": null,
+      "all_assigned_complete": false,
+      "final_paired_SR": null,
+      "checkpoint_sha256": "61f74e5b0903f3421acba0b678d9a5cecb045fe6de4e008dab1a47050e29256d",
+      "attempts": []
+    },
+    {
+      "variant": "M0",
+      "stage": 1,
+      "split": "development",
+      "interim_training_progress": true,
+      "actual_new_data_updates": {
+        "grounding": 0,
+        "H1": 10,
+        "H5": 0,
+        "H10": 0
+      },
+      "assigned_episodes": 2,
+      "completed_attempts": 2,
+      "successes": 0,
+      "completed_attempt_SR": 0.0,
+      "Wilson95CI": [
+        0.0,
+        0.6576197724933469
+      ],
+      "all_assigned_complete": true,
+      "final_paired_SR": null,
+      "checkpoint_sha256": "7538995613d1da8f8fc28111b5ad62b95631f0a7e848bd1c4898601a09bb0325",
+      "attempts": [
+        {
+          "episode_seed": 2026112101,
+          "success": false,
+          "outcome": "planning_or_perception_failure",
+          "executed_controls": 54,
+          "actual_status": {
+            "scope": "fixed10_paired_development",
+            "phase": "complete_diagnostic_attempt",
+            "PID": 47933,
+            "SDK_started": true,
+            "executed_controls": 54,
+            "formal_SR": null,
+            "formal_qualification": false,
+            "optimizer_updates": 0,
+            "plan_sha256": "5eef53c766499380e7faeae948a108134ef74c0dfc64bb3ce58fb2bebcc35bed",
+            "episode_seed": 2026112101,
+            "updated_epoch": 1793601517.7786026,
+            "SDK_start_requested": true,
+            "started_policy_call": 54,
+            "policy_call_started_epoch": 1793601516.2241185,
+            "started_control": 54,
+            "success": false,
+            "outcome": "planning_or_perception_failure"
+          },
+          "worker_pid": 47933,
+          "worker_exit_code": 0,
+          "started_epoch": 1793600466.7129414,
+          "ended_epoch": 1793601525.264512,
+          "checkpoint_sha256": "7538995613d1da8f8fc28111b5ad62b95631f0a7e848bd1c4898601a09bb0325",
+          "full_fixed_horizon_required": 300,
+          "hidden_truth_used_by_policy": false,
+          "teacher_actions_used": false
+        },
+        {
+          "episode_seed": 2026112102,
+          "success": false,
+          "outcome": "sensor_calibration_failure",
+          "executed_controls": 34,
+          "actual_status": {
+            "scope": "fixed10_paired_development",
+            "phase": "complete_diagnostic_attempt",
+            "PID": 51040,
+            "SDK_started": true,
+            "executed_controls": 34,
+            "formal_SR": null,
+            "formal_qualification": false,
+            "optimizer_updates": 0,
+            "plan_sha256": "5eef53c766499380e7faeae948a108134ef74c0dfc64bb3ce58fb2bebcc35bed",
+            "episode_seed": 2026112102,
+            "updated_epoch": 1793602605.1920981,
+            "SDK_start_requested": true,
+            "started_policy_call": 33,
+            "policy_call_started_epoch": 1793602593.9768767,
+            "started_control": 34,
+            "success": false,
+            "outcome": "sensor_calibration_failure"
+          },
+          "worker_pid": 51040,
+          "worker_exit_code": 0,
+          "started_epoch": 1793601951.150119,
+          "ended_epoch": 1793602611.185971,
+          "checkpoint_sha256": "7538995613d1da8f8fc28111b5ad62b95631f0a7e848bd1c4898601a09bb0325",
+          "full_fixed_horizon_required": 300,
+          "hidden_truth_used_by_policy": false,
+          "teacher_actions_used": false
+        }
+      ]
+    },
+    {
+      "variant": "A2",
+      "stage": 1,
+      "split": "development",
+      "interim_training_progress": true,
+      "actual_new_data_updates": {
+        "grounding": 0,
+        "H1": 59,
+        "H5": 0,
+        "H10": 0
+      },
+      "assigned_episodes": 2,
+      "completed_attempts": 0,
+      "successes": 0,
+      "completed_attempt_SR": null,
+      "Wilson95CI": null,
+      "all_assigned_complete": false,
+      "final_paired_SR": null,
+      "checkpoint_sha256": "e789853e0c0da6073f049ba2dc4b6b108da3f111516cd3adc3d988c2aa0e9771",
+      "attempts": []
+    }
+  ],
+  "epoch": 1793602611.483046
+}

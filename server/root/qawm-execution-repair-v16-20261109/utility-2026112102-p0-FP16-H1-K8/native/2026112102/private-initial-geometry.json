@@ -1,0 +1,49 @@
+{
+  "scope": "Pre-physics diagnostic geometry only; excluded from policy/training shard",
+  "physics_ticks": 0,
+  "gripper_axis_world": [
+    -5.3205557402044765e-08,
+    0.9999999999999986,
+    -2.5325382070752268e-09
+  ],
+  "colliders": [
+    {
+      "triangle_count": 92,
+      "intersecting_triangles": 0,
+      "object_center_inside_collider": false,
+      "positive_separation_lower_bound_um": 356.9994110522123,
+      "clear": true,
+      "path": "/World/Robot/panda_leftfinger/MiniNeedle",
+      "geometry": "original collision mesh"
+    },
+    {
+      "triangle_count": 196,
+      "intersecting_triangles": 0,
+      "object_center_inside_collider": false,
+      "positive_separation_lower_bound_um": 256.999507226498,
+      "clear": true,
+      "path": "/World/Robot/panda_leftfinger/MiniNeedleTip",
+      "geometry": "original collision mesh"
+    },
+    {
+      "triangle_count": 92,
+      "intersecting_triangles": 0,
+      "object_center_inside_collider": false,
+      "positive_separation_lower_bound_um": 356.9994099606336,
+      "clear": true,
+      "path": "/World/Robot/panda_rightfinger/MiniNeedle",
+      "geometry": "original collision mesh"
+    },
+    {
+      "triangle_count": 196,
+      "intersecting_triangles": 0,
+      "object_center_inside_collider": false,
+      "positive_separation_lower_bound_um": 256.9995068984878,
+      "clear": true,
+      "path": "/World/Robot/panda_rightfinger/MiniNeedleTip",
+      "geometry": "original collision mesh"
+    }
+  ],
+  "clear": true,
+  "minimum_positive_mesh_clearance_um": 256.9995068984878
+}

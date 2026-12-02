@@ -1,0 +1,930 @@
+{
+  "M0": {
+    "H1": {
+      "keys": [
+        "attempt",
+        "epoch",
+        "episode_id",
+        "sample_indices",
+        "frame_or_start",
+        "physical_microbatch",
+        "phase_key",
+        "phase_updates",
+        "effective_batch_pending",
+        "geometry_weight",
+        "phase_learning_rates",
+        "stats",
+        "optimizer_committed",
+        "phase_updates_after",
+        "evidence",
+        "total_optimizer_steps",
+        "world_optimizer_steps",
+        "perception_optimizer_steps",
+        "elapsed_s",
+        "motion_gradient_attribution"
+      ],
+      "loss_terms": {
+        "heatmap": 2.8845443725585938,
+        "coordinate": 5.12070369720459,
+        "visibility": 0.3818032741546631,
+        "current_corners": 0.01925462670624256,
+        "current_uncertainty_nll": 10.592409133911133,
+        "raw_neural_CAD_nonpenetration": 3.5592057704925537,
+        "motion_COM": 306134.8125,
+        "motion_corners": 0.8836917877197266,
+        "public_robot": 4.095717940799659e-06,
+        "visible_events": 2.6260437965393066,
+        "reward": 1.0985069274902344,
+        "belief_consistency": 10.902844429016113,
+        "residual_regularization": 0.003356421831995249,
+        "future_uncertainty_nll": 1663.3828125,
+        "future_measurement_availability": 0.2721983790397644
+      },
+      "gradient_records": {
+        "evidence": {
+          "vision": {
+            "tensors": 14,
+            "nonzero_gradient_tensors": 14,
+            "changed_tensors": 14,
+            "gradient_abs_max": 1423397.75
+          },
+          "graph": {
+            "tensors": 36,
+            "nonzero_gradient_tensors": 36,
+            "changed_tensors": 36,
+            "gradient_abs_max": 450894.03125
+          },
+          "fusion": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 538012.5625
+          },
+          "posterior": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 116761.3125
+          },
+          "imagination": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 47.54233932495117
+          },
+          "contact_head": {
+            "tensors": 2,
+            "nonzero_gradient_tensors": 2,
+            "changed_tensors": 2,
+            "gradient_abs_max": 3.415123701095581
+          },
+          "event_head": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 14.830676078796387
+          },
+          "reward_head": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 2.4891815185546875
+          },
+          "uncertainty_head": {
+            "tensors": 2,
+            "nonzero_gradient_tensors": 2,
+            "changed_tensors": 2,
+            "gradient_abs_max": 215.3415985107422
+          },
+          "residual_head": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 9.482000350952148
+          },
+          "orientation_head": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 7848402.5
+          },
+          "visibility_head": {
+            "tensors": 2,
+            "nonzero_gradient_tensors": 2,
+            "changed_tensors": 2,
+            "gradient_abs_max": 5.661233425140381
+          },
+          "node_roi_project": {
+            "tensors": 2,
+            "nonzero_gradient_tensors": 2,
+            "changed_tensors": 2,
+            "gradient_abs_max": 117431.6484375
+          },
+          "edge_roi_project": {
+            "tensors": 2,
+            "nonzero_gradient_tensors": 2,
+            "changed_tensors": 2,
+            "gradient_abs_max": 32968.5546875
+          },
+          "node_prior": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 5.584349155426025
+          },
+          "edge_prior": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 1.1075098514556885
+          },
+          "measurement_visibility_head": {
+            "tensors": 2,
+            "nonzero_gradient_tensors": 2,
+            "changed_tensors": 2,
+            "gradient_abs_max": 1.1826127767562866
+          },
+          "residual_load_adapter": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 24.336502075195312
+          }
+        },
+        "motion_gradient_attribution": "joint loss route; no claim of isolated motion-only per-module gradients"
+      }
+    },
+    "H5": {
+      "keys": [
+        "attempt",
+        "epoch",
+        "episode_id",
+        "sample_indices",
+        "frame_or_start",
+        "physical_microbatch",
+        "phase_key",
+        "phase_updates",
+        "effective_batch_pending",
+        "geometry_weight",
+        "phase_learning_rates",
+        "stats",
+        "optimizer_committed",
+        "phase_updates_after",
+        "evidence",
+        "total_optimizer_steps",
+        "world_optimizer_steps",
+        "perception_optimizer_steps",
+        "elapsed_s",
+        "motion_gradient_attribution"
+      ],
+      "loss_terms": {
+        "heatmap": 2.897287607192993,
+        "coordinate": 17.25241470336914,
+        "visibility": 0.0113345542922616,
+        "current_corners": 0.018715664744377136,
+        "current_uncertainty_nll": 8.870660781860352,
+        "raw_neural_CAD_nonpenetration": 1.0832829475402832,
+        "motion_COM": 80820.0859375,
+        "motion_corners": 0.4986247718334198,
+        "public_robot": 4.88909881823929e-06,
+        "visible_events": 1.2555986642837524,
+        "reward": 0.787106990814209,
+        "belief_consistency": 15.634840965270996,
+        "residual_regularization": 0.0020289048552513123,
+        "future_uncertainty_nll": 46.37721252441406,
+        "future_measurement_availability": 0.37678757309913635
+      },
+      "gradient_records": {
+        "evidence": {
+          "vision": {
+            "tensors": 14,
+            "nonzero_gradient_tensors": 14,
+            "changed_tensors": 14,
+            "gradient_abs_max": 23123.240234375
+          },
+          "graph": {
+            "tensors": 36,
+            "nonzero_gradient_tensors": 36,
+            "changed_tensors": 36,
+            "gradient_abs_max": 6331.271484375
+          },
+          "fusion": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 29381.029296875
+          },
+          "posterior": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 8894.9033203125
+          },
+          "imagination": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 35.87215805053711
+          },
+          "contact_head": {
+            "tensors": 2,
+            "nonzero_gradient_tensors": 2,
+            "changed_tensors": 2,
+            "gradient_abs_max": 1.3069273233413696
+          },
+          "event_head": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 6.09010124206543
+          },
+          "reward_head": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 3.414228677749634
+          },
+          "uncertainty_head": {
+            "tensors": 2,
+            "nonzero_gradient_tensors": 2,
+            "changed_tensors": 2,
+            "gradient_abs_max": 3.4000158309936523
+          },
+          "residual_head": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 52.97178649902344
+          },
+          "orientation_head": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 4296912.5
+          },
+          "visibility_head": {
+            "tensors": 2,
+            "nonzero_gradient_tensors": 2,
+            "changed_tensors": 2,
+            "gradient_abs_max": 3.0277633666992188
+          },
+          "node_roi_project": {
+            "tensors": 2,
+            "nonzero_gradient_tensors": 2,
+            "changed_tensors": 2,
+            "gradient_abs_max": 1667.9222412109375
+          },
+          "edge_roi_project": {
+            "tensors": 2,
+            "nonzero_gradient_tensors": 2,
+            "changed_tensors": 2,
+            "gradient_abs_max": 103.76866912841797
+          },
+          "node_prior": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 10.034546852111816
+          },
+          "edge_prior": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 0.5226455926895142
+          },
+          "measurement_visibility_head": {
+            "tensors": 2,
+            "nonzero_gradient_tensors": 2,
+            "changed_tensors": 2,
+            "gradient_abs_max": 1.4242010116577148
+          },
+          "residual_load_adapter": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 134.4168243408203
+          }
+        },
+        "motion_gradient_attribution": "joint loss route; no claim of isolated motion-only per-module gradients"
+      }
+    },
+    "H10": {
+      "keys": [
+        "attempt",
+        "epoch",
+        "episode_id",
+        "sample_indices",
+        "frame_or_start",
+        "physical_microbatch",
+        "phase_key",
+        "phase_updates",
+        "effective_batch_pending",
+        "geometry_weight",
+        "phase_learning_rates",
+        "stats",
+        "optimizer_committed",
+        "phase_updates_after",
+        "evidence",
+        "total_optimizer_steps",
+        "world_optimizer_steps",
+        "perception_optimizer_steps",
+        "elapsed_s",
+        "motion_gradient_attribution"
+      ],
+      "loss_terms": {
+        "heatmap": 2.8792576789855957,
+        "coordinate": 6.82437801361084,
+        "visibility": 0.2538337707519531,
+        "current_corners": 0.03508858382701874,
+        "current_uncertainty_nll": 9.923567771911621,
+        "raw_neural_CAD_nonpenetration": 10.890701293945312,
+        "motion_COM": 309565.65625,
+        "motion_corners": 1.3023613691329956,
+        "public_robot": 4.572049419948598e-06,
+        "visible_events": 1.0208884477615356,
+        "reward": 1.0224665403366089,
+        "belief_consistency": 18.77727699279785,
+        "residual_regularization": 0.0017999729607254267,
+        "future_uncertainty_nll": 233.2591552734375,
+        "future_measurement_availability": 0.3520059585571289
+      },
+      "gradient_records": {
+        "evidence": {
+          "vision": {
+            "tensors": 14,
+            "nonzero_gradient_tensors": 14,
+            "changed_tensors": 14,
+            "gradient_abs_max": 909001.375
+          },
+          "graph": {
+            "tensors": 36,
+            "nonzero_gradient_tensors": 36,
+            "changed_tensors": 36,
+            "gradient_abs_max": 312170.6875
+          },
+          "fusion": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 382539.375
+          },
+          "posterior": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 125179.09375
+          },
+          "imagination": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 13.907127380371094
+          },
+          "contact_head": {
+            "tensors": 2,
+            "nonzero_gradient_tensors": 2,
+            "changed_tensors": 2,
+            "gradient_abs_max": 1.0221631526947021
+          },
+          "event_head": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 6.2870893478393555
+          },
+          "reward_head": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 2.3029637336730957
+          },
+          "uncertainty_head": {
+            "tensors": 2,
+            "nonzero_gradient_tensors": 2,
+            "changed_tensors": 2,
+            "gradient_abs_max": 18.368074417114258
+          },
+          "residual_head": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 103.37226104736328
+          },
+          "orientation_head": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 8430173.0
+          },
+          "visibility_head": {
+            "tensors": 2,
+            "nonzero_gradient_tensors": 2,
+            "changed_tensors": 2,
+            "gradient_abs_max": 11.108572959899902
+          },
+          "node_roi_project": {
+            "tensors": 2,
+            "nonzero_gradient_tensors": 2,
+            "changed_tensors": 2,
+            "gradient_abs_max": 67439.328125
+          },
+          "edge_roi_project": {
+            "tensors": 2,
+            "nonzero_gradient_tensors": 2,
+            "changed_tensors": 2,
+            "gradient_abs_max": 11770.8251953125
+          },
+          "node_prior": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 2.9369513988494873
+          },
+          "edge_prior": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 0.3991594910621643
+          },
+          "measurement_visibility_head": {
+            "tensors": 2,
+            "nonzero_gradient_tensors": 2,
+            "changed_tensors": 2,
+            "gradient_abs_max": 1.305437684059143
+          },
+          "residual_load_adapter": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 250.3225555419922
+          }
+        },
+        "motion_gradient_attribution": "joint loss route; no claim of isolated motion-only per-module gradients"
+      }
+    }
+  },
+  "A2": {
+    "H1": {
+      "keys": [
+        "attempt",
+        "epoch",
+        "episode_id",
+        "sample_indices",
+        "frame_or_start",
+        "physical_microbatch",
+        "phase_key",
+        "phase_updates",
+        "effective_batch_pending",
+        "geometry_weight",
+        "phase_learning_rates",
+        "stats",
+        "optimizer_committed",
+        "phase_updates_after",
+        "evidence",
+        "total_optimizer_steps",
+        "world_optimizer_steps",
+        "perception_optimizer_steps",
+        "elapsed_s",
+        "motion_gradient_attribution"
+      ],
+      "loss_terms": {
+        "heatmap": 2.9068846702575684,
+        "coordinate": 9.164994239807129,
+        "visibility": 0.00810425728559494,
+        "current_corners": 0.0048864795826375484,
+        "current_uncertainty_nll": 9.039088249206543,
+        "raw_neural_CAD_nonpenetration": 0.22618360817432404,
+        "motion_COM": 2359747.75,
+        "motion_corners": 2.1190273761749268,
+        "public_robot": 4.098542376596015e-06,
+        "visible_events": 4.144102573394775,
+        "reward": 0.04794537276029587,
+        "belief_consistency": 1.1686359643936157,
+        "residual_regularization": 0.055225737392902374,
+        "future_uncertainty_nll": 1250.58447265625,
+        "future_measurement_availability": 0.049882132560014725
+      },
+      "gradient_records": {
+        "evidence": {
+          "vision": {
+            "tensors": 14,
+            "nonzero_gradient_tensors": 14,
+            "changed_tensors": 14,
+            "gradient_abs_max": 83072.234375
+          },
+          "graph": {
+            "tensors": 20,
+            "nonzero_gradient_tensors": 20,
+            "changed_tensors": 20,
+            "gradient_abs_max": 26099.546875
+          },
+          "fusion": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 121449.859375
+          },
+          "posterior": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 130581.03125
+          },
+          "imagination": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 138.65829467773438
+          },
+          "contact_head": {
+            "tensors": 2,
+            "nonzero_gradient_tensors": 2,
+            "changed_tensors": 2,
+            "gradient_abs_max": 7.508255958557129
+          },
+          "event_head": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 17.019432067871094
+          },
+          "reward_head": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 2.2801713943481445
+          },
+          "uncertainty_head": {
+            "tensors": 2,
+            "nonzero_gradient_tensors": 2,
+            "changed_tensors": 2,
+            "gradient_abs_max": 460.0486755371094
+          },
+          "residual_head": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 632.9497680664062
+          },
+          "orientation_head": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 40094596.0
+          },
+          "visibility_head": {
+            "tensors": 2,
+            "nonzero_gradient_tensors": 2,
+            "changed_tensors": 2,
+            "gradient_abs_max": 111.01150512695312
+          },
+          "node_roi_project": {
+            "tensors": 2,
+            "nonzero_gradient_tensors": 2,
+            "changed_tensors": 2,
+            "gradient_abs_max": 35318.91015625
+          },
+          "edge_roi_project": {
+            "tensors": 2,
+            "nonzero_gradient_tensors": 2,
+            "changed_tensors": 2,
+            "gradient_abs_max": 0.010019938461482525
+          },
+          "node_prior": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 5.212014675140381
+          },
+          "edge_prior": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 0.0014525629812851548
+          },
+          "measurement_visibility_head": {
+            "tensors": 2,
+            "nonzero_gradient_tensors": 2,
+            "changed_tensors": 2,
+            "gradient_abs_max": 0.5068199038505554
+          },
+          "residual_load_adapter": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 361.38916015625
+          }
+        },
+        "motion_gradient_attribution": "joint loss route; no claim of isolated motion-only per-module gradients"
+      }
+    },
+    "H5": {
+      "keys": [
+        "attempt",
+        "epoch",
+        "episode_id",
+        "sample_indices",
+        "frame_or_start",
+        "physical_microbatch",
+        "phase_key",
+        "phase_updates",
+        "effective_batch_pending",
+        "geometry_weight",
+        "phase_learning_rates",
+        "stats",
+        "optimizer_committed",
+        "phase_updates_after",
+        "evidence",
+        "total_optimizer_steps",
+        "world_optimizer_steps",
+        "perception_optimizer_steps",
+        "elapsed_s",
+        "motion_gradient_attribution"
+      ],
+      "loss_terms": {
+        "heatmap": 2.9000792503356934,
+        "coordinate": 8.361398696899414,
+        "visibility": 0.009873012080788612,
+        "current_corners": 0.004615531302988529,
+        "current_uncertainty_nll": 7.75662088394165,
+        "raw_neural_CAD_nonpenetration": 0.17278872430324554,
+        "motion_COM": 2222454.0,
+        "motion_corners": 2.0783181190490723,
+        "public_robot": 4.92713706989889e-06,
+        "visible_events": 1.3883841037750244,
+        "reward": 0.07043803483247757,
+        "belief_consistency": 10.736832618713379,
+        "residual_regularization": 0.0266830176115036,
+        "future_uncertainty_nll": 722218.25,
+        "future_measurement_availability": 0.05493542551994324
+      },
+      "gradient_records": {
+        "evidence": {
+          "vision": {
+            "tensors": 14,
+            "nonzero_gradient_tensors": 14,
+            "changed_tensors": 14,
+            "gradient_abs_max": 211996.453125
+          },
+          "graph": {
+            "tensors": 20,
+            "nonzero_gradient_tensors": 20,
+            "changed_tensors": 20,
+            "gradient_abs_max": 67268.828125
+          },
+          "fusion": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 133414.75
+          },
+          "posterior": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 126693.8828125
+          },
+          "imagination": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 19383.94921875
+          },
+          "contact_head": {
+            "tensors": 2,
+            "nonzero_gradient_tensors": 2,
+            "changed_tensors": 2,
+            "gradient_abs_max": 3.7744088172912598
+          },
+          "event_head": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 5.733121395111084
+          },
+          "reward_head": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 2.5600976943969727
+          },
+          "uncertainty_head": {
+            "tensors": 2,
+            "nonzero_gradient_tensors": 2,
+            "changed_tensors": 2,
+            "gradient_abs_max": 31659.794921875
+          },
+          "residual_head": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 1127.49609375
+          },
+          "orientation_head": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 45811844.0
+          },
+          "visibility_head": {
+            "tensors": 2,
+            "nonzero_gradient_tensors": 2,
+            "changed_tensors": 2,
+            "gradient_abs_max": 335.5216369628906
+          },
+          "node_roi_project": {
+            "tensors": 2,
+            "nonzero_gradient_tensors": 2,
+            "changed_tensors": 2,
+            "gradient_abs_max": 154219.8125
+          },
+          "edge_roi_project": {
+            "tensors": 2,
+            "nonzero_gradient_tensors": 2,
+            "changed_tensors": 2,
+            "gradient_abs_max": 0.01819201558828354
+          },
+          "node_prior": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 695.4442749023438
+          },
+          "edge_prior": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 0.001601795549504459
+          },
+          "measurement_visibility_head": {
+            "tensors": 2,
+            "nonzero_gradient_tensors": 2,
+            "changed_tensors": 2,
+            "gradient_abs_max": 0.36436474323272705
+          },
+          "residual_load_adapter": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 619.9091796875
+          }
+        },
+        "motion_gradient_attribution": "joint loss route; no claim of isolated motion-only per-module gradients"
+      }
+    },
+    "H10": {
+      "keys": [
+        "attempt",
+        "epoch",
+        "episode_id",
+        "sample_indices",
+        "frame_or_start",
+        "physical_microbatch",
+        "phase_key",
+        "phase_updates",
+        "effective_batch_pending",
+        "geometry_weight",
+        "phase_learning_rates",
+        "stats",
+        "optimizer_committed",
+        "phase_updates_after",
+        "evidence",
+        "total_optimizer_steps",
+        "world_optimizer_steps",
+        "perception_optimizer_steps",
+        "elapsed_s",
+        "motion_gradient_attribution"
+      ],
+      "loss_terms": {
+        "heatmap": 2.90964937210083,
+        "coordinate": 10.663744926452637,
+        "visibility": 0.00861856248229742,
+        "current_corners": 0.005691750906407833,
+        "current_uncertainty_nll": 5.416816234588623,
+        "raw_neural_CAD_nonpenetration": 0.34213683009147644,
+        "motion_COM": 1804201.25,
+        "motion_corners": 2.2899956703186035,
+        "public_robot": 6.914052846695995e-06,
+        "visible_events": 2.0858349800109863,
+        "reward": 0.1389080137014389,
+        "belief_consistency": 5.809682369232178,
+        "residual_regularization": 0.03570684418082237,
+        "future_uncertainty_nll": 86074.625,
+        "future_measurement_availability": 0.055338382720947266
+      },
+      "gradient_records": {
+        "evidence": {
+          "vision": {
+            "tensors": 14,
+            "nonzero_gradient_tensors": 14,
+            "changed_tensors": 14,
+            "gradient_abs_max": 138045.84375
+          },
+          "graph": {
+            "tensors": 20,
+            "nonzero_gradient_tensors": 20,
+            "changed_tensors": 20,
+            "gradient_abs_max": 42336.359375
+          },
+          "fusion": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 75640.09375
+          },
+          "posterior": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 30849.705078125
+          },
+          "imagination": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 2169.712158203125
+          },
+          "contact_head": {
+            "tensors": 2,
+            "nonzero_gradient_tensors": 2,
+            "changed_tensors": 2,
+            "gradient_abs_max": 6.599132537841797
+          },
+          "event_head": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 13.947966575622559
+          },
+          "reward_head": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 3.9035556316375732
+          },
+          "uncertainty_head": {
+            "tensors": 2,
+            "nonzero_gradient_tensors": 2,
+            "changed_tensors": 2,
+            "gradient_abs_max": 3909.246826171875
+          },
+          "residual_head": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 1781.056640625
+          },
+          "orientation_head": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 31442248.0
+          },
+          "visibility_head": {
+            "tensors": 2,
+            "nonzero_gradient_tensors": 2,
+            "changed_tensors": 2,
+            "gradient_abs_max": 181.0553741455078
+          },
+          "node_roi_project": {
+            "tensors": 2,
+            "nonzero_gradient_tensors": 2,
+            "changed_tensors": 2,
+            "gradient_abs_max": 67663.8515625
+          },
+          "edge_roi_project": {
+            "tensors": 2,
+            "nonzero_gradient_tensors": 2,
+            "changed_tensors": 2,
+            "gradient_abs_max": 0.0038124111015349627
+          },
+          "node_prior": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 100.93030548095703
+          },
+          "edge_prior": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 0.00150245928671211
+          },
+          "measurement_visibility_head": {
+            "tensors": 2,
+            "nonzero_gradient_tensors": 2,
+            "changed_tensors": 2,
+            "gradient_abs_max": 0.4627877175807953
+          },
+          "residual_load_adapter": {
+            "tensors": 4,
+            "nonzero_gradient_tensors": 4,
+            "changed_tensors": 4,
+            "gradient_abs_max": 1062.753173828125
+          }
+        },
+        "motion_gradient_attribution": "joint loss route; no claim of isolated motion-only per-module gradients"
+      }
+    }
+  }
+}

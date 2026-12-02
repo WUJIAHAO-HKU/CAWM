@@ -1,0 +1,104 @@
+{
+  "schema": "qawm-recorded-model-offline-diagnostics-v191",
+  "evaluator_sha256": "36b37b8d62837b61e12d6265fcf9dec1bc14b4bcde185375739c5ef108a3e368",
+  "episode": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-rigid-position-v186-development-H1/seed2026112101",
+  "split": "development",
+  "complete_episode": true,
+  "observed_controls": 77,
+  "checkpoint": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-rigid-position-v186-development-H1/checkpoint.pt",
+    "sha256": "a36d890acbca91f2aff195046cf5457ecffdd4376a9019c70b5362d306f589c1"
+  },
+  "plan_sha256": "11183ddb29358e057aa2412d9757ceeab037ededfc546bfa1df4eac10c71dd9f",
+  "compared_learned_controls": 67,
+  "omitted": [],
+  "metrics": {
+    "posterior_position_error_um": {
+      "count": 67,
+      "mean": 7.936906825037693,
+      "median": 7.68640212456565,
+      "p95": 10.700783535847016,
+      "maximum": 10.74398483004973,
+      "RMSE": 8.209975789326503
+    },
+    "posterior_XY_error_um": {
+      "count": 67,
+      "mean": 2.710703286185778,
+      "median": 2.83444656540715,
+      "p95": 3.9144833057532176,
+      "maximum": 4.206395160863096,
+      "RMSE": 2.836018133197437
+    },
+    "posterior_abs_Z_error_um": {
+      "count": 67,
+      "mean": 7.411264797061015,
+      "median": 6.97947689332068,
+      "p95": 10.30817802529782,
+      "maximum": 10.370975360274315,
+      "RMSE": 7.70458977554955
+    },
+    "one_step_position_error_um": {
+      "count": 67,
+      "mean": 7.25366828136413,
+      "median": 7.751170513474136,
+      "p95": 10.733847435058486,
+      "maximum": 50.76782604555849,
+      "RMSE": 9.640556682830239
+    },
+    "one_step_XY_error_um": {
+      "count": 67,
+      "mean": 3.0314275912535695,
+      "median": 2.8746349359077854,
+      "p95": 5.712798765409305,
+      "maximum": 8.281241323568086,
+      "RMSE": 3.355834097965936
+    },
+    "one_step_abs_Z_error_um": {
+      "count": 67,
+      "mean": 5.849215302810962,
+      "median": 6.606685929000378,
+      "p95": 10.34251763485372,
+      "maximum": 50.172238843515515,
+      "RMSE": 9.037627490762823
+    },
+    "posterior_raw_orientation_error_deg": {
+      "count": 67,
+      "mean": 14.401040147334824,
+      "median": 22.351637058356733,
+      "p95": 23.75040772616133,
+      "maximum": 26.35217366069218,
+      "RMSE": 17.97602884756093
+    },
+    "one_step_raw_orientation_error_deg": {
+      "count": 67,
+      "mean": 14.466361784294524,
+      "median": 22.454289113669915,
+      "p95": 23.73669544704843,
+      "maximum": 26.343806408630407,
+      "RMSE": 18.021346931565727
+    },
+    "posterior_cube_orientation_error_deg": {
+      "count": 67,
+      "mean": 14.401040147336198,
+      "median": 22.35163705835674,
+      "p95": 23.7504077261613,
+      "maximum": 26.35217366069207,
+      "RMSE": 17.97602884756095
+    },
+    "one_step_cube_orientation_error_deg": {
+      "count": 67,
+      "mean": 14.466361784305155,
+      "median": 22.45428911366994,
+      "p95": 23.73669544704841,
+      "maximum": 26.34380640863037,
+      "RMSE": 18.021346931565752
+    }
+  },
+  "ground_truth_role": "Offline evaluation labels only; never policy input, training target or termination trigger",
+  "prediction_alignment": "Recorded returned MPPI sequence at t, first executed action, private state at t+1",
+  "orientation_metric": "Minimum geodesic angle over all24 proper cube rotations; raw angle retained separately",
+  "multi_step_error_claimed": false,
+  "reason": "Later imagined actions differ from later replanned execution",
+  "formal_success_rate": null,
+  "training_or_policy_modified": false
+}

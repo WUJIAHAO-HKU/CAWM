@@ -1,0 +1,21 @@
+{
+  "schema": "qawm-full-learned-simulation-diagnostic-package-v3",
+  "files": {
+    "diagnostic_policy.py": "5c7a85c65d60449e2d2eba7684109f0789a4ae53d1d93316d37837472c3549ae",
+    "episode_runner.py": "81d0ae8c2b7d292346d07e5891211382444c709c3df451d4957e8c615466cc75",
+    "evaluation_contract.py": "c53749745eb4b57e4e069f26b9ea8086a7356b1444a6426584744ca517f6f536",
+    "formal_mppi.py": "0f00c0b028f300269385655a24db5ce0516df28f1ffe99ad03fe027a28afc683",
+    "isolated_endpoint_v2.py": "1908f73a5b388e238cc0971cdea7fdc8ba57043074e9d13e4e14bcb18070a480",
+    "native_bridge.py": "7bc8399d7a2809c658f5f407afbfe9e4667ce4f4e9d4a63c0850eafb331bfd2a",
+    "run-SDK-LF.sh": "71468c52ff574313655698c6f70bd342e91d55c8ac071e00b249198b90c1e8a9",
+    "run_diagnostic_native.py": "025645f6bd3aaf1cf1878eb1ecb19a481ca123588ef276d2a6c4f48015b3b7c5",
+    "fused_velocity_checked.py": "42a2ae264d13b36d9048b965e515d209c4f220c6a3953a40200024b3f834ad66",
+    "return_scale_mppi.py": "c451e551e39a66feb1905664002e6c27ae95fc12a1e374b8885986784955ebdc",
+    "exact_repair_exit.py": "68c5c5fa9f73cb7d963ecab6b0be8b29d447e0ae87dea5ef31b40f09d611542b"
+  },
+  "parent_manifest_sha256": "e399d0591fa5214eba45ac3894c02d6f55ea90fa22fb9a7d12450300d32a8243",
+  "change": "Accept verified legacy raw path-to-SHA framework manifests as well as nested files manifests",
+  "same_model_weights_architecture_action_gates_budget_and_physics": true,
+  "formal_precision_target_met": false,
+  "formal_SR": null
+}

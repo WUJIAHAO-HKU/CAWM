@@ -1,0 +1,1769 @@
+[
+  {
+    "checkpoint": {
+      "label": "H1_200",
+      "path": "/opt/qawm-contact/round11/continuation600-v175/runs/M0/H1/checkpoint.pt",
+      "sha256": "2aa9484c91259f23781263b2eb5db3ec55d5dcf8381220be00faf3442169be64",
+      "counts": {
+        "grounding": 0,
+        "H1": 200,
+        "H5": 100,
+        "H10": 100
+      }
+    },
+    "window": "spike189",
+    "items": [
+      [
+        "202611030002",
+        15
+      ],
+      [
+        "202611040020",
+        33
+      ],
+      [
+        "202611040006",
+        19
+      ],
+      [
+        "202611040001",
+        11
+      ]
+    ],
+    "elapsed_s": 27.07329235225916,
+    "loss": 57.833377838134766,
+    "stats": {
+      "frame": 3,
+      "H": 1,
+      "image_support": [
+        {
+          "COM_reference_visible": 8,
+          "corner_reference_visible": 34,
+          "uncertainty_calibration": {
+            "count": 8,
+            "ellipse_68_count": 8,
+            "ellipse_95_count": 8
+          },
+          "visibility_known": [
+            8,
+            8
+          ],
+          "object_visibility_unknown": 0,
+          "visible_colour_but_COM_reference_unknown": 0
+        },
+        {
+          "COM_reference_visible": 8,
+          "corner_reference_visible": 29,
+          "uncertainty_calibration": {
+            "count": 8,
+            "ellipse_68_count": 8,
+            "ellipse_95_count": 8
+          },
+          "visibility_known": [
+            8,
+            8
+          ],
+          "object_visibility_unknown": 0,
+          "visible_colour_but_COM_reference_unknown": 0
+        },
+        {
+          "COM_reference_visible": 8,
+          "corner_reference_visible": 29,
+          "uncertainty_calibration": {
+            "count": 8,
+            "ellipse_68_count": 8,
+            "ellipse_95_count": 8
+          },
+          "visibility_known": [
+            8,
+            8
+          ],
+          "object_visibility_unknown": 0,
+          "visible_colour_but_COM_reference_unknown": 0
+        },
+        {
+          "COM_reference_visible": 8,
+          "corner_reference_visible": 28,
+          "uncertainty_calibration": {
+            "count": 8,
+            "ellipse_68_count": 8,
+            "ellipse_95_count": 8
+          },
+          "visibility_known": [
+            8,
+            8
+          ],
+          "object_visibility_unknown": 0,
+          "visible_colour_but_COM_reference_unknown": 0
+        }
+      ],
+      "neural_geometry_valid": [
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ],
+        [
+          true,
+          true
+        ]
+      ],
+      "velocity_valid": [
+        [
+          true
+        ],
+        [
+          true
+        ],
+        [
+          true
+        ],
+        [
+          true
+        ]
+      ],
+      "offsets": [
+        {
+          "offset": 1,
+          "physics_and_QA_valid": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "COM_reference_views": 8,
+          "corner_reference_points": 27,
+          "event_support": {
+            "weighted_support": 0.0,
+            "known_slots": 0,
+            "positive": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "negative": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "uncertainty_calibration": {
+            "count": 8,
+            "ellipse_68_count": 8,
+            "ellipse_95_count": 8
+          },
+          "future_posterior_used_as_stopgradient_target": true
+        }
+      ],
+      "motion_reference_views": 8,
+      "motion_row_support": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "terms": {
+        "heatmap": 2.8645639419555664,
+        "coordinate": 1.6166577339172363,
+        "visibility": 0.0016597257927060127,
+        "current_corners": 0.0006290008313953876,
+        "current_uncertainty_nll": 9.538236618041992,
+        "raw_neural_CAD_nonpenetration": 0.23024052381515503,
+        "motion_COM": 53.268760681152344,
+        "motion_corners": 0.00698516983538866,
+        "public_robot": 3.5928682251551436e-10,
+        "visible_events": 0.4329372048377991,
+        "reward": 0.3783618211746216,
+        "belief_consistency": 0.4241108298301697,
+        "residual_regularization": 0.7366726398468018,
+        "future_uncertainty_nll": 9.005189895629883,
+        "future_measurement_availability": 0.026012377813458443
+      },
+      "geometry_input": "learned dual RGB COM/orientation; offline fitter is target-only",
+      "future_input_boundary": "all image-free rollout steps computed before detached future posterior targets"
+    },
+    "trace": {
+      "input": {
+        "object_position_m": [
+          [
+            0.003844175022095442,
+            -2.1469322746270336e-06,
+            0.00036482352879829705
+          ],
+          [
+            0.00398621242493391,
+            4.2273407530046825e-07,
+            0.0003688017895910889
+          ],
+          [
+            0.0038542745169252157,
+            1.0023441063822247e-05,
+            0.00038250733632594347
+          ],
+          [
+            0.003839127952232957,
+            -2.0933889572916087e-06,
+            0.0003571790875867009
+          ]
+        ],
+        "object_velocity_m_s": [
+          [
+            -6.402842700481415e-07,
+            5.3728399507235736e-08,
+            3.9059086702764034e-05
+          ],
+          [
+            -2.4028122425079346e-06,
+            -2.503503765183268e-06,
+            -8.443312253803015e-05
+          ],
+          [
+            -3.851018846035004e-06,
+            -2.696924639167264e-07,
+            2.9753718990832567e-05
+          ],
+          [
+            5.573965609073639e-06,
+            -1.1381573131075129e-05,
+            -1.8684659153223038e-06
+          ]
+        ],
+        "object_quaternion_wxyz": [
+          [
+            0.9999140501022339,
+            0.012437034398317337,
+            0.002673548413440585,
+            -0.0031874636188149452
+          ],
+          [
+            0.9999120831489563,
+            0.012887434102594852,
+            0.003104305360466242,
+            0.00030180098838172853
+          ],
+          [
+            0.9999141097068787,
+            0.012389253824949265,
+            0.0026603282894939184,
+            -0.00335445418022573
+          ],
+          [
+            0.999914824962616,
+            0.012439684942364693,
+            0.002758381189778447,
+            -0.0028309402987360954
+          ]
+        ],
+        "object_angular_velocity_rad_s": [
+          [
+            -0.0003057151334360242,
+            3.417546031414531e-05,
+            -0.0004631746269296855
+          ],
+          [
+            0.00022297934629023075,
+            -7.41546245990321e-05,
+            5.7889847084879875e-05
+          ],
+          [
+            -0.0003217030898667872,
+            -2.398555625404697e-05,
+            -0.0009701306116767228
+          ],
+          [
+            1.7182082956423983e-05,
+            1.4128454495221376e-05,
+            0.0005222484469413757
+          ]
+        ],
+        "finger_tip_m": [
+          [
+            [
+              0.003840663703158498,
+              -3.0243214496294968e-05,
+              0.0003931333776563406
+            ],
+            [
+              0.003840664168819785,
+              2.502640381862875e-05,
+              0.00039313314482569695
+            ]
+          ],
+          [
+            [
+              0.003988591954112053,
+              -2.776544170046691e-05,
+              0.0003992163110524416
+            ],
+            [
+              0.003988591954112053,
+              2.7653470169752836e-05,
+              0.0003992163110524416
+            ]
+          ],
+          [
+            [
+              0.0038504195399582386,
+              -1.8115806597052142e-05,
+              0.00040872025419957936
+            ],
+            [
+              0.003850420005619526,
+              3.726558497874066e-05,
+              0.0004087199631612748
+            ]
+          ],
+          [
+            [
+              0.0038356345612555742,
+              -2.9726286811637692e-05,
+              0.000384944723919034
+            ],
+            [
+              0.0038356343284249306,
+              2.5276718588429503e-05,
+              0.000384944723919034
+            ]
+          ]
+        ],
+        "finger_velocity_m_s": [
+          [
+            [
+              -5.145557224750519e-07,
+              -1.0859366739168763e-08,
+              3.990222467109561e-05
+            ],
+            [
+              -5.145557224750519e-07,
+              3.482637112028897e-07,
+              3.990513505414128e-05
+            ]
+          ],
+          [
+            [
+              3.5390257835388184e-07,
+              -1.9156141206622124e-06,
+              -7.996335625648499e-05
+            ],
+            [
+              3.5390257835388184e-07,
+              -1.9034814613405615e-06,
+              -7.996335625648499e-05
+            ]
+          ],
+          [
+            [
+              5.145557224750519e-07,
+              -2.2373569663614035e-07,
+              4.011002602055669e-05
+            ],
+            [
+              5.168840289115906e-07,
+              -1.6301783034577966e-07,
+              4.011410055682063e-05
+            ]
+          ],
+          [
+            [
+              0.0,
+              2.6234865799779072e-05,
+              0.0
+            ],
+            [
+              0.0,
+              -2.6235138648189604e-05,
+              0.0
+            ]
+          ]
+        ],
+        "contact_probability": [
+          [
+            0.07060125470161438,
+            0.15690946578979492,
+            0.007182200904935598
+          ],
+          [
+            0.06309078633785248,
+            0.15601696074008942,
+            0.0010000813053920865
+          ],
+          [
+            0.08986646682024002,
+            0.18658249080181122,
+            9.972783345801872e-07
+          ],
+          [
+            0.06417287141084671,
+            0.18635450303554535,
+            0.3262536823749542
+          ]
+        ]
+      },
+      "actions": [
+        [
+          [
+            4.922283096675528e-06,
+            2.142375388203277e-09,
+            0.20000000298023224,
+            0.0,
+            5.052424967288971e-08
+          ]
+        ],
+        [
+          [
+            0.007154111284762621,
+            0.0014006757410243154,
+            -0.4000000059604645,
+            0.0,
+            5.052424967288971e-08
+          ]
+        ],
+        [
+          [
+            -7.858000117266783e-07,
+            -2.3891743694548495e-08,
+            0.20000000298023224,
+            0.0,
+            5.052424967288971e-08
+          ]
+        ],
+        [
+          [
+            7.517663561884547e-06,
+            9.364108599640986e-09,
+            1.3154443649909808e-06,
+            0.0,
+            5.052424967288971e-08
+          ]
+        ]
+      ],
+      "output": [
+        {
+          "object_position_m": [
+            [
+              0.0038441314827650785,
+              -2.9147852274036268e-06,
+              0.00035922223469242454
+            ],
+            [
+              0.003986117895692587,
+              -2.9717958227593044e-07,
+              0.00035527889849618077
+            ],
+            [
+              0.003854235867038369,
+              8.54509198688902e-06,
+              0.00035942214890383184
+            ],
+            [
+              0.003839032258838415,
+              -2.6048858217109228e-06,
+              0.00035527892760001123
+            ]
+          ],
+          "object_velocity_m_s": [
+            [
+              4.661340426537208e-06,
+              2.35741026699543e-09,
+              4.012882709503174e-05
+            ],
+            [
+              1.32281783749022e-07,
+              2.112875108650769e-06,
+              -2.7360158583178418e-08
+            ],
+            [
+              -1.33603662106907e-05,
+              -6.638583727180958e-08,
+              4.014745354652405e-05
+            ],
+            [
+              -2.2783979147789069e-07,
+              2.3646825297873875e-07,
+              7.340190677496139e-10
+            ]
+          ],
+          "object_quaternion_wxyz": [
+            [
+              0.9999977946281433,
+              0.0008208499057218432,
+              0.0007624643039889634,
+              0.0017813926097005606
+            ],
+            [
+              0.9999988079071045,
+              2.0872816094197333e-05,
+              6.706681233481504e-06,
+              0.0015487584751099348
+            ],
+            [
+              0.999983549118042,
+              -0.005264404695481062,
+              0.000906475936062634,
+              0.0021243346855044365
+            ],
+            [
+              0.9999993443489075,
+              2.8976081011933275e-05,
+              7.459411335730692e-06,
+              -0.001210564631037414
+            ]
+          ],
+          "object_angular_velocity_rad_s": [
+            [
+              0.044900886714458466,
+              -0.181788370013237,
+              0.034230828285217285
+            ],
+            [
+              0.007577160373330116,
+              8.272053673863411e-05,
+              0.028972430154681206
+            ],
+            [
+              0.042302947491407394,
+              0.5400640964508057,
+              0.028810009360313416
+            ],
+            [
+              -0.00013425014913082123,
+              0.00016434118151664734,
+              0.029256487265229225
+            ]
+          ],
+          "finger_tip_m": [
+            [
+              [
+                0.0038406646344810724,
+                -3.0242219509091228e-05,
+                0.0003971378901042044
+              ],
+              [
+                0.0038406651001423597,
+                2.502739880583249e-05,
+                0.00039713765727356076
+              ]
+            ],
+            [
+              [
+                0.003988731652498245,
+                -2.7737194614019245e-05,
+                0.0003912182291969657
+              ],
+              [
+                0.003988731652498245,
+                2.7681771825882606e-05,
+                0.0003912183456122875
+              ]
+            ],
+            [
+              [
+                0.003850420704111457,
+                -1.8114484191755764e-05,
+                0.00041272485395893455
+              ],
+              [
+                0.0038504209369421005,
+                3.7266971048666164e-05,
+                0.00041272438829764724
+              ]
+            ],
+            [
+              [
+                0.003835635492578149,
+                -2.9726457796641625e-05,
+                0.0003849446657113731
+              ],
+              [
+                0.003835635492578149,
+                2.5276545784436166e-05,
+                0.0003849446657113731
+              ]
+            ]
+          ],
+          "finger_velocity_m_s": [
+            [
+              [
+                0.0,
+                0.0,
+                4.004686707048677e-05
+              ],
+              [
+                0.0,
+                0.0,
+                4.004686707048677e-05
+              ]
+            ],
+            [
+              [
+                1.39698374823638e-06,
+                2.801243681460619e-07,
+                -7.99773188191466e-05
+              ],
+              [
+                1.39698374823638e-06,
+                2.801243681460619e-07,
+                -7.99773188191466e-05
+              ]
+            ],
+            [
+              [
+                0.0,
+                0.0,
+                4.004686707048677e-05
+              ],
+              [
+                0.0,
+                0.0,
+                4.004686707048677e-05
+              ]
+            ],
+            [
+              [
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0
+              ]
+            ]
+          ],
+          "contact_probability": [
+            [
+              0.16347864270210266,
+              0.20909373462200165,
+              0.07459616661071777
+            ],
+            [
+              0.1363288313150406,
+              0.21703684329986572,
+              0.5141656994819641
+            ],
+            [
+              0.2055095136165619,
+              0.1607605665922165,
+              0.07308796793222427
+            ],
+            [
+              0.17557783424854279,
+              0.2919626235961914,
+              0.5109763145446777
+            ]
+          ]
+        }
+      ],
+      "validity": [
+        [
+          true
+        ],
+        [
+          true
+        ],
+        [
+          true
+        ],
+        [
+          true
+        ]
+      ],
+      "future_predicted_pixels": [
+        [
+          [
+            224.46429443359375,
+            191.53416442871094
+          ],
+          [
+            140.9473876953125,
+            256.5617370605469
+          ]
+        ],
+        [
+          [
+            289.41009521484375,
+            213.1094207763672
+          ],
+          [
+            128.6427001953125,
+            256.5328063964844
+          ]
+        ],
+        [
+          [
+            232.49269104003906,
+            190.5068359375
+          ],
+          [
+            149.98257446289062,
+            257.9781188964844
+          ]
+        ],
+        [
+          [
+            222.33273315429688,
+            192.65872192382812
+          ],
+          [
+            136.3790740966797,
+            256.74176025390625
+          ]
+        ]
+      ],
+      "future_camera_depth_m": [
+        [
+          0.0030305662658065557,
+          0.0013199170352891088
+        ],
+        [
+          0.0029646968469023705,
+          0.0013194165658205748
+        ],
+        [
+          0.0030337581411004066,
+          0.001334757311269641
+        ],
+        [
+          0.0030352273024618626,
+          0.0013119024224579334
+        ]
+      ],
+      "future_target_pixels": [
+        [
+          [
+            225.0497589111328,
+            186.5142059326172
+          ],
+          [
+            136.70846557617188,
+            254.5963134765625
+          ]
+        ],
+        [
+          [
+            290.54827880859375,
+            208.92596435546875
+          ],
+          [
+            126.99552917480469,
+            254.5487060546875
+          ]
+        ],
+        [
+          [
+            233.25927734375,
+            177.68069458007812
+          ],
+          [
+            137.07415771484375,
+            254.35415649414062
+          ]
+        ],
+        [
+          [
+            222.8493194580078,
+            191.17428588867188
+          ],
+          [
+            135.57627868652344,
+            254.4273223876953
+          ]
+        ]
+      ]
+    },
+    "gradients": {
+      "all_finite": true,
+      "nonzero_tensors": 102,
+      "tensors": {
+        "vision.features.0.weight": {
+          "finite": true,
+          "maximum": 13.558724403381348
+        },
+        "vision.features.0.bias": {
+          "finite": true,
+          "maximum": 34.15957260131836
+        },
+        "vision.features.2.weight": {
+          "finite": true,
+          "maximum": 12.297242164611816
+        },
+        "vision.features.2.bias": {
+          "finite": true,
+          "maximum": 17.951414108276367
+        },
+        "vision.features.4.weight": {
+          "finite": true,
+          "maximum": 20.438661575317383
+        },
+        "vision.features.4.bias": {
+          "finite": true,
+          "maximum": 9.894886016845703
+        },
+        "vision.project.weight": {
+          "finite": true,
+          "maximum": 0.09365615248680115
+        },
+        "vision.project.bias": {
+          "finite": true,
+          "maximum": 0.011728888377547264
+        },
+        "vision.keypoints.weight": {
+          "finite": true,
+          "maximum": 353.0265808105469
+        },
+        "vision.keypoints.bias": {
+          "finite": true,
+          "maximum": 0.00010588426812319085
+        },
+        "vision.context.0.weight": {
+          "finite": true,
+          "maximum": 47.71516418457031
+        },
+        "vision.context.0.bias": {
+          "finite": true,
+          "maximum": 11.02088451385498
+        },
+        "vision.context.2.weight": {
+          "finite": true,
+          "maximum": 43.00941467285156
+        },
+        "vision.context.2.bias": {
+          "finite": true,
+          "maximum": 0.5589390993118286
+        },
+        "graph.node_input.0.weight": {
+          "finite": true,
+          "maximum": 0.3300304114818573
+        },
+        "graph.node_input.0.bias": {
+          "finite": true,
+          "maximum": 0.08660213649272919
+        },
+        "graph.node_input.2.weight": {
+          "finite": true,
+          "maximum": 0.08916477859020233
+        },
+        "graph.node_input.2.bias": {
+          "finite": true,
+          "maximum": 0.09205646067857742
+        },
+        "graph.edge_input.0.weight": {
+          "finite": true,
+          "maximum": 0.025822658091783524
+        },
+        "graph.edge_input.0.bias": {
+          "finite": true,
+          "maximum": 0.02585003525018692
+        },
+        "graph.edge_input.2.weight": {
+          "finite": true,
+          "maximum": 0.019051512703299522
+        },
+        "graph.edge_input.2.bias": {
+          "finite": true,
+          "maximum": 0.05111245810985565
+        },
+        "graph.node_condition.weight": {
+          "finite": true,
+          "maximum": 0.39100831747055054
+        },
+        "graph.node_condition.bias": {
+          "finite": true,
+          "maximum": 0.09205646067857742
+        },
+        "graph.edge_condition.weight": {
+          "finite": true,
+          "maximum": 0.07984164357185364
+        },
+        "graph.edge_condition.bias": {
+          "finite": true,
+          "maximum": 0.05111245810985565
+        },
+        "graph.edge_updates.0.0.weight": {
+          "finite": true,
+          "maximum": 0.4453900456428528
+        },
+        "graph.edge_updates.0.0.bias": {
+          "finite": true,
+          "maximum": 0.036114566028118134
+        },
+        "graph.edge_updates.0.2.weight": {
+          "finite": true,
+          "maximum": 0.7206727266311646
+        },
+        "graph.edge_updates.0.2.bias": {
+          "finite": true,
+          "maximum": 0.0413510724902153
+        },
+        "graph.edge_updates.1.0.weight": {
+          "finite": true,
+          "maximum": 0.5106804370880127
+        },
+        "graph.edge_updates.1.0.bias": {
+          "finite": true,
+          "maximum": 0.017155207693576813
+        },
+        "graph.edge_updates.1.2.weight": {
+          "finite": true,
+          "maximum": 1.2704459428787231
+        },
+        "graph.edge_updates.1.2.bias": {
+          "finite": true,
+          "maximum": 0.037360407412052155
+        },
+        "graph.messages.0.0.weight": {
+          "finite": true,
+          "maximum": 0.4238918423652649
+        },
+        "graph.messages.0.0.bias": {
+          "finite": true,
+          "maximum": 0.013812190853059292
+        },
+        "graph.messages.0.2.weight": {
+          "finite": true,
+          "maximum": 0.350456565618515
+        },
+        "graph.messages.0.2.bias": {
+          "finite": true,
+          "maximum": 0.018157387152314186
+        },
+        "graph.messages.1.0.weight": {
+          "finite": true,
+          "maximum": 0.1308729350566864
+        },
+        "graph.messages.1.0.bias": {
+          "finite": true,
+          "maximum": 0.0021475558169186115
+        },
+        "graph.messages.1.2.weight": {
+          "finite": true,
+          "maximum": 0.14331486821174622
+        },
+        "graph.messages.1.2.bias": {
+          "finite": true,
+          "maximum": 0.004558325279504061
+        },
+        "graph.updates.0.weight_ih": {
+          "finite": true,
+          "maximum": 1.0951879024505615
+        },
+        "graph.updates.0.weight_hh": {
+          "finite": true,
+          "maximum": 0.3138252794742584
+        },
+        "graph.updates.0.bias_ih": {
+          "finite": true,
+          "maximum": 0.03262815997004509
+        },
+        "graph.updates.0.bias_hh": {
+          "finite": true,
+          "maximum": 0.03262815997004509
+        },
+        "graph.updates.1.weight_ih": {
+          "finite": true,
+          "maximum": 0.38210350275039673
+        },
+        "graph.updates.1.weight_hh": {
+          "finite": true,
+          "maximum": 0.0605219230055809
+        },
+        "graph.updates.1.bias_ih": {
+          "finite": true,
+          "maximum": 0.006544208619743586
+        },
+        "graph.updates.1.bias_hh": {
+          "finite": true,
+          "maximum": 0.006544208619743586
+        },
+        "fusion.0.weight": {
+          "finite": true,
+          "maximum": 0.11671672016382217
+        },
+        "fusion.0.bias": {
+          "finite": true,
+          "maximum": 0.01281927153468132
+        },
+        "fusion.2.weight": {
+          "finite": true,
+          "maximum": 0.2177552729845047
+        },
+        "fusion.2.bias": {
+          "finite": true,
+          "maximum": 0.021836448460817337
+        },
+        "posterior.weight_ih": {
+          "finite": true,
+          "maximum": 0.19479399919509888
+        },
+        "posterior.weight_hh": {
+          "finite": true,
+          "maximum": 0.01415899209678173
+        },
+        "posterior.bias_ih": {
+          "finite": true,
+          "maximum": 0.020715374499559402
+        },
+        "posterior.bias_hh": {
+          "finite": true,
+          "maximum": 0.020715374499559402
+        },
+        "imagination.weight_ih": {
+          "finite": true,
+          "maximum": 0.7541497945785522
+        },
+        "imagination.weight_hh": {
+          "finite": true,
+          "maximum": 0.08270839601755142
+        },
+        "imagination.bias_ih": {
+          "finite": true,
+          "maximum": 0.08270839601755142
+        },
+        "imagination.bias_hh": {
+          "finite": true,
+          "maximum": 0.08270839601755142
+        },
+        "contact_head.weight": {
+          "finite": true,
+          "maximum": 0.3490956723690033
+        },
+        "contact_head.bias": {
+          "finite": true,
+          "maximum": 0.028521252796053886
+        },
+        "event_head.0.weight": {
+          "finite": true,
+          "maximum": 0.5647885799407959
+        },
+        "event_head.0.bias": {
+          "finite": true,
+          "maximum": 0.007902468554675579
+        },
+        "event_head.2.weight": {
+          "finite": true,
+          "maximum": 1.2265726327896118
+        },
+        "event_head.2.bias": {
+          "finite": true,
+          "maximum": 0.05338956415653229
+        },
+        "reward_head.0.weight": {
+          "finite": true,
+          "maximum": 1.3304147720336914
+        },
+        "reward_head.0.bias": {
+          "finite": true,
+          "maximum": 0.15025795996189117
+        },
+        "reward_head.2.weight": {
+          "finite": true,
+          "maximum": 1.5228197574615479
+        },
+        "reward_head.2.bias": {
+          "finite": true,
+          "maximum": 1.2203258275985718
+        },
+        "uncertainty_head.weight": {
+          "finite": true,
+          "maximum": 0.138186514377594
+        },
+        "uncertainty_head.bias": {
+          "finite": true,
+          "maximum": 0.01492953673005104
+        },
+        "residual_head.0.weight": {
+          "finite": true,
+          "maximum": 0.02290252223610878
+        },
+        "residual_head.0.bias": {
+          "finite": true,
+          "maximum": 0.002550699282437563
+        },
+        "residual_head.2.weight": {
+          "finite": true,
+          "maximum": 0.5804868340492249
+        },
+        "residual_head.2.bias": {
+          "finite": true,
+          "maximum": 0.5382893085479736
+        },
+        "orientation_head.0.weight": {
+          "finite": true,
+          "maximum": 0.7559089660644531
+        },
+        "orientation_head.0.bias": {
+          "finite": true,
+          "maximum": 0.08006628602743149
+        },
+        "orientation_head.2.weight": {
+          "finite": true,
+          "maximum": 29.26852035522461
+        },
+        "orientation_head.2.bias": {
+          "finite": true,
+          "maximum": 1.7405939102172852
+        },
+        "visibility_head.weight": {
+          "finite": true,
+          "maximum": 0.0017630832735449076
+        },
+        "visibility_head.bias": {
+          "finite": true,
+          "maximum": 0.001041538082063198
+        },
+        "node_roi_project.weight": {
+          "finite": true,
+          "maximum": 0.9680889248847961
+        },
+        "node_roi_project.bias": {
+          "finite": true,
+          "maximum": 0.0944465920329094
+        },
+        "edge_roi_project.weight": {
+          "finite": true,
+          "maximum": 0.34343570470809937
+        },
+        "edge_roi_project.bias": {
+          "finite": true,
+          "maximum": 0.03869268298149109
+        },
+        "node_prior.weight_ih": {
+          "finite": true,
+          "maximum": 0.1266782432794571
+        },
+        "node_prior.weight_hh": {
+          "finite": true,
+          "maximum": 0.16752532124519348
+        },
+        "node_prior.bias_ih": {
+          "finite": true,
+          "maximum": 0.033136967569589615
+        },
+        "node_prior.bias_hh": {
+          "finite": true,
+          "maximum": 0.033136967569589615
+        },
+        "edge_prior.weight_ih": {
+          "finite": true,
+          "maximum": 0.017843684181571007
+        },
+        "edge_prior.weight_hh": {
+          "finite": true,
+          "maximum": 0.034733641892671585
+        },
+        "edge_prior.bias_ih": {
+          "finite": true,
+          "maximum": 0.017857810482382774
+        },
+        "edge_prior.bias_hh": {
+          "finite": true,
+          "maximum": 0.0170271098613739
+        },
+        "measurement_visibility_head.weight": {
+          "finite": true,
+          "maximum": 0.14546151459217072
+        },
+        "measurement_visibility_head.bias": {
+          "finite": true,
+          "maximum": 0.0164734348654747
+        },
+        "residual_load_adapter.0.weight": {
+          "finite": true,
+          "maximum": 1.7492859363555908
+        },
+        "residual_load_adapter.0.bias": {
+          "finite": true,
+          "maximum": 0.005716216750442982
+        },
+        "residual_load_adapter.2.weight": {
+          "finite": true,
+          "maximum": 49.44525909423828
+        },
+        "residual_load_adapter.2.bias": {
+          "finite": true,
+          "maximum": 0.5382893085479736
+        }
+      }
+    },
+    "physical_audits": {
+      "last_integrated_physics_audit": {
+        "feasible": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "baseline": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "position": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "residual": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "last_position_audit": {
+        "feasible": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "qp_feasible": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "maximum_violation_m": [
+          0.0,
+          -0.0,
+          -0.0,
+          0.0
+        ],
+        "maximum_qp_violation_m": [
+          1.0164394863758347e-24,
+          2.5410987159395866e-25,
+          6.938893728616024e-22,
+          0.0
+        ],
+        "joint_bound_violation_m": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "q_correction_m": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "total_q_travel_m": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "total_q_speed_m_s": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "total_tip_travel_m": [
+          [
+            [
+              0.0,
+              0.0,
+              8.009374141693115e-08
+            ],
+            [
+              0.0,
+              0.0,
+              8.009374141693115e-08
+            ]
+          ],
+          [
+            [
+              2.7939677238464355e-09,
+              5.602487362921238e-10,
+              -1.5995465219020844e-07
+            ],
+            [
+              2.7939677238464355e-09,
+              5.602487362921238e-10,
+              -1.5995465219020844e-07
+            ]
+          ],
+          [
+            [
+              0.0,
+              0.0,
+              8.009374141693115e-08
+            ],
+            [
+              0.0,
+              0.0,
+              8.009374141693115e-08
+            ]
+          ],
+          [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        ],
+        "object_correction_m": [
+          [
+            0.0,
+            1.0959411156363785e-09,
+            -2.9103830456733704e-11
+          ],
+          [
+            0.0,
+            2.7492319532029796e-10,
+            2.9103830456733704e-11
+          ],
+          [
+            0.0,
+            1.1605152394622564e-09,
+            -2.9103830456733704e-11
+          ],
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "kinematic_error_m": [
+          1.031456364763983e-09,
+          2.9803509660197847e-10,
+          1.3660610420629382e-09,
+          1.1747535166861667e-09
+        ],
+        "active_constraints": [
+          [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            true,
+            false,
+            false,
+            false,
+            false
+          ],
+          [
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        ],
+        "floor_initial_repair_m": [
+          0.0,
+          2.9103830456733704e-11,
+          0.0,
+          -0.0
+        ],
+        "maximum_floor_repair_m": [
+          0.0,
+          2.9103830456733704e-11,
+          0.0,
+          2.9103830456733704e-11
+        ],
+        "maximum_object_correction_m": [
+          1.2874913357663331e-09,
+          2.8390445550030563e-10,
+          2.281595016029314e-06,
+          1.7644197214394808e-10
+        ],
+        "maximum_q_correction_m": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            6.548361852765083e-11,
+            6.548361852765083e-11
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "maximum_rotation_correction_rad": [
+          7.523953536292538e-05,
+          1.6622658222331665e-05,
+          0.04533228278160095,
+          9.084934049496951e-07
+        ],
+        "projection_calls": [
+          100,
+          100,
+          100,
+          100
+        ],
+        "maximum_absolute_q_speed_m_s": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0913935533096719e-08,
+            1.0913935533096719e-08
+          ],
+          [
+            6.366462468321288e-09,
+            6.366462468321288e-09
+          ],
+          [
+            4.547473508864641e-09,
+            4.547473508864641e-09
+          ]
+        ]
+      },
+      "last_load_aware_residual_audit": {
+        "valid": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "baseline_cone_feasible": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "baseline_cone_invalid_contacts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal_projection_valid": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "normal_margin_min_m_s": [
+          -1.0972693189614802e-06,
+          -2.9470891149685485e-07,
+          -1.1147702707603457e-06,
+          -5.820766091346741e-11
+        ],
+        "normal_margin_numerical_bound_m_s": [
+          1.9205774606234627e-06,
+          2.0334332475613337e-06,
+          1.926168124555261e-06,
+          1.9713547771971207e-06
+        ],
+        "final_cone_violation_per_mass": [
+          0.0,
+          5.684341886080802e-14,
+          5.551115123125783e-17,
+          0.0
+        ],
+        "motor_force_n": [
+          2.999999892949745e-08,
+          2.999999892949745e-08,
+          2.999999892949745e-08,
+          2.999999892949745e-08
+        ],
+        "normal_reaction_force_n": [
+          3.007761151252453e-08,
+          3.02560430043286e-08,
+          3.0074065904273084e-08,
+          3.036237927744878e-08
+        ],
+        "positive_extra_work_j": [
+          1.351427780755647e-19,
+          3.0291457429268443e-19,
+          9.025739894841734e-19,
+          1.929478911901778e-20
+        ],
+        "extra_work_upper_bound_j": [
+          1.7497171171960658e-17,
+          2.3169292561663353e-17,
+          4.0838019338306284e-17,
+          3.869658025412389e-18
+        ],
+        "increment_sum_per_mass": [
+          1.8632325691214646e-06,
+          2.0784614207514096e-06,
+          2.0784609660040587e-06,
+          2.078461193377734e-06
+        ],
+        "increment_budget_per_mass": [
+          2.0784609660040587e-06,
+          2.0784609660040587e-06,
+          2.0784609660040587e-06,
+          2.0784609660040587e-06
+        ],
+        "active_loaded_contacts": [
+          6,
+          6,
+          5,
+          6
+        ],
+        "zero_raw": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "zero_identity": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "microsteps": [
+          50,
+          50,
+          50,
+          50
+        ]
+      },
+      "last_contact_audit": {
+        "gap": [
+          [
+            3.637978807091713e-12,
+            5.029669409850612e-07
+          ],
+          [
+            1.8189894035458565e-12,
+            3.1418130674865097e-07
+          ],
+          [
+            1.8189894035458565e-12,
+            1.3455191947286949e-06
+          ],
+          [
+            1.350581442238763e-07,
+            9.094947017729282e-10
+          ]
+        ],
+        "normal": [
+          [
+            [
+              -0.003539962926879525,
+              0.9997018575668335,
+              -0.02415945567190647
+            ],
+            [
+              0.0034488642122596502,
+              -0.999702513217926,
+              -0.02414669282734394
+            ]
+          ],
+          [
+            [
+              -0.0030390031170099974,
+              0.9997042417526245,
+              -0.024128101766109467
+            ],
+            [
+              0.003038364229723811,
+              -0.999704122543335,
+              -0.024133117869496346
+            ]
+          ],
+          [
+            [
+              -0.0041983830742537975,
+              0.9996984004974365,
+              -0.024195734411478043
+            ],
+            [
+              0.004161837976425886,
+              -0.9996989965438843,
+              -0.02417708747088909
+            ]
+          ],
+          [
+            [
+              0.0024785662535578012,
+              0.9997063875198364,
+              -0.024103352800011635
+            ],
+            [
+              -0.0024792728945612907,
+              -0.9997063875198364,
+              -0.024103403091430664
+            ]
+          ]
+        ],
+        "touching": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "preload": [
+          [
+            0.0615384615957737,
+            0.0615384615957737
+          ],
+          [
+            0.0615384615957737,
+            0.0615384615957737
+          ],
+          [
+            0.0615384615957737,
+            0.0615384615957737
+          ],
+          [
+            0.06106879562139511,
+            0.0615384615957737
+          ]
+        ],
+        "total_n": [
+          [
+            0.0615532211959362,
+            0.060978107154369354
+          ],
+          [
+            0.061436478048563004,
+            0.06109757348895073
+          ],
+          [
+            0.06164128705859184,
+            0.0608779601752758
+          ],
+          [
+            0.0603942833840847,
+            0.06163785234093666
+          ]
+        ],
+        "pair_t": [
+          [
+            0.011370031163096428,
+            0.011201979592442513
+          ],
+          [
+            0.011248376220464706,
+            0.011242321692407131
+          ],
+          [
+            0.010745718143880367,
+            0.011826294474303722
+          ],
+          [
+            0.011933661065995693,
+            0.011919939890503883
+          ]
+        ],
+        "compatible": [
+          -3.626072966195215e-12,
+          8.700506440794623e-15,
+          -1.3632497908311336e-13,
+          0.0
+        ],
+        "qualifies": [
+          true,
+          false,
+          true,
+          false
+        ],
+        "valid": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "cap": 6.153846153846152,
+        "mu": 0.6
+      },
+      "last_physics_feasible": [
+        true,
+        true,
+        true,
+        true
+      ]
+    }
+  }
+]

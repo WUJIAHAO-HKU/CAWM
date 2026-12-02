@@ -1,0 +1,9 @@
+{
+  "schema": "qawm-formal-current-physics-conditioned-residual-hook-v1",
+  "parent_release": "54d95a117c42a7117bf03ee5153e23c116b1b8580f65335573749f51b2a01af4",
+  "files": {
+    "load_aware_step.py": "f13b5dfa8d954614654a88e2e99f0d480b71a2964f47d252d4623e36478fc093"
+  },
+  "contract": "step(...,local_impulse=Tensor|callable); callable(live_solution,dt)->control-budget Ns[B,3,3] same physical dtype/device. Runtime alone multiplies dt/control_period once. No external force reapplied.",
+  "validation": "Pending minimal Tensor/callback equivalence and same finite neural derivative, no optimizer"
+}

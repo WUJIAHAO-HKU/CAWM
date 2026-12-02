@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "episodes": 3,
+  "observations": 303,
+  "transitions": 300,
+  "windows": {
+    "1": 291,
+    "5": 279,
+    "10": 264
+  },
+  "reader_sources": {
+    "joint_data": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-transfer-v18/source/joint_data.py",
+      "sha256": "9c2715a59829fe2cb247841137ff4f68023cf3010d02fc99c5902cdf30547061"
+    },
+    "joint_objective": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-transfer-v18/source/joint_objective.py",
+      "sha256": "fd37dba33c76fc1b39d71d2808427727030b4b14fdea1e01c5fd742837f8b41f"
+    },
+    "Mini.contact_physics_v1.native_model.data": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/runtime/source-v4-kernel5/Mini/contact_physics_v1/native_model/data.py",
+      "sha256": "6df83706f4600844917f9fd4c7c2ad4702bcbf253becc66d5e8ed2f8622e1486"
+    },
+    "Mini.contact_physics_v1.native_model.contracts": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/runtime/source-v4-kernel5/Mini/contact_physics_v1/native_model/contracts.py",
+      "sha256": "9666bb5ff95543f51e42e23bbf4fa3c344ca48ab65a504bf3d7348069183fa9b"
+    }
+  },
+  "native_loader": "PublicJointEpisodes",
+  "supervision": "unknown masks; this verifies format and window loading"
+}

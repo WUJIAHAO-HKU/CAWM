@@ -1,0 +1,49 @@
+{
+  "schema": "qawm-bounded-continuous-position-candidate-v1",
+  "api": "continuous_position.install_continuous_position(physics, specification=None)",
+  "public_binding": "continuous_position.attach_public_joint_positions(physical, observation.finger_joint_position_m)",
+  "source_files_sha256": {
+    "continuous_position.py": "0b5d058f38e2adc2bde9d26fffb601254fa03b2fc4af71f3819cf77c5224e846",
+    "small_position_qp.py": "e53186a3bdaa30fff4a78fcce8ff63563b8940c788f7398e77b51d64812a2c5b",
+    "test_position_candidate.py": "82ef98b04a0c379f912cb69d5d20c7375b12452933cec77ff3569d3807859612",
+    "build_manifest.py": "93484b78cdeeef0934d38f95d4d0476a2fd9da31d1d2c376d56f0903d1563cd8"
+  },
+  "position_specification": {
+    "finger_mass_kg": [
+      2.986336326599121e-05,
+      2.986336326599121e-05
+    ],
+    "joint_lower_m": 0.0,
+    "joint_upper_m": 0.0004999999701976776,
+    "maximum_joint_speed_m_s": 5e-05,
+    "geometry_tolerance_m": 1e-10,
+    "qp_tolerance_m": 2e-15,
+    "kinematic_tolerance_m": 2e-08,
+    "iterations": 6
+  },
+  "fixed_metric": "diag(m_object,m_object,m_object,m_left+m_right); normalized by object mass",
+  "variables": "object world translation(3), shared equal increment of two declared outward prismatic coordinates(1)",
+  "mass_source": {
+    "path": "Mini/assets/runtime/franka_mini.usd",
+    "sha256": "41a8724549d22967e69d29b0fa101254bb9e1f8dc67eda931a5ae2a3fc22434a",
+    "mass_api_raw_each": 29.86336326599121,
+    "kilograms_per_unit": 1e-06
+  },
+  "coupling_scope": "Declared coupled gripper actuator approximation; preserves measured initial q difference. No arbitrary normal displacement of fingers.",
+  "actuator_bounds": "joint0..499.9999702um intersect q_before +/-50um/s*microstep_dt; both projection calls share same microstep interval",
+  "audit_contract": {
+    "feasible": "Bool[B], AND of every projection in the current full control; reset only at step entry",
+    "consumption": "Planner must clone the live tensor per control and AND across horizon, including re-rollout of weighted MPPI mean",
+    "infeasible": "Returned state is a logged invalid numerical candidate; never execute/fit it as a valid transition",
+    "correction_scope": "Net microstep prismatic displacement; intermediate SQP proposals are not elapsed physical motions"
+  },
+  "qa": {
+    "actual_optimizer_updates": 0,
+    "native_condition_changed": false,
+    "native_qualification_promoted": false,
+    "whole_world_H1_AD_FD": "Pending integration with independently repaired normal/residual kernels",
+    "floor_repair": "Initial invalid geometry repair is explicitly recorded, may increase potential energy; not evidence of contact work/passivity"
+  },
+  "environment_condition_sha256": "a029561d56524fa8c1d85ba27eda13ffeec05dc4b650356f64674167d7148da8",
+  "candidate_sha256": "54efd8d8ac1a5686a1961d3073fc6afb49b25f049c4320261dc849867270b79b"
+}

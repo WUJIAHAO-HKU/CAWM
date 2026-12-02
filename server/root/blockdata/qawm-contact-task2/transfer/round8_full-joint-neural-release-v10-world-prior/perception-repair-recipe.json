@@ -1,0 +1,48 @@
+{
+  "schema": "fixed-TRAIN-measurement-unit-consistent-perception-repair500-v1",
+  "updates": 500,
+  "effective_batch": 16,
+  "sampler_seed": 0,
+  "parent_checkpoint_sha256": "b49a5ceabe598d51e645c7fa9c01dbc18862bf19442b0f384a5797206f1efcf5",
+  "parent_phases": {
+    "grounding": 1000,
+    "H1": 33,
+    "H5": 0,
+    "H10": 0
+  },
+  "data": "exact original B2 TRAIN601-604/101frames, all uniformly sampled; no readiness filtering",
+  "vision_learning_rate": 0.0003,
+  "other_learning_rate": 0.0001,
+  "optimizer": "AdamW",
+  "weight_decay": 0.0001,
+  "gradient_clip_norm": 10.0,
+  "Adam_and_model_RNG_restored_from_parent": true,
+  "phase_LR_applied_after_optimizer_restore": true,
+  "all_original_current_visual_losses_retained": true,
+  "all_original_visual_loss_weights_retained": true,
+  "CAD_nonpenetration_weight": 1.0,
+  "visibility_target": "Reliable fitvalid+COMprojection visibility is positive and wins over rawcolour absence; only rawRGB-empty with unsupported COM is weaknegative; rawRGB-visible unsupported COM is unknown. Goal rawimage labels unchanged; original58/view coordinate targets retained.",
+  "expected_object_visibility_counts": {
+    "fixed_detail": {
+      "positive": 58,
+      "negative": 2,
+      "unknown": 41
+    },
+    "wrist": {
+      "positive": 58,
+      "negative": 15,
+      "unknown": 28
+    }
+  },
+  "object_negative_caveat": "weak RGB colour-region absence, not physical occlusion truth",
+  "pixel_geometry": "five fixed pixel-SSE GaussNewton updates; original NN pixels,3px/depth/parallax gates unchanged; native world-ray initializer and reference algorithm retained",
+  "qualified": false,
+  "world_updates_this_phase": 0,
+  "checkpoint_policy": "exact500 endpoint only, no development/711-based selection",
+  "neural_architecture": "all CNN/context/ROI/GRU/graph/6DoF dynamics/residual/event/reward/uncertainty retained, no parameter freezing; actual nonzero gradient support reported separately",
+  "comparison": "Independent fixed500 from SAME parentb49/world33, NOT continuation of CDF500; sameB16/LR/order/Adam/RNG, no711/dev selection",
+  "current_coordinate_and_future_motion_COM_unit": "squared image error normalized by the pre-existing Gaussian measurement sigma1px instead of image_size512px",
+  "measurement_sigma_px": 1.0,
+  "all_other_loss_normalizations_and_weights_unchanged": true,
+  "world_prior_operator": "Separate explicit deployment migration; not part of this no-history repair mathematical graph"
+}

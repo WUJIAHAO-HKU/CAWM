@@ -1,0 +1,105 @@
+{
+  "state": "allocator_trained",
+  "completed_trials": 12,
+  "total_trials": 12,
+  "all_passed": false,
+  "current": {
+    "seed": 2026112102,
+    "prefix": 0,
+    "config": "W8A8-H3-K8",
+    "output": "/root/qawm-execution-repair-v16-20261109/utility-2026112102-p0-W8A8-H3-K8"
+  },
+  "allocator": {
+    "schema": "qawm-learned-utility-v215",
+    "label_source": "matched_simulator_execution_return",
+    "feature_names": [
+      "edge0_contact",
+      "edge0_slip",
+      "edge0_separation",
+      "edge1_contact",
+      "edge1_slip",
+      "edge1_separation",
+      "edge2_contact",
+      "edge2_slip",
+      "edge2_separation",
+      "event_entropy",
+      "geometry_valid_fraction",
+      "velocity_valid_fraction",
+      "target_distance_scaled",
+      "recent_valid_fraction",
+      "recent_plan_seconds",
+      "remaining_seconds",
+      "memory_budget_GiB"
+    ],
+    "qat_sha256": "1ba405c4b96e48d84395c785d082aaf7d667765e10cdd27b1bede5e08295bdc7",
+    "optimizer_updates": 600,
+    "catalogue": [
+      {
+        "id": "FP16-H1-K8",
+        "profile": "FP16",
+        "horizon": 1,
+        "candidates": 8,
+        "iterations": 1,
+        "measurements": 2,
+        "remaining_p95_seconds": 95.02638344932348,
+        "reserve_seconds": 19.005276689864697,
+        "peak_resident_bytes": 6692012032,
+        "memory_reserve_bytes": 536870912,
+        "memory_measurement": "sampled process resident GPU memory, 0.5 s, plus 512 MiB reserve"
+      },
+      {
+        "id": "FP16-H1-K16",
+        "profile": "FP16",
+        "horizon": 1,
+        "candidates": 16,
+        "iterations": 1,
+        "measurements": 2,
+        "remaining_p95_seconds": 94.57866186639293,
+        "reserve_seconds": 18.915732373278587,
+        "peak_resident_bytes": 6677331968,
+        "memory_reserve_bytes": 536870912,
+        "memory_measurement": "sampled process resident GPU memory, 0.5 s, plus 512 MiB reserve"
+      },
+      {
+        "id": "W8A8-H1-K8",
+        "profile": "W8A8",
+        "horizon": 1,
+        "candidates": 8,
+        "iterations": 1,
+        "measurements": 2,
+        "remaining_p95_seconds": 95.54200897738338,
+        "reserve_seconds": 19.108401795476677,
+        "peak_resident_bytes": 6629097472,
+        "memory_reserve_bytes": 536870912,
+        "memory_measurement": "sampled process resident GPU memory, 0.5 s, plus 512 MiB reserve"
+      },
+      {
+        "id": "W8A8-H3-K8",
+        "profile": "W8A8",
+        "horizon": 3,
+        "candidates": 8,
+        "iterations": 1,
+        "measurements": 2,
+        "remaining_p95_seconds": 284.67375916866587,
+        "reserve_seconds": 56.93475183373317,
+        "peak_resident_bytes": 6601834496,
+        "memory_reserve_bytes": 536870912,
+        "memory_measurement": "sampled process resident GPU memory, 0.5 s, plus 512 MiB reserve"
+      }
+    ],
+    "fit_groups": [
+      "2026112101:0",
+      "2026112101:1"
+    ],
+    "validation_groups": [
+      "2026112102:0"
+    ],
+    "fit_mse": 4.139036668959761e-09,
+    "validation_mse": 0.0003368327743373811,
+    "formal_results_eligible": false,
+    "training_rows": 8,
+    "validation_rows": 4,
+    "training_source_sha256": "7dc3ab169df88eed3623855d9473e1a0da397c8534bca45734ad046a5922a08b",
+    "checkpoint_sha256": "931656cd08cb800b7d6e779ccfd3ba0167fc6484c5da67c10de46d7e4a524049"
+  }
+}

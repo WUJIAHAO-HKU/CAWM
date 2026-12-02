@@ -1,0 +1,70 @@
+{
+  "schema": "qawm-primary-xy10um-public-completion-v126",
+  "epoch": 1793676849.5033884,
+  "local_time": "2026-11-03T10:56:07.273969+08:00",
+  "user_instruction": "\u628a\u95e8\u69db\u964d\u4e3a10\u5fae\u7c73\u5427",
+  "change": "Task2 horizontal target error tolerance5um to10um only",
+  "primary_protocol": {
+    "control_hz": 10,
+    "decisions": 300,
+    "stable_steps": 10,
+    "xy_tolerance_m": 1e-05,
+    "max_window_drift_m": 2e-06,
+    "support_gap_tolerance_m": 5e-07,
+    "penetration_tolerance_m": 1e-07,
+    "speed_tolerance_m_s": 2e-06,
+    "angular_speed_tolerance_rad_s": 0.05,
+    "tool_clearance_m": 2e-05,
+    "lift_threshold_m": 2e-05,
+    "require_lift": true,
+    "metric_version": "cube-lift-place-public-stop-v126-xy10um"
+  },
+  "secondary_protocol": {
+    "control_hz": 10,
+    "decisions": 300,
+    "stable_steps": 10,
+    "xy_tolerance_m": 5e-06,
+    "max_window_drift_m": 2e-06,
+    "support_gap_tolerance_m": 5e-07,
+    "penetration_tolerance_m": 1e-07,
+    "speed_tolerance_m_s": 2e-06,
+    "angular_speed_tolerance_rad_s": 0.05,
+    "tool_clearance_m": 2e-05,
+    "lift_threshold_m": 2e-05,
+    "require_lift": true,
+    "metric_version": "cube-lift-place-v2"
+  },
+  "primary_name": "SR@10um",
+  "secondary_name": "SR@5um",
+  "implementation": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-public-stop-recorded-v128/isolated_endpoint_public_stop_v126.py",
+    "sha256": "2c8f394aee7d29cd7c85e07c9e23b03f070b9acfefdd5ae5734af67a01972ebf"
+  },
+  "CPU_checks": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/xy10um-v124/ENDPOINT_CPU_CHECKS.json",
+    "sha256": "2b863fbde556d40275c9fee680ea8a67bd4b6b8558b21807e91b69d0f9cff663"
+  },
+  "chosen_after_development_observation": true,
+  "frozen_before_any_of_original32_independent_tests": true,
+  "original_results_and_protocols_preserved": true,
+  "all_models_ablations_and_quantized_profiles_share_this_endpoint": true,
+  "fixed300controls_final10stability_lift_support_withdrawal_contact_and_motion_conditions_unchanged": false,
+  "training_checkpoints_data_objectives_planner_targets_and_actions_unchanged": true,
+  "all_incomplete_and_failed_attempts_retained": true,
+  "no_early_success_stop_or_hold": true,
+  "not_an_80percent_success_claim": true,
+  "public_completion_contract": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/public-stop-recorded-v128/PUBLIC_COMPLETION_CONTRACT.json",
+    "sha256": "d1f734d1d1a5a23d48e8b8616b3e7330ba3bc6449c8f5b326b4943c25d0a9247"
+  },
+  "previous_fixed300_protocol": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/xy10um-v124/EVALUATION_ENDPOINT_CONTRACT.json",
+    "sha256": "c5dde325e15c0be3d4576454231340e59fbb0bfb0e3b3703db098843b86b7b7a"
+  },
+  "maximum300_controls_fixed10_observation_and_all_physical_scoring_limits": true,
+  "frozen_before_any_independent32tests": true,
+  "engineering_parent": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/public-stop-v126/EVALUATION_ENDPOINT_CONTRACT.json",
+    "sha256": "e25485247779558a4f0a7bf76be5f0dc54695af39ed37927d285fca51366a3e8"
+  }
+}

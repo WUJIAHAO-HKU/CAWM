@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "template_only": true,
+  "data_origin": null,
+  "execution_source": null,
+  "episode_id": null,
+  "seed": null,
+  "checkpoint_sha256": null,
+  "code_sha256": null,
+  "config_sha256": null,
+  "dataset_manifest_sha256": null,
+  "dimensions": {
+    "T": null,
+    "Q": null,
+    "J": null
+  },
+  "joint_names": [],
+  "reward_term_names": [],
+  "action_scaling": {},
+  "criteria": {
+    "timeout_controls": 300,
+    "stable_observation_s": 1,
+    "target_tolerance_m": 1e-05
+  },
+  "files": []
+}

@@ -1,0 +1,32 @@
+{
+  "schema": "qawm-full-architecture-rgb-marker-reference-source-v5",
+  "parent_source_manifest_sha256": "b850c88be792ceb4dbadd0fcf732d492c58771f0164e992fb64d02d13575b5da",
+  "architecture": "qawm-contact-full-neural-visual-graph-state-v5",
+  "neural_architecture_and_parameter_shapes_unchanged": true,
+  "auxiliary_supervision": "weight0.5 causal visual ANY-finger co-motion bag; no simulator event labels",
+  "files": {
+    "training-recipe-contract.json": "84f06554efeae2ae9f61b947cfe9a6e78921fb32c582d45e5841ef9e31010a04",
+    "test_full_joint_contracts.py": "9cc2f0b99efdecd6ce657c756013364b8404041656ae12e058143ac4e9a88d69",
+    "test_training_recipe.py": "e73f048021637e26cf53309dcb2ab03fa7d891b771be96451ff83db821ace5f5",
+    "world-prior-contract.json": "e1655c78748dbc2891cb5769421c46ee5816d3780fcfd6afea379c678ecfaf70",
+    "MEASUREMENT_UNIT_CONTRACT.json": "06d4aedc8599a021681dccd1dda9ec1be804da6ad94d367c006b2095b6415997",
+    "state-estimation-contract.json": "607c37b48e918c32f4df827047c9768109418f11b4dcccf74a70d1a90a5ac99a",
+    "goal_plane.py": "e24e20ec25f54dea79ab123c28aba989a10742f07cdb2a71495a1c1c0f1c0218",
+    "full_model.py": "9ad1fd3f3a0c5820e02ff73b7e7316559f4869d32434804676798f80bfc66335",
+    "visual_resume_amendment.py": "dbd3df0b4e5eea11e67719ee081aeb606f97c9e2c13ea49114e102d3ea64e8af",
+    "supervise_formal_campaign.py": "7d747ce3a1f4345f428fbb1e571ade7bf23665be7cc4c2bd5516b4b2796ca3cb",
+    "train_perception_repair.py": "4d50b28c6476299ba5e45b66eb9df3f36c3f211374eaa27d0a4ac543978c3fd5",
+    "perception-repair-recipe.json": "32a4d97465f91c9b786abe5e5c7d3e09fbee3d6e6dbf07751ea8041cf56fbdcf",
+    "VISIBILITY_TARGET_AMENDMENT.json": "398905b4aced9574a67df55b0495e1e7ad0ea2f525c56b7b926179f3d73219d1",
+    "joint_losses.py": "d3d12697b3be2ba3bbec7b775698bb271d6117dcd3277d6fde8c8fa438d25aa7",
+    "joint_data.py": "9c2715a59829fe2cb247841137ff4f68023cf3010d02fc99c5902cdf30547061",
+    "joint_objective.py": "fd37dba33c76fc1b39d71d2808427727030b4b14fdea1e01c5fd742837f8b41f",
+    "world_prior_observer.py": "900f375dc1e9c7e40c80738bf9a585ac1bd10e2092a75e9eff09c98d019a2972",
+    "README.md": "a3dccdcb5cf693c3766adad06aa02caeaad90ed5d71bbaf29c28c6c775e96101",
+    "test_spatial_context.py": "98554ddbf5ab1be225c65ae6237da3c5d62bbc53c32b43900c9a1f7230e6bb73",
+    "training_recipe.py": "fd9dab2ef867c8cc16400e98471ab710bd1b756191b5a4868c0342d37556b15b",
+    "train_full_joint.py": "43d2600f686a5d0732c23c9c7d81195b4802291abbbe4fa3ff7e148012a30a53",
+    "pixel_geometry.py": "99cb7413a895f82f259b9f52cc19fb81a78ff869f03e7f2cb457c95400b5c42d",
+    "spatial-context-contract.json": "1718065a2b896941ceb583e98e5d99c6992eb87f154283d077ec43a793526843"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "schema": "qawm-static-B2-rerender-lineage-v1",
+  "camera_condition_sha256": "7142e70e8bf69529ef11b7c708c4fe40c1115b7474b3f55a34b15708816502db",
+  "physical_parent_full_condition_sha256": "a029561d56524fa8c1d85ba27eda13ffeec05dc4b650356f64674167d7148da8",
+  "episodes": [
+    {
+      "episode_id": "202610601",
+      "source_shard_sha256": "d009fda2545fe2c432d678b260f86884f08dda89e9a9d00a7e1c5576833f9862",
+      "rerendered_shard_sha256": "552985dcea14914be139e789f6dba9498ec6e874b9880f3acd2bce337e501c20",
+      "frames": 33,
+      "actions": 32,
+      "frame_mapping": "identity",
+      "all_public_non_camera_tensors_exactly_equal": true,
+      "action_reward_tensor_bytes_exactly_equal": true
+    },
+    {
+      "episode_id": "202610602",
+      "source_shard_sha256": "3f84b69e92d3c9904fd2d3a6cf994dfac3403da5ae2e869a3524d06c79ef6677",
+      "rerendered_shard_sha256": "36c9264c2fcc8edebd3742adbaca07d7f1f97e3035ea93f456cced9549880cec",
+      "frames": 20,
+      "actions": 19,
+      "frame_mapping": "identity",
+      "all_public_non_camera_tensors_exactly_equal": true,
+      "action_reward_tensor_bytes_exactly_equal": true
+    },
+    {
+      "episode_id": "202610603",
+      "source_shard_sha256": "b070bdaa509b888daf355c2f061d3b26b2711d317cfe63958612dd667989df32",
+      "rerendered_shard_sha256": "816fd43fb6bf1030eeeb2474fd3f7efe8b163fc551ce648833f23116addebbb5",
+      "frames": 33,
+      "actions": 32,
+      "frame_mapping": "identity",
+      "all_public_non_camera_tensors_exactly_equal": true,
+      "action_reward_tensor_bytes_exactly_equal": true
+    },
+    {
+      "episode_id": "202610604",
+      "source_shard_sha256": "be993661c6ed27cc2856b6af5eb2619fe10ff8b6ddc91d2b6484ccd1583a5d52",
+      "rerendered_shard_sha256": "d2770280ed3d0b6b95254e105cfc1cf21f80ab51837bc90f4ee0718ce41ba66b",
+      "frames": 15,
+      "actions": 14,
+      "frame_mapping": "identity",
+      "all_public_non_camera_tensors_exactly_equal": true,
+      "action_reward_tensor_bytes_exactly_equal": true
+    }
+  ],
+  "frames": 101,
+  "actions_preserved": 97,
+  "new_actions": 0,
+  "integrated_steps": 0,
+  "max_public_q_FK_hand_error_m": 1.1641532182693481e-09,
+  "max_object_placement_readback_error_m": 4.656612873077393e-10,
+  "private_render_inputs_exported": false
+}

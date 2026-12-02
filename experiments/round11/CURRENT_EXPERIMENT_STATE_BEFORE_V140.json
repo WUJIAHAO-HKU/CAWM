@@ -1,0 +1,218 @@
+{
+  "schema": "qawm-public-stop-and-actual-model-video-progress-v129",
+  "epoch": 1793678550.5886998,
+  "local_time": "2026-11-03T12:02:30.589884+08:00",
+  "user_authorization": [
+    "Maximum300controls including observation; public dualRGB+robot completion then fixed1s observation; allmodels same rule",
+    "After actual successful closed loop produce original-RGB overlays of GRU/contactgraph and candidate/worldmodel predictions"
+  ],
+  "maximum_controls": 300,
+  "observation_controls": 10,
+  "control_hz": 10,
+  "physics_hz": 600,
+  "primary_xy_tolerance_m": 1e-05,
+  "secondary_xy_tolerance_m": 5e-06,
+  "endpoint": "Public fresh dualview placement/withdrawal trigger, then exactly10zero servo increments, isolated final scoring",
+  "all_models_shared": true,
+  "observation_time_in_timeout": true,
+  "old_fixed300_development_interruption_preserved": true,
+  "two_zero_control_SDK_bootstrap_failures_preserved": true,
+  "SDK_repair": "Restored existing local_runtime.sh, activate_graphics.sh, graphics LD_LIBRARY_PATH and OMNI_KIT_ACCEPT_EULA=YES",
+  "package": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-public-stop-recorded-v128",
+    "sha256": "66273566b23fe6e61511e224c026a1902f132d0cc3135fdeef7b6cc2d38a35ab"
+  },
+  "active_family": {
+    "schema": "qawm-active-immutable-evaluation-family-control-v93",
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/public-stop-recorded-v128",
+    "package": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-public-stop-recorded-v128",
+      "sha256": "66273566b23fe6e61511e224c026a1902f132d0cc3135fdeef7b6cc2d38a35ab"
+    },
+    "static_constraint": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/public-stop-v126/CONSTRAINT_CONTRACT.json",
+      "sha256": "8b40625f447136f0c95bf1611a700d48a47475ace138adb32a1d69f52baa1327"
+    },
+    "development_job": "M0-public-stop-recorded-v128-development-H10",
+    "formal_job_names": {
+      "M0": "M0-public-stop-xy10-v128-H10",
+      "A1": "A1-public-stop-xy10-v128-H10",
+      "A2": "A2-public-stop-xy10-v128-H10",
+      "A3": "A3-public-stop-xy10-v128-H10"
+    },
+    "endpoint_metric_contract": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/public-stop-recorded-v128/EVALUATION_ENDPOINT_CONTRACT.json",
+      "sha256": "2f5a09f980147638ae0d451aedefcb7063d9398f3c7a1129596701e29f498166"
+    },
+    "public_completion_contract": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/public-stop-recorded-v128/PUBLIC_COMPLETION_CONTRACT.json",
+      "sha256": "d1f734d1d1a5a23d48e8b8616b3e7330ba3bc6449c8f5b326b4943c25d0a9247"
+    },
+    "primary_xy_tolerance_m": 1e-05,
+    "secondary_xy_tolerance_m": 5e-06,
+    "epoch": 1793677707.3992722
+  },
+  "native_owner_pid": 20222,
+  "native_worker_pid": 20263,
+  "native_status": {
+    "scope": "fixed10_paired_development",
+    "phase": "full_learned_policy_running",
+    "PID": 20263,
+    "SDK_started": true,
+    "executed_controls": 23,
+    "formal_SR": null,
+    "formal_qualification": false,
+    "optimizer_updates": 0,
+    "plan_sha256": "d8eccebe4d5295973e62327e3c0171e502a20f77e241b404855a7b0939fd76d1",
+    "episode_seed": 2026112101,
+    "updated_epoch": 1793678732.416947,
+    "SDK_start_requested": true,
+    "started_policy_call": 23,
+    "policy_call_started_epoch": 1793678732.4169438,
+    "started_control": 23
+  },
+  "actual_completed_controls": 23,
+  "actual_tensor_receipts": 23,
+  "full_model_logical_parameters": 1098888,
+  "model_architecture_weights_data_objectives_search_unchanged": true,
+  "actual_full_model_CPU_integration_passed": true,
+  "public_stop_CPU_tests_passed": 10,
+  "actual_public_RGB_replay_trigger_control": 37,
+  "replay_is_not_new_native_success": true,
+  "tensor_recording_CPU_checks": {
+    "phase": "CPU_engineering_checks_passed",
+    "outputs_and_pointer_identity_unchanged": true,
+    "RNG_unchanged": true,
+    "actual_values_copied_without_semantic_interpretation": true,
+    "CPU_copies_detached": true,
+    "positive_depth_projection_checked": true,
+    "no_task_success_claim": true
+  },
+  "actual_tensor_QA": {
+    "control": 2,
+    "actual_GRU_shape": [
+      1,
+      128
+    ],
+    "contact_probability": [
+      [
+        0.0,
+        0.0,
+        0.0761459693312645
+      ]
+    ],
+    "graph_nodes_shape": [
+      1,
+      4,
+      64
+    ],
+    "graph_edges_shape": [
+      1,
+      3,
+      32
+    ],
+    "actual_rollout_calls": 2,
+    "candidate_shape": [
+      16,
+      5,
+      3
+    ],
+    "world_projection_camera_order": [
+      "fixed_detail",
+      "wrist"
+    ],
+    "task_success_claimed": false
+  },
+  "development_preview_encoded_and_decoded": true,
+  "development_preview_is_incomplete": true,
+  "successful_video_delivery_waits_actual_independent_endpoint_pass": true,
+  "approved_renderer": {
+    "version": 129,
+    "path": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\render_model_visualization_v129.py",
+    "sha256": "2c8fc45f5ba17fcec89fcf53c6fb08298e5513a51da2c318349752bfe4ed62d2",
+    "view_order": [
+      "fixed_detail",
+      "wrist"
+    ],
+    "future_RGB_generated": false,
+    "GRU_is_actual128coordinates_not_attention": true,
+    "video1": "Original dualRGB+projected contact relations+actual128hidden heatmap",
+    "video2": "Actual16candidate5step tool/cube futures+predicted cube wireframe+loggedscores+returnedsequence",
+    "legacy_v128_automatic_visualization_is_unreviewed_and_mislabels_camera_views": true,
+    "approved_remote_subdirectory": "visualization-v129"
+  },
+  "video_coordinator": {
+    "pid": 21226,
+    "epoch": 1793677971.5763724,
+    "formal_evaluation_untouched": true,
+    "actual_sensor_view_order": [
+      "fixed_detail",
+      "wrist"
+    ]
+  },
+  "video_delivery": {
+    "pid": 46316,
+    "epoch": 1793678001.6500683,
+    "renderer": 129
+  },
+  "QAT": {
+    "owner_pid": 610240,
+    "worker_pid": 632371,
+    "actual_qat_optimizer_updates": {
+      "ordinary": 64,
+      "contact": 64
+    },
+    "profile_updates": {
+      "ordinary": {
+        "FP16": 64,
+        "W8A8": 64
+      },
+      "contact": {
+        "FP16": 64,
+        "W8A8": 64
+      }
+    },
+    "rank_support": {
+      "ordinary": {
+        "optimizer_updates_with_rank_pairs": 0,
+        "trained_pairs_seen": 0,
+        "optimizer_updates_with_nonzero_rank_gradient": 0
+      },
+      "contact": {
+        "optimizer_updates_with_rank_pairs": 64,
+        "trained_pairs_seen": 2511,
+        "optimizer_updates_with_nonzero_rank_gradient": 64
+      }
+    },
+    "training_untouched": true,
+    "target_commits_per_recipe": 300,
+    "current_owner_phase": "QAT_full_task_fit_running",
+    "current_block": 2,
+    "last_verified_commits": {
+      "counts": {
+        "ordinary": 64,
+        "contact": 64
+      },
+      "source_event_epoch": 1793678672.2975092
+    },
+    "current_status_initializing_without_counters": true
+  },
+  "formal_SR": null,
+  "all_four_independent32_results_pending": true,
+  "actual_new_protocol_full_native_success": null,
+  "paper": {
+    "main_pages": 10,
+    "supplementary_pages": 6,
+    "compiled_twice_with_XeLaTeX": true,
+    "Task2_edited_pages_visually_checked": [
+      8,
+      3
+    ],
+    "Times_New_Roman_retained": true,
+    "LaTeX_errors": false
+  },
+  "app_goal_last_reported_status": "blocked",
+  "server_controllers_continue": true,
+  "goal_requirements_complete": false,
+  "last_live_refresh_epoch": 1793678801.051594
+}

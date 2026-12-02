@@ -1,0 +1,37 @@
+{
+  "Figure6": {
+    "remote": "/root/qawm-ablation-single-v10-20261107",
+    "validation": {
+      "status": "PASS",
+      "data_origin": "reconstructed_endpoint_conditioned_fixture",
+      "episodes": 1152,
+      "diagnostic_rows": 103680,
+      "original_scorer_used": true,
+      "all_success_flags_equal": true,
+      "all_error_points_equal": true,
+      "summary_equal": true,
+      "negative_control_pass": true,
+      "rendered": true
+    }
+  },
+  "Figure7": {
+    "remote": "/root/qawm-budget-grid-v11-20261107",
+    "validation": {
+      "status": "PASS",
+      "origin": "reconstructed_budget_grid_endpoint_and_timing_fixture",
+      "configurations": 36,
+      "episodes": 4608,
+      "diagnostic_rows": 414720,
+      "timing_calls": 368640,
+      "heatmap_cells": 108,
+      "all_cell_values_match": true,
+      "unchanged_endpoint_scorer": true,
+      "timing_arrays_compatible": true,
+      "negative_control": true,
+      "rendered": true,
+      "png_pixel_equal": false
+    }
+  },
+  "source_catalog": "/root/qawm-source-labels-20261109/SOURCE_CATALOG.json",
+  "record_role": "historical_snapshot_with_normalized_labels"
+}

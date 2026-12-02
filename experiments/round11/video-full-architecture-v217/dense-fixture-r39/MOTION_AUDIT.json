@@ -1,0 +1,213 @@
+{
+  "samples": 34640,
+  "duration_s": 28.866666666666667,
+  "distinct_tick_count": 34640,
+  "max_tick_displacement_um": 0.09811173664267302,
+  "max_speed_um_s": 5561.498071292056,
+  "max_position_velocity_residual_um": 0.09939118430830625,
+  "max_angular_velocity_rad_s": 4.328224787381652,
+  "minimum_support_gap_um": -0.0015445289805461582,
+  "largest_steps": [
+    {
+      "tick": 14278,
+      "stage": "OPENING STILL ADHERES",
+      "time_s": 11.898333333333333,
+      "displacement_um": 0.09811173664267302,
+      "velocity_residual_um": 0.09939118430830625
+    },
+    {
+      "tick": 10355,
+      "stage": "TRANSPORT TO TARGET",
+      "time_s": 8.629166666666666,
+      "displacement_um": 0.08770072815693132,
+      "velocity_residual_um": 0.0056832482375392636
+    },
+    {
+      "tick": 10337,
+      "stage": "TRANSPORT TO TARGET",
+      "time_s": 8.614166666666668,
+      "displacement_um": 0.08743222007320033,
+      "velocity_residual_um": 0.005747225827030507
+    },
+    {
+      "tick": 10437,
+      "stage": "TRANSPORT TO TARGET",
+      "time_s": 8.6975,
+      "displacement_um": 0.08723534315675462,
+      "velocity_residual_um": 0.0060437592550326305
+    },
+    {
+      "tick": 10174,
+      "stage": "TRANSPORT TO TARGET",
+      "time_s": 8.478333333333333,
+      "displacement_um": 0.08718427576669542,
+      "velocity_residual_um": 0.005991733279921362
+    },
+    {
+      "tick": 10235,
+      "stage": "TRANSPORT TO TARGET",
+      "time_s": 8.529166666666667,
+      "displacement_um": 0.08716397624256134,
+      "velocity_residual_um": 0.005314135250323471
+    },
+    {
+      "tick": 10205,
+      "stage": "TRANSPORT TO TARGET",
+      "time_s": 8.504166666666666,
+      "displacement_um": 0.08693700065744246,
+      "velocity_residual_um": 0.005734738549097373
+    },
+    {
+      "tick": 10406,
+      "stage": "TRANSPORT TO TARGET",
+      "time_s": 8.671666666666667,
+      "displacement_um": 0.08686334129094837,
+      "velocity_residual_um": 0.005810886074308525
+    },
+    {
+      "tick": 10290,
+      "stage": "TRANSPORT TO TARGET",
+      "time_s": 8.575000000000001,
+      "displacement_um": 0.08684212161831355,
+      "velocity_residual_um": 0.005311456007471274
+    },
+    {
+      "tick": 10316,
+      "stage": "TRANSPORT TO TARGET",
+      "time_s": 8.596666666666668,
+      "displacement_um": 0.08683115235494984,
+      "velocity_residual_um": 0.0045777594184012345
+    }
+  ],
+  "interpretation": "Large finite-step displacement is not by itself proof of teleportation. Residual compares displacement to post-step velocity; contact stabilization can also contribute.",
+  "stages": {
+    "APPROACH": {
+      "samples": 4459,
+      "max_tick_displacement_um": 6.821210263296962e-06,
+      "max_speed_um_s": 5561.498071292056
+    },
+    "GRASP": {
+      "samples": 3670,
+      "max_tick_displacement_um": 0.05502401148648558,
+      "max_speed_um_s": 101.12741878362726
+    },
+    "LIFT": {
+      "samples": 480,
+      "max_tick_displacement_um": 0.02297983106461332,
+      "max_speed_um_s": 25.43307516324235
+    },
+    "TRANSPORT TO TARGET": {
+      "samples": 3379,
+      "max_tick_displacement_um": 0.08770072815693132,
+      "max_speed_um_s": 99.0956489352299
+    },
+    "LOWER ON TARGET": {
+      "samples": 1669,
+      "max_tick_displacement_um": 0.05366010432678488,
+      "max_speed_um_s": 58.20326845543346
+    },
+    "OPENING STILL ADHERES": {
+      "samples": 5745,
+      "max_tick_displacement_um": 0.09811173664267302,
+      "max_speed_um_s": 101.91825993807932
+    },
+    "SUPPORTED RELEASE": {
+      "samples": 8693,
+      "max_tick_displacement_um": 0.004168933888031755,
+      "max_speed_um_s": 8.601720846838198
+    },
+    "WITHDRAW": {
+      "samples": 5345,
+      "max_tick_displacement_um": 5.609646080984021e-05,
+      "max_speed_um_s": 3.0149280767807256
+    },
+    "STABLE OBSERVATION": {
+      "samples": 1200,
+      "max_tick_displacement_um": 4.346301096802563e-05,
+      "max_speed_um_s": 3.047200558798787
+    }
+  },
+  "max_fingertip_tick_displacement_um": 0.245141323493548,
+  "max_finger_fixture_contact_force_nN": 0.0,
+  "minimum_contact_separation_um": {
+    "support": -0.0015962869914787348,
+    "left_finger": -0.015709829881416226,
+    "right_finger": -0.01737259403000735
+  },
+  "bond_events": [
+    {
+      "tick": 6501,
+      "time_s": 5.4175,
+      "stage": "GRASP",
+      "before": [
+        {
+          "active": false,
+          "formed": 0,
+          "broken": 0
+        },
+        {
+          "active": false,
+          "formed": 0,
+          "broken": 0
+        }
+      ],
+      "after": [
+        {
+          "active": false,
+          "formed": 0,
+          "broken": 0
+        },
+        {
+          "active": true,
+          "formed": 1,
+          "broken": 0
+        }
+      ],
+      "window_peak_speed_um_s": 30.694394132140594,
+      "window_peak_adhesive_force_nN": 4.0013454849420995
+    },
+    {
+      "tick": 25630,
+      "time_s": 21.358333333333334,
+      "stage": "SUPPORTED RELEASE",
+      "before": [
+        {
+          "active": false,
+          "formed": 0,
+          "broken": 0
+        },
+        {
+          "active": true,
+          "formed": 1,
+          "broken": 0
+        }
+      ],
+      "after": [
+        {
+          "active": false,
+          "formed": 0,
+          "broken": 0
+        },
+        {
+          "active": false,
+          "formed": 1,
+          "broken": 1
+        }
+      ],
+      "window_peak_speed_um_s": 1.441105673308959,
+      "window_peak_adhesive_force_nN": 26.92631927830536
+    }
+  ],
+  "open_probe_last_0p2s": {
+    "left_contact_peak_nN": 0.0,
+    "adhesive_right_bond_active_fraction": 1.0,
+    "minimum_tip_distance_um": 114.98497888160128
+  },
+  "RGB_sampling": {
+    "frames": 3465,
+    "unique_timestamps": 3465,
+    "max_adjacent_frame_displacement_um": 4.575702572197134,
+    "max_adjacent_frame_rotation_degrees": 0.04234967227155974,
+    "largest_displacement_at_time_s": 0.008333333333333333
+  }
+}

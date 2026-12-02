@@ -1,0 +1,97 @@
+{
+  "schema": "qawm-frozen-current-M0-independent-evaluation-v199",
+  "variants": [
+    "M0"
+  ],
+  "snapshot_sha256": "0f8d5cb542d58be49687c50bf6c221dd1dbfbb8f83a425efb6aad284ac112b17",
+  "training_episode_count": 10,
+  "development_seeds": [
+    2026112101,
+    2026112102
+  ],
+  "test_seeds": [
+    2026114601,
+    2026114602,
+    2026114603,
+    2026114604,
+    2026114605,
+    2026114606,
+    2026114607,
+    2026114608,
+    2026114609,
+    2026114610,
+    2026114611,
+    2026114612,
+    2026114613,
+    2026114614,
+    2026114615,
+    2026114616,
+    2026114617,
+    2026114618,
+    2026114619,
+    2026114620,
+    2026114621,
+    2026114622,
+    2026114623,
+    2026114624,
+    2026114625,
+    2026114626,
+    2026114627,
+    2026114628,
+    2026114629,
+    2026114630,
+    2026114631,
+    2026114632
+  ],
+  "training_protocol": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/rigid-position-v182/TRAINING_PROTOCOL.json",
+    "sha256": "b338ec7d7b5b11beb440942b08793ded9bd07d3c7db09578bbe2096cc60b8316"
+  },
+  "final_reset_catalogue": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/rigid-position-v182/final-reset-catalogue.json",
+    "sha256": "df6b6630db38970fe2658325c2b36cc4b0ea6e8853ed89b7d1cf881725023852"
+  },
+  "final_reset_contract": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/rigid-position-v182/final-reset-contract.json",
+    "sha256": "9865de40ddb0efcaed5d53ac38d2170383f9d06a9c4f5e55d3797499774b014d"
+  },
+  "all_methods_same_conditions": true,
+  "physical_condition_sha256": "247a648b91f4dc996fe5c2361917bfa59179070e3f69253f70b2c4ae16254116",
+  "control_hz": 10,
+  "max_controls": 300,
+  "stable_observation_controls": 10,
+  "XY_tolerance_m": 1e-05,
+  "final_checkpoint_required": {
+    "H1": 200,
+    "H5": 200,
+    "H10": 120
+  },
+  "unseen_test_outcomes": true,
+  "SDK_started": false,
+  "final_SR": null,
+  "split_policy": "User freezes latest committed520 checkpoint before fresh32 outcomes; no continued training, test-based reselection or repeated attempts.",
+  "failures": "Retain every assigned outcome; infrastructure retries linked to original records; no success-only denominators.",
+  "adhesion": "Same finite-range simulated surface attraction for all methods; persistent adhesion is a separately registered common-condition stress test",
+  "statistics": "Report numerator/denominator and Wilson95 interval; paired per-seed comparisons; single fitting seed disclosed",
+  "frozen_phase_updates": {
+    "grounding": 0,
+    "H1": 200,
+    "H5": 200,
+    "H10": 120
+  },
+  "original600_checkpoint_target": {
+    "H1": 200,
+    "H5": 200,
+    "H10": 200
+  },
+  "user_requested_training_stop": true,
+  "checkpoint": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v199-final_test-H10/checkpoint.pt",
+    "sha256": "e7cf453c8c478422b209a03980f067874726da18105f4a13ad90217a110ec6f8"
+  },
+  "original_evaluation_contract": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/rigid-position-v182/EVALUATION_CONTRACT.json",
+    "sha256": "6bcebfe6f8d05214bf69da12466803d632318176f62db60b0fe62348e315ba31"
+  },
+  "comparison_scope": "Current full M0 standalone result; ablations and QAT deferred by user"
+}

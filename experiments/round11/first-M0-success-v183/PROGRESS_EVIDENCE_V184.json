@@ -1,0 +1,571 @@
+{
+  "schema": "qawm-actual-first-M0-success-and-repaired-QAT-queue-v184",
+  "date": "2026-11-04 Asia/Shanghai",
+  "goal_status": "active",
+  "verified_success": {
+    "variant": "M0 complete architecture",
+    "checkpoint_stage": "frozen300 original physics, not repaired600",
+    "seed": 2026112502,
+    "checkpoint_sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082",
+    "plan_sha256": "4614061426b01b1af9b8805a61a95cb89d66a594cbba415f011bdc6c9dbae145",
+    "task_controls": 196,
+    "stable_controls": 10,
+    "endpoint_XY_error_um": 1.9455591047896383,
+    "maximum_lift_um": 61.7426,
+    "prior_same_frozen_M0_episode": {
+      "seed": 2026112501,
+      "outcome": "timeout300 failure, retained"
+    },
+    "completed_cohort_episodes": 2,
+    "successes": 1,
+    "final_SR": null,
+    "interpretation": "One complete successful simulation episode; incomplete cohort, no >80percent, real-time, persistent adhesion or hardware claim",
+    "video": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\first-M0-success-v183\\M0_Task2_complete_dual_RGB_h264.mp4",
+    "video_sha256": "8bac58eceed41197e31beb7fe2c1f8b16f03da4c552d980644802391561be320",
+    "decoded_video_frames": 207,
+    "time_basis": "Simulation10Hz,20.7s exported duration; original policy wall time not hidden or claimed as real time",
+    "internal_model_tensors_recorded": false
+  },
+  "inference_optimization": {
+    "kernel_test": {
+      "schema": "qawm-inference-support-QP-candidate-v183",
+      "captured_QPs": 16,
+      "test_cases": 48,
+      "all_passed": true,
+      "reference_s": 1.9802590608596802,
+      "candidate_s": 0.46219246834516525,
+      "speedup": 4.284490112852343,
+      "device": "CPU, one thread",
+      "training_behavior": "Reference solver whenever gradients are enabled",
+      "admitted_to_native": false,
+      "scope": "QP kernels only; complete planner agreement and latency remain unmeasured",
+      "details": [
+        {
+          "case": "0",
+          "passed": true,
+          "max_displacement_error": 0.0,
+          "active_set_identical": true,
+          "reference_s": 0.042027540504932404,
+          "candidate_s": 0.013876810669898987
+        },
+        {
+          "case": "0-perturbed-1e-07",
+          "passed": true,
+          "max_displacement_error": 0.0,
+          "active_set_identical": true,
+          "reference_s": 0.03607432544231415,
+          "candidate_s": 0.013810761272907257
+        },
+        {
+          "case": "0-perturbed-1e-05",
+          "passed": true,
+          "max_displacement_error": 0.0,
+          "active_set_identical": true,
+          "reference_s": 0.035887062549591064,
+          "candidate_s": 0.01380835473537445
+        },
+        {
+          "case": "1",
+          "passed": true,
+          "max_displacement_error": 0.0,
+          "active_set_identical": true,
+          "reference_s": 0.03484630584716797,
+          "candidate_s": 0.014788419008255005
+        },
+        {
+          "case": "1-perturbed-1e-07",
+          "passed": true,
+          "max_displacement_error": 0.0,
+          "active_set_identical": true,
+          "reference_s": 0.03733513504266739,
+          "candidate_s": 0.01343698799610138
+        },
+        {
+          "case": "1-perturbed-1e-05",
+          "passed": true,
+          "max_displacement_error": 0.0,
+          "active_set_identical": true,
+          "reference_s": 0.03652646392583847,
+          "candidate_s": 0.006167605519294739
+        },
+        {
+          "case": "2",
+          "passed": true,
+          "max_displacement_error": 0.0,
+          "active_set_identical": true,
+          "reference_s": 0.036012694239616394,
+          "candidate_s": 0.014395728707313538
+        },
+        {
+          "case": "2-perturbed-1e-07",
+          "passed": true,
+          "max_displacement_error": 0.0,
+          "active_set_identical": true,
+          "reference_s": 0.03658246248960495,
+          "candidate_s": 0.0029144585132598877
+        },
+        {
+          "case": "2-perturbed-1e-05",
+          "passed": true,
+          "max_displacement_error": 0.0,
+          "active_set_identical": true,
+          "reference_s": 0.03697727620601654,
+          "candidate_s": 0.0068645477294921875
+        },
+        {
+          "case": "3",
+          "passed": true,
+          "max_displacement_error": 0.0,
+          "active_set_identical": true,
+          "reference_s": 0.03803180903196335,
+          "candidate_s": 0.013419710099697113
+        },
+        {
+          "case": "3-perturbed-1e-07",
+          "passed": true,
+          "max_displacement_error": 0.0,
+          "active_set_identical": true,
+          "reference_s": 0.035694196820259094,
+          "candidate_s": 0.014922261238098145
+        },
+        {
+          "case": "3-perturbed-1e-05",
+          "passed": true,
+          "max_displacement_error": 0.0,
+          "active_set_identical": true,
+          "reference_s": 0.036019131541252136,
+          "candidate_s": 0.013376407325267792
+        },
+        {
+          "case": "4",
+          "passed": true,
+          "max_displacement_error": 0.0,
+          "active_set_identical": true,
+          "reference_s": 0.037157781422138214,
+          "candidate_s": 0.0028566941618919373
+        },
+        {
+          "case": "4-perturbed-1e-07",
+          "passed": true,
+          "max_displacement_error": 0.0,
+          "active_set_identical": true,
+          "reference_s": 0.036015257239341736,
+          "candidate_s": 0.006357938051223755
+        },
+        {
+          "case": "4-perturbed-1e-05",
+          "passed": true,
+          "max_displacement_error": 0.0,
+          "active_set_identical": true,
+          "reference_s": 0.034003451466560364,
+          "candidate_s": 0.006449192762374878
+        },
+        {
+          "case": "5",
+          "passed": true,
+          "max_displacement_error": 0.0,
+          "active_set_identical": true,
+          "reference_s": 0.034405626356601715,
+          "candidate_s": 0.0011957436800003052
+        },
+        {
+          "case": "5-perturbed-1e-07",
+          "passed": true,
+          "max_displacement_error": 0.0,
+          "active_set_identical": true,
+          "reference_s": 0.03737027198076248,
+          "candidate_s": 0.0008113384246826172
+        },
+        {
+          "case": "5-perturbed-1e-05",
+          "passed": true,
+          "max_displacement_error": 0.0,
+          "active_set_identical": true,
+          "reference_s": 0.037413038313388824,
+          "candidate_s": 0.0007740110158920288
+        },
+        {
+          "case": "6",
+          "passed": true,
+          "max_displacement_error": 0.0,
+          "active_set_identical": true,
+          "reference_s": 0.03610050678253174,
+          "candidate_s": 0.017829135060310364
+        },
+        {
+          "case": "6-perturbed-1e-07",
+          "passed": true,
+          "max_displacement_error": 0.0,
+          "active_set_identical": true,
+          "reference_s": 0.037867531180381775,
+          "candidate_s": 0.014630220830440521
+        },
+        {
+          "case": "6-perturbed-1e-05",
+          "passed": true,
+          "max_displacement_error": 0.0,
+          "active_set_identical": true,
+          "reference_s": 0.03824978321790695,
+          "candidate_s": 0.014482058584690094
+        },
+        {
+          "case": "7",
+          "passed": true,
+          "max_displacement_error": 0.0,
+          "active_set_identical": true,
+          "reference_s": 0.03730977326631546,
+          "candidate_s": 0.013583861291408539
+        },
+        {
+          "case": "7-perturbed-1e-07",
+          "passed": true,
+          "max_displacement_error": 0.0,
+          "active_set_identical": true,
+          "reference_s": 0.03622530400753021,
+          "candidate_s": 0.013902008533477783
+        },
+        {
+          "case": "7-perturbed-1e-05",
+          "passed": true,
+          "max_displacement_error": 0.0,
+          "active_set_identical": true,
+          "reference_s": 0.03672633320093155,
+          "candidate_s": 0.0013270527124404907
+        },
+        {
+          "case": "8",
+          "passed": true,
+          "max_displacement_error": 0.0,
+          "active_set_identical": true,
+          "reference_s": 0.03495737165212631,
+          "candidate_s": 0.01333007961511612
+        },
+        {
+          "case": "8-perturbed-1e-07",
+          "passed": true,
+          "max_displacement_error": 0.0,
+          "active_set_identical": true,
+          "reference_s": 0.03707173466682434,
+          "candidate_s": 0.0026537254452705383
+        },
+        {
+          "case": "8-perturbed-1e-05",
+          "passed": true,
+          "max_displacement_error": 0.0,
+          "active_set_identical": true,
+          "reference_s": 0.03628217428922653,
+          "candidate_s": 0.0030343085527420044
+        },
+        {
+          "case": "9",
+          "passed": true,
+          "max_displacement_error": 0.0,
+          "active_set_identical": true,
+          "reference_s": 0.036101266741752625,
+          "candidate_s": 0.014190852642059326
+        },
+        {
+          "case": "9-perturbed-1e-07",
+          "passed": true,
+          "max_displacement_error": 0.0,
+          "active_set_identical": true,
+          "reference_s": 0.035820767283439636,
+          "candidate_s": 0.0013126209378242493
+        },
+        {
+          "case": "9-perturbed-1e-05",
+          "passed": true,
+          "max_displacement_error": 0.0,
+          "active_set_identical": true,
+          "reference_s": 0.035838089883327484,
+          "candidate_s": 0.003027096390724182
+        },
+        {
+          "case": "10",
+          "passed": true,
+          "max_displacement_error": 0.0,
+          "active_set_identical": true,
+          "reference_s": 0.035089246928691864,
+          "candidate_s": 0.006083667278289795
+        },
+        {
+          "case": "10-perturbed-1e-07",
+          "passed": true,
+          "max_displacement_error": 0.0,
+          "active_set_identical": true,
+          "reference_s": 0.03576289862394333,
+          "candidate_s": 0.0027687251567840576
+        },
+        {
+          "case": "10-perturbed-1e-05",
+          "passed": true,
+          "max_displacement_error": 0.0,
+          "active_set_identical": true,
+          "reference_s": 0.036005862057209015,
+          "candidate_s": 0.013581350445747375
+        },
+        {
+          "case": "11",
+          "passed": true,
+          "max_displacement_error": 0.0,
+          "active_set_identical": true,
+          "reference_s": 0.03681357949972153,
+          "candidate_s": 0.013447806239128113
+        },
+        {
+          "case": "11-perturbed-1e-07",
+          "passed": true,
+          "max_displacement_error": 0.0,
+          "active_set_identical": true,
+          "reference_s": 0.03531259298324585,
+          "candidate_s": 0.014029450714588165
+        },
+        {
+          "case": "11-perturbed-1e-05",
+          "passed": true,
+          "max_displacement_error": 0.0,
+          "active_set_identical": true,
+          "reference_s": 0.03549574315547943,
+          "candidate_s": 0.01418180763721466
+        },
+        {
+          "case": "12",
+          "passed": true,
+          "max_displacement_error": 0.0,
+          "active_set_identical": true,
+          "reference_s": 0.03787338733673096,
+          "candidate_s": 0.01428733766078949
+        },
+        {
+          "case": "12-perturbed-1e-07",
+          "passed": true,
+          "max_displacement_error": 0.0,
+          "active_set_identical": true,
+          "reference_s": 0.03799629956483841,
+          "candidate_s": 0.01384696364402771
+        },
+        {
+          "case": "12-perturbed-1e-05",
+          "passed": true,
+          "max_displacement_error": 0.0,
+          "active_set_identical": true,
+          "reference_s": 0.03747345507144928,
+          "candidate_s": 0.025291427969932556
+        },
+        {
+          "case": "13",
+          "passed": true,
+          "max_displacement_error": 0.0,
+          "active_set_identical": true,
+          "reference_s": 0.035144731402397156,
+          "candidate_s": 0.014553084969520569
+        },
+        {
+          "case": "13-perturbed-1e-07",
+          "passed": true,
+          "max_displacement_error": 0.0,
+          "active_set_identical": true,
+          "reference_s": 0.0752657800912857,
+          "candidate_s": 0.01672673225402832
+        },
+        {
+          "case": "13-perturbed-1e-05",
+          "passed": true,
+          "max_displacement_error": 0.0,
+          "active_set_identical": true,
+          "reference_s": 0.0733850821852684,
+          "candidate_s": 0.0013735592365264893
+        },
+        {
+          "case": "14",
+          "passed": true,
+          "max_displacement_error": 0.0,
+          "active_set_identical": true,
+          "reference_s": 0.03951520472764969,
+          "candidate_s": 0.00302153080701828
+        },
+        {
+          "case": "14-perturbed-1e-07",
+          "passed": true,
+          "max_displacement_error": 0.0,
+          "active_set_identical": true,
+          "reference_s": 0.07405468076467514,
+          "candidate_s": 0.000412866473197937
+        },
+        {
+          "case": "14-perturbed-1e-05",
+          "passed": true,
+          "max_displacement_error": 0.0,
+          "active_set_identical": true,
+          "reference_s": 0.07444149255752563,
+          "candidate_s": 0.00039705634117126465
+        },
+        {
+          "case": "15",
+          "passed": true,
+          "max_displacement_error": 0.0,
+          "active_set_identical": true,
+          "reference_s": 0.03787174075841904,
+          "candidate_s": 0.014128759503364563
+        },
+        {
+          "case": "15-perturbed-1e-07",
+          "passed": true,
+          "max_displacement_error": 0.0,
+          "active_set_identical": true,
+          "reference_s": 0.07243920117616653,
+          "candidate_s": 0.014204621315002441
+        },
+        {
+          "case": "15-perturbed-1e-05",
+          "passed": true,
+          "max_displacement_error": 0.0,
+          "active_set_identical": true,
+          "reference_s": 0.07338761538267136,
+          "candidate_s": 0.006325729191303253
+        }
+      ]
+    },
+    "full_H10_test": {
+      "reference_s": 129.6736991032958,
+      "candidate_s": 119.41708751767874,
+      "loss": [
+        228.37930297851562,
+        228.37930297851562
+      ],
+      "same_validity": true,
+      "state_max_abs_errors": {
+        "object_position_m": 0.0,
+        "object_velocity_m_s": 0.0,
+        "object_quaternion_wxyz": 0.0,
+        "object_angular_velocity_rad_s": 0.0,
+        "finger_tip_m": 0.0,
+        "finger_velocity_m_s": 0.0,
+        "contact_probability": 0.0
+      },
+      "all_finite": true,
+      "scope": "Full B4 H10 forward prediction, fixed training window; no MPC or GPU speed claim"
+    },
+    "deployment_status": "Candidate not installed into frozen live evaluation; GPU and full planner agreement next"
+  },
+  "uniform_training": {
+    "owner_pid": 681930,
+    "status": "/opt/qawm-contact/round11/rigid-position600-v182/OWNER_STATUS.json",
+    "snapshot_at_check": "Original A2 H5=195; new repaired owner waiting clean checkpoint boundary",
+    "target_per_variant": {
+      "H1": 200,
+      "H5": 200,
+      "H10": 200
+    },
+    "preserves_complete_architecture": true
+  },
+  "new_QAT": {
+    "owner_pid": 682454,
+    "status": "/opt/qawm-contact/round11/qat-rigid600-v184/OWNER_STATUS.json",
+    "phase": "waiting_repaired_M0_all600",
+    "actual_new_teacher_updates": 0,
+    "old_separate_teacher_updates": {
+      "ordinary": 178,
+      "contact": 178
+    },
+    "calibration_windows_per_H": 4,
+    "effective_batch": 4,
+    "profiles": [
+      "FP16",
+      "W8A8"
+    ],
+    "recipes": [
+      "ordinary",
+      "contact"
+    ],
+    "target_per_recipe": 600,
+    "launch_trigger": "Immutable repaired M0 H1/H5/H10=200 export; exact teacher hashes and recipe verified",
+    "GPU_schedule": "Wait for current float transaction; bounded QAT block with same GPU lease; resume owned float scheduler; no unrelated GPU task termination"
+  },
+  "fresh_final_evaluation": {
+    "schema": "qawm-fixed10-rigid-position-evaluation-v182",
+    "variants": [
+      "M0",
+      "A1",
+      "A2",
+      "A3"
+    ],
+    "snapshot_sha256": "0f8d5cb542d58be49687c50bf6c221dd1dbfbb8f83a425efb6aad284ac112b17",
+    "training_episode_count": 10,
+    "development_seeds": [
+      2026112101,
+      2026112102
+    ],
+    "test_seeds": [
+      2026114601,
+      2026114602,
+      2026114603,
+      2026114604,
+      2026114605,
+      2026114606,
+      2026114607,
+      2026114608,
+      2026114609,
+      2026114610,
+      2026114611,
+      2026114612,
+      2026114613,
+      2026114614,
+      2026114615,
+      2026114616,
+      2026114617,
+      2026114618,
+      2026114619,
+      2026114620,
+      2026114621,
+      2026114622,
+      2026114623,
+      2026114624,
+      2026114625,
+      2026114626,
+      2026114627,
+      2026114628,
+      2026114629,
+      2026114630,
+      2026114631,
+      2026114632
+    ],
+    "training_protocol": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/rigid-position-v182/TRAINING_PROTOCOL.json",
+      "sha256": "b338ec7d7b5b11beb440942b08793ded9bd07d3c7db09578bbe2096cc60b8316"
+    },
+    "final_reset_catalogue": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/rigid-position-v182/final-reset-catalogue.json",
+      "sha256": "df6b6630db38970fe2658325c2b36cc4b0ea6e8853ed89b7d1cf881725023852"
+    },
+    "final_reset_contract": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/rigid-position-v182/final-reset-contract.json",
+      "sha256": "9865de40ddb0efcaed5d53ac38d2170383f9d06a9c4f5e55d3797499774b014d"
+    },
+    "all_methods_same_conditions": true,
+    "physical_condition_sha256": "247a648b91f4dc996fe5c2361917bfa59179070e3f69253f70b2c4ae16254116",
+    "control_hz": 10,
+    "max_controls": 300,
+    "stable_observation_controls": 10,
+    "XY_tolerance_m": 1e-05,
+    "final_checkpoint_required": {
+      "H1": 200,
+      "H5": 200,
+      "H10": 200
+    },
+    "unseen_test_outcomes": true,
+    "SDK_started": false,
+    "final_SR": null,
+    "split_policy": "Development for tuning; final32 starts after source/checkpoint/search freeze. Prior cohort excluded from selecting the new final score.",
+    "failures": "Retain every assigned outcome; infrastructure retries linked to original records; no success-only denominators.",
+    "adhesion": "Same finite-range simulated surface attraction for all methods; persistent adhesion is a separately registered common-condition stress test",
+    "statistics": "Report numerator/denominator and Wilson95 interval; paired per-seed comparisons; single fitting seed disclosed"
+  },
+  "next_actions": [
+    "Check new uniform M0 real committed updates and safe retirement of old supervisor",
+    "Bind repaired stage checkpoint to native v182 numerical runtime and frozen development plan",
+    "Qualify early-KKT executor on GPU and full MPPI without changing trained constraints or frozen original cohort",
+    "Automatic fresh600-teacher calibration and paired QAT fit; evaluate float/PTQ/QAT under matched search settings",
+    "Run new32 independent complete trials per model after freezing model, source and planner; preserve all outcomes and Wilson interval"
+  ]
+}

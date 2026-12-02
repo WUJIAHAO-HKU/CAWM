@@ -1,0 +1,597 @@
+"""Use the admitted numerical executor with unchanged full-model trainers."""
+from pathlib import Path
+import json,os,sys,runpy
+D=Path(__file__).resolve().parent;B=Path('/opt/qawm-contact')
+P=B/'round11/qualified-QAT-owner-v112'
+kind=sys.argv.pop(1)
+source=sys.argv.pop(1)
+os.environ['QAWM600_SCIENTIFIC_ENTRY']=source
+tool=json.loads((B/'tools/private-native-compiler-v75/READY.json').read_text())
+os.environ.update(CC=tool['CC'],CXX=tool['CXX'],CUDA_VISIBLE_DEVICES=sys.argv[sys.argv.index('--gpu')+1],
+ TORCHINDUCTOR_CACHE_DIR=str(P/'inductor-cache'),TRITON_CACHE_DIR=str(P/'triton-cache'),
+ TORCHINDUCTOR_COMPILE_THREADS='1',MAX_JOBS='1',OMP_NUM_THREADS='1',OPENBLAS_NUM_THREADS='1',MKL_NUM_THREADS='1')
+os.environ.pop('TORCH_COMPILE_DISABLE',None)
+sys.path.insert(0,str(P))
+from fused_tiny_qp_candidate_v76 import disable_triton_fp_fusion
+disable_triton_fp_fusion()
+backend='canonical-runtime-v23-synchronous-grasp' if kind=='float' else 'canonical-runtime-v44-multi-model'
+wrapper=B/'round11'/backend/'run_canonical_backend.py'
+entry=D/('train_full_joint.py' if kind=='float' else 'qat_numeric_entry.py')
+sys.argv=[str(wrapper),str(entry),*sys.argv[1:]]
+runpy.run_path(str(wrapper),run_name='__main__')
+
+{
+  "schema": "qawm-matched-600-update-continuation-v175",
+  "epoch": 1793714840.945978,
+  "target_total_new_data_updates_per_float_variant": 600,
+  "target_phase_updates": {
+    "H1": 200,
+    "H5": 200,
+    "H10": 200
+  },
+  "starting_total_per_variant": 300,
+  "variants": [
+    "M0",
+    "A2",
+    "A1",
+    "A3"
+  ],
+  "parents": {
+    "M0": {
+      "schema": "qawm-fixed10-interleaved-trained-export-v1",
+      "variant_id": "M0",
+      "H": 10,
+      "checkpoint": {
+        "path": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/exports/M0/H10/checkpoint.pt",
+        "sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082"
+      },
+      "snapshot_sha256": "0f8d5cb542d58be49687c50bf6c221dd1dbfbb8f83a425efb6aad284ac112b17",
+      "dataset_manifest_sha256": "709d58e5bc6ff041223facf1d8eeebd34ece815b47a8aa676f0f86044893e7e3",
+      "training_episodes": 10,
+      "actual_new_data_phase_updates": {
+        "grounding": 0,
+        "H1": 100,
+        "H5": 100,
+        "H10": 100
+      },
+      "logical_parameters": 1098888,
+      "pretraining_lineage": {
+        "initial_checkpoint": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/initializers/M0/checkpoint.pt",
+        "sha256": "4e0ff7eafae368bf56dd713f1e3e867dd2268d7cd73ca641e3f8c4fe63dc27a2",
+        "variant": "M0",
+        "inherited_same_phase_counts": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 10,
+          "H10": 10
+        },
+        "same_visual_auxiliary_updates": 48,
+        "auxiliary_episode": 202611030002,
+        "auxiliary_steps_not_world_updates": true,
+        "formal_result": false
+      },
+      "all_active_learned_modules_trainable": true,
+      "full_native_condition_sha256": "247a648b91f4dc996fe5c2361917bfa59179070e3f69253f70b2c4ae16254116",
+      "interim_training_progress": false,
+      "minimum_stage_updates": 100,
+      "final_training_stage": true,
+      "heldout_success_rate": null,
+      "curriculum": [
+        [
+          1,
+          10
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          1,
+          100
+        ],
+        [
+          5,
+          100
+        ],
+        [
+          10,
+          100
+        ]
+      ],
+      "epoch": 1793629671.8629844
+    },
+    "A2": {
+      "schema": "qawm-fixed10-interleaved-trained-export-v1",
+      "variant_id": "A2",
+      "H": 10,
+      "checkpoint": {
+        "path": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/exports/A2/H10/checkpoint.pt",
+        "sha256": "482f1815172b135eda43622b68a55fc92b017b58928fb9dc7dedf352eb8b9031"
+      },
+      "snapshot_sha256": "0f8d5cb542d58be49687c50bf6c221dd1dbfbb8f83a425efb6aad284ac112b17",
+      "dataset_manifest_sha256": "709d58e5bc6ff041223facf1d8eeebd34ece815b47a8aa676f0f86044893e7e3",
+      "training_episodes": 10,
+      "actual_new_data_phase_updates": {
+        "grounding": 0,
+        "H1": 100,
+        "H5": 100,
+        "H10": 100
+      },
+      "logical_parameters": 988136,
+      "pretraining_lineage": {
+        "initial_checkpoint": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/initializers/A2/checkpoint.pt",
+        "sha256": "d423781fae6984897280994787beb00c644e158881fcf488579d1968b96f5a1e",
+        "variant": "A2",
+        "inherited_same_phase_counts": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 10,
+          "H10": 10
+        },
+        "same_visual_auxiliary_updates": 48,
+        "auxiliary_episode": 202611030002,
+        "auxiliary_steps_not_world_updates": true,
+        "formal_result": false
+      },
+      "all_active_learned_modules_trainable": true,
+      "full_native_condition_sha256": "247a648b91f4dc996fe5c2361917bfa59179070e3f69253f70b2c4ae16254116",
+      "interim_training_progress": false,
+      "minimum_stage_updates": 100,
+      "final_training_stage": true,
+      "heldout_success_rate": null,
+      "curriculum": [
+        [
+          1,
+          10
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          1,
+          100
+        ],
+        [
+          5,
+          100
+        ],
+        [
+          10,
+          100
+        ]
+      ],
+      "epoch": 1793629956.8893397
+    },
+    "A1": {
+      "schema": "qawm-fixed10-interleaved-trained-export-v1",
+      "variant_id": "A1",
+      "H": 10,
+      "checkpoint": {
+        "path": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/exports/A1/H10/checkpoint.pt",
+        "sha256": "610d31dcfdf91a3a8823a2ee9e971ca1b1894e978e82ecf1c0fe4e388999215a"
+      },
+      "snapshot_sha256": "0f8d5cb542d58be49687c50bf6c221dd1dbfbb8f83a425efb6aad284ac112b17",
+      "dataset_manifest_sha256": "709d58e5bc6ff041223facf1d8eeebd34ece815b47a8aa676f0f86044893e7e3",
+      "training_episodes": 10,
+      "actual_new_data_phase_updates": {
+        "grounding": 0,
+        "H1": 100,
+        "H5": 100,
+        "H10": 100
+      },
+      "logical_parameters": 1098888,
+      "pretraining_lineage": {
+        "initial_checkpoint": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/initializers/A1/checkpoint.pt",
+        "sha256": "7ed9d3dff1356f77de59e970a2312483bd5720c1e5dd7bff3e30877c6f90eebd",
+        "variant": "A1",
+        "common_M0_parent": {
+          "schema": "explicit-pretrained-ablation-initialization-v1",
+          "parent_variant": "M0",
+          "target_variant": "A1",
+          "definition": {
+            "change": "no learned observed-history carry",
+            "interpretation": "common geometric/velocity tracking remains; not single-frame sensing"
+          },
+          "source_parent_checkpoint": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/initializers/M0/checkpoint.pt",
+          "source_parent_sha256": "4e0ff7eafae368bf56dd713f1e3e867dd2268d7cd73ca641e3f8c4fe63dc27a2",
+          "removed_tensor_keys": [],
+          "new_target_variant_training_updates": 0,
+          "method": "Actual registered variant, strict load of every retained parent tensor; initializer only, not trained ablation evidence"
+        },
+        "inherited_same_phase_counts": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 10,
+          "H10": 10
+        },
+        "inherited_world_updates": 320,
+        "same_visual_auxiliary_updates": 48,
+        "auxiliary_episode": 202611030002,
+        "auxiliary_steps_not_world_updates": true,
+        "additional_auxiliary_updates_for_this_initializer": 0,
+        "new_corrected_backend_training_updates": 0,
+        "formal_result": false
+      },
+      "all_active_learned_modules_trainable": true,
+      "full_native_condition_sha256": "247a648b91f4dc996fe5c2361917bfa59179070e3f69253f70b2c4ae16254116",
+      "interim_training_progress": false,
+      "minimum_stage_updates": 100,
+      "final_training_stage": true,
+      "heldout_success_rate": null,
+      "curriculum": [
+        [
+          1,
+          10
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          1,
+          100
+        ],
+        [
+          5,
+          100
+        ],
+        [
+          10,
+          100
+        ]
+      ],
+      "epoch": 1793643031.364445
+    },
+    "A3": {
+      "schema": "qawm-fixed10-interleaved-trained-export-v1",
+      "variant_id": "A3",
+      "H": 10,
+      "checkpoint": {
+        "path": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/exports/A3/H10/checkpoint.pt",
+        "sha256": "a2f63bae803d68b33970329fc22b0799434efc8be7158aa0fbd8599996ace567"
+      },
+      "snapshot_sha256": "0f8d5cb542d58be49687c50bf6c221dd1dbfbb8f83a425efb6aad284ac112b17",
+      "dataset_manifest_sha256": "709d58e5bc6ff041223facf1d8eeebd34ece815b47a8aa676f0f86044893e7e3",
+      "training_episodes": 10,
+      "actual_new_data_phase_updates": {
+        "grounding": 0,
+        "H1": 100,
+        "H5": 100,
+        "H10": 100
+      },
+      "logical_parameters": 1083638,
+      "pretraining_lineage": {
+        "initial_checkpoint": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/initializers/A3/checkpoint.pt",
+        "sha256": "1bebd6cb66ebd29bd2aca16af696237edf12a01480f62aa5b041340ce8375fb4",
+        "variant": "A3",
+        "common_M0_parent": {
+          "schema": "explicit-pretrained-ablation-initialization-v1",
+          "parent_variant": "M0",
+          "target_variant": "A3",
+          "definition": {
+            "change": "learned residual removed",
+            "interpretation": "learned visual contact belief and complete physical solver remain"
+          },
+          "source_parent_checkpoint": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/initializers/M0/checkpoint.pt",
+          "source_parent_sha256": "4e0ff7eafae368bf56dd713f1e3e867dd2268d7cd73ca641e3f8c4fe63dc27a2",
+          "removed_tensor_keys": [
+            "residual_head.0.bias",
+            "residual_head.0.weight",
+            "residual_head.2.bias",
+            "residual_head.2.weight",
+            "residual_load_adapter.0.bias",
+            "residual_load_adapter.0.weight",
+            "residual_load_adapter.2.bias",
+            "residual_load_adapter.2.weight"
+          ],
+          "new_target_variant_training_updates": 0,
+          "method": "Actual registered variant, strict load of every retained parent tensor; initializer only, not trained ablation evidence"
+        },
+        "inherited_same_phase_counts": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 10,
+          "H10": 10
+        },
+        "inherited_world_updates": 320,
+        "same_visual_auxiliary_updates": 48,
+        "auxiliary_episode": 202611030002,
+        "auxiliary_steps_not_world_updates": true,
+        "additional_auxiliary_updates_for_this_initializer": 0,
+        "new_corrected_backend_training_updates": 0,
+        "formal_result": false
+      },
+      "all_active_learned_modules_trainable": true,
+      "full_native_condition_sha256": "247a648b91f4dc996fe5c2361917bfa59179070e3f69253f70b2c4ae16254116",
+      "interim_training_progress": false,
+      "minimum_stage_updates": 100,
+      "final_training_stage": true,
+      "heldout_success_rate": null,
+      "curriculum": [
+        [
+          1,
+          10
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          1,
+          100
+        ],
+        [
+          5,
+          100
+        ],
+        [
+          10,
+          100
+        ]
+      ],
+      "epoch": 1793647380.7065341,
+      "training_numerical_policy": "Reject/log entire nonfinite-gradient effective batch before optimizer; no tensor replacement; unchanged finite-batch update; maximum200rejections per bounded block",
+      "training_entry_full_source_sha256": "930a66399969be902916130c5e67f8e2c15886ca0eb8a62c2e8e4c4c45e6d661"
+    }
+  },
+  "data": {
+    "phase": "dataset_ready",
+    "episodes": [
+      {
+        "episode": "202611030002",
+        "actions": 67,
+        "frames": 68,
+        "RGB_fit_valid": 68,
+        "visible_corners": 688,
+        "resolved_events": 209,
+        "visible_separation_positives": 0,
+        "RGB_attachment_positive_windows": 17
+      },
+      {
+        "episode": "202611040002",
+        "actions": 68,
+        "frames": 69,
+        "RGB_fit_valid": 69,
+        "visible_corners": 737,
+        "resolved_events": 189,
+        "visible_separation_positives": 0,
+        "RGB_attachment_positive_windows": 18
+      },
+      {
+        "episode": "202611040001",
+        "actions": 68,
+        "frames": 69,
+        "RGB_fit_valid": 69,
+        "visible_corners": 678,
+        "resolved_events": 192,
+        "visible_separation_positives": 1,
+        "RGB_attachment_positive_windows": 18
+      },
+      {
+        "episode": "202611040003",
+        "actions": 67,
+        "frames": 68,
+        "RGB_fit_valid": 68,
+        "visible_corners": 679,
+        "resolved_events": 199,
+        "visible_separation_positives": 0,
+        "RGB_attachment_positive_windows": 17
+      },
+      {
+        "episode": "202611040006",
+        "actions": 67,
+        "frames": 68,
+        "RGB_fit_valid": 68,
+        "visible_corners": 670,
+        "resolved_events": 221,
+        "visible_separation_positives": 0,
+        "RGB_attachment_positive_windows": 17
+      },
+      {
+        "episode": "202611040005",
+        "actions": 67,
+        "frames": 68,
+        "RGB_fit_valid": 68,
+        "visible_corners": 684,
+        "resolved_events": 202,
+        "visible_separation_positives": 0,
+        "RGB_attachment_positive_windows": 17
+      },
+      {
+        "episode": "202611040010",
+        "actions": 67,
+        "frames": 68,
+        "RGB_fit_valid": 68,
+        "visible_corners": 681,
+        "resolved_events": 221,
+        "visible_separation_positives": 0,
+        "RGB_attachment_positive_windows": 17
+      },
+      {
+        "episode": "202611040012",
+        "actions": 66,
+        "frames": 67,
+        "RGB_fit_valid": 67,
+        "visible_corners": 670,
+        "resolved_events": 199,
+        "visible_separation_positives": 0,
+        "RGB_attachment_positive_windows": 16
+      },
+      {
+        "episode": "202611040016",
+        "actions": 67,
+        "frames": 68,
+        "RGB_fit_valid": 68,
+        "visible_corners": 693,
+        "resolved_events": 219,
+        "visible_separation_positives": 0,
+        "RGB_attachment_positive_windows": 16
+      },
+      {
+        "episode": "202611040020",
+        "actions": 68,
+        "frames": 69,
+        "RGB_fit_valid": 69,
+        "visible_corners": 717,
+        "resolved_events": 169,
+        "visible_separation_positives": 0,
+        "RGB_attachment_positive_windows": 18
+      }
+    ],
+    "training_episode_count": 10,
+    "observations": 682,
+    "actions": 672,
+    "manifests": {
+      "dataset": {
+        "path": "/opt/qawm-contact/round11/full-task-fixed10-matched-v1/dataset/manifest.json",
+        "sha256": "709d58e5bc6ff041223facf1d8eeebd34ece815b47a8aa676f0f86044893e7e3"
+      },
+      "labels": {
+        "path": "/opt/qawm-contact/round11/full-task-fixed10-matched-v1/labels/manifest.json",
+        "sha256": "aede0f7f2876c3b4dc3cb0deeaacc4ed3a31745b9dd0f5f96dbc2f2b33f54582"
+      },
+      "quality": {
+        "path": "/opt/qawm-contact/round11/full-task-fixed10-matched-v1/dataset/transition-quality-mask.json",
+        "sha256": "01cfcbe5aa92261adc211cf8142b1142a793d91acab75fcd94c6fe01057510ee"
+      },
+      "events": {
+        "path": "/opt/qawm-contact/round11/full-task-fixed10-matched-v1/events/manifest.json",
+        "sha256": "b9e695bb0dc5e8b5b7552fd31178a89c544cb87649acc2743fbf59f1032a7e53"
+      }
+    },
+    "epoch": 1793597814.6471107
+  },
+  "effective_batch": 4,
+  "seed": 0,
+  "float_learning_rates": {
+    "vision": 1e-05,
+    "other": 0.0001
+  },
+  "QAT": {
+    "target_per_recipe": 600,
+    "recipes": [
+      "ordinary",
+      "contact"
+    ],
+    "profiles": [
+      "FP16",
+      "W8A8"
+    ],
+    "teacher": {
+      "path": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/exports/M0/H10/checkpoint.pt",
+      "sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082"
+    },
+    "teacher_is_frozen_300_update_model": true,
+    "new_600_float_teacher_not_substituted": true,
+    "ancestor_source_sha256": "c3a806c0637283d73101d6d76fcbd63277434f9f235abe63667396dbfcd14ee7",
+    "original_source_files": {
+      "support_consistent_rgb_geometry_v1.py": "b2422bbca07f6804f14636917793b2759fff18285617b0785147dd7ca93910e5",
+      "pixel_likelihood_goal_plane_candidate.py": "ae30c27516be862dcd208b6f48bbafcbdb71733f6dd4e19c075270c6531ce2b3",
+      "batched_temporal_rgb_keypoint_candidate.py": "e7b973429dedaf3b82babdc0f924d67be1210916d628969400e3638321b6da27",
+      "visual_task_potential_v1.py": "d4bba4c8de4686142dbd2bc1c52245bca078ab903f7fe615545ec60a2324ea13",
+      "restore.py": "bab24524f4beb6d5cffd6d78e91889312d7bf0671a9567970920b0f0c554a339",
+      "protocol.py": "a4d84f096858f09152646cf92b58435031b8959de8212d5f3349c7df6d2f97d1",
+      "profiles.py": "1ccc3c8acb19631d7bbd10df1829925786956ba6f0cdafb566573018305e58bf",
+      "training.py": "7c492f4bb67824c2b2d20119c8a3e2a3d6c89a1100afa91899896b7229be51ff",
+      "planning_score.py": "7ca0756a0988d3c4cc121d81f03652bb2e48b87e3eed57404ca9aab50bdd2a46",
+      "wait_for_teacher.py": "98c65cecacc3a333fa458a844b0223b42130fa7eb4db869e6247e58dbc3fbfdc",
+      "temporal_rgb_keypoint_candidate.py": "76b81914115849cb4f6907842daf54630563a75d5f4644a7cfd4d9e2dfd2392d",
+      "matched_contact_observer_install.py": "61eda02f97f5e85895ba4dfc9395bcefc8bb562631f9eef76d42ac03166727b1",
+      "test_nested_posterior_capture.py": "7c458bb8290517f6694c5a09807511cea4c585ecfc1aa6ca4cfcf27b17bef6ee",
+      "teacher_entry_binding.py": "b6b6ca69651668cbc6232924c267290b1d46a8068c301e3bdb18766462a02639",
+      "test_task_qat_contracts.py": "448001089228baa9d480ed4949eb75ed4dd1a6b5782e899ba96dce58d6cd86a8",
+      "contact_consistent_rgb_observer_v5.py": "db4b2cfce23d664d0deb916eb0a0163e6fe2e296c6847881368e88690a4f3bd2",
+      "train_task_qat.py": "fe79fec9842010b869ed4cbb0d93f865b035b33f43b70154f184c026d90c5a4a",
+      "objectives.py": "dbdb094114d392c80253e9d997910265d8947a0692df31947bbb5f39237a9589"
+    },
+    "source_files": {
+      "support_consistent_rgb_geometry_v1.py": "b2422bbca07f6804f14636917793b2759fff18285617b0785147dd7ca93910e5",
+      "pixel_likelihood_goal_plane_candidate.py": "ae30c27516be862dcd208b6f48bbafcbdb71733f6dd4e19c075270c6531ce2b3",
+      "batched_temporal_rgb_keypoint_candidate.py": "e7b973429dedaf3b82babdc0f924d67be1210916d628969400e3638321b6da27",
+      "visual_task_potential_v1.py": "d4bba4c8de4686142dbd2bc1c52245bca078ab903f7fe615545ec60a2324ea13",
+      "restore.py": "bab24524f4beb6d5cffd6d78e91889312d7bf0671a9567970920b0f0c554a339",
+      "protocol.py": "a4d84f096858f09152646cf92b58435031b8959de8212d5f3349c7df6d2f97d1",
+      "profiles.py": "1ccc3c8acb19631d7bbd10df1829925786956ba6f0cdafb566573018305e58bf",
+      "training.py": "7c492f4bb67824c2b2d20119c8a3e2a3d6c89a1100afa91899896b7229be51ff",
+      "planning_score.py": "7ca0756a0988d3c4cc121d81f03652bb2e48b87e3eed57404ca9aab50bdd2a46",
+      "wait_for_teacher.py": "98c65cecacc3a333fa458a844b0223b42130fa7eb4db869e6247e58dbc3fbfdc",
+      "temporal_rgb_keypoint_candidate.py": "76b81914115849cb4f6907842daf54630563a75d5f4644a7cfd4d9e2dfd2392d",
+      "matched_contact_observer_install.py": "61eda02f97f5e85895ba4dfc9395bcefc8bb562631f9eef76d42ac03166727b1",
+      "test_nested_posterior_capture.py": "7c458bb8290517f6694c5a09807511cea4c585ecfc1aa6ca4cfcf27b17bef6ee",
+      "teacher_entry_binding.py": "b6b6ca69651668cbc6232924c267290b1d46a8068c301e3bdb18766462a02639",
+      "test_task_qat_contracts.py": "448001089228baa9d480ed4949eb75ed4dd1a6b5782e899ba96dce58d6cd86a8",
+      "contact_consistent_rgb_observer_v5.py": "db4b2cfce23d664d0deb916eb0a0163e6fe2e296c6847881368e88690a4f3bd2",
+      "train_task_qat.py": "b69012272f2f767281f1cd5a5f3a4cd58d4474da1643b6e4f27562ced27eb932",
+      "objectives.py": "dbdb094114d392c80253e9d997910265d8947a0692df31947bbb5f39237a9589"
+    },
+    "resume_migration": "Only QAT source digest changes for explicit budget extension; optimizer, RNG and pending gradients retained"
+  },
+  "architecture_objectives_dataset_and_existing_ablation_definitions_unchanged": true,
+  "evaluation": {
+    "existing_frozen300_evaluation_unchanged": true,
+    "new600_results_require_new_checkpoint_binding_and_fresh_seeds": true
+  },
+  "scheduling": "GPU1 exclusive bounded blocks rotate M0,A2,A1,A3,QAT; existing GPU0 baseline and native evaluation continue",
+  "block_seconds": 1800,
+  "wall_bound_days": 7,
+  "former_recipe_nominal_100_overridden_by_explicit_phase_target_200": true
+}
+
+"""Resumable, bounded full neural-model training; no Isaac dependency.
+
+Formal budgets are read from the root-owned campaign contract. Development
+smokes are separately named and cannot promote a formal checkpoint. A real
+optimizer step is counted only after its full effective batch has accumulated.
+"""
+from pathlib import Path
+import argparse,dataclasses,hashlib,json,os,random,sys,time,traceback
+
+
+def main():
+    p=argparse.ArgumentParser()
+    for name in ('model-source','runtime','runtime-sha','dataset','dataset-sha','labels','labels-sha','quality','quality-sha','output'):
+        p.add_argument('--'+name,required=True)
+    p.add_argument('--events');p.add_argument('--events-sha');p.add_argument('--campaign')
+    p.add_argument('--model-source-sha')
+    p.add_argument('--reward-sidecar');p.add_argument('--reward-sha')
+    p.add_argument('--variant',choices=('M0','A1','A2','A3'),default='M0')
+    p.add_argument('--variant-source');p.add_argument('--variant-sha')
+    p.add_argument('--resume-amendment');p.add_argument('--resume');p.add_argument('--seed',type=int,choices=(0,1,2),required=True)
+    p.add_argument('--device',choices=('cpu','cuda'),default='cuda');p.add_argument('--gpu',type=int,default=0)
+    p.add_argument('--phase',choices=('grounding','joint'),required=True)
+    p.add_argument('--horizon',type=int,choices=(1,5,10),default=1);p.add_argument('--burn-in',type=int,default=3)
+    p.add_argument('--max-seconds',type=float,default=7200)
+    p.add_argument('--development-only',action='store_true');p.add_argument('--development-updates',type=int,default=1)
+    p.add_argument('--development-batch',type=int,default=1)
+    p.add_argument('--microbatch',type=int,default=0,help='0 uses the entire effective batch in one batched physics rollout')
+    p.add_argument('--initialize-from');p.add_argument('--initialize-from-sha')
+    a=p.parse_args();started=time.monotonic();out=Path(a.output).resolve();lease=None
+    if a.initialize_from and (a.resume or not a.development_only or (out/'checkpoint.pt').exists()):raise ValueError('Weights-only initial transfer requires a new explicitly nonfinal stage; existing runs use resume')
+    out.mkdir(parents=True,exist_ok=bool(a.resume) or bool(a.initialize_from))
+    status=dict(phase='setup',pid=os.getpid(),actual_optimizer_updates_this_block=0,actual_motion_updates_this_block=0,
+        formal=not a.development_only,complete=False)
+    def save_status():
+        status['elapsed_s']=time.monotonic()-started
+        temp=out/'status.json.tmp';temp.write_text(json.dumps(status,indent=2));temp.replace(out/'status.json')
+    save_status()
+    try:
+        if a.device=='cuda':
+            import fcntl,subprocess
+     

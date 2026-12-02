@@ -1,0 +1,135 @@
+{
+  "epoch": 1793654070.8940892,
+  "scope": "Offline development diagnostics, never policy input",
+  "initial_position_m": [
+    0.003837961470708251,
+    -8.575772881158628e-06,
+    0.0003553770948201418
+  ],
+  "initial_keys": [
+    "schema",
+    "episode_id",
+    "step",
+    "physics_ticks",
+    "sim_time_s",
+    "phase",
+    "physics_rate_contact_summary",
+    "object_position_m",
+    "object_velocity_m_s",
+    "object_radius_m",
+    "object_shape",
+    "object_size_m",
+    "object_quaternion_wxyz",
+    "support",
+    "support_runtime",
+    "support_top_z_m",
+    "support_gap_m",
+    "table_gap_semantics",
+    "object_angular_velocity_rad_s",
+    "grasp_reference_offset_z_m",
+    "contact_law",
+    "adhesion_audit",
+    "tabletop_collision_z_m",
+    "table_gap_m",
+    "commanded_position_m",
+    "actual_pinch_position_m",
+    "commanded_aperture_m",
+    "finger_joint_positions_m",
+    "finger_joint_velocities_m_s",
+    "finger_tip_positions_m",
+    "arm_joint_positions_rad",
+    "arm_reference_velocity_rad_s",
+    "arm_tracking_error_m",
+    "finger_applied_effort_n",
+    "mass_audit",
+    "asset_sha256",
+    "reset_ik_error_m",
+    "table_alignment",
+    "table_contact_settings",
+    "needle_collision_audit",
+    "finger_cfm_audit",
+    "reset_history",
+    "contact_view",
+    "review_camera_calibration",
+    "fixed_detail_calibration",
+    "review_light_intensity",
+    "steel_softboxes",
+    "studio_environment_texture",
+    "robot_gravity_disabled",
+    "arm_servo_model",
+    "post_reset_arm_state_write",
+    "fingers_and_ball",
+    "material",
+    "qualifications",
+    "native_tip_proxy"
+  ],
+  "literal_reset": {
+    "seed": 2026112101,
+    "reset_kwargs": {
+      "object_offset_xy_m": [
+        2.1684738023024358e-07,
+        -8.575772637376884e-06
+      ],
+      "hand_offset_m": [
+        4.565683968110072e-06,
+        8.525694846325701e-07,
+        0.0002972122761692851
+      ],
+      "aperture_m": 0.00012835367842734628
+    },
+    "reset_catalogue_sha256": "8b6b48ae3c36ec53e3cc2ac5d60c39ddd657b582958c18feecb237c3d054d3ef",
+    "online_selection": false
+  },
+  "condition_geometry": {
+    ".settings.declared_config.source_position_m": null,
+    ".settings.declared_config.target_offset_m": [
+      0.00015,
+      0.0,
+      0.0
+    ]
+  },
+  "temporal_RGB": [
+    {
+      "raw_stereo_valid": true,
+      "views": [
+        {
+          "view": 0,
+          "accepted": true,
+          "features": 13,
+          "bidirectional_features": 11,
+          "inliers": 11,
+          "inlier_fraction": 1.0,
+          "affine_scale": 1.0001717479033108,
+          "neural_difference_px": 1.9155410557084402,
+          "patch_correlation": 0.9996287693713808,
+          "reason": "current_bidirectional_RGB_measurement",
+          "pixel": [
+            287.93514514199916,
+            209.6861947213087
+          ]
+        },
+        {
+          "view": 1,
+          "accepted": true,
+          "features": 35,
+          "bidirectional_features": 34,
+          "inliers": 31,
+          "inlier_fraction": 0.9117647058823529,
+          "affine_scale": 0.9969817593797176,
+          "neural_difference_px": 1.4853453815437236,
+          "patch_correlation": 0.9042675414971992,
+          "reason": "current_bidirectional_RGB_measurement",
+          "pixel": [
+            198.06436047505542,
+            226.8066355279199
+          ]
+        }
+      ],
+      "both_current_RGB_tracks_accepted": true,
+      "confidence_or_geometry_flags_overridden": false,
+      "current_RGB_tracks_accepted": 2,
+      "tracked_stereo_valid": true
+    }
+  ],
+  "current_index": 224
+}

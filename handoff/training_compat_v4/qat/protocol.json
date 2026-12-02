@@ -1,0 +1,285 @@
+{
+  "schema": "qawm-formal-full-task-paired-QAT-v1",
+  "stage": "fit",
+  "teacher_checkpoint_sha256": "2edfb4c9cc0aff66ef34a4e9b62a2db661f204fac4b013e44c4f0ac4336ac081",
+  "architecture": "qawm-contact-full-neural-visual-graph-state-v5",
+  "model_source_manifest_sha256": "7bd396b268362556aa4ee292730128de95715b1e2e9a8f60cf77ca8e1cc56021",
+  "runtime_manifest_sha256": "794f46c9485326fcd61e96a3075dbafc6ddafd028435dbef9316431001393624",
+  "teacher_training_entry": {
+    "path": "/opt/qawm-contact/round11/full-task-fixed10-matched-v1/entry",
+    "sha256": "30bbd2311f4bbc3504435ac7707f68c5198ee948de11b02460b90a22e6d2a6b7",
+    "files": {
+      "training_recipe.py": "fd9dab2ef867c8cc16400e98471ab710bd1b756191b5a4868c0342d37556b15b",
+      "train_full_joint.py": "fc239065e1a40663591449052a5ec26ebef6b0804235265daad0d26400b44214"
+    },
+    "scope": "Actual checkpoint trainer provenance only; not completed-budget admission"
+  },
+  "teacher_training_source_sha256": "30bbd2311f4bbc3504435ac7707f68c5198ee948de11b02460b90a22e6d2a6b7",
+  "hardware_software": {
+    "python": "3.11.14 (main, Oct 14 2025, 21:26:53) [Clang 20.1.4 ]",
+    "platform": "Linux-5.4.0-100-generic-x86_64-with-glibc2.31",
+    "torch": "2.7.1+cu128",
+    "torch_cuda": "12.8",
+    "cudnn": 90701,
+    "device": "cuda:0",
+    "GPU": {
+      "name": "NVIDIA A100-SXM4-80GB",
+      "total_memory_bytes": 84974239744,
+      "training_memory_fraction": 0.8
+    }
+  },
+  "imported_sources": {
+    "full_model": {
+      "path": "/opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference/source/full_model.py",
+      "sha256": "9ad1fd3f3a0c5820e02ff73b7e7316559f4869d32434804676798f80bfc66335"
+    },
+    "joint_data": {
+      "path": "/opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference/source/joint_data.py",
+      "sha256": "9c2715a59829fe2cb247841137ff4f68023cf3010d02fc99c5902cdf30547061"
+    },
+    "joint_losses": {
+      "path": "/opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference/source/joint_losses.py",
+      "sha256": "d3d12697b3be2ba3bbec7b775698bb271d6117dcd3277d6fde8c8fa438d25aa7"
+    },
+    "joint_objective": {
+      "path": "/opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference/source/joint_objective.py",
+      "sha256": "fd37dba33c76fc1b39d71d2808427727030b4b14fdea1e01c5fd742837f8b41f"
+    },
+    "Mini.contact_physics_v1.native_model.contracts": {
+      "path": "/opt/qawm-contact/source-v4-kernel5/Mini/contact_physics_v1/native_model/contracts.py",
+      "sha256": "9666bb5ff95543f51e42e23bbf4fa3c344ca48ab65a504bf3d7348069183fa9b"
+    },
+    "Mini.contact_physics_v1.native_model.model": {
+      "path": "/opt/qawm-contact/source-v4-kernel5/Mini/contact_physics_v1/native_model/model.py",
+      "sha256": "9eef5d619e2b30f687978726d41f9709f3db395493c2dd39f2511cc45831d621"
+    },
+    "Mini.contact_physics_v1.native_model.physics": {
+      "path": "/opt/qawm-contact/source-v4-kernel5/Mini/contact_physics_v1/native_model/physics.py",
+      "sha256": "2dd0c4f17ebdfb6cc5fd86d129a9cb9bd0f916af26a16b81e9e4f8eb11de5e0e"
+    },
+    "Mini.contact_physics_v1.native_model.data": {
+      "path": "/opt/qawm-contact/source-v4-kernel5/Mini/contact_physics_v1/native_model/data.py",
+      "sha256": "6df83706f4600844917f9fd4c7c2ad4702bcbf253becc66d5e8ed2f8622e1486"
+    }
+  },
+  "formal_MPPI_score_source_sha256": "7ca0756a0988d3c4cc121d81f03652bb2e48b87e3eed57404ca9aab50bdd2a46",
+  "framework_manifest_sha256": "04d27c930862ed2ba3d47913a73226f874794951131502cc0868b658c087bb78",
+  "dataset_manifest_sha256": "ed8e9320bac06f9958e4b1f659fc4e9db6247034d32f559f2ea6a1bb89f5ef36",
+  "weak_image_label_manifest_sha256": "74690e9d4ec38457d8d987dcce0403a9893b2d071fa45b90195d8bbb0d08a991",
+  "quality_sha256": "02e94481307b28c79e980e3681d948f7750b2d97c611ea7ed932f8d58c17821e",
+  "event_manifest_sha256": "de5c397dc732a798bfd26328bcb15960f2c6dab84306bd740f5bc5bf7d09c7c0",
+  "reward_sidecar_manifest_sha256": "72981df6a2f1b539118b08c8fd0ca698df047fcd6425500029b08ba78286c8f0",
+  "campaign_contract_hashes": {},
+  "qat_source_sha256": "7416c7ade4f843531a8470c0134facc604bbafebc610327d54cd3d0600b5b88b",
+  "qat_source_files": {
+    "support_consistent_rgb_geometry_v1.py": "b2422bbca07f6804f14636917793b2759fff18285617b0785147dd7ca93910e5",
+    "pixel_likelihood_goal_plane_candidate.py": "ae30c27516be862dcd208b6f48bbafcbdb71733f6dd4e19c075270c6531ce2b3",
+    "batched_temporal_rgb_keypoint_candidate.py": "e7b973429dedaf3b82babdc0f924d67be1210916d628969400e3638321b6da27",
+    "visual_task_potential_v1.py": "d4bba4c8de4686142dbd2bc1c52245bca078ab903f7fe615545ec60a2324ea13",
+    "restore.py": "bab24524f4beb6d5cffd6d78e91889312d7bf0671a9567970920b0f0c554a339",
+    "protocol.py": "a4d84f096858f09152646cf92b58435031b8959de8212d5f3349c7df6d2f97d1",
+    "profiles.py": "1ccc3c8acb19631d7bbd10df1829925786956ba6f0cdafb566573018305e58bf",
+    "training.py": "7c492f4bb67824c2b2d20119c8a3e2a3d6c89a1100afa91899896b7229be51ff",
+    "planning_score.py": "7ca0756a0988d3c4cc121d81f03652bb2e48b87e3eed57404ca9aab50bdd2a46",
+    "wait_for_teacher.py": "98c65cecacc3a333fa458a844b0223b42130fa7eb4db869e6247e58dbc3fbfdc",
+    "temporal_rgb_keypoint_candidate.py": "76b81914115849cb4f6907842daf54630563a75d5f4644a7cfd4d9e2dfd2392d",
+    "matched_contact_observer_install.py": "61eda02f97f5e85895ba4dfc9395bcefc8bb562631f9eef76d42ac03166727b1",
+    "test_nested_posterior_capture.py": "7c458bb8290517f6694c5a09807511cea4c585ecfc1aa6ca4cfcf27b17bef6ee",
+    "teacher_entry_binding.py": "b6b6ca69651668cbc6232924c267290b1d46a8068c301e3bdb18766462a02639",
+    "test_task_qat_contracts.py": "448001089228baa9d480ed4949eb75ed4dd1a6b5782e899ba96dce58d6cd86a8",
+    "contact_consistent_rgb_observer_v5.py": "db4b2cfce23d664d0deb916eb0a0163e6fe2e296c6847881368e88690a4f3bd2",
+    "train_task_qat.py": "b69012272f2f767281f1cd5a5f3a4cd58d4474da1643b6e4f27562ced27eb932",
+    "objectives.py": "dbdb094114d392c80253e9d997910265d8947a0692df31947bbb5f39237a9589"
+  },
+  "seed": 20261106,
+  "target_qat_optimizer_updates": 600,
+  "effective_batch": 1,
+  "physical_task_microbatch": 1,
+  "ranking_context_microbatch": 1,
+  "profiles": [
+    "FP16",
+    "W8A8"
+  ],
+  "profile_loss_reduction": "equal mean over both profiles on every optimizer update",
+  "horizon_order": [
+    1,
+    5,
+    10
+  ],
+  "horizon_schedule": "roundrobin by common committed update,200 updates per H at600 total",
+  "budget_extension": "continuation600-v175; parent campaign remains immutable at300",
+  "ranking_policy": {
+    "candidates": 4,
+    "noise_std": 0.35,
+    "discount": 0.99,
+    "near_tie_abs": 0.0001,
+    "near_tie_rel": 0.001,
+    "temperature": 1.0
+  },
+  "task_loss_weights": {
+    "heatmap": 1.0,
+    "coordinate": 0.00390625,
+    "visibility": 1.0,
+    "current_corners": 1.0,
+    "current_uncertainty_nll": 0.01,
+    "raw_neural_CAD_nonpenetration": 1.0,
+    "motion_COM": 1.0,
+    "motion_corners": 1.0,
+    "public_robot": 1.0,
+    "visible_events": 1.0,
+    "reward": 1.0,
+    "belief_consistency": 1.0,
+    "residual_regularization": 0.01,
+    "future_uncertainty_nll": 0.01,
+    "future_measurement_availability": 1.0
+  },
+  "teacher_consistency_weight": 1.0,
+  "ranking_weight": 1.0,
+  "recipes": [
+    "ordinary",
+    "contact"
+  ],
+  "shared_master": "OneFP32 parameter vector per recipe shared byFP16/W8A8",
+  "observation_precision": "FP32, including graph when used in current observation",
+  "physical_state_and_score_precision": "FP32",
+  "non_neural_arithmetic": "Unchanged bound runtime, including existing internalFP64 tiny-QP arithmetic; no profile autocast enters physics",
+  "FP16_scope": "All imagined Linear/GRU GEMMs useFP16 weight/activation casts, outputs/gates/nonlinear operationsFP32",
+  "W8A8_scope": "All imagined Linear/GRU GEMMs use signedW8 per-output-channel(axis0)/A8 per-tensor fake quant; range[-128,127]",
+  "true_integer_deployment": false,
+  "supervision": "Complete current/future task objective and RGB-visible event masks; no fitted3D/q posterior or simulator truth",
+  "calibration_windows_per_H": 4,
+  "shared_loss_scaling": {
+    "initial": 1024.0,
+    "minimum": 1.0,
+    "overflow_backoff": 0.5,
+    "growth": false,
+    "scope": "All recipes/profiles use one common loss scale; unscale FP32 master gradients only once before optimizer commit. Overflow replays the exact pending batch with no optimizer/data-order advance."
+  },
+  "future_boundary": "Every imagined trajectory completes before detached future-posterior targets; ranking has no future-image input",
+  "calibration": "Exactly the training groups in the frozen campaign contract; identical calibrated initial checkpoint for all recipes; observers frozen during QAT",
+  "candidate_scoring": "Actual full-model imagine, sum discounted predicted task rewardsFP32; same actions and full-H validity for teacher/student; no surrogate score",
+  "task_invalid_chain": "Whole batch rejected at actual failed control; no motion/QAT update",
+  "ranking_invalid_chain": "Batch-global abort temporarily disabled only for real candidates; full-H per-candidate common teacher/student mask remains mandatory",
+  "counter_semantics": "qat_optimizer_steps and totaloptimizer increment per committed paired task update; original float world/perception counts remain unchanged",
+  "qualification_promoted": false,
+  "teacher_float_counts": {
+    "float_world_optimizer_steps": 2,
+    "float_perception_optimizer_steps": 0,
+    "total_optimizer_steps": 2
+  },
+  "train_window_counts": {
+    "1": 642,
+    "5": 602,
+    "10": 552
+  },
+  "matched_fixed10_QAT_binding": {
+    "teacher": {
+      "checkpoint_sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082",
+      "architecture": "qawm-contact-full-neural-visual-graph-state-v5",
+      "model_source_manifest_sha256": "7bd396b268362556aa4ee292730128de95715b1e2e9a8f60cf77ca8e1cc56021",
+      "full_source_sha256": "30bbd2311f4bbc3504435ac7707f68c5198ee948de11b02460b90a22e6d2a6b7",
+      "phase_updates": {
+        "grounding": 0,
+        "H1": 100,
+        "H5": 100,
+        "H10": 100
+      },
+      "parent_campaign_manifest_hashes": {},
+      "actual_optimizer_buffers": {
+        "optimizer_steps": 5668,
+        "world_optimizer_steps": 620,
+        "perception_optimizer_steps": 5048
+      },
+      "initial_weights_only_transfer": {
+        "path": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/initializers/M0/checkpoint.pt",
+        "sha256": "4e0ff7eafae368bf56dd713f1e3e867dd2268d7cd73ca641e3f8c4fe63dc27a2",
+        "prior_actual_phase_updates": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 10,
+          "H10": 10
+        },
+        "same_architecture_strict_load": true,
+        "optimizer_transferred": false,
+        "new_phase_update_counts_start_at_zero": true
+      },
+      "source_formal_flag": false,
+      "source_formal_flag_not_promoted": true,
+      "source_track": "Completed registered small-data warm-start comparison; not from-scratch legacy formal campaign"
+    },
+    "physical_backend": {
+      "parent_path": "/opt/qawm-contact/round11/canonical-runtime-v23-synchronous-grasp",
+      "parent_manifest_sha256": "dcf12093517666e85bbc4b67d4bd2e8f892210c4b29799cb8e941cda7a3b389b",
+      "revised_path": "/opt/qawm-contact/round11/canonical-runtime-v44-multi-model",
+      "revised_manifest_sha256": "d32084ee9c6005c66ce607cb9ada58772c01b5c0c4ec426e11a9ea13155dd409",
+      "only_changed_file": "synchronous_contact_integration_v21.py",
+      "change": "Check already-installed class marker before inspecting dynamically replaced function source",
+      "valid_physical_math_or_NN_changed": false
+    },
+    "observation": "Same unmodified full-model causal observation operator as float joint training; only prediction-only task potential is installed",
+    "score_source_sha256": "d4bba4c8de4686142dbd2bc1c52245bca078ab903f7fe615545ec60a2324ea13",
+    "teacher_original_formal_flag_not_promoted": true
+  },
+  "initialization_sha256": "3728d5ca741dffde30b08cb786c7859b99f7be440e2cd6f5d8c2db9c4197041a",
+  "optimizer": "AdamW",
+  "learning_rate": 1e-05,
+  "visual_learning_rate": 1e-06,
+  "weight_decay": 0.0001,
+  "logical_model_parameters": 1098888,
+  "resident_parameters_per_package": {
+    "ordinary": 1098888,
+    "contact": 1098888
+  },
+  "training_resident_packages": [
+    "frozen_teacher",
+    "ordinary",
+    "contact"
+  ],
+  "not_a_latency_benchmark": true,
+  "transaction": "Recipes/profile/components accumulate without steps; commit all recipes together only after complete finite whole-task batches. Invalid batch discards every recipe gradient.",
+  "pending_resume": "Component cursor, common sampled windows/actions, every pending gradient, optimizer/sampler/RNG state persisted between bounded blocks",
+  "data_origin": "synthetic",
+  "formal": false,
+  "objective": "full-parameter numeric fixture",
+  "quantized_operators": [
+    "graph.node_input.0",
+    "graph.node_input.2",
+    "graph.edge_input.0",
+    "graph.edge_input.2",
+    "graph.node_condition",
+    "graph.edge_condition",
+    "graph.edge_updates.0.0",
+    "graph.edge_updates.0.2",
+    "graph.edge_updates.1.0",
+    "graph.edge_updates.1.2",
+    "graph.messages.0.0",
+    "graph.messages.0.2",
+    "graph.messages.1.0",
+    "graph.messages.1.2",
+    "graph.updates.0.input_linear",
+    "graph.updates.0.hidden_linear",
+    "graph.updates.1.input_linear",
+    "graph.updates.1.hidden_linear",
+    "imagination.input_linear",
+    "imagination.hidden_linear",
+    "contact_head",
+    "event_head.0",
+    "event_head.2",
+    "reward_head.0",
+    "reward_head.2",
+    "uncertainty_head",
+    "residual_head.0",
+    "residual_head.2",
+    "node_prior.input_linear",
+    "node_prior.hidden_linear",
+    "edge_prior.input_linear",
+    "edge_prior.hidden_linear",
+    "measurement_visibility_head",
+    "residual_load_adapter.0",
+    "residual_load_adapter.2"
+  ],
+  "fixture_source_reference": {
+    "reviewed_trainer_sha256": "fe79fec9842010b869ed4cbb0d93f865b035b33f43b70154f184c026d90c5a4a",
+    "export_recorded_trainer_sha256": "b69012272f2f767281f1cd5a5f3a4cd58d4474da1643b6e4f27562ced27eb932"
+  }
+}

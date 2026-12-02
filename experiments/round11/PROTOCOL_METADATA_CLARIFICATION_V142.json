@@ -1,0 +1,27 @@
+{
+  "authoritative_new_settings": {
+    "weight": 10.0,
+    "minimum_lift_um": 5.0,
+    "near_both_fingers_envelope_um": 5.0,
+    "height_scale_um": 5.0,
+    "target_distance_scale_um": 25.0,
+    "purpose": "Reduce premature opening only when predicted state is near both fingers, elevated beyond geometry noise,and away from target",
+    "approach_and_regrasp_unpenalized": true,
+    "action_overrides": false,
+    "reason": "Same-bank CPU score intervention showed ungated opening cost biased approach and early closure"
+  },
+  "authoritative_budget": {
+    "default_H": 5,
+    "held_transport_H": 3,
+    "K": 16,
+    "I": 1,
+    "learned_PPO_allocator": false,
+    "held_criterion": "Estimated lift>=5um,both finger gaps<=2um,and visually estimated XYtargetdistance>25um",
+    "common_all_float_ablation_precision_profiles": true
+  },
+  "older_descriptive_manifest_revision_strings_are_historical": true,
+  "retained_H3_replay_is_original_physics_evidence_only": true,
+  "new_cost_checks": "CONTACT_GATED_COST_CPU_CHECKS.json",
+  "new_CPU_integration": "FULL_MODEL_CPU_INTEGRATION.json",
+  "all_failed_or_interrupted_development_runs_preserved": true
+}

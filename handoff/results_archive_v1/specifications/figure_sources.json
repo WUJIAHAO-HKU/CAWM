@@ -1,0 +1,41 @@
+{
+  "main_fig5": {
+    "source": "synthetic/aggregates/metrics.jsonl",
+    "studies": [
+      "policy_comparison",
+      "ablation",
+      "qat",
+      "allocation"
+    ]
+  },
+  "main_table2": {
+    "source": "synthetic/aggregates/metrics.jsonl",
+    "studies": [
+      "policy_comparison",
+      "ablation"
+    ]
+  },
+  "main_fig7_supp_pair_table": {
+    "source": "synthetic/pairs/counts.json"
+  },
+  "supplemental_controls": {
+    "source": "synthetic/aggregates/metrics.jsonl",
+    "studies": [
+      "ablation",
+      "qat",
+      "allocation",
+      "allocation_breakdown"
+    ]
+  },
+  "handoff_four_original_charts": {
+    "source": "source_snapshot/qawm-project-handoff-20261104/synthetic/SYNTHETIC_ONLY_data.json"
+  },
+  "main_fig8": {
+    "source": "external measured index",
+    "excluded_from_synthetic_archive_metrics": true
+  },
+  "historical_task1": {
+    "source": "original paper/data CSVs",
+    "excluded_from_synthetic_archive_metrics": true
+  }
+}

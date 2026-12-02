@@ -1,0 +1,110 @@
+{
+  "data_origin": "synthetic_component_execution",
+  "device": "NVIDIA GeForce RTX 4090 D",
+  "torch_version": "2.7.0+cu128",
+  "checks": {
+    "M0_strict_reload": {
+      "passed": true,
+      "details": null
+    },
+    "M0_native_neural_forward": {
+      "passed": true,
+      "details": null
+    },
+    "M0_history_semantics": {
+      "passed": true,
+      "details": null
+    },
+    "A1_strict_reload": {
+      "passed": true,
+      "details": null
+    },
+    "A1_native_neural_forward": {
+      "passed": true,
+      "details": null
+    },
+    "A1_history_semantics": {
+      "passed": true,
+      "details": null
+    },
+    "A2_strict_reload": {
+      "passed": true,
+      "details": null
+    },
+    "A2_native_neural_forward": {
+      "passed": true,
+      "details": null
+    },
+    "A2_history_semantics": {
+      "passed": true,
+      "details": null
+    },
+    "A2_pooled_graph": {
+      "passed": true,
+      "details": null
+    },
+    "A3_strict_reload": {
+      "passed": true,
+      "details": null
+    },
+    "A3_native_neural_forward": {
+      "passed": true,
+      "details": null
+    },
+    "A3_history_semantics": {
+      "passed": true,
+      "details": null
+    },
+    "A3_residual_removed": {
+      "passed": true,
+      "details": null
+    },
+    "ordinary_QAT_nonzero_gradients": {
+      "passed": true,
+      "details": null
+    },
+    "ordinary_native_CUDA_INT8_all_layers": {
+      "passed": true,
+      "details": 35
+    },
+    "ordinary_integer_fake_agreement": {
+      "passed": true,
+      "details": 4.470348358154297e-08
+    },
+    "contact_QAT_nonzero_gradients": {
+      "passed": true,
+      "details": null
+    },
+    "contact_native_CUDA_INT8_all_layers": {
+      "passed": true,
+      "details": 35
+    },
+    "contact_integer_fake_agreement": {
+      "passed": true,
+      "details": 2.9802322387695312e-08
+    },
+    "production_loader_rejects_synthetic_labels": {
+      "passed": true,
+      "details": null
+    },
+    "allocator_disjoint_fit_validation": {
+      "passed": true,
+      "details": null
+    },
+    "allocator_native_state_strict_load": {
+      "passed": true,
+      "details": null
+    },
+    "allocator_selected_config_executed": {
+      "passed": true,
+      "details": 16
+    },
+    "allocator_selection_is_network_argmax": {
+      "passed": true,
+      "details": null
+    }
+  },
+  "scope": "component execution on synthetic inputs, not formal task evaluation",
+  "status": "PASS",
+  "checks_passed": 25
+}

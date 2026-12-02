@@ -1,0 +1,72 @@
+{
+  "hardware": {
+    "PID": 4545,
+    "python": "3.11.15 (main, Mar 11 2026, 17:20:07) [GCC 14.3.0]",
+    "platform": "Linux-5.15.0-94-generic-x86_64-with-glibc2.35",
+    "torch": "2.7.0+cu128",
+    "cuda": "12.8",
+    "GPU": "NVIDIA GeForce RTX 4090 D",
+    "idle_preflight": ""
+  },
+  "parameters": {
+    "logical_parameters": 1098888,
+    "resident_PyTorch_parameters": 1098888,
+    "resident_parameter_bytes": 4395552,
+    "resident_buffer_bytes": 27,
+    "per_module": {
+      "vision": 100162,
+      "graph": 222112,
+      "fusion": 353280,
+      "posterior": 150144,
+      "imagination": 125568,
+      "contact_head": 579,
+      "event_head": 28035,
+      "reward_head": 12609,
+      "uncertainty_head": 579,
+      "residual_head": 13257,
+      "orientation_head": 25030,
+      "visibility_head": 1026,
+      "node_roi_project": 4288,
+      "edge_roi_project": 2144,
+      "node_prior": 40512,
+      "edge_prior": 17184,
+      "measurement_visibility_head": 386,
+      "residual_load_adapter": 1993
+    },
+    "precision": "FP32",
+    "batch": 1
+  },
+  "checkpoint_lineage": {
+    "architecture_in_checkpoint": "qawm-contact-full-neural-visual-graph-state-v5",
+    "loaded_architecture": "qawm-contact-full-neural-visual-graph-state-v5",
+    "explicit_observer_migration": {
+      "source_architecture": "qawm-contact-full-neural-visual-graph-state-v5",
+      "target_architecture": "qawm-contact-full-neural-visual-graph-state-v5",
+      "explicitly_authorized": true,
+      "neural_tensor_keys_and_shapes_unchanged": true,
+      "optimizer_updates_performed": 0,
+      "qualification_promoted": false
+    },
+    "actual_phase_counts": {
+      "grounding": 1000,
+      "H1": 0,
+      "H5": 0,
+      "H10": 0,
+      "perception_repair": 500
+    },
+    "formal_complete_claimed": false,
+    "diagnostic_execution_receipt_sha256": "56779c2b024fed8884263d03599d25d0f01ac9d65b585c9a261d1e71863d22ff",
+    "formal_precision_target_met": false,
+    "known_development_accuracy": null
+  },
+  "checkpoint_sha256": "40b0d1d61a09269d9e4c56bea1cf6e97d47b2151fb57adb48bcd0959fdeeb239",
+  "budget": {
+    "horizon": 10,
+    "candidates": 128,
+    "iterations": 2,
+    "noise_std": 0.35,
+    "temperature": 1.0,
+    "discount": 0.99,
+    "profile": "FP32"
+  }
+}

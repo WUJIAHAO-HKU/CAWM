@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-04T14:49:39.764733+08:00",
+  "package": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-bounded-graph-v213",
+    "sha256": "e83709821974e70ad33a5d37f72bd5a0cf5b31e771f3d55d9f0d1a501c2eb183"
+  },
+  "job": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v213-final_test-H10",
+  "plan_sha256": "e9b69507dbec964621f0f342a314bf4cfb2b93f6b9c35af4e12a89c9bd68b087",
+  "development": {
+    "all_state_fields_close": true,
+    "flags_equal": true,
+    "impulses_close": true,
+    "stats": {
+      "max_graphs": 8,
+      "max_per_kernel": 2,
+      "captures": 6,
+      "replays": 3545,
+      "eager_rare": 2554,
+      "eager_budget": 0,
+      "eager_repair": 12,
+      "eager_normal": 200,
+      "pressure_closed": false
+    },
+    "sampled_device_peak_MiB": 1203,
+    "sampled_host_peak_GiB": 45.09
+  },
+  "live_formal_seed": 2026114601,
+  "worker_pid": 35944,
+  "observed_actual_policy_counters": {
+    "captures": 8,
+    "replays": 23482,
+    "eager_budget": 12600,
+    "eager_normal": 2500
+  },
+  "formal_SR": null
+}

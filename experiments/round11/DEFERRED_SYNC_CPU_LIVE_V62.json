@@ -1,0 +1,64 @@
+{
+  "OWNER_STATUS.json": {
+    "phase": "actual_GPU_numerical_comparison",
+    "worker_pid": 47348,
+    "pid": 47187,
+    "epoch": 1793645305.4619884,
+    "formal_SR": null
+  },
+  "CPU_RESULT.json": {
+    "pid": 47188,
+    "device": "cpu",
+    "engineering_only": true,
+    "formal_SR": null,
+    "actual_optimizer_updates": 0,
+    "standalone_publication_timing_claimed": false,
+    "CPU_reference_backend": "tensor; full model and physical equations retained",
+    "comparison_frames": [
+      0
+    ],
+    "phase": "forward_equivalence_complete",
+    "frames_processed": 1,
+    "rows": [
+      {
+        "frame": 0,
+        "baseline_s": 9.277021003013942,
+        "baseline_tensor_count": 111,
+        "candidate_s": 8.336139291001018,
+        "all_forward_tensors_bitwise_equal": true
+      }
+    ],
+    "epoch": 1793645300.8253362,
+    "stats": {
+      "controls": 1,
+      "deferred_microstep_checks": 50,
+      "deferred_host_checks": 1,
+      "immediate_autograd_controls": 0,
+      "numerical_equivalence_admitted": false,
+      "original_solver_source_sha256": "be752d79548e1d2b51465eeddbab8536f00f691fc41d5614ae8a0d856b8de1d1",
+      "installed_solver_bytecode_reconstruction_verified": true,
+      "source_sha256": "801f63887047ff33c66ccfb0a4561b797d07bc2e73b9b1b325202f5e11b71c47",
+      "all_residual_finite_checks_retained": true,
+      "neural_or_physical_arithmetic_changed": false
+    },
+    "all_forward_tensors_bitwise_equal": true,
+    "logical_parameters": 1098888,
+    "model_weights_changed": false,
+    "input_hashes": {
+      "public-observation-000.pt": "acec33cd1fd8603ce09c855df07299bae60323da84c97e284ebc5686667ad35f"
+    },
+    "source_sha256": "801f63887047ff33c66ccfb0a4561b797d07bc2e73b9b1b325202f5e11b71c47",
+    "admitted_for_paper_evaluation": false,
+    "caution": "Engineering timing includes first-use caches; full planner steady timing and independent SR remain required."
+  },
+  "GPU_RESULT.json": {
+    "pid": 47348,
+    "device": "cuda:0",
+    "engineering_only": true,
+    "formal_SR": null,
+    "actual_optimizer_updates": 0,
+    "standalone_publication_timing_claimed": false,
+    "phase": "waiting_shared_GPU_lease_no_trial_interrupted",
+    "epoch": 1793645306.515418
+  }
+}

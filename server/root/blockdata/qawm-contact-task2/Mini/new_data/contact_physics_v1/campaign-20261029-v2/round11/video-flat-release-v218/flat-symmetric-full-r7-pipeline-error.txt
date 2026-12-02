@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/video-flat-release-v218/after_short_to_full.py", line 9, in <module>
+    if (C/fn).exists():raise RuntimeError((C/fn).read_text())
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Traceback (most recent call last):
+  File "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/video-flat-release-v218/wait_short.py", line 8, in <module>
+    r=json.loads((C/'RESULT.json').read_text());assert r['passed'],r
+                                                       ~^^^^^^^^^^
+AssertionError: {'release_in_supported_shear': True, 'follow_after_open_um': 6.22557126916945, 'detached': True, 'goal_error_um': 55.87768552270311, 'stable_drift_um': 1.8189894035458565e-06, 'support_gap_um': -5.863011832824808e-05, 'passed': False, 'scene': 'flat platform without slots', 'scripted': True, 'physics_ticks': 24720, 'frames': 2472, 'simulated_seconds': 20.6}
+

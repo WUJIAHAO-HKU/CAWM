@@ -1,0 +1,219 @@
+{
+  "schema": "qawm-selective-refinement-and-cache-progress-v205",
+  "date": "2026-11-04T13:07:46.150760+08:00",
+  "user_request": "Implement selective failed-row fine integration and reduce repeated contact computation/synchronization",
+  "training_and_QAT_user_paused": true,
+  "optimizer_updates": 0,
+  "architecture_parameters": 1098888,
+  "checkpoint_sha256": "e7cf453c8c478422b209a03980f067874726da18105f4a13ad90217a110ec6f8",
+  "selected_coarse_s": 0.002,
+  "fine_s": 0.0005,
+  "candidates": 16,
+  "qualified_exact_changes": [
+    "QP constant cache",
+    "rowwise KKT certified termination",
+    "fused scalar conjunctions",
+    "cached selector functions and policies",
+    "selector decision and diagnostics share one host transfer instead of3",
+    "coarse feasibility copied once for branch/counters"
+  ],
+  "subgroup_candidate": {
+    "implemented": true,
+    "native_formal_enabled": false,
+    "strict_intermediate_failed_cases": 2,
+    "total_retry_inputs": 5,
+    "coarse_accepted_rows_bitwise_retained": true,
+    "feasibility_flags_unchanged": true,
+    "first_divergence": "Position projection uses batch-global SQP stop/fallback decisions; subgroup first projection differs before residual callback. Precise source remains under investigation.",
+    "max_valid_retry_position_difference_m": 1.4901161193847656e-08,
+    "strict_gate_not_relaxed": true
+  },
+  "native_v203": {
+    "all_three_full_MPPI_queries_actions_sequences_scores_ranks_identical": true,
+    "physics_fine_retries": 0,
+    "not_a_selective_branch_admission": true,
+    "steady_planning_reference_s": [
+      14.742710261,
+      27.61604374
+    ],
+    "steady_rowwise_s": [
+      14.436190314,
+      27.150325187
+    ],
+    "steady_selective_candidate_s": [
+      14.023449563,
+      27.265831179
+    ],
+    "scope": "Development replay single sequential run, not standalone publication benchmark or real time"
+  },
+  "GPU_R5": {
+    "all_five_retry_inputs_passed": true,
+    "full_solver_and_learned_residual_retained": true,
+    "retries": 3,
+    "proof": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\selective-refinement-v201\\GPU_ROWWISE_CACHED_COMPARISON_R5.json"
+  },
+  "harness_repairs": [
+    "R4 mode list incorrectly routed rowwise_cached to selective adapter; R4 preserved as failed; R5 explicit receipt assertion and correct branch passed",
+    "v202 replay attempted unregistered development reset; v203 uses registered constructor identifier with development RGB inputs and explicitly seeded sampler",
+    "Prepared package verification initially invoked systemPython3.8, then finalized using declared3.11 interpreter without source rewrite",
+    "Owned waiting activation process replaced to fix duplicate epoch metadata keyword before eligibility switch",
+    "Native v205 first postprocessing required checkpoint path dictionaries equal despite deliberate byte-identical copy. Original failed owner/log preserved; content SHA and actual file bytes verified, all original numerical gates recomputed unchanged in finalize_comparison_v205.py."
+  ],
+  "interrupted_formal_trial": {
+    "job": "M0-frozen-current-v199-final_test-H10",
+    "seed": 2026114601,
+    "executed_controls": 161,
+    "phase": "storage_EIO_technical_abort",
+    "task_SR": null,
+    "records_preserved": true
+  },
+  "storage_repair": {
+    "rename_verification_stat_EIO_stays_in_bounded_retry": true,
+    "injected_fault_tests_Windows_and_native_Linux_passed": 2,
+    "neural_or_metric_change": false
+  },
+  "prepared_v205": {
+    "phase": "prepared_not_activated",
+    "package": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-runtime-cache-v205",
+      "sha256": "b4032a695433b45025a1bb1e972d8ea97f241e50a1d7cad709d21199dfcfd55e"
+    },
+    "job": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v205-final_test-H10",
+    "plan": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v205-final_test-H10/plan.json",
+      "sha256": "881444c610faa54eb7fc87677f75f019213f4b700967eceac7d91afc91e3430b"
+    },
+    "original_attempt_preserved": true,
+    "selective_fine_enabled": false,
+    "training_updates": 0,
+    "SDK_started": false,
+    "preparation_validation_python": "3.11; system3.8 cannot verify Path.is_relative_to"
+  },
+  "native_final_qualifier": {
+    "complete": true,
+    "all_passed": true,
+    "proof": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\selective-refinement-v201\\NATIVE_CACHE_COMPARISON_V205.json",
+    "checkpoint_SHA_same": true,
+    "input_history_SHA_same": true,
+    "action_and_sequence_difference": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "score_difference": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "intermediate_native_fine_branch_covered": false,
+    "timing_scope": "Recorded development history single sequential replay; no stable whole-loop speedup established",
+    "steady_reference_planning_s": [
+      14.742710261023603,
+      27.616043739952147
+    ],
+    "steady_candidate_planning_s": [
+      14.688337503990624,
+      28.133508244005498
+    ]
+  },
+  "activation_owner": {
+    "completed": true,
+    "entry": "activate_qualified_v205_r3.py",
+    "old_waiters_preserved": true,
+    "training_not_resumed": true
+  },
+  "activation": {
+    "phase": "qualified_runtime_activated",
+    "job": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v205-final_test-H10",
+    "package": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-runtime-cache-v205",
+      "sha256": "b4032a695433b45025a1bb1e972d8ea97f241e50a1d7cad709d21199dfcfd55e"
+    },
+    "checkpoint": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v205-final_test-H10/checkpoint.pt",
+      "sha256": "e7cf453c8c478422b209a03980f067874726da18105f4a13ad90217a110ec6f8"
+    },
+    "selective_fine_enabled": false,
+    "training_resumed": false,
+    "epoch": 1793767651.096617
+  },
+  "current_evaluation": {
+    "job": "M0-frozen-current-v205-final_test-H10",
+    "active": {
+      "phase": "learned_model_closed_loop_running",
+      "job": "M0-frozen-current-v205-final_test-H10",
+      "seed": 2026114601,
+      "worker_pid": 29063
+    },
+    "current_seed_status": {
+      "scope": "fixed10_paired_final_test",
+      "phase": "initializing_native_scene",
+      "PID": 29063,
+      "SDK_started": false,
+      "executed_controls": 0,
+      "formal_SR": null,
+      "formal_qualification": false,
+      "optimizer_updates": 0,
+      "plan_sha256": "881444c610faa54eb7fc87677f75f019213f4b700967eceac7d91afc91e3430b",
+      "episode_seed": 2026114601,
+      "updated_epoch": 1793767675.0196345,
+      "SDK_start_requested": true
+    },
+    "assigned": 32,
+    "completed": 0,
+    "SR": null
+  },
+  "pending_user_requested_work": [
+    "Selective adapter is implemented; original deployment strict gate still fails only on a rejected-candidate diagnostic impulse. Do not present it as admitted to formal v205.",
+    "Padding NN/geometry fixes the dominant batch-shape discrepancy; preserved old projection output state comparisons now all match strict tolerances on5 inputs. Full formal behavior/generalization beyond these fixtures is not established.",
+    "Selective batching has no demonstrated wall-clock benefit; preserving geometry batch shape adds overhead. Current deployed cache/metadata changes likewise have not demonstrated a stable overall speedup. Further work should target the200-microstep fine loop and repeated small solver launches, without suppressing validity checks or changing success labels."
+  ],
+  "additional_selective_development": {
+    "R6": {
+      "phase": "harness_shape_error_preserved",
+      "reason": "Full-support constraints are2finger+8support+2bounds=12;13 is an allowed maximum, not the actual active-mask width"
+    },
+    "R7": {
+      "per_row_stopping_and_fallback_implemented": true,
+      "all_flags_matched": true,
+      "strict_subgroup_gate_passed": false,
+      "native_deployed": false
+    },
+    "R9": {
+      "geometry_keeps_original_batch_shape": true,
+      "contact_integration_uses_only_failed_subset": true,
+      "NN_callback_keeps_original_batch_shape": true,
+      "all_five_retry_inputs_passed_against_independent_position_reference": true,
+      "reference_is_new_development_numerical_executor": true,
+      "not_an_original_deployment_admission": true,
+      "native_deployed": false
+    },
+    "R10": {
+      "old_deployed_position_algorithm_retained": true,
+      "geometry_padding_plus_failed_subset": true,
+      "all_five_state_and_feasibility_comparisons_match": true,
+      "original_strict_gate_passed": false,
+      "remaining_mismatch": "One rejected candidate control-impulse diagnostic differs by9.83e-17Ns. Raw discrepancy preserved; no change to rejected flag.",
+      "no_measured_speedup": true,
+      "native_deployed": false
+    },
+    "actual_source_files": [
+      "selective_refinement_v209.py",
+      "position_independent_v207.py",
+      "compare_physics_r10.py"
+    ],
+    "no_neural_architecture_or_weight_change": true,
+    "new_training_or_QAT_updates": 0
+  },
+  "stage_profile_v208": {
+    "scope": "Single fixed development transition on A100 GPU1 with event boundaries; diagnostic, not native full-policy or paper latency",
+    "total_s": 75.83646280318499,
+    "coarse_s": 12.8922333984375,
+    "fine_s": 62.94012890625,
+    "coarse_rows": 16,
+    "coarse_failed_rows": 2,
+    "coarse_steps": 50,
+    "fine_steps": 200,
+    "fine_fraction_of_stage_time": 0.829990349678971
+  }
+}

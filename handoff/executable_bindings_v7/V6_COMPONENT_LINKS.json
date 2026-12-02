@@ -1,0 +1,165 @@
+[
+  {
+    "v6_model_id": "model-004",
+    "v6_label": "M0 full\nFP32 fixed",
+    "fixture_component_binding": {
+      "variant": "M0",
+      "checkpoint": "ablations/M0.pt",
+      "sha256": "893dcbbcb6cf8f015deb01a5215e643f686a938899e07a082c309bae62e63b14",
+      "parameter_count": 1098888,
+      "updates": 2,
+      "total_optimizer_steps": 4,
+      "history_output_sha256": "84d27e58010d2847d6286ec58e00e4cd1025e20111357c1e92a2a2a6f90c6148",
+      "graph_node_output_sha256": "7cba2909df7dc58935d86715c86da3b8cb50bcf3e1ca7f75613fa0e3625284f6",
+      "native_builder": "variants.build_variant",
+      "native_loader": "variants.restore_variant",
+      "task_training": false
+    },
+    "relation": "new component diagnostic associated with configuration label; not original generator of v6 episodes",
+    "native_task_evaluation_binding": null
+  },
+  {
+    "v6_model_id": "model-005",
+    "v6_label": "A1\nNo history",
+    "fixture_component_binding": {
+      "variant": "A1",
+      "checkpoint": "ablations/A1.pt",
+      "sha256": "5ff9f96dfd04ecc8b4d87acc3c041195c6438d12e8b6ba35916f8e18c0083db3",
+      "parameter_count": 1098888,
+      "updates": 2,
+      "total_optimizer_steps": 4,
+      "history_output_sha256": "bceef46e2a1813bf8f17ee80fd3f2ed9433df6ff81af6191e0b2ff6b5a6f7ca4",
+      "graph_node_output_sha256": "7cba2909df7dc58935d86715c86da3b8cb50bcf3e1ca7f75613fa0e3625284f6",
+      "native_builder": "variants.build_variant",
+      "native_loader": "variants.restore_variant",
+      "task_training": false
+    },
+    "relation": "new component diagnostic associated with configuration label; not original generator of v6 episodes",
+    "native_task_evaluation_binding": null
+  },
+  {
+    "v6_model_id": "model-006",
+    "v6_label": "A2\nPooled relations",
+    "fixture_component_binding": {
+      "variant": "A2",
+      "checkpoint": "ablations/A2.pt",
+      "sha256": "fa8b7d9b04fe56813f8972c02ecb860778a84b76ef52210a39c1e9c70ff70ca3",
+      "parameter_count": 988136,
+      "updates": 2,
+      "total_optimizer_steps": 4,
+      "history_output_sha256": "84d27e58010d2847d6286ec58e00e4cd1025e20111357c1e92a2a2a6f90c6148",
+      "graph_node_output_sha256": "169aa214c7a42d4a3778c7be0daf3dceb07bb1484b2c381db6eef2455bc04bda",
+      "native_builder": "variants.build_variant",
+      "native_loader": "variants.restore_variant",
+      "task_training": false
+    },
+    "relation": "new component diagnostic associated with configuration label; not original generator of v6 episodes",
+    "native_task_evaluation_binding": null
+  },
+  {
+    "v6_model_id": "model-007",
+    "v6_label": "A3\nResidual off",
+    "fixture_component_binding": {
+      "variant": "A3",
+      "checkpoint": "ablations/A3.pt",
+      "sha256": "fd9d590170de6d45c20212bb3120cb5d3a8b14d18187611d3dba842ed457fbd9",
+      "parameter_count": 1083638,
+      "updates": 2,
+      "total_optimizer_steps": 4,
+      "history_output_sha256": "84d27e58010d2847d6286ec58e00e4cd1025e20111357c1e92a2a2a6f90c6148",
+      "graph_node_output_sha256": "7cba2909df7dc58935d86715c86da3b8cb50bcf3e1ca7f75613fa0e3625284f6",
+      "native_builder": "variants.build_variant",
+      "native_loader": "variants.restore_variant",
+      "task_training": false
+    },
+    "relation": "new component diagnostic associated with configuration label; not original generator of v6 episodes",
+    "native_task_evaluation_binding": null
+  },
+  {
+    "v6_model_id": "model-009",
+    "v6_label": "FP16\nShared\nQAT",
+    "fixture_component_binding": {
+      "recipe": "contact",
+      "checkpoint_sha256": "afeef0bf153df77a976e2c93910a3bf081d93b357148ba6bc1264779f020c58d",
+      "native_loader": "qat_export.load_qat",
+      "native_executor": "qat_export.QATExecutor",
+      "integer_calls": 35,
+      "profile_updates": {
+        "FP16": 4,
+        "W8A8": 4
+      },
+      "new_synthetic_QAT_updates": 2,
+      "full_task_updates": 0,
+      "source_sha256": "78b946272cbb070534b7adf4de69d736e93d86cf9bedc834f62768c3259a3af9"
+    },
+    "relation": "new component diagnostic associated with configuration label; not original generator of v6 episodes",
+    "native_task_evaluation_binding": null
+  },
+  {
+    "v6_model_id": "model-011",
+    "v6_label": "INT8\nOrdinary\nQAT",
+    "fixture_component_binding": {
+      "recipe": "ordinary",
+      "checkpoint_sha256": "e64fdc7b8236cd0181eb8e37b4292a6b472783ae020371e31019ba02889b762e",
+      "native_loader": "qat_export.load_qat",
+      "native_executor": "qat_export.QATExecutor",
+      "integer_calls": 35,
+      "profile_updates": {
+        "FP16": 4,
+        "W8A8": 4
+      },
+      "new_synthetic_QAT_updates": 2,
+      "full_task_updates": 0,
+      "source_sha256": "78b946272cbb070534b7adf4de69d736e93d86cf9bedc834f62768c3259a3af9"
+    },
+    "relation": "new component diagnostic associated with configuration label; not original generator of v6 episodes",
+    "native_task_evaluation_binding": null
+  },
+  {
+    "v6_model_id": "model-012",
+    "v6_label": "INT8\nContact\nQAT",
+    "fixture_component_binding": {
+      "recipe": "contact",
+      "checkpoint_sha256": "afeef0bf153df77a976e2c93910a3bf081d93b357148ba6bc1264779f020c58d",
+      "native_loader": "qat_export.load_qat",
+      "native_executor": "qat_export.QATExecutor",
+      "integer_calls": 35,
+      "profile_updates": {
+        "FP16": 4,
+        "W8A8": 4
+      },
+      "new_synthetic_QAT_updates": 2,
+      "full_task_updates": 0,
+      "source_sha256": "78b946272cbb070534b7adf4de69d736e93d86cf9bedc834f62768c3259a3af9"
+    },
+    "relation": "new component diagnostic associated with configuration label; not original generator of v6 episodes",
+    "native_task_evaluation_binding": null
+  },
+  {
+    "v6_model_id": "model-017",
+    "v6_label": "Learned allocator",
+    "fixture_component_binding": {
+      "allocator_sha256": "dd9bff75975ec4696442c13594c3a6230827daf9f3cfa8b1fd07c649b9c471dc",
+      "qat_sha256": "afeef0bf153df77a976e2c93910a3bf081d93b357148ba6bc1264779f020c58d",
+      "native_regressor": "learned_allocator.UtilityRegressor",
+      "native_selection": "learned_allocator.LearnedAllocator.select",
+      "loader": "synthetic_allocator_loader.SyntheticExecutionAllocator",
+      "source": "explicit synthetic fixture adapter; production label guard unchanged",
+      "fit_cases": 48,
+      "validation_cases": 16,
+      "matched_trials": 384,
+      "updates": 300,
+      "decisions_executed": 16,
+      "selection_counts": {
+        "FP16-H3-K8": 0,
+        "FP16-H5-K16": 0,
+        "FP16-H10-K16": 11,
+        "W8A8-H3-K8": 5,
+        "W8A8-H5-K16": 0,
+        "W8A8-H10-K16": 0
+      }
+    },
+    "relation": "new component diagnostic associated with configuration label; not original generator of v6 episodes",
+    "native_task_evaluation_binding": null
+  }
+]

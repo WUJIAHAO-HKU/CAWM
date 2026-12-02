@@ -1,0 +1,154 @@
+{
+  "epoch": 1793667175.2335896,
+  "GPU": "20269 MiB, 24564 MiB\n",
+  "2026112101": {
+    "hardware-and-parameters.json": {
+      "checkpoint_sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082"
+    },
+    "status.json": {
+      "scope": "fixed10_paired_development",
+      "phase": "complete_diagnostic_attempt",
+      "PID": 62554,
+      "SDK_started": true,
+      "executed_controls": 55,
+      "formal_SR": null,
+      "formal_qualification": false,
+      "optimizer_updates": 0,
+      "plan_sha256": "6467927bdeab3a1143c02294c8b752bc16f30750b13e6a31f0bf74980aa8cecc",
+      "episode_seed": 2026112101,
+      "updated_epoch": 1793661181.2853239,
+      "SDK_start_requested": true,
+      "started_policy_call": 55,
+      "policy_call_started_epoch": 1793661108.938115,
+      "started_control": 55,
+      "success": false,
+      "outcome": "planning_or_perception_failure"
+    },
+    "hardware_keys": {
+      "hardware": [
+        "PID",
+        "python",
+        "platform",
+        "torch",
+        "cuda",
+        "GPU",
+        "idle_preflight"
+      ],
+      "parameters": [
+        "logical_parameters",
+        "resident_PyTorch_parameters",
+        "resident_parameter_bytes",
+        "resident_buffer_bytes",
+        "per_module",
+        "precision",
+        "batch"
+      ],
+      "checkpoint_lineage": [
+        "architecture_in_checkpoint",
+        "loaded_architecture",
+        "actual_registered_variant",
+        "explicit_observer_migration",
+        "actual_phase_counts",
+        "completed_training_budget",
+        "formal_complete_claimed",
+        "diagnostic_execution_receipt_sha256",
+        "formal_precision_target_met",
+        "known_development_accuracy"
+      ],
+      "checkpoint_sha256": "str",
+      "budget": [
+        "horizon",
+        "candidates",
+        "iterations",
+        "noise_std",
+        "temperature",
+        "discount",
+        "profile"
+      ]
+    },
+    "lastcall": {
+      "index": 55,
+      "failed": true,
+      "error": "RuntimeError('CUDA error: out of memory\\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\\nCompile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.\\n')"
+    },
+    "fusion": {
+      "actual_core_calls": null,
+      "fused_runtime_active": null,
+      "signature_checks": null
+    }
+  },
+  "2026112102": {
+    "hardware-and-parameters.json": {
+      "checkpoint_sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082"
+    },
+    "status.json": {
+      "scope": "fixed10_paired_development",
+      "phase": "full_learned_policy_running",
+      "PID": 1491,
+      "SDK_started": true,
+      "executed_controls": 179,
+      "formal_SR": null,
+      "formal_qualification": false,
+      "optimizer_updates": 0,
+      "plan_sha256": "6467927bdeab3a1143c02294c8b752bc16f30750b13e6a31f0bf74980aa8cecc",
+      "episode_seed": 2026112102,
+      "updated_epoch": 1793667139.2436385,
+      "SDK_start_requested": true,
+      "started_policy_call": 179,
+      "policy_call_started_epoch": 1793667139.243635,
+      "started_control": 179
+    },
+    "hardware_keys": {
+      "hardware": [
+        "PID",
+        "python",
+        "platform",
+        "torch",
+        "cuda",
+        "GPU",
+        "idle_preflight"
+      ],
+      "parameters": [
+        "logical_parameters",
+        "resident_PyTorch_parameters",
+        "resident_parameter_bytes",
+        "resident_buffer_bytes",
+        "per_module",
+        "precision",
+        "batch"
+      ],
+      "checkpoint_lineage": [
+        "architecture_in_checkpoint",
+        "loaded_architecture",
+        "actual_registered_variant",
+        "explicit_observer_migration",
+        "actual_phase_counts",
+        "completed_training_budget",
+        "formal_complete_claimed",
+        "diagnostic_execution_receipt_sha256",
+        "formal_precision_target_met",
+        "known_development_accuracy"
+      ],
+      "checkpoint_sha256": "str",
+      "budget": [
+        "horizon",
+        "candidates",
+        "iterations",
+        "noise_std",
+        "temperature",
+        "discount",
+        "profile"
+      ]
+    },
+    "lastcall": {
+      "index": 178,
+      "failed": null,
+      "error": null
+    },
+    "fusion": {
+      "actual_core_calls": null,
+      "fused_runtime_active": null,
+      "signature_checks": null
+    }
+  }
+}

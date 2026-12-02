@@ -1,0 +1,14 @@
+training {'pid': 681930, 'phase': 'running_float', 'variant': 'A1', 'H': 1, 'worker_pid': 684026, 'actual_status': {'phase': 'forward', 'phase_updates': {'grounding': 0, 'H1': 105, 'H5': 100, 'H10': 100}, 'actual_optimizer_updates_this_block': 5, 'elapsed_s': 41.82237233221531, 'error': None}}
+exports [('exports/A2/H1/EXPORT.json', {'grounding': 0, 'H1': 200, 'H5': 100, 'H10': 100}), ('exports/M0/H1/EXPORT.json', {'grounding': 0, 'H1': 200, 'H5': 100, 'H10': 100})]
+H10 {
+  "phase": "complete",
+  "records": 1,
+  "optimizer_updates": 0,
+  "device": "cpu",
+  "epoch": 1793740167.4552526
+}
+CPUlog {"checkpoint": "H1_200", "window": "spike189", "loss": 228.37933349609375, "motion": 177.1732635498047, "elapsed_s": 121.01409822702408, "rejected": null}
+
+replay_comparison {'loss': 228.37933349609375, 'reference_loss': 228.37930297851562, 'elapsed_s': 121.01409822702408, 'reference_elapsed_s': 121.64908269792795, 'validity_equal': True, 'physical_states_equal': False}
+processes     PID STAT     ELAPSED COMMAND
+ 681930 Ss         55:46 /opt/qawm-contact/envs/train/bin/python -u /opt/qawm-contact/round11/rigid-position600-v182/owner.py

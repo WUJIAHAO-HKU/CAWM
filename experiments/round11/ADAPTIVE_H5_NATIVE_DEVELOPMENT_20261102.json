@@ -1,0 +1,537 @@
+{
+  "schema": "qawm-adaptive-prediction-and-H5-native-development-v1",
+  "recorded_at": "2026-11-02T02:53:20.042572+08:00",
+  "adaptive_prediction_result": {
+    "phase": "complete",
+    "pid": 57256,
+    "formal": false,
+    "optimizer_updates": 0,
+    "native_actions_executed": 0,
+    "simulator_pose_or_contact_labels_used": false,
+    "full_architecture": true,
+    "standalone_latency_claim": false,
+    "epoch": 1793558922.189088,
+    "near_substep_s": 0.002,
+    "checkpoint_phase_updates": {
+      "grounding": 5000,
+      "H1": 100,
+      "H5": 48,
+      "H10": 0
+    },
+    "results": [
+      {
+        "near_substep_s": 0.0005,
+        "all_fifteen_predicted_steps_valid": true,
+        "step_validity": [
+          [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        ],
+        "forecast_wall_s_including_shape_checks": 102.2003194889985,
+        "microsteps_per_control": [
+          200,
+          200,
+          200,
+          200,
+          200,
+          200
+        ],
+        "numerical_resolution": {
+          "near_substep_s": 0.0005,
+          "original_near_substep_s": 0.0005,
+          "far_substep_s": 0.01,
+          "control_period_s": 0.1,
+          "source_sha256": "65afd09dc276dc91fe432c6bdab5d94d6f3580f51038233b6de23a2f74e51aee",
+          "original_selector_source_sha256": "e5b9a91f93fffd9da1bea9fc0017e4d72c12310bd2f9dc67cf694765179ff5b5",
+          "effective_selector_bytecode_sha256": "33767f49c880c7829bee6faccd5b87d947df6dee784469805c9b56413bdbfbf5",
+          "solver_iterations_unchanged": true,
+          "all_contact_constraints_and_learned_modules_retained": true,
+          "native_simulation_rate_changed": false,
+          "admitted": false,
+          "adaptive_integration": {
+            "coarse_substep_s": 0.0005,
+            "fine_substep_s": 0.0005,
+            "controls": 0,
+            "retries": 0,
+            "actual_microsteps_including_retries": 0,
+            "attempts": [],
+            "training_or_QAT_admitted": false,
+            "source_sha256": "04d76657e3aaa26ad1c4d9541b02d325a9cee8bf21aba014e7fe0f6f8ee13ce4"
+          }
+        },
+        "RGB_comparable_offsets": [
+          {
+            "row": 0,
+            "offset": 0,
+            "error_um": 23.80615234375
+          },
+          {
+            "row": 0,
+            "offset": 1,
+            "error_um": 19.025779724121094
+          },
+          {
+            "row": 0,
+            "offset": 2,
+            "error_um": 14.373153686523438
+          },
+          {
+            "row": 0,
+            "offset": 3,
+            "error_um": 9.971114158630371
+          },
+          {
+            "row": 0,
+            "offset": 4,
+            "error_um": 4.841527462005615
+          },
+          {
+            "row": 1,
+            "offset": 1,
+            "error_um": 19.274507522583008
+          },
+          {
+            "row": 1,
+            "offset": 2,
+            "error_um": 26.244169235229492
+          }
+        ],
+        "mean_position_error_to_RGB_reference_um": 16.790914876120432,
+        "maximum_position_error_to_RGB_reference_um": 26.244169235229492
+      },
+      {
+        "near_substep_s": 0.001,
+        "all_fifteen_predicted_steps_valid": true,
+        "step_validity": [
+          [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        ],
+        "forecast_wall_s_including_shape_checks": 81.56445872799668,
+        "microsteps_per_control": [
+          200,
+          100,
+          100,
+          100,
+          100
+        ],
+        "numerical_resolution": {
+          "near_substep_s": 0.001,
+          "original_near_substep_s": 0.0005,
+          "far_substep_s": 0.01,
+          "control_period_s": 0.1,
+          "source_sha256": "65afd09dc276dc91fe432c6bdab5d94d6f3580f51038233b6de23a2f74e51aee",
+          "original_selector_source_sha256": "e5b9a91f93fffd9da1bea9fc0017e4d72c12310bd2f9dc67cf694765179ff5b5",
+          "effective_selector_bytecode_sha256": "33767f49c880c7829bee6faccd5b87d947df6dee784469805c9b56413bdbfbf5",
+          "solver_iterations_unchanged": true,
+          "all_contact_constraints_and_learned_modules_retained": true,
+          "native_simulation_rate_changed": false,
+          "admitted": false,
+          "adaptive_integration": {
+            "coarse_substep_s": 0.001,
+            "fine_substep_s": 0.0005,
+            "controls": 5,
+            "retries": 1,
+            "actual_microsteps_including_retries": 700,
+            "attempts": [
+              {
+                "coarse_feasible": [
+                  true,
+                  false,
+                  true
+                ],
+                "coarse_microsteps": 100,
+                "retry": true,
+                "fine_microsteps": 200,
+                "fine_feasible": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "coarse_feasible": [
+                  true,
+                  true,
+                  true
+                ],
+                "coarse_microsteps": 100,
+                "retry": false
+              },
+              {
+                "coarse_feasible": [
+                  true,
+                  true,
+                  true
+                ],
+                "coarse_microsteps": 100,
+                "retry": false
+              },
+              {
+                "coarse_feasible": [
+                  true,
+                  true,
+                  true
+                ],
+                "coarse_microsteps": 100,
+                "retry": false
+              },
+              {
+                "coarse_feasible": [
+                  true,
+                  true,
+                  true
+                ],
+                "coarse_microsteps": 100,
+                "retry": false
+              }
+            ],
+            "training_or_QAT_admitted": false,
+            "source_sha256": "04d76657e3aaa26ad1c4d9541b02d325a9cee8bf21aba014e7fe0f6f8ee13ce4"
+          },
+          "scope": "Inference-only coarse-to-fine candidate; retry whole failed control from original input"
+        },
+        "RGB_comparable_offsets": [
+          {
+            "row": 0,
+            "offset": 0,
+            "error_um": 23.80615234375
+          },
+          {
+            "row": 0,
+            "offset": 1,
+            "error_um": 19.028276443481445
+          },
+          {
+            "row": 0,
+            "offset": 2,
+            "error_um": 14.375086784362793
+          },
+          {
+            "row": 0,
+            "offset": 3,
+            "error_um": 9.968262672424316
+          },
+          {
+            "row": 0,
+            "offset": 4,
+            "error_um": 4.777888298034668
+          },
+          {
+            "row": 1,
+            "offset": 1,
+            "error_um": 19.274564743041992
+          },
+          {
+            "row": 1,
+            "offset": 2,
+            "error_um": 26.244375228881836
+          }
+        ],
+        "mean_position_error_to_RGB_reference_um": 16.782086644853866,
+        "maximum_position_error_to_RGB_reference_um": 26.244375228881836,
+        "mean_position_deviation_from_500us_um": 0.08507859706878662,
+        "maximum_position_deviation_from_500us_um": 0.4407494068145752,
+        "mean_additional_RGB_error_um": -0.008828231266566686,
+        "maximum_additional_RGB_error_um": 0.0024967193603515625,
+        "maximum_event_probability_deviation": 1.2896634871140122e-09,
+        "prediction_resolution_criteria_passed": true
+      },
+      {
+        "near_substep_s": 0.002,
+        "all_fifteen_predicted_steps_valid": true,
+        "step_validity": [
+          [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        ],
+        "forecast_wall_s_including_shape_checks": 57.822983680991456,
+        "microsteps_per_control": [
+          200,
+          50,
+          50,
+          50,
+          50
+        ],
+        "numerical_resolution": {
+          "near_substep_s": 0.002,
+          "original_near_substep_s": 0.0005,
+          "far_substep_s": 0.01,
+          "control_period_s": 0.1,
+          "source_sha256": "65afd09dc276dc91fe432c6bdab5d94d6f3580f51038233b6de23a2f74e51aee",
+          "original_selector_source_sha256": "e5b9a91f93fffd9da1bea9fc0017e4d72c12310bd2f9dc67cf694765179ff5b5",
+          "effective_selector_bytecode_sha256": "33767f49c880c7829bee6faccd5b87d947df6dee784469805c9b56413bdbfbf5",
+          "solver_iterations_unchanged": true,
+          "all_contact_constraints_and_learned_modules_retained": true,
+          "native_simulation_rate_changed": false,
+          "admitted": false,
+          "adaptive_integration": {
+            "coarse_substep_s": 0.002,
+            "fine_substep_s": 0.0005,
+            "controls": 5,
+            "retries": 1,
+            "actual_microsteps_including_retries": 450,
+            "attempts": [
+              {
+                "coarse_feasible": [
+                  false,
+                  false,
+                  true
+                ],
+                "coarse_microsteps": 50,
+                "retry": true,
+                "fine_microsteps": 200,
+                "fine_feasible": [
+                  true,
+                  true,
+                  true
+                ]
+              },
+              {
+                "coarse_feasible": [
+                  true,
+                  true,
+                  true
+                ],
+                "coarse_microsteps": 50,
+                "retry": false
+              },
+              {
+                "coarse_feasible": [
+                  true,
+                  true,
+                  true
+                ],
+                "coarse_microsteps": 50,
+                "retry": false
+              },
+              {
+                "coarse_feasible": [
+                  true,
+                  true,
+                  true
+                ],
+                "coarse_microsteps": 50,
+                "retry": false
+              },
+              {
+                "coarse_feasible": [
+                  true,
+                  true,
+                  true
+                ],
+                "coarse_microsteps": 50,
+                "retry": false
+              }
+            ],
+            "training_or_QAT_admitted": false,
+            "source_sha256": "04d76657e3aaa26ad1c4d9541b02d325a9cee8bf21aba014e7fe0f6f8ee13ce4"
+          },
+          "scope": "Inference-only coarse-to-fine candidate; retry whole failed control from original input"
+        },
+        "RGB_comparable_offsets": [
+          {
+            "row": 0,
+            "offset": 0,
+            "error_um": 23.80615234375
+          },
+          {
+            "row": 0,
+            "offset": 1,
+            "error_um": 19.020654678344727
+          },
+          {
+            "row": 0,
+            "offset": 2,
+            "error_um": 14.383139610290527
+          },
+          {
+            "row": 0,
+            "offset": 3,
+            "error_um": 10.026062965393066
+          },
+          {
+            "row": 0,
+            "offset": 4,
+            "error_um": 5.051909446716309
+          },
+          {
+            "row": 1,
+            "offset": 1,
+            "error_um": 19.27429962158203
+          },
+          {
+            "row": 1,
+            "offset": 2,
+            "error_um": 26.244949340820312
+          }
+        ],
+        "mean_position_error_to_RGB_reference_um": 16.82959542955671,
+        "maximum_position_error_to_RGB_reference_um": 26.244949340820312,
+        "mean_position_deviation_from_500us_um": 0.21295084059238434,
+        "maximum_position_deviation_from_500us_um": 0.8410566449165344,
+        "mean_additional_RGB_error_um": 0.0386805534362793,
+        "maximum_additional_RGB_error_um": 0.21038198471069336,
+        "maximum_event_probability_deviation": 2.368324203416705e-09,
+        "prediction_resolution_criteria_passed": true
+      }
+    ],
+    "preregistered_criteria": {
+      "all_fifteen_predicted_steps_valid": true,
+      "mean_additional_RGB_error_um_max": 1.0,
+      "maximum_additional_RGB_error_um_max": 3.0,
+      "maximum_event_probability_deviation": 0.05
+    },
+    "full_B4_training_update_or_native_execution_admitted": false,
+    "scope": "Adaptive numerical-resolution prediction experiment only; includes failed coarse attempts and full retries; no Task2 success or formal deployed latency claim"
+  },
+  "full_neural_architecture_retained": true,
+  "formal_training_or_QAT_configuration_modified": false,
+  "native_deployment": {
+    "phase": "intermediate_H5_native_owner_started",
+    "pid": 58857,
+    "root": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-H5-native-v20-adaptive",
+    "epoch": 1793559022.3838527,
+    "formal_SR": null,
+    "binding": {
+      "root": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-H5-native-v20-adaptive",
+      "world_optimizer_steps": 148,
+      "phase_updates": {
+        "grounding": 5000,
+        "H1": 100,
+        "H5": 48,
+        "H10": 0
+      },
+      "coarse_substep_s": 0.002
+    }
+  },
+  "native_owner": {
+    "phase": "intermediate_H5_native_closed_loop_running",
+    "pid": 58857,
+    "formal_SR": null,
+    "intermediate_checkpoint": true,
+    "worker_pid": 58877,
+    "output": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-H5-native-v20-adaptive/seed202610901",
+    "epoch": 1793559021.668205
+  },
+  "native_status": {
+    "scope": "development_diagnostic_execution",
+    "phase": "complete_diagnostic_attempt",
+    "PID": 58877,
+    "SDK_started": true,
+    "executed_controls": 0,
+    "formal_SR": null,
+    "formal_qualification": false,
+    "optimizer_updates": 0,
+    "plan_sha256": "cfa39cb75cb5aab1a49c2d346c481a32c25d7dde44d29cb92a18dba8fb610de5",
+    "episode_seed": 202610901,
+    "updated_epoch": 1793559195.372531,
+    "SDK_start_requested": true,
+    "started_policy_call": 0,
+    "policy_call_started_epoch": 1793559186.073181,
+    "success": false,
+    "outcome": "planning_or_perception_failure"
+  },
+  "no_FMA_resource_deferral": {
+    "phase": "cold_compilation_deferred_for_adaptive_prediction",
+    "reason": "Native full original-core cold compilation is CPU-active with no GPU kernel progress; prioritize full-model adaptive integration qualification. Original source, compiler caches, first-reference timing and failure records retained.",
+    "worker_pid": 52937,
+    "owner_pid": 51580,
+    "latest_status": {
+      "phase": "deployment_core_compile_or_execute",
+      "pid": 52937,
+      "formal": false,
+      "SDK_jobs_started": 0,
+      "actions_executed": 0,
+      "optimizer_updates": 0,
+      "standalone_latency_claim": false,
+      "epoch": 1793558305.8181484,
+      "elapsed_s": 208.25869631767273,
+      "checkpoint": {
+        "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-transfer-v18/checkpoint.pt",
+        "sha256": "a33600858276a8115fa02cf41f4d34c1e952d9ac60df3934a123874d5335872a"
+      },
+      "parent_updates": {
+        "grounding": 5000,
+        "H1": 100,
+        "H5": 0,
+        "H10": 0
+      },
+      "logical_parameters": 1098888,
+      "GPU": "NVIDIA GeForce RTX 4090",
+      "architecture_unchanged": true,
+      "rank_source": {
+        "parent_projection_call_source_sha256": "701979eca1c037820786dfe251275c39c4cf6297ce7dde1f808ca950e35e4fa1",
+        "installed_epoch": 1793558102.9443116,
+        "source_sha256": "a52e99028a6a497dbaa0d5862123679753d2a4587c9e421d86ab717bd4f5c724",
+        "complete_active_basis_enumeration_preserved": true,
+        "neural_architecture_unchanged": true
+      },
+      "latest_core_event": {
+        "epoch": 1793558305.8171337,
+        "phase": "fused_QP_compile_and_capture",
+        "batch": 16,
+        "dt": 0.0005
+      }
+    },
+    "epoch": 1793558646.4584596,
+    "admitted": false,
+    "native_actions_executed": 0
+  },
+  "formal_QAT_updates": 0,
+  "formal_Task2_success_rate": null
+}

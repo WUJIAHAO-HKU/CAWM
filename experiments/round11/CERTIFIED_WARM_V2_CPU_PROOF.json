@@ -1,0 +1,381 @@
+{
+  "phase": "passed_CPU_branch_forward_AD_and_boundary_checks",
+  "rows": [
+    {
+      "batch": 1,
+      "dtype": "torch.float32",
+      "with_history": false,
+      "all_selected_global_bases_equal": true,
+      "forward_bitwise_equal": true,
+      "maximum_scaled_forward_error_m_s": 0.0,
+      "maximum_VJP_error_by_input": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stats": {
+        "calls": 11,
+        "warm_attempts": 10,
+        "certified_accepts": 9,
+        "full_fallbacks": 2,
+        "omitted_binding_row_rejections": 1,
+        "invalid_candidate_rejections": 1,
+        "actual_restricted_bases_evaluated": 240,
+        "all_original_inequalities_checked": true,
+        "physical_limits_changed": false,
+        "training_or_native_admitted": false,
+        "source_sha256": "bd77661cb659ff5437cd7f29d3b25f58982c9bb8da40e36d63bb227e50a53ea3"
+      }
+    },
+    {
+      "batch": 4,
+      "dtype": "torch.float32",
+      "with_history": false,
+      "all_selected_global_bases_equal": true,
+      "forward_bitwise_equal": true,
+      "maximum_scaled_forward_error_m_s": 0.0,
+      "maximum_VJP_error_by_input": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stats": {
+        "calls": 11,
+        "warm_attempts": 10,
+        "certified_accepts": 9,
+        "full_fallbacks": 2,
+        "omitted_binding_row_rejections": 1,
+        "invalid_candidate_rejections": 1,
+        "actual_restricted_bases_evaluated": 240,
+        "all_original_inequalities_checked": true,
+        "physical_limits_changed": false,
+        "training_or_native_admitted": false,
+        "source_sha256": "bd77661cb659ff5437cd7f29d3b25f58982c9bb8da40e36d63bb227e50a53ea3"
+      }
+    },
+    {
+      "batch": 16,
+      "dtype": "torch.float32",
+      "with_history": false,
+      "all_selected_global_bases_equal": true,
+      "forward_bitwise_equal": true,
+      "maximum_scaled_forward_error_m_s": 0.0,
+      "maximum_VJP_error_by_input": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stats": {
+        "calls": 11,
+        "warm_attempts": 10,
+        "certified_accepts": 9,
+        "full_fallbacks": 2,
+        "omitted_binding_row_rejections": 1,
+        "invalid_candidate_rejections": 1,
+        "actual_restricted_bases_evaluated": 240,
+        "all_original_inequalities_checked": true,
+        "physical_limits_changed": false,
+        "training_or_native_admitted": false,
+        "source_sha256": "bd77661cb659ff5437cd7f29d3b25f58982c9bb8da40e36d63bb227e50a53ea3"
+      }
+    },
+    {
+      "batch": 1,
+      "dtype": "torch.float64",
+      "with_history": false,
+      "all_selected_global_bases_equal": true,
+      "forward_bitwise_equal": true,
+      "maximum_scaled_forward_error_m_s": 0.0,
+      "maximum_VJP_error_by_input": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stats": {
+        "calls": 11,
+        "warm_attempts": 10,
+        "certified_accepts": 9,
+        "full_fallbacks": 2,
+        "omitted_binding_row_rejections": 1,
+        "invalid_candidate_rejections": 1,
+        "actual_restricted_bases_evaluated": 240,
+        "all_original_inequalities_checked": true,
+        "physical_limits_changed": false,
+        "training_or_native_admitted": false,
+        "source_sha256": "bd77661cb659ff5437cd7f29d3b25f58982c9bb8da40e36d63bb227e50a53ea3"
+      }
+    },
+    {
+      "batch": 4,
+      "dtype": "torch.float64",
+      "with_history": false,
+      "all_selected_global_bases_equal": true,
+      "forward_bitwise_equal": true,
+      "maximum_scaled_forward_error_m_s": 0.0,
+      "maximum_VJP_error_by_input": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stats": {
+        "calls": 11,
+        "warm_attempts": 10,
+        "certified_accepts": 9,
+        "full_fallbacks": 2,
+        "omitted_binding_row_rejections": 1,
+        "invalid_candidate_rejections": 1,
+        "actual_restricted_bases_evaluated": 240,
+        "all_original_inequalities_checked": true,
+        "physical_limits_changed": false,
+        "training_or_native_admitted": false,
+        "source_sha256": "bd77661cb659ff5437cd7f29d3b25f58982c9bb8da40e36d63bb227e50a53ea3"
+      }
+    },
+    {
+      "batch": 16,
+      "dtype": "torch.float64",
+      "with_history": false,
+      "all_selected_global_bases_equal": true,
+      "forward_bitwise_equal": true,
+      "maximum_scaled_forward_error_m_s": 0.0,
+      "maximum_VJP_error_by_input": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stats": {
+        "calls": 11,
+        "warm_attempts": 10,
+        "certified_accepts": 9,
+        "full_fallbacks": 2,
+        "omitted_binding_row_rejections": 1,
+        "invalid_candidate_rejections": 1,
+        "actual_restricted_bases_evaluated": 240,
+        "all_original_inequalities_checked": true,
+        "physical_limits_changed": false,
+        "training_or_native_admitted": false,
+        "source_sha256": "bd77661cb659ff5437cd7f29d3b25f58982c9bb8da40e36d63bb227e50a53ea3"
+      }
+    },
+    {
+      "batch": 1,
+      "dtype": "torch.float32",
+      "with_history": true,
+      "all_selected_global_bases_equal": true,
+      "forward_bitwise_equal": true,
+      "maximum_scaled_forward_error_m_s": 0.0,
+      "maximum_VJP_error_by_input": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stats": {
+        "calls": 11,
+        "warm_attempts": 10,
+        "certified_accepts": 9,
+        "full_fallbacks": 2,
+        "omitted_binding_row_rejections": 1,
+        "invalid_candidate_rejections": 1,
+        "actual_restricted_bases_evaluated": 240,
+        "all_original_inequalities_checked": true,
+        "physical_limits_changed": false,
+        "training_or_native_admitted": false,
+        "source_sha256": "bd77661cb659ff5437cd7f29d3b25f58982c9bb8da40e36d63bb227e50a53ea3"
+      }
+    },
+    {
+      "batch": 4,
+      "dtype": "torch.float32",
+      "with_history": true,
+      "all_selected_global_bases_equal": true,
+      "forward_bitwise_equal": true,
+      "maximum_scaled_forward_error_m_s": 0.0,
+      "maximum_VJP_error_by_input": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stats": {
+        "calls": 11,
+        "warm_attempts": 10,
+        "certified_accepts": 9,
+        "full_fallbacks": 2,
+        "omitted_binding_row_rejections": 1,
+        "invalid_candidate_rejections": 1,
+        "actual_restricted_bases_evaluated": 240,
+        "all_original_inequalities_checked": true,
+        "physical_limits_changed": false,
+        "training_or_native_admitted": false,
+        "source_sha256": "bd77661cb659ff5437cd7f29d3b25f58982c9bb8da40e36d63bb227e50a53ea3"
+      }
+    },
+    {
+      "batch": 16,
+      "dtype": "torch.float32",
+      "with_history": true,
+      "all_selected_global_bases_equal": true,
+      "forward_bitwise_equal": true,
+      "maximum_scaled_forward_error_m_s": 0.0,
+      "maximum_VJP_error_by_input": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stats": {
+        "calls": 11,
+        "warm_attempts": 10,
+        "certified_accepts": 9,
+        "full_fallbacks": 2,
+        "omitted_binding_row_rejections": 1,
+        "invalid_candidate_rejections": 1,
+        "actual_restricted_bases_evaluated": 240,
+        "all_original_inequalities_checked": true,
+        "physical_limits_changed": false,
+        "training_or_native_admitted": false,
+        "source_sha256": "bd77661cb659ff5437cd7f29d3b25f58982c9bb8da40e36d63bb227e50a53ea3"
+      }
+    },
+    {
+      "batch": 1,
+      "dtype": "torch.float64",
+      "with_history": true,
+      "all_selected_global_bases_equal": true,
+      "forward_bitwise_equal": true,
+      "maximum_scaled_forward_error_m_s": 0.0,
+      "maximum_VJP_error_by_input": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stats": {
+        "calls": 11,
+        "warm_attempts": 10,
+        "certified_accepts": 9,
+        "full_fallbacks": 2,
+        "omitted_binding_row_rejections": 1,
+        "invalid_candidate_rejections": 1,
+        "actual_restricted_bases_evaluated": 240,
+        "all_original_inequalities_checked": true,
+        "physical_limits_changed": false,
+        "training_or_native_admitted": false,
+        "source_sha256": "bd77661cb659ff5437cd7f29d3b25f58982c9bb8da40e36d63bb227e50a53ea3"
+      }
+    },
+    {
+      "batch": 4,
+      "dtype": "torch.float64",
+      "with_history": true,
+      "all_selected_global_bases_equal": true,
+      "forward_bitwise_equal": true,
+      "maximum_scaled_forward_error_m_s": 0.0,
+      "maximum_VJP_error_by_input": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stats": {
+        "calls": 11,
+        "warm_attempts": 10,
+        "certified_accepts": 9,
+        "full_fallbacks": 2,
+        "omitted_binding_row_rejections": 1,
+        "invalid_candidate_rejections": 1,
+        "actual_restricted_bases_evaluated": 240,
+        "all_original_inequalities_checked": true,
+        "physical_limits_changed": false,
+        "training_or_native_admitted": false,
+        "source_sha256": "bd77661cb659ff5437cd7f29d3b25f58982c9bb8da40e36d63bb227e50a53ea3"
+      }
+    },
+    {
+      "batch": 16,
+      "dtype": "torch.float64",
+      "with_history": true,
+      "all_selected_global_bases_equal": true,
+      "forward_bitwise_equal": true,
+      "maximum_scaled_forward_error_m_s": 0.0,
+      "maximum_VJP_error_by_input": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stats": {
+        "calls": 11,
+        "warm_attempts": 10,
+        "certified_accepts": 9,
+        "full_fallbacks": 2,
+        "omitted_binding_row_rejections": 1,
+        "invalid_candidate_rejections": 1,
+        "actual_restricted_bases_evaluated": 240,
+        "all_original_inequalities_checked": true,
+        "physical_limits_changed": false,
+        "training_or_native_admitted": false,
+        "source_sha256": "bd77661cb659ff5437cd7f29d3b25f58982c9bb8da40e36d63bb227e50a53ea3"
+      }
+    }
+  ],
+  "exact_boundary_checks": [
+    {
+      "dtype": "torch.float32",
+      "selected_maximal_rank": 3,
+      "identity_shortcut": false
+    },
+    {
+      "dtype": "torch.float64",
+      "selected_maximal_rank": 3,
+      "identity_shortcut": false
+    }
+  ],
+  "CPU_projection_seconds_per_call": {
+    "original_full_search": 0.04518024064600468,
+    "certified_warm_search": 0.009098520502448082
+  },
+  "source_sha256": "bd77661cb659ff5437cd7f29d3b25f58982c9bb8da40e36d63bb227e50a53ea3",
+  "reference_source_sha256": "9152f085f7b9dc42d6f2bb3a17183900a28f52e3afcf811d0e5081446cf26d37",
+  "testing_scope": "Synthetic6-D contact projection algorithm only; no learned-model task or native latency",
+  "native_or_training_admitted": false,
+  "optimizer_updates": 0,
+  "real_robot_actions_executed": 0
+}

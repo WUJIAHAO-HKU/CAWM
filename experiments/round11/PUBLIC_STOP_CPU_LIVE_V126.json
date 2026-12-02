@@ -1,0 +1,68 @@
+{
+  "epoch": 1793676351.287716,
+  "checks": {
+    "checks": {
+      "stops_after_public_trigger_plus_ten_controls": true,
+      "no_model_calls_during_fixed_observation": true,
+      "all_ten_observation_commands_zero": true,
+      "observation_does_not_depend_on_private_score": true,
+      "private_attachment_causes_failed_score_not_action_change": true,
+      "private_goal_changes_score_not_actions_or_trigger": true,
+      "no_completion_runs_to300_timeout": true,
+      "trigger290_finishes_at300": true,
+      "late_trigger_cannot_exceed300_or_pass_short_window": true,
+      "private_or_extra_fields_rejected": true
+    },
+    "synthetic_state_machine_checks_not_task_results": true,
+    "private_diagnostics_never_trigger_task_termination": true,
+    "epoch": 1793676322.2514832
+  },
+  "replay": {
+    "phase": "causal_public_RGB_replay",
+    "frame": 37,
+    "last": {
+      "control": 37,
+      "valid": true,
+      "eligible": true,
+      "trigger": true,
+      "input": "Same-frame dualRGB, optical calibration, declared support/CAD and robot telemetry only",
+      "private_diagnostics_or_policy_prediction_used": false,
+      "estimated_object_position_m": [
+        0.003982680636594926,
+        -6.039369217349279e-06,
+        0.00035458161983278403
+      ],
+      "RGB_target_position_m": [
+        0.003987523253899039,
+        -1.414050089557799e-07,
+        0.0003552771074231714
+      ],
+      "estimated_xy_error_m": 7.63131208623946e-06,
+      "estimated_bottom_gap_m": -1.141978863019183e-06,
+      "conservative_tool_clearance_m": 3.420647055975538e-05,
+      "peak_observed_public_lift_m": 4.076106757976109e-05,
+      "consecutive_public_confirmations": 2,
+      "RGB_fit": {
+        "measured": true,
+        "box_RMS_px": 1.0393931355325445,
+        "triangulation": {
+          "ray_angle_deg": 54.44667825257025,
+          "ray_condition": 4.778519819150035
+        }
+      },
+      "monitor_ms": 34.61696900194511
+    },
+    "SDK_or_GPU_started": false,
+    "epoch": 1793676327.2056108
+  },
+  "complete": {
+    "phase": "complete",
+    "state_machine_checks_passed": true,
+    "public_RGB_trigger_control": 37,
+    "actual_native_observation_postlude_still_required": true,
+    "actual_new_model_SR": null,
+    "epoch": 1793676327.210227
+  },
+  "error": null,
+  "log": ""
+}

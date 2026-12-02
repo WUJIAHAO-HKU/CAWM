@@ -1,0 +1,22 @@
+{
+  "pid": 686989,
+  "epoch": 1793743529.3974764,
+  "command": [
+    "/opt/qawm-contact/envs/train/bin/python",
+    "-u",
+    "/opt/qawm-contact/round11/qat-rigid600-v184/launch.py",
+    "/opt/qawm-contact/round11/qat-readiness-v195/preflight.py",
+    "--model-source",
+    "/opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference/source",
+    "--runtime",
+    "/opt/qawm-contact/round11/integrated-release-v7-margin2",
+    "--output",
+    "/opt/qawm-contact/round11/qat-readiness-v195/CPU-H1",
+    "--device",
+    "cpu",
+    "--gpu",
+    ""
+  ],
+  "CUDA_enabled": false,
+  "optimizer_updates": 0
+}

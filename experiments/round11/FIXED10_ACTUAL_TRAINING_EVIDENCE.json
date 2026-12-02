@@ -1,0 +1,175 @@
+{
+  "schema": "fixed10-actual-start-evidence-v1",
+  "training_episodes": 10,
+  "observations": 682,
+  "actions": 672,
+  "episode_ids": [
+    "202611030002",
+    "202611040002",
+    "202611040001",
+    "202611040003",
+    "202611040006",
+    "202611040005",
+    "202611040010",
+    "202611040012",
+    "202611040016",
+    "202611040020"
+  ],
+  "data": {
+    "dataset": {
+      "path": "/opt/qawm-contact/round11/full-task-fixed10-matched-v1/dataset/manifest.json",
+      "sha256": "709d58e5bc6ff041223facf1d8eeebd34ece815b47a8aa676f0f86044893e7e3"
+    },
+    "labels": {
+      "path": "/opt/qawm-contact/round11/full-task-fixed10-matched-v1/labels/manifest.json",
+      "sha256": "aede0f7f2876c3b4dc3cb0deeaacc4ed3a31745b9dd0f5f96dbc2f2b33f54582"
+    },
+    "quality": {
+      "path": "/opt/qawm-contact/round11/full-task-fixed10-matched-v1/dataset/transition-quality-mask.json",
+      "sha256": "01cfcbe5aa92261adc211cf8142b1142a793d91acab75fcd94c6fe01057510ee"
+    },
+    "events": {
+      "path": "/opt/qawm-contact/round11/full-task-fixed10-matched-v1/events/manifest.json",
+      "sha256": "b9e695bb0dc5e8b5b7552fd31178a89c544cb87649acc2743fbf59f1032a7e53"
+    }
+  },
+  "training": {
+    "M0": {
+      "status": {
+        "phase": "forward",
+        "pid": 536895,
+        "actual_optimizer_updates_this_block": 4,
+        "elapsed_s": 279.4076630845666,
+        "phase_updates": {
+          "grounding": 0,
+          "H1": 4,
+          "H5": 0,
+          "H10": 0
+        }
+      },
+      "logical_parameters": 1098888,
+      "trainable_parameters": 1098888,
+      "effective_batch": 4,
+      "last_actual_training_update": {
+        "type": "causal_neural_screen",
+        "raw_draw": 78,
+        "sample_index": 373,
+        "optimizer_step": 5204,
+        "eligible": true,
+        "screen": {
+          "geometry_valid": [
+            [
+              true,
+              true
+            ]
+          ],
+          "fresh_geometry_valid": [
+            [
+              true,
+              true
+            ]
+          ],
+          "velocity_valid": [
+            [
+              true
+            ]
+          ],
+          "full_horizon_QA_pass": true,
+          "any_future_weak_COM_target": true,
+          "full_physical_horizon_pass": null,
+          "physical_step_validity": [],
+          "physical_rejected": "deferred_to_full_joint_objective",
+          "target_mask_is_training_curation_not_model_input": true
+        },
+        "duplicate_in_current_batch": false
+      },
+      "initial_checkpoint": {
+        "initial_checkpoint": "/opt/qawm-contact/round11/full-task-fixed10-matched-v1/initializers/M0/checkpoint.pt",
+        "sha256": "58056e61b327ba4cab3ccd857dbd6d50a4ccfe1a296ada07d3ea717c163ec2a8",
+        "source_checkpoint": "/opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference/runs/M0/seed0/H5/checkpoint.pt",
+        "source_sha256": "58056e61b327ba4cab3ccd857dbd6d50a4ccfe1a296ada07d3ea717c163ec2a8",
+        "source_variant": "M0",
+        "target_variant": "M0",
+        "prior_phase_updates": {
+          "grounding": 5000,
+          "H1": 100,
+          "H5": 100,
+          "H10": 0
+        },
+        "explicit_ablation_intervention": null,
+        "new_fixed10_optimizer_updates": 0,
+        "optimizer_transferred": false
+      }
+    },
+    "A2": {
+      "status": {
+        "phase": "backward",
+        "pid": 536894,
+        "actual_optimizer_updates_this_block": 6,
+        "elapsed_s": 270.8517213538289,
+        "phase_updates": {
+          "grounding": 0,
+          "H1": 6,
+          "H5": 0,
+          "H10": 0
+        }
+      },
+      "logical_parameters": 988136,
+      "trainable_parameters": 988136,
+      "effective_batch": 4,
+      "last_actual_training_update": {
+        "type": "causal_neural_screen",
+        "raw_draw": 128,
+        "sample_index": 130,
+        "optimizer_step": 5206,
+        "eligible": true,
+        "screen": {
+          "geometry_valid": [
+            [
+              true,
+              true
+            ]
+          ],
+          "fresh_geometry_valid": [
+            [
+              true,
+              true
+            ]
+          ],
+          "velocity_valid": [
+            [
+              true
+            ]
+          ],
+          "full_horizon_QA_pass": true,
+          "any_future_weak_COM_target": true,
+          "full_physical_horizon_pass": null,
+          "physical_step_validity": [],
+          "physical_rejected": "deferred_to_full_joint_objective",
+          "target_mask_is_training_curation_not_model_input": true
+        },
+        "duplicate_in_current_batch": false
+      },
+      "initial_checkpoint": {
+        "initial_checkpoint": "/opt/qawm-contact/round11/full-task-fixed10-matched-v1/initializers/A2/checkpoint.pt",
+        "sha256": "df4dd34f9133afe926ff8c0597af9d226ee55ea80b09e1fe0dd7f86c49987ecd",
+        "source_checkpoint": "/opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference/runs/A2/seed0/H5/checkpoint.pt",
+        "source_sha256": "df4dd34f9133afe926ff8c0597af9d226ee55ea80b09e1fe0dd7f86c49987ecd",
+        "source_variant": "A2",
+        "target_variant": "A2",
+        "prior_phase_updates": {
+          "grounding": 5000,
+          "H1": 100,
+          "H5": 100,
+          "H10": 0
+        },
+        "explicit_ablation_intervention": null,
+        "new_fixed10_optimizer_updates": 0,
+        "optimizer_transferred": false
+      }
+    }
+  },
+  "comparison": "Warm-start fixed10 task fine-tuning, not from-scratch10-demo learning",
+  "full_main_neural_architecture_unchanged": true,
+  "epoch": 1793598310.9213316
+}

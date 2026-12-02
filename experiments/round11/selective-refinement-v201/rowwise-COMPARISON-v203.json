@@ -1,0 +1,544 @@
+{
+  "schema": "qawm-native-full-MPPI-selective-refinement-v203",
+  "mode": "rowwise",
+  "all_passed": true,
+  "checkpoint": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v199-final_test-H10/checkpoint.pt",
+    "sha256": "e7cf453c8c478422b209a03980f067874726da18105f4a13ad90217a110ec6f8"
+  },
+  "package": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-frozen-current-v199",
+    "sha256": "6e5787d847a08b7a3105c11c975bc4f744076e6b720dcd89ed4152f38a83d14e"
+  },
+  "comparisons": [
+    {
+      "frame": 0,
+      "action_max_difference": 0.0,
+      "sequence_max_difference": 0.0,
+      "feasibility_equal": true,
+      "iterations": [
+        {
+          "proposals_identical": true,
+          "scores_close": true,
+          "score_max_absolute_difference": 0.0,
+          "best_sample_equal": true,
+          "ranking_identical": true
+        }
+      ],
+      "passed": true,
+      "reference_timing": {
+        "policy_ms": 67703.25147797121,
+        "observe_ms": 2802.0780539955013,
+        "planning_ms": 64901.173423975706,
+        "first_in_episode": true,
+        "batch": 1,
+        "scope": "CUDA-synchronized permitted GPU-ready input to GPU-ready learned-MPPI action; excludes bridge/sim/storage/H2D",
+        "budget": {
+          "horizon": 5,
+          "candidates": 16,
+          "iterations": 1,
+          "noise_std": 0.35,
+          "temperature": 1.0,
+          "discount": 0.99,
+          "profile": "FP32"
+        },
+        "device": "cuda:0",
+        "deadline_ms": 100,
+        "deadline_missed": true,
+        "call_succeeded": true,
+        "development_only": true,
+        "first_only_declared_stationary_reset_prior": true,
+        "later_missing_velocity_zero_filled": false,
+        "executor_agreement_preflight_included": true,
+        "nominal_budget": {
+          "horizon": 5,
+          "candidates": 16,
+          "iterations": 1,
+          "noise_std": 0.35,
+          "temperature": 1.0,
+          "discount": 0.99,
+          "profile": "FP32"
+        },
+        "budget_allocation": {
+          "schema": "qawm-public-belief-development-budget-v140",
+          "settings": {
+            "default_horizon": 5,
+            "transport_horizon": 3,
+            "minimum_lift_m": 5e-06,
+            "maximum_finger_gap_m": 2e-06,
+            "minimum_target_distance_m": 2.5e-05
+          },
+          "source_sha256": "60a78ef5e5d976f29268f02b4236de2716380f6524f2c691260c5d36075f5e1d",
+          "learned_or_PPO_allocator": false,
+          "all_NN_and_physical_modules_retained": true,
+          "task_actions_or_candidates_overridden": false,
+          "hidden_simulator_input": false,
+          "common_all_float_ablation_and_precision_profiles": true,
+          "selected_horizon": 5,
+          "nominal_budget": {
+            "horizon": 5,
+            "candidates": 16,
+            "iterations": 1,
+            "noise_std": 0.35,
+            "temperature": 1.0,
+            "discount": 0.99,
+            "profile": "FP32"
+          },
+          "selected_budget": {
+            "horizon": 5,
+            "candidates": 16,
+            "iterations": 1,
+            "noise_std": 0.35,
+            "temperature": 1.0,
+            "discount": 0.99,
+            "profile": "FP32"
+          },
+          "estimated_gaps_m": [
+            [
+              0.0002419593365630135,
+              0.00024383663549087942,
+              1.051626168191433e-05
+            ]
+          ],
+          "visually_estimated_xy_distance_m": [
+            0.00015851638454478234
+          ]
+        }
+      },
+      "candidate_timing": {
+        "policy_ms": 65049.133397988044,
+        "observe_ms": 2695.0801869970746,
+        "planning_ms": 62354.05321099097,
+        "first_in_episode": true,
+        "batch": 1,
+        "scope": "CUDA-synchronized permitted GPU-ready input to GPU-ready learned-MPPI action; excludes bridge/sim/storage/H2D",
+        "budget": {
+          "horizon": 5,
+          "candidates": 16,
+          "iterations": 1,
+          "noise_std": 0.35,
+          "temperature": 1.0,
+          "discount": 0.99,
+          "profile": "FP32"
+        },
+        "device": "cuda:0",
+        "deadline_ms": 100,
+        "deadline_missed": true,
+        "call_succeeded": true,
+        "development_only": true,
+        "first_only_declared_stationary_reset_prior": true,
+        "later_missing_velocity_zero_filled": false,
+        "executor_agreement_preflight_included": true,
+        "nominal_budget": {
+          "horizon": 5,
+          "candidates": 16,
+          "iterations": 1,
+          "noise_std": 0.35,
+          "temperature": 1.0,
+          "discount": 0.99,
+          "profile": "FP32"
+        },
+        "budget_allocation": {
+          "schema": "qawm-public-belief-development-budget-v140",
+          "settings": {
+            "default_horizon": 5,
+            "transport_horizon": 3,
+            "minimum_lift_m": 5e-06,
+            "maximum_finger_gap_m": 2e-06,
+            "minimum_target_distance_m": 2.5e-05
+          },
+          "source_sha256": "60a78ef5e5d976f29268f02b4236de2716380f6524f2c691260c5d36075f5e1d",
+          "learned_or_PPO_allocator": false,
+          "all_NN_and_physical_modules_retained": true,
+          "task_actions_or_candidates_overridden": false,
+          "hidden_simulator_input": false,
+          "common_all_float_ablation_and_precision_profiles": true,
+          "selected_horizon": 5,
+          "nominal_budget": {
+            "horizon": 5,
+            "candidates": 16,
+            "iterations": 1,
+            "noise_std": 0.35,
+            "temperature": 1.0,
+            "discount": 0.99,
+            "profile": "FP32"
+          },
+          "selected_budget": {
+            "horizon": 5,
+            "candidates": 16,
+            "iterations": 1,
+            "noise_std": 0.35,
+            "temperature": 1.0,
+            "discount": 0.99,
+            "profile": "FP32"
+          },
+          "estimated_gaps_m": [
+            [
+              0.0002419593365630135,
+              0.00024383663549087942,
+              1.051626168191433e-05
+            ]
+          ],
+          "visually_estimated_xy_distance_m": [
+            0.00015851638454478234
+          ]
+        }
+      }
+    },
+    {
+      "frame": 30,
+      "action_max_difference": 0.0,
+      "sequence_max_difference": 0.0,
+      "feasibility_equal": true,
+      "iterations": [
+        {
+          "proposals_identical": true,
+          "scores_close": true,
+          "score_max_absolute_difference": 0.0,
+          "best_sample_equal": true,
+          "ranking_identical": true
+        }
+      ],
+      "passed": true,
+      "reference_timing": {
+        "policy_ms": 14808.076712011825,
+        "observe_ms": 65.36645098822191,
+        "planning_ms": 14742.710261023603,
+        "first_in_episode": false,
+        "batch": 1,
+        "scope": "CUDA-synchronized permitted GPU-ready input to GPU-ready learned-MPPI action; excludes bridge/sim/storage/H2D",
+        "budget": {
+          "horizon": 3,
+          "candidates": 16,
+          "iterations": 1,
+          "noise_std": 0.35,
+          "temperature": 1.0,
+          "discount": 0.99,
+          "profile": "FP32"
+        },
+        "device": "cuda:0",
+        "deadline_ms": 100,
+        "deadline_missed": true,
+        "call_succeeded": true,
+        "development_only": true,
+        "first_only_declared_stationary_reset_prior": false,
+        "later_missing_velocity_zero_filled": false,
+        "executor_agreement_preflight_included": false,
+        "nominal_budget": {
+          "horizon": 5,
+          "candidates": 16,
+          "iterations": 1,
+          "noise_std": 0.35,
+          "temperature": 1.0,
+          "discount": 0.99,
+          "profile": "FP32"
+        },
+        "budget_allocation": {
+          "schema": "qawm-public-belief-development-budget-v140",
+          "settings": {
+            "default_horizon": 5,
+            "transport_horizon": 3,
+            "minimum_lift_m": 5e-06,
+            "maximum_finger_gap_m": 2e-06,
+            "minimum_target_distance_m": 2.5e-05
+          },
+          "source_sha256": "60a78ef5e5d976f29268f02b4236de2716380f6524f2c691260c5d36075f5e1d",
+          "learned_or_PPO_allocator": false,
+          "all_NN_and_physical_modules_retained": true,
+          "task_actions_or_candidates_overridden": false,
+          "hidden_simulator_input": false,
+          "common_all_float_ablation_and_precision_profiles": true,
+          "selected_horizon": 3,
+          "nominal_budget": {
+            "horizon": 5,
+            "candidates": 16,
+            "iterations": 1,
+            "noise_std": 0.35,
+            "temperature": 1.0,
+            "discount": 0.99,
+            "profile": "FP32"
+          },
+          "selected_budget": {
+            "horizon": 3,
+            "candidates": 16,
+            "iterations": 1,
+            "noise_std": 0.35,
+            "temperature": 1.0,
+            "discount": 0.99,
+            "profile": "FP32"
+          },
+          "estimated_gaps_m": [
+            [
+              -6.909158400958404e-07,
+              -6.155023584142327e-07,
+              3.601296339184046e-05
+            ]
+          ],
+          "visually_estimated_xy_distance_m": [
+            6.953926640562713e-05
+          ]
+        }
+      },
+      "candidate_timing": {
+        "policy_ms": 14498.91921901144,
+        "observe_ms": 62.728905002586544,
+        "planning_ms": 14436.190314008854,
+        "first_in_episode": false,
+        "batch": 1,
+        "scope": "CUDA-synchronized permitted GPU-ready input to GPU-ready learned-MPPI action; excludes bridge/sim/storage/H2D",
+        "budget": {
+          "horizon": 3,
+          "candidates": 16,
+          "iterations": 1,
+          "noise_std": 0.35,
+          "temperature": 1.0,
+          "discount": 0.99,
+          "profile": "FP32"
+        },
+        "device": "cuda:0",
+        "deadline_ms": 100,
+        "deadline_missed": true,
+        "call_succeeded": true,
+        "development_only": true,
+        "first_only_declared_stationary_reset_prior": false,
+        "later_missing_velocity_zero_filled": false,
+        "executor_agreement_preflight_included": false,
+        "nominal_budget": {
+          "horizon": 5,
+          "candidates": 16,
+          "iterations": 1,
+          "noise_std": 0.35,
+          "temperature": 1.0,
+          "discount": 0.99,
+          "profile": "FP32"
+        },
+        "budget_allocation": {
+          "schema": "qawm-public-belief-development-budget-v140",
+          "settings": {
+            "default_horizon": 5,
+            "transport_horizon": 3,
+            "minimum_lift_m": 5e-06,
+            "maximum_finger_gap_m": 2e-06,
+            "minimum_target_distance_m": 2.5e-05
+          },
+          "source_sha256": "60a78ef5e5d976f29268f02b4236de2716380f6524f2c691260c5d36075f5e1d",
+          "learned_or_PPO_allocator": false,
+          "all_NN_and_physical_modules_retained": true,
+          "task_actions_or_candidates_overridden": false,
+          "hidden_simulator_input": false,
+          "common_all_float_ablation_and_precision_profiles": true,
+          "selected_horizon": 3,
+          "nominal_budget": {
+            "horizon": 5,
+            "candidates": 16,
+            "iterations": 1,
+            "noise_std": 0.35,
+            "temperature": 1.0,
+            "discount": 0.99,
+            "profile": "FP32"
+          },
+          "selected_budget": {
+            "horizon": 3,
+            "candidates": 16,
+            "iterations": 1,
+            "noise_std": 0.35,
+            "temperature": 1.0,
+            "discount": 0.99,
+            "profile": "FP32"
+          },
+          "estimated_gaps_m": [
+            [
+              -6.909158400958404e-07,
+              -6.155023584142327e-07,
+              3.601296339184046e-05
+            ]
+          ],
+          "visually_estimated_xy_distance_m": [
+            6.953926640562713e-05
+          ]
+        }
+      }
+    },
+    {
+      "frame": 62,
+      "action_max_difference": 0.0,
+      "sequence_max_difference": 0.0,
+      "feasibility_equal": true,
+      "iterations": [
+        {
+          "proposals_identical": true,
+          "scores_close": true,
+          "score_max_absolute_difference": 0.0,
+          "best_sample_equal": true,
+          "ranking_identical": true
+        }
+      ],
+      "passed": true,
+      "reference_timing": {
+        "policy_ms": 27700.1093509607,
+        "observe_ms": 84.0656110085547,
+        "planning_ms": 27616.043739952147,
+        "first_in_episode": false,
+        "batch": 1,
+        "scope": "CUDA-synchronized permitted GPU-ready input to GPU-ready learned-MPPI action; excludes bridge/sim/storage/H2D",
+        "budget": {
+          "horizon": 5,
+          "candidates": 16,
+          "iterations": 1,
+          "noise_std": 0.35,
+          "temperature": 1.0,
+          "discount": 0.99,
+          "profile": "FP32"
+        },
+        "device": "cuda:0",
+        "deadline_ms": 100,
+        "deadline_missed": true,
+        "call_succeeded": true,
+        "development_only": true,
+        "first_only_declared_stationary_reset_prior": false,
+        "later_missing_velocity_zero_filled": false,
+        "executor_agreement_preflight_included": false,
+        "nominal_budget": {
+          "horizon": 5,
+          "candidates": 16,
+          "iterations": 1,
+          "noise_std": 0.35,
+          "temperature": 1.0,
+          "discount": 0.99,
+          "profile": "FP32"
+        },
+        "budget_allocation": {
+          "schema": "qawm-public-belief-development-budget-v140",
+          "settings": {
+            "default_horizon": 5,
+            "transport_horizon": 3,
+            "minimum_lift_m": 5e-06,
+            "maximum_finger_gap_m": 2e-06,
+            "minimum_target_distance_m": 2.5e-05
+          },
+          "source_sha256": "60a78ef5e5d976f29268f02b4236de2716380f6524f2c691260c5d36075f5e1d",
+          "learned_or_PPO_allocator": false,
+          "all_NN_and_physical_modules_retained": true,
+          "task_actions_or_candidates_overridden": false,
+          "hidden_simulator_input": false,
+          "common_all_float_ablation_and_precision_profiles": true,
+          "selected_horizon": 5,
+          "nominal_budget": {
+            "horizon": 5,
+            "candidates": 16,
+            "iterations": 1,
+            "noise_std": 0.35,
+            "temperature": 1.0,
+            "discount": 0.99,
+            "profile": "FP32"
+          },
+          "selected_budget": {
+            "horizon": 5,
+            "candidates": 16,
+            "iterations": 1,
+            "noise_std": 0.35,
+            "temperature": 1.0,
+            "discount": 0.99,
+            "profile": "FP32"
+          },
+          "estimated_gaps_m": [
+            [
+              -1.1157644621562213e-06,
+              -3.22055711876601e-07,
+              6.160969496704638e-05
+            ]
+          ],
+          "visually_estimated_xy_distance_m": [
+            2.2916160560271237e-06
+          ]
+        }
+      },
+      "candidate_timing": {
+        "policy_ms": 27212.78792497469,
+        "observe_ms": 62.46273795841262,
+        "planning_ms": 27150.32518701628,
+        "first_in_episode": false,
+        "batch": 1,
+        "scope": "CUDA-synchronized permitted GPU-ready input to GPU-ready learned-MPPI action; excludes bridge/sim/storage/H2D",
+        "budget": {
+          "horizon": 5,
+          "candidates": 16,
+          "iterations": 1,
+          "noise_std": 0.35,
+          "temperature": 1.0,
+          "discount": 0.99,
+          "profile": "FP32"
+        },
+        "device": "cuda:0",
+        "deadline_ms": 100,
+        "deadline_missed": true,
+        "call_succeeded": true,
+        "development_only": true,
+        "first_only_declared_stationary_reset_prior": false,
+        "later_missing_velocity_zero_filled": false,
+        "executor_agreement_preflight_included": false,
+        "nominal_budget": {
+          "horizon": 5,
+          "candidates": 16,
+          "iterations": 1,
+          "noise_std": 0.35,
+          "temperature": 1.0,
+          "discount": 0.99,
+          "profile": "FP32"
+        },
+        "budget_allocation": {
+          "schema": "qawm-public-belief-development-budget-v140",
+          "settings": {
+            "default_horizon": 5,
+            "transport_horizon": 3,
+            "minimum_lift_m": 5e-06,
+            "maximum_finger_gap_m": 2e-06,
+            "minimum_target_distance_m": 2.5e-05
+          },
+          "source_sha256": "60a78ef5e5d976f29268f02b4236de2716380f6524f2c691260c5d36075f5e1d",
+          "learned_or_PPO_allocator": false,
+          "all_NN_and_physical_modules_retained": true,
+          "task_actions_or_candidates_overridden": false,
+          "hidden_simulator_input": false,
+          "common_all_float_ablation_and_precision_profiles": true,
+          "selected_horizon": 5,
+          "nominal_budget": {
+            "horizon": 5,
+            "candidates": 16,
+            "iterations": 1,
+            "noise_std": 0.35,
+            "temperature": 1.0,
+            "discount": 0.99,
+            "profile": "FP32"
+          },
+          "selected_budget": {
+            "horizon": 5,
+            "candidates": 16,
+            "iterations": 1,
+            "noise_std": 0.35,
+            "temperature": 1.0,
+            "discount": 0.99,
+            "profile": "FP32"
+          },
+          "estimated_gaps_m": [
+            [
+              -1.1157644621562213e-06,
+              -3.22055711876601e-07,
+              6.160969496704638e-05
+            ]
+          ],
+          "visually_estimated_xy_distance_m": [
+            2.2916160560271237e-06
+          ]
+        }
+      }
+    }
+  ],
+  "reference_neural_state_unchanged": true,
+  "candidate_neural_state_unchanged": true,
+  "executed_actions": 0,
+  "Isaac_started": false,
+  "native_deployed": false,
+  "formal_SR": null,
+  "scope": "Three prerecorded development histories, reset sampler; first call includes reference calibration. No formal latency or closed-loop SR claim"
+}

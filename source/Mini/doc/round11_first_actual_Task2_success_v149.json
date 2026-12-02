@@ -1,0 +1,124 @@
+{
+  "schema": "qawm-first-actual-complete-Task2-success-v149",
+  "local_time": "2026-11-03T17:10:30.507403+08:00",
+  "episode_seed": 2026112101,
+  "split": "development",
+  "actual_complete_success": true,
+  "formal_SR": null,
+  "architecture_simplified": false,
+  "frozen_dataset_episodes": 10,
+  "checkpoint_sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082",
+  "package": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-resilient-transport-v147",
+    "sha256": "7acd4be02dfeb95a45077ddfc33a7cec5fa3f68b85455ff87888cc67ca76780c"
+  },
+  "task_controls": 94,
+  "observation_controls": 10,
+  "total_controls": 104,
+  "primary_endpoint": {
+    "success": true,
+    "complete": true,
+    "protocol": {
+      "control_hz": 10,
+      "decisions": 300,
+      "stable_steps": 10,
+      "xy_tolerance_m": 1e-05,
+      "max_window_drift_m": 2e-06,
+      "support_gap_tolerance_m": 5e-07,
+      "penetration_tolerance_m": 1e-07,
+      "speed_tolerance_m_s": 2e-06,
+      "angular_speed_tolerance_rad_s": 0.05,
+      "tool_clearance_m": 2e-05,
+      "lift_threshold_m": 2e-05,
+      "require_lift": true,
+      "metric_version": "cube-lift-place-v2-xy10um-primary-v124"
+    },
+    "scope": "Independent diagnostic scoring after public completion and exactly1s natural-physics observation",
+    "metric_version": "cube-lift-place-v2-xy10um-primary-v124",
+    "peak_lift_m": 6.504703196696937e-05,
+    "stages": {
+      "lifted": true,
+      "reached_target": true,
+      "tool_withdrawn": true,
+      "stable_placement": true
+    },
+    "final_xy_error_m": 4.3351475016966e-06,
+    "final_support_gap_m": -6.465266794763243e-11,
+    "last_window_drift_m": 3.751665644813329e-12,
+    "stable_window_seconds": 1.0,
+    "cube_half_side_m": 2.4999999999999998e-05,
+    "actual_controls": 104,
+    "task_controls": 94,
+    "observation_controls": 10,
+    "termination_protocol": "public-completion-fixed1s-v126"
+  },
+  "secondary_endpoint": {
+    "success": true,
+    "complete": true,
+    "protocol": {
+      "control_hz": 10,
+      "decisions": 300,
+      "stable_steps": 10,
+      "xy_tolerance_m": 5e-06,
+      "max_window_drift_m": 2e-06,
+      "support_gap_tolerance_m": 5e-07,
+      "penetration_tolerance_m": 1e-07,
+      "speed_tolerance_m_s": 2e-06,
+      "angular_speed_tolerance_rad_s": 0.05,
+      "tool_clearance_m": 2e-05,
+      "lift_threshold_m": 2e-05,
+      "require_lift": true,
+      "metric_version": "cube-lift-place-v2-xy5um-secondary-v124"
+    },
+    "scope": "Independent diagnostic scoring after public completion and exactly1s natural-physics observation",
+    "metric_version": "cube-lift-place-v2-xy5um-secondary-v124",
+    "peak_lift_m": 6.504703196696937e-05,
+    "stages": {
+      "lifted": true,
+      "reached_target": true,
+      "tool_withdrawn": true,
+      "stable_placement": true
+    },
+    "final_xy_error_m": 4.3351475016966e-06,
+    "final_support_gap_m": -6.465266794763243e-11,
+    "last_window_drift_m": 3.751665644813329e-12,
+    "stable_window_seconds": 1.0,
+    "cube_half_side_m": 2.4999999999999998e-05,
+    "actual_controls": 104,
+    "task_controls": 94,
+    "observation_controls": 10,
+    "termination_protocol": "public-completion-fixed1s-v126"
+  },
+  "steady_planning_mean_s": 28.541155862355023,
+  "steady_planning_p95_s": 69.33202381779552,
+  "timing_scope": "Fixed10 paireddevelopment; synchronized full learned observation+MPPI, excludes bridge/physics/storage",
+  "videos": [
+    {
+      "path": "C:\\Users\\\u5434\u5bb6\u8c6a\\Documents\\ChatGPT\\\u6b63\u5728\u8fdb\u884c\u7684\u79d1\u7814\u9879\u76ee\\outputs\\qawm-contact-paper-cvpr2026\\round11\\task2-success-model-videos-current\\M0-resilient-transport-v147-development-H10\\seed2026112101\\dualRGB_GRU_contact_graph.mp4",
+      "bytes": 6830091,
+      "sha256": "b1bf64cd465c4b884bb7971436351e2627ce436c60cebe980735a0439ba60052"
+    },
+    {
+      "path": "C:\\Users\\\u5434\u5bb6\u8c6a\\Documents\\ChatGPT\\\u6b63\u5728\u8fdb\u884c\u7684\u79d1\u7814\u9879\u76ee\\outputs\\qawm-contact-paper-cvpr2026\\round11\\task2-success-model-videos-current\\M0-resilient-transport-v147-development-H10\\seed2026112101\\candidate_trajectories_world_model.mp4",
+      "bytes": 34011658,
+      "sha256": "378c467faa203f83d9fc9f6eb5a3461e3539fbeb796137503cf976b928c6de44"
+    },
+    {
+      "path": "C:\\Users\\\u5434\u5bb6\u8c6a\\Documents\\ChatGPT\\\u6b63\u5728\u8fdb\u884c\u7684\u79d1\u7814\u9879\u76ee\\outputs\\qawm-contact-paper-cvpr2026\\round11\\task2-success-model-videos-current\\M0-resilient-transport-v147-development-H10\\seed2026112101\\VIDEO_READY.json",
+      "bytes": 3382,
+      "sha256": "3a1c5a21ba084ecb522304ab922823c3f9112d395880e050e37fcad3eaa1dcbb"
+    }
+  ],
+  "server_and_local_video_SHA_verified": true,
+  "video_frame_decoding_verified": true,
+  "QAT_actual_updates": {
+    "ordinary": 107,
+    "contact": 107
+  },
+  "next_development_seed": 2026112102,
+  "next_development_seed_verified_controls": 6,
+  "formal_test_publisher_waits_second_development": true,
+  "pressure_fusion_v148_queued_not_deployed": true,
+  "silhouette_monitor_v151_public_only_replay_first_trigger83_not_deployed": true,
+  "NN_weights_and_native_endpoint_unchanged": true
+}

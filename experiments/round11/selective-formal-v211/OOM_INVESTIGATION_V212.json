@@ -1,0 +1,228 @@
+{
+  "schema": "qawm-selective-CUDA-capture-OOM-investigation-v212",
+  "date": "2026-11-04T14:16:21.530579+08:00",
+  "scope": "Read-only inspection of immutable failed trials, actual bound runtime sources, current NVML/cgroup counters; no active source or training changes",
+  "confirmed": {
+    "trials": [
+      {
+        "seed": 2026114601,
+        "executed_controls": 40,
+        "outcome": "planning_or_perception_failure",
+        "error": "RuntimeError('CUDA error: out of memory\\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\\nCompile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.\\n')",
+        "failure_location": "cuda_graph_kernel.CapturedContactKernel.__call__ -> torch.cuda.graph -> capture_end",
+        "fine_batch_sizes": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "memory": {
+          "peak_allocated_GPU_bytes": 374773760,
+          "peak_reserved_GPU_bytes": 893386752,
+          "resident_parameter_bytes": null,
+          "inference_backend": "cudagraph"
+        },
+        "normal_graph_signatures": [
+          "(True, 16, 0.002, False, 'torch.float32')",
+          "(True, 1, 0.002, False, 'torch.float32')",
+          "(False, 1, 0.002, False, 'torch.float64')",
+          "(True, 1, 0.0005, False, 'torch.float32')",
+          "(False, 1, 0.0005, False, 'torch.float64')",
+          "(True, 3, 0.0005, False, 'torch.float32')",
+          "(True, 2, 0.0005, False, 'torch.float32')",
+          "(False, 2, 0.002, False, 'torch.float64')",
+          "(True, 4, 0.0005, False, 'torch.float32')"
+        ]
+      },
+      {
+        "seed": 2026114602,
+        "executed_controls": 34,
+        "outcome": "planning_or_perception_failure",
+        "error": "RuntimeError('CUDA error: out of memory\\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\\nCompile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.\\n')",
+        "failure_location": "cuda_graph_kernel.CapturedContactKernel.__call__ -> torch.cuda.graph -> capture_end",
+        "fine_batch_sizes": [
+          1,
+          2,
+          5
+        ],
+        "memory": {
+          "peak_allocated_GPU_bytes": 327805952,
+          "peak_reserved_GPU_bytes": 868220928,
+          "resident_parameter_bytes": null,
+          "inference_backend": "cudagraph"
+        },
+        "normal_graph_signatures": [
+          "(True, 16, 0.002, False, 'torch.float32')",
+          "(True, 1, 0.002, False, 'torch.float32')",
+          "(False, 1, 0.002, False, 'torch.float64')",
+          "(True, 1, 0.0005, False, 'torch.float32')",
+          "(False, 1, 0.0005, False, 'torch.float64')",
+          "(True, 5, 0.0005, False, 'torch.float32')",
+          "(True, 2, 0.0005, False, 'torch.float32')"
+        ]
+      }
+    ],
+    "parameters": 1098888,
+    "weight_bytes": 4395552,
+    "OOM_is_at_graph_capture_end_not_an_NN_weight_allocation": true,
+    "cgroup": {
+      "memory.limit_in_bytes": "68719476736",
+      "memory.usage_in_bytes": "62376218624",
+      "memory.max_usage_in_bytes": "68718714880",
+      "memory.failcnt": "3",
+      "memory.oom_control": "oom_kill_disable 0\nunder_oom 0",
+      "memory.stat": {
+        "cache": "47766540288",
+        "rss": "13425143808",
+        "rss_huge": "1841299456",
+        "mapped_file": "3893952512",
+        "unevictable": "0",
+        "hierarchical_memory_limit": "68719476736",
+        "total_cache": "47766540288",
+        "total_rss": "13425143808",
+        "total_mapped_file": "3893952512",
+        "total_unevictable": "0"
+      },
+      "largest_processes": [
+        {
+          "pid": 33971,
+          "ppid": 48517,
+          "name": "python",
+          "rss_kB": 17509956,
+          "hwm_kB": 17509956
+        },
+        {
+          "pid": 52856,
+          "ppid": 1,
+          "name": "python",
+          "rss_kB": 609408,
+          "hwm_kB": 621360
+        },
+        {
+          "pid": 20,
+          "ppid": 7,
+          "name": "monitor-occupy.",
+          "rss_kB": 26464,
+          "hwm_kB": 27444
+        },
+        {
+          "pid": 48517,
+          "ppid": 1,
+          "name": "python",
+          "rss_kB": 24948,
+          "hwm_kB": 25784
+        },
+        {
+          "pid": 34558,
+          "ppid": 34556,
+          "name": "python3",
+          "rss_kB": 9944,
+          "hwm_kB": 9944
+        },
+        {
+          "pid": 33872,
+          "ppid": 36,
+          "name": "sshd",
+          "rss_kB": 7528,
+          "hwm_kB": 7528
+        },
+        {
+          "pid": 34556,
+          "ppid": 36,
+          "name": "sshd",
+          "rss_kB": 7360,
+          "hwm_kB": 7360
+        },
+        {
+          "pid": 33874,
+          "ppid": 33872,
+          "name": "sftp-server",
+          "rss_kB": 4256,
+          "hwm_kB": 4276
+        },
+        {
+          "pid": 36,
+          "ppid": 19,
+          "name": "sshd",
+          "rss_kB": 4136,
+          "hwm_kB": 7212
+        },
+        {
+          "pid": 7,
+          "ppid": 1,
+          "name": "startup.sh",
+          "rss_kB": 1288,
+          "hwm_kB": 3212
+        },
+        {
+          "pid": 19,
+          "ppid": 7,
+          "name": "ssh-start-chpas",
+          "rss_kB": 1288,
+          "hwm_kB": 3212
+        },
+        {
+          "pid": 1,
+          "ppid": 0,
+          "name": "tini",
+          "rss_kB": 72,
+          "hwm_kB": 72
+        }
+      ]
+    },
+    "current_device_and_process_sample": {
+      "active": {
+        "phase": "learned_model_closed_loop_running",
+        "seed": 2026114603,
+        "worker_pid": 33971
+      },
+      "GPU": "2026/11/04 14:10:34.905, 9791 MiB, 14426 MiB, 1 %\n",
+      "system_memory": {
+        "MemTotal": "924400868 kB",
+        "MemAvailable": "887225556 kB",
+        "SwapTotal": "0 kB",
+        "SwapFree": "0 kB"
+      },
+      "process_memory": {
+        "VmPeak": "150250352 kB",
+        "VmSize": "150250352 kB",
+        "VmLck": "0 kB",
+        "VmHWM": "17498816 kB",
+        "VmRSS": "17498816 kB"
+      },
+      "process_limits": [
+        "Max data size             unlimited            unlimited            bytes     ",
+        "Max locked memory         65536                65536                bytes     ",
+        "Max address space         unlimited            unlimited            bytes     "
+      ],
+      "cgroup": "11:memory:/kubepods/burstable/pod8e9d2bde-2b64-4725-a000-7b958fb773c0/be2dc5fa7a412ae171d1942d48f0e913dae567d589954509b134b81c4b9484b4\n10:net_cls,net_prio:/kubepods/burstable/pod8e9d2bde-2b64-4725-a000-7b958fb773c0/be2dc5fa7a412ae171d1942d48f0e913dae567d589954509b134b81c4b9484b4\n9:freezer:/kubepods/burstable/pod8e9d2bde-2b64-4725-a000-7b958fb773c0/be2dc5fa7a412ae171d1942d48f0e913dae567d589954509b134b81c4b9484b4\n8:pids:/kubepods/burstable/pod8e9d2bde-2b64-4725-a000-7b958fb773c0/be2dc5fa7a412ae171d1942d48f0e913dae567d589954509b134b81c4b9484b4\n7:devices:/kubepods/burstable/pod8e9d2bde-2b64-4725-a000-7b958fb773c0/be2dc5fa7a412ae171d1942d48f0e913dae567d589954509b134b81c4b9484b4\n6:hugetlb:/kubepods/burstable/pod8e9d2bde-2b64-4725-a000-7b958fb773c0/be2dc5fa7a412ae171d1942d48f0e913dae567d589954509b134b81c4b9484b4\n5:cpuset:/kubepods/burstable/pod8e9d2bde-2b64-4725-a000-7b958fb773c0/be2dc5fa7a412ae171d1942d48f0e913dae567d589954509b134b81c4b9484b4\n4:perf_event:/kubepods/burstable/pod8e9d2bde-2b64-4725-a000-7b958fb773c0/be2dc5fa7a412ae171d1942d48f0e913dae567d589954509b134b81c4b9484b4\n3:cpu,cpuacct:/kubepods/burstable/pod8e9d2bde-2b64-4725-a000-7b958fb773c0/be2dc5fa7a412ae171d1942d48f0e913dae567d589954509b134b81c4b9484b4\n2:blkio:/kubepods/burstable/pod8e9d2bde-2b64-4725-a000-7b958fb773c0/be2dc5fa7a412ae171d1942d48f0e913dae567d589954509b134b81c4b9484b4\n1:name=systemd:/kubepods/burstable/pod8e9d2bde-2b64-4725-a000-7b958fb773c0/be2dc5fa7a412ae171d1942d48f0e913dae567d589954509b134b81c4b9484b4\n",
+      "/sys/fs/cgroup/memory/memory.limit_in_bytes": "68719476736",
+      "/sys/fs/cgroup/memory/memory.usage_in_bytes": "62356545536",
+      "/sys/fs/cgroup/memory/memory.failcnt": "3"
+    },
+    "caches_have_per_object_shape_counts_not_a_shared_byte_budget": true,
+    "CapturedContactKernel_default_shape_cap": 8,
+    "normal_projection_per_signature_entries_retained": true
+  },
+  "hypothesis": "Changing failed-row batch sizes creates additional contact/repair/normal/geometry CUDA graph variants. Persistent graph resources plus container host-memory pressure are leading suspects. Exact driver/device/host allocation responsible is not yet isolated.",
+  "limitations": [
+    "No device-wide NVML or driver graph-memory snapshot exists at the first two OOM instants",
+    "PyTorch allocator peaks do not cover all CUDA/Isaac allocations",
+    "Cgroup failcnt and max_usage are historical counters; temporal causality with capture failures is not yet proven",
+    "About44.5GiB of current container accounting is file cache and is at least partly reclaimable; do not treat all cache as an unreclaimable leak"
+  ],
+  "correction": "Previous use of GPU VRAM exhaustion as a definite interpretation of generic CUDA OOM was too strong. Report CUDA graph-capture allocation failure until isolated.",
+  "validation_gap": "Prediction agreement checks and short fixed-batch replays did not cover enough dynamic CUDA graph shapes or long resource stability under the24GB native deployment. The new engine was requested by user, but the missing resource coverage remains an implementation verification gap.",
+  "proposed_fix": [
+    "Version an executor with a shared graph-memory/shape budget and bounded ownership",
+    "Use the same complete contact equations eagerly for uncommon fine-batch signatures instead of recording another graph",
+    "Retain full architecture, frozen weights, physical constraints, candidate validity and endpoint",
+    "Validate on existing development inputs with device-wide and host-memory samples before publishing another immutable runtime"
+  ],
+  "current_evaluation_unchanged": true,
+  "training_QAT_still_paused": true,
+  "official_sources": [
+    "https://docs.pytorch.org/docs/2.7/notes/cuda.html#graph-memory-management",
+    "https://docs.pytorch.org/docs/2.7/torch_cuda_memory.html"
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "epoch": 1793644357.3416107,
+  "checkpoint": {
+    "path": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/fit/paired-resume.pt",
+    "sha256": "7bd82ab788f611e07ebca93b25f47a4a1b48416c0d48ca9c77ae973b4d94160e"
+  },
+  "keys": [
+    "qat_training_protocol",
+    "models",
+    "optimizers",
+    "pending_gradients",
+    "resume"
+  ],
+  "actual_paired_commits": 1,
+  "profile_counts": {
+    "ordinary": {
+      "FP16": 1,
+      "W8A8": 1
+    },
+    "contact": {
+      "FP16": 1,
+      "W8A8": 1
+    }
+  },
+  "counters": {
+    "ordinary": {
+      "optimizer_steps": 5669,
+      "world_optimizer_steps": 620,
+      "perception_optimizer_steps": 5048,
+      "qat_optimizer_steps": 1
+    },
+    "contact": {
+      "optimizer_steps": 5669,
+      "world_optimizer_steps": 620,
+      "perception_optimizer_steps": 5048,
+      "qat_optimizer_steps": 1
+    }
+  },
+  "rank_support": {
+    "ordinary": {
+      "optimizer_updates_with_rank_pairs": 0,
+      "trained_pairs_seen": 0,
+      "optimizer_updates_with_nonzero_rank_gradient": 0
+    },
+    "contact": {
+      "optimizer_updates_with_rank_pairs": 1,
+      "trained_pairs_seen": 46,
+      "optimizer_updates_with_nonzero_rank_gradient": 1
+    }
+  },
+  "mechanism_counts": {
+    "ordinary": {
+      "physics_valid_windows": 8,
+      "physics_valid_controls": 8,
+      "finger_near_offsets": 6,
+      "event_positive": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "event_negative": [
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "event_unknown": [
+        [
+          6,
+          6,
+          6
+        ],
+        [
+          6,
+          6,
+          6
+        ],
+        [
+          8,
+          8,
+          8
+        ]
+      ]
+    },
+    "contact": {
+      "physics_valid_windows": 8,
+      "physics_valid_controls": 8,
+      "finger_near_offsets": 6,
+      "event_positive": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "event_negative": [
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "event_unknown": [
+        [
+          6,
+          6,
+          6
+        ],
+        [
+          6,
+          6,
+          6
+        ],
+        [
+          8,
+          8,
+          8
+        ]
+      ]
+    }
+  },
+  "effective_batch": 4,
+  "microbatch": 4,
+  "teacher_sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082",
+  "actual_training_source_sha256": "c3a806c0637283d73101d6d76fcbd63277434f9f235abe63667396dbfcd14ee7",
+  "registered_fixed10_study": true,
+  "formal_success_rate": null,
+  "CUDA_started": false
+}

@@ -1,0 +1,124 @@
+{
+  "schema": "qawm-native-CPU-relocation-progress-v1",
+  "recorded_at": "2026-11-02T08:03:22.452119+08:00",
+  "actual_primary_training_counts": {
+    "M0": {
+      "grounding": 5000,
+      "H1": 100,
+      "H5": 100,
+      "H10": 29
+    },
+    "A2": {
+      "grounding": 5000,
+      "H1": 100,
+      "H5": 100,
+      "H10": 37
+    }
+  },
+  "native_A2": {
+    "scope": "development_diagnostic_execution",
+    "phase": "full_learned_policy_running",
+    "PID": 10277,
+    "SDK_started": true,
+    "executed_controls": 3,
+    "formal_SR": null,
+    "formal_qualification": false,
+    "optimizer_updates": 0,
+    "plan_sha256": "1b6b36cdae3d3f8988b3cc995ca2ccc68a7ad6a45c7d1c34b2211d287dcd8256",
+    "episode_seed": 202610902,
+    "updated_epoch": 1793577677.14045,
+    "SDK_start_requested": true,
+    "started_policy_call": 3,
+    "policy_call_started_epoch": 1793577677.1404486,
+    "started_control": 3
+  },
+  "native_A2_executor": {
+    "phase": "accepted",
+    "reference_wall_s": 165.93029198099975,
+    "accelerated_wall_s": 111.59948747599265,
+    "max_action_difference": 0.0
+  },
+  "mirror": {
+    "phase": "frozen_training_mirror_and_real_seed_checkpoints_verified",
+    "file_count": 281,
+    "bytes": 376412959,
+    "source_paths_unchanged": true,
+    "GPU_jobs_started": 0,
+    "optimizer_updates": 0,
+    "epoch": 1793577591.5362613
+  },
+  "CPU_owner": {
+    "phase": "awaiting_idle_native_GPU_lease_and_CPU_capacity",
+    "pid": 13684,
+    "GPU_jobs_started": 0,
+    "formal_Task2_SR": null,
+    "epoch": 1793577792.410815,
+    "actual_CPU_quota_cores": 20.0,
+    "worker_slots": 4,
+    "actual_completed_teacher_has_priority": false,
+    "completed": []
+  },
+  "CPU_patch_equivalence": null,
+  "native_seed_statuses": {
+    "M0-seed1": {
+      "phase": "failed",
+      "pid": 521128,
+      "phase_updates": {
+        "grounding": 114,
+        "H1": 0,
+        "H5": 0,
+        "H10": 0
+      },
+      "complete": false,
+      "error": "KeyboardInterrupt()"
+    },
+    "M0-seed2": {
+      "phase": "failed",
+      "pid": 521130,
+      "phase_updates": {
+        "grounding": 105,
+        "H1": 0,
+        "H5": 0,
+        "H10": 0
+      },
+      "complete": false,
+      "error": "KeyboardInterrupt()"
+    },
+    "A2-seed1": {
+      "phase": "failed",
+      "pid": 521129,
+      "phase_updates": {
+        "grounding": 99,
+        "H1": 0,
+        "H5": 0,
+        "H10": 0
+      },
+      "complete": false,
+      "error": "KeyboardInterrupt()"
+    },
+    "A2-seed2": {
+      "phase": "failed",
+      "pid": 521131,
+      "phase_updates": {
+        "grounding": 108,
+        "H1": 0,
+        "H5": 0,
+        "H10": 0
+      },
+      "complete": false,
+      "error": "KeyboardInterrupt()"
+    }
+  },
+  "source_reference_engineering_optimizer_steps": 1,
+  "formal_QAT_updates": {
+    "ordinary": 0,
+    "contact": 0
+  },
+  "formal_Task2_SR": null,
+  "CPU_bridge": {
+    "pid": 13684,
+    "root": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/native-CPU-grounding-offload-v1",
+    "GPU_jobs_started": 0,
+    "local_checkpoint_return_owner_pid": 32104
+  }
+}

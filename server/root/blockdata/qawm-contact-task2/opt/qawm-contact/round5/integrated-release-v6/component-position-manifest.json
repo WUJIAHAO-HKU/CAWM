@@ -1,0 +1,14 @@
+{
+  "schema": "qawm-continuous-position-FK-original-v2",
+  "files": {
+    "continuous_position.py": "28678d96b3350ae1fc663a631b7baf86e71d44394fd57d4fd65081ebe9b5de69",
+    "small_position_qp.py": "e53186a3bdaa30fff4a78fcce8ff63563b8940c788f7398e77b51d64812a2c5b"
+  },
+  "baseline_position_sha256": "0b5d058f38e2adc2bde9d26fffb601254fa03b2fc4af71f3819cf77c5224e846",
+  "delta": "Rebuildtipsfromabsolute hand/R/q/declaredanchors at actuator/projection; worldyaw from observationanchor, not200 accumulatedmatrixproducts",
+  "physical_bounds_or_metric_changed": false,
+  "kinematic_tolerance_m": 2e-08,
+  "maximum_joint_speed_m_s": 5e-05,
+  "QP_math_changed": false,
+  "actual_optimizer_updates": 0
+}

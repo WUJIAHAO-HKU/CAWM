@@ -1,0 +1,134 @@
+{
+  "schema": "qawm-b2-fixed-sensor-contract-v1",
+  "view_order": [
+    "fixed_detail",
+    "wrist"
+  ],
+  "rgb_dtype": "uint8",
+  "rgb_shape_per_frame": [
+    2,
+    3,
+    512,
+    512
+  ],
+  "camera_pose_convention": "camera_to_world optical ROS +Z forward +X right +Y down; SI meters",
+  "wrist": {
+    "mount_frame": "actual observed hand rigid frame",
+    "eye_hand_xy_m": [
+      0.000375,
+      0.0
+    ],
+    "eye_z_relative_to_declared_tip_m": -0.0012,
+    "look_hand_xy_m": [
+      7.5e-05,
+      0.0
+    ],
+    "look_z_relative_to_declared_tip_m": 2.5e-05,
+    "declared_tip_hand_z_m": 0.0033237484999999994,
+    "eye_hand_m": [
+      0.000375,
+      0.0,
+      0.0021237484999999997
+    ],
+    "look_hand_m": [
+      7.5e-05,
+      0.0,
+      0.0033487484999999997
+    ],
+    "rotation_hand_from_optical": [
+      [
+        0.9712973116319725,
+        0.0,
+        -0.23786872937925857
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.2378687293792586,
+        -0.0,
+        0.9712973116319724
+      ]
+    ],
+    "intrinsic": [
+      [
+        2560.0,
+        0.0,
+        256.0
+      ],
+      [
+        0.0,
+        2560.0,
+        256.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "focal_length_mm": 24.0,
+    "horizontal_aperture_mm": 4.8,
+    "pose_rule": "T_world_optical=T_world_hand@T_hand_optical; fixed hand roll; no object tracking"
+  },
+  "fixed_detail": {
+    "same_as_original_fixed_global": true,
+    "intrinsic": [
+      [
+        1638.4000244140625,
+        0.0,
+        256.0
+      ],
+      [
+        0.0,
+        1638.4000244140625,
+        256.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "reference_camera_to_world": [
+      [
+        0.8262273669242859,
+        0.2764940857887268,
+        -0.49081501364707947,
+        0.005412744358181953
+      ],
+      [
+        0.5633367896080017,
+        -0.40552476048469543,
+        0.7198619842529297,
+        -0.002199999988079071
+      ],
+      [
+        -4.868039482630593e-08,
+        -0.871263861656189,
+        -0.4908149540424347,
+        0.0017427770653739572
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "pose_rule": "original fixed calibration from declared support/source, never object tracking"
+  },
+  "physical_parent_full_condition_sha256": "247a648b91f4dc996fe5c2361917bfa59179070e3f69253f70b2c4ae16254116",
+  "reference_preview_source_sha256": "7fb3ff2f847af5cc5785d88569b57ea63fae8c48a2dd7e80df8780c314507aa3",
+  "reference_camera_profile_sha256": "cc068ff50cbe95659385577b891aef216badfd2ebc2052ddbce9d7cd743c6f2e",
+  "reference_B2_png_sha256": "8ea5066aefcb93ae8d451a8287d68f23c3ceb24468e13c2f072048770764e877",
+  "reference_global_png_sha256": "9b013d1cd842214630de1625cadeb4312bcdf5b270e56bf9b1e42d809931f288",
+  "AI_generated": false,
+  "post_crop": false,
+  "model_inputs_include_true_object_pose": false,
+  "test_split_changed": false,
+  "unchanged_camera_geometry_from_contract_sha256": "7142e70e8bf69529ef11b7c708c4fe40c1115b7474b3f55a34b15708816502db",
+  "camera_geometry_unchanged_from_4000Hz_sensor_sha256": "811451fbedd45e7bd0e49bbeeca362aa9744ab5f6a5ff65c375c5881e1a6a194"
+}

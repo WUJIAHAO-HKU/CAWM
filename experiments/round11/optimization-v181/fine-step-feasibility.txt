@@ -1,0 +1,80 @@
+{"checkpoint": "H1_200", "window": "spike189", "loss": null, "motion": null, "elapsed_s": 42.646027624607086, "rejected": "requested_full_physical_horizon_failed"}
+
+STATS [[True, True, True, False]]
+{"last_integrated_physics_audit": {"feasible": [true, true, true, false], "baseline": [true, true, true, true], "position": [true, true, true, false], "residual": [true, true, true, true]}, "last_position_audit": {"feasible": [true, true, true, false], "qp_feasible": [true, true, true, false], "maximum_violation_m": [9.822542779147625e-11, 9.822542779147625e-11, 9.822542779147625e-11, 7.456055755028501e-07], "maximum_qp_violation_m": [1.6940658517128966e-25, 2.5410987159395866e-25, 8.470329258564483e-26, 7.456055755028501e-07], "joint_bound_violation_m": [0.0, 0.0, 0.0, 0.0], "q_correction_m": [[0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0]], "total_q_travel_m": [[0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0]], "total_q_speed_m_s": [[0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [0.0, 0.0]], "total_tip_travel_m": [[[0.0, 0.0, 2.0023435354232788e-08], [0.0, 0.0, 2.0023435354232788e-08]], [[9.313225746154785e-10, 1.4006218407303095e-10, -4.0046870708465576e-08], [9.313225746154785e-10, 1.4006218407303095e-10, -4.0046870708465576e-08]], [[0.0, 0.0, 2.0023435354232788e-08], [0.0, 0.0, 2.0023435354232788e-08]], [[0.0, 0.0, 0.0], [0.0, 0.0, 0.0]]], "object_correction_m": [[0.0, 0.0, 0.0], [0.0, 2.345785787838395e-10, 0.0], [0.0, 1.1641532182693481e-10, 0.0], [0.0, 0.0, 0.0]], "kinematic_error_m": [1.031456364763983e-09, 2.9803509660197847e-10, 1.3660610420629382e-09, 1.1747535166861667e-09], "active_constraints": [[false, false, false, false, false], [true, false, false, false, false], [true, false, false, false, false], [false, false, false, false, false]], "floor_initial_repair_m": [0.0, 0.0, 0.0, 0.0], "maximum_floor_repair_m": [0.0, 0.0, 0.0, 8.731149137020111e-11], "maximum_object_correction_m": [1.0148977214186061e-09, 2.8596436330019515e-10, 1.3518224317721206e-09, 9.436331538381637e-07], "maximum_q_correction_m": [[0.0, 0.0], [0.0, 0.0], [0.0, 0.0], [1.4551915228366852e-11, 1.4551915228366852e-11]], "projection_calls": [400, 400, 400, 400], "maximum_absolute_q_speed_m_s": [[0.0, 0.0], [4.3655742132386877e-08, 4.3655742132386877e-08], [1.0550137830023232e-07, 1.0550137830023232e-07], [2.9103828680376864e-08, 2.9103828680376864e-08]]}, "last_load_aware_residual_audit": {"valid": [true, true, true, true], "baseline_cone_feasible": [true, true, true, true], "baseline_cone_invalid_contacts": [0, 0, 0, 0], "normal_projection_valid": [true, true, true, true], "normal_margin_min_m_s": [-1.7801939122819022e-07, -1.7800383034227707e-07, -1.79664340294039e-07, -3.0175215215422213e-07], "normal_margin_numerical_bound_m_s": [6.011850928189233e-06, 5.286403393256478e-06, 7.634971552761272e-06, 4.796870598511305e-06], "final_cone_violation_per_mass": [0.0, 0.0, 0.0, 0.0], "motor_force_n": [2.999999892949745e-08, 2.999999892949745e-08, 2.999999892949745e-08, 2.999999892949745e-08], "normal_reaction_force_n": [3.021194316943365e-08, 3.0261933403608055e-08, 3.014276828139373e-08, 3.061048658992149e-08], "positive_extra_work_j": [2.9335338423146578e-21, 2.9363829302252774e-21, 2.9489572468367555e-21, 2.5398293133930882e-20], "extra_work_upper_bound_j": [1.2748874868859236e-17, 1.7150079569488507e-17, 1.2657985090332522e-17, 6.969458227541063e-18], "increment_sum_per_mass": [1.5638046590993326e-07, 1.5675036024731526e-07, 1.5571788480883697e-07, 4.0095039821608225e-07], "increment_budget_per_mass": [5.196152415010147e-07, 5.196152415010147e-07, 5.196152415010147e-07, 5.196152415010147e-07], "active_loaded_contacts": [2, 2, 2, 6], "zero_raw": [false, false, false, false], "zero_identity": [false, false, false, false], "microsteps": [200, 200, 200, 200]}, "last_contact_audit": {"gap": [[-6.184563972055912e-11, 3.042805474251509e-08], [0.0, 7.611743058077991e-08], [-7.639755494892597e-11, 2.580418367870152e-08], [1.2531018001027405e-07, 4.001776687800884e-11]], "normal": [[[0.00608387915417552, 0.999686598777771, -0.0242824275046587], [-0.006011318415403366, -0.9996873140335083, -0.024270841851830482]], [[-0.0008873448241502047, 0.9997110366821289, -0.02402334474027157], [0.0009757316438481212, -0.999710738658905, -0.024032749235630035]], [[0.006438102573156357, 0.9996838569641113, -0.024303758516907692], [-0.006361379288136959, -0.9996848702430725, -0.02428373135626316]], [[0.0036011121701449156, 0.9997016787528992, -0.024157963693141937], [-0.0036011957563459873, -0.9997016787528992, -0.02415798231959343]]], "touching": [true, true, true, true], "preload": [[0.015384615398943424, 0.015384615398943424], [0.015384615398943424, 0.015384615398943424], [0.015384615398943424, 0.015384615398943424], [0.015384615398943424, 0.015384615398943424]], "total_n": [[0.01523882057517767, 0.0153873972594738], [0.015258275903761387, 0.015368789434432983], [0.015227795578539371, 0.015397720038890839], [0.015158317051827908, 0.015466648153960705]], "pair_t": [[0.003015211084857583, 0.0026245438493788242], [0.0030237496830523014, 0.002610164927318692], [0.0030239983461797237, 0.0026138299144804478], [0.0029851440340280533, 0.002984885359182954]], "compatible": [-1.404737871163464e-12, -3.968713378765809e-12, 3.5694450867262972e-12, 0.0], "qualifies": [true, true, true, false], "valid": [true, true, true, true], "cap": 1.538461538461538, "mu": 0.6}, "last_physics_feasible": [true, true, true, false]}
+TRAIN {
+  "phase": "forward",
+  "pid": 679620,
+  "actual_optimizer_updates_this_block": 27,
+  "actual_motion_updates_this_block": 27,
+  "formal": false,
+  "complete": false,
+  "elapsed_s": 659.8218834549189,
+  "GPU_preflight": "GPU-c790eb1c-3ed2-2bac-9c2d-08c039287c00, 667703, 69370 MiB\n",
+  "current": {
+    "attempt": 30,
+    "epoch": 1,
+    "episode_id": [
+      "202611040016",
+      "202611040012",
+      "202611040010",
+      "202611040001"
+    ],
+    "sample_indices": [
+      526,
+      441,
+      391,
+      121
+    ],
+    "frame_or_start": [
+      45,
+      19,
+      29,
+      0
+    ],
+    "physical_microbatch": 4,
+    "phase_key": "H5",
+    "phase_updates": 127,
+    "effective_batch_pending": 0,
+    "geometry_weight": 1.0,
+    "phase_learning_rates": [
+      {
+        "role": "vision",
+        "lr": 1e-05
+      },
+      {
+        "role": "other",
+        "lr": 0.0001
+      }
+    ]
+  },
+  "phase_updates": {
+    "grounding": 0,
+    "H1": 200,
+    "H5": 127,
+    "H10": 100
+  },
+  "rejected_samples": 60,
+  "last_gradient_evidence": {
+    "vision": {
+      "tensors": 14,
+      "nonzero_gradient_tensors": 14,
+      "changed_tensors": 14,
+      "gradient_abs_max": 32.71326446533203
+    },
+    "graph": {
+      "tensors": 36,
+      "nonzero_gradient_tensors": 36,
+      "changed_tensors": 36,
+      "gradient_abs_max": 2.7490527629852295
+    },
+    "fusion": {
+      "tensors": 4,
+      "nonzero_gradient_tensors": 4,
+      "changed_tensors": 4,
+      "gradient_abs_max": 0.28166821599006653
+    },
+    "posterior": {
+      "tensors": 4,
+      "nonzero_gradient_tensors": 4,
+      "change

@@ -1,0 +1,25 @@
+{
+  "phase": "failed",
+  "pid": 47634,
+  "formal": true,
+  "actual_optimizer_updates": 0,
+  "epoch": 1793534201.6121209,
+  "child_pid": 47639,
+  "command": [
+    "/root/blockdata/fruit-picking/runtime/conda_envs/isaacsim51/bin/python3.11",
+    "-u",
+    "/root/blockdata/qawm-contact-task2/opt/qawm-contact/round11/canonical-runtime-v11-contact-recovery-candidate/run_canonical_backend.py",
+    "/root/blockdata/qawm-contact-task2/opt/qawm-contact/round11/contact-H10-joint-update-preflight-v1/source/contact_H10_joint_update_preflight.py",
+    "--model-source",
+    "/root/blockdata/qawm-contact-task2/opt/qawm-contact/round11/contact-H10-joint-update-preflight-v1/inputs/source",
+    "--runtime",
+    "/root/blockdata/qawm-contact-task2/opt/qawm-contact/round11/contact-H10-joint-update-preflight-v1/inputs/runtime",
+    "--output",
+    "/root/blockdata/qawm-contact-task2/opt/qawm-contact/round11/contact-H10-joint-update-preflight-v1/update",
+    "--horizon",
+    "10"
+  ],
+  "GPU_UUID": "GPU-bd798f21-ea01-cdb2-b6e2-d87f5d15c564",
+  "error": "RuntimeError('Full joint update failed: None')",
+  "traceback": "Traceback (most recent call last):\n  File \"/root/blockdata/qawm-contact-task2/opt/qawm-contact/round11/contact-H10-joint-update-preflight-v1/queue.py\", line 30, in <module>\n    if code or result.get('phase')!='complete' or result.get('actual_optimizer_updates')!=1:raise RuntimeError('Full joint update failed: '+str(result.get('error')))\nRuntimeError: Full joint update failed: None\n"
+}

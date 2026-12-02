@@ -1,0 +1,47 @@
+asset_id: '00004'
+scene_variant: Mini
+seed: 1
+device: cuda:0
+peg_length_m: 0.000250
+robot_scale: 0.0125
+table_scale: 0.0125
+# Table and its mounting screws now match the 1/80 arm.
+mounting_screw_scale: 0.0125
+# Explicit amendment for the four authorized, opt-in Mini training modules.
+integrity_baseline: training/table-rescale-integrity-baseline.json
+needle_length_m: 0.002
+needle_shaft_diameter_m: 0.000200
+needle_tip_diameter_m: 0.000005
+contact_offset_m: 0.0000001
+sdf_resolution: 1024
+physics_hz: 120
+control_hz: 10
+episode_seconds: 10
+observation_variant: OAVT
+controller_memory_reset: true
+depth_min_m: 0.00005
+depth_max_m: 0.1
+grip_force_limit_n: 0.000003
+# Effective solver mass for the micro peg; not a calibrated material mass.
+peg_mass_kg: 0.000019
+peg_inertia_reference_robot_scale: 0.1
+# Preserve the calibrated contact solver dynamics while reducing finger geometry.
+finger_dynamics_reference_robot_scale: 0.1
+peg_collider: sdf
+needle_contact_length_m: 0.0001
+grip_compression_m: 0.0000003
+# The peg and needles keep their sizes, so retain the calibrated grip drive.
+finger_joint_stiffness_n_m: 7.5
+finger_joint_damping_n_s_m: 0.173
+solver_velocity_iterations: 8
+physics_length_unit_m: 0.001
+physics_mass_unit_kg: 0.000001
+max_translation_speed_m_s: 0.000020
+max_yaw_speed_rad_s: 0.1
+peg_linear_damping: 100.0
+peg_angular_damping: 1000.0
+max_depenetration_velocity_m_s: 0.00001
+arm_joint_stiffness_nm_rad: 10.0
+arm_joint_damping_nm_s_rad: 0.002
+# Ideal arm reference servo; finger forces and free-peg contacts remain dynamic.
+arm_servo_model: ideal_reference

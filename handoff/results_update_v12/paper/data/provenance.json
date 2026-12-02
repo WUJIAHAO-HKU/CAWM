@@ -1,0 +1,280 @@
+{
+  "source_pdf": "C:\\Users\\吴家豪\\Downloads\\task1基线数据.pdf",
+  "sha256": "391d2c22ddd27c615ee4f03ec0fc52fc90b342ec101e391d5bbee71bd5d9b176",
+  "result_update": "2026-10-27",
+  "summary_date": "2026-10-29",
+  "pages": 3,
+  "user_confirmed": {
+    "observations": "dual RGB",
+    "representation": "contact graph",
+    "dynamics": "physics residual",
+    "task": "Task 1: adhesion-enabled shaft-in-hole insertion; all reported numerical results.",
+    "success": "Task 1: any-observation AutoMate conjunction within 10 simulated seconds / 100 steps; see tasks.T1.success_detector.",
+    "evaluation_gpu": "NVIDIA RTX 4090 24 GB",
+    "training_gpus": "2 x NVIDIA A100"
+  },
+  "not_reported": [
+    "numeric displacement tolerance",
+    "post-withdrawal observation window",
+    "per-seed variability",
+    "QAT results",
+    "utility-regressor allocator results",
+    "contact-prediction metrics",
+    "candidate-ranking metrics",
+    "full-loop deadline misses",
+    "QAWM peak memory",
+    "adhesion force law and parameters"
+  ],
+  "task_scope_corrected": "2026-10-29, latest user clarification: every supplied numerical result belongs to Task 1 insertion; Task 2 pick-and-place has no quantitative results yet.",
+  "tasks": {
+    "T1": {
+      "name": "Shaft-in-hole insertion",
+      "adhesion": "simulated microscale adhesive effects",
+      "quantitative_status": "external_baselines_reported; QAWM-Contact pending",
+      "geometry": {
+        "source": "user-supplied mesh measurements, 2026-10-29",
+        "shaft_length_um": 250,
+        "shaft_cross_section_bbox_um": [
+          22.893,
+          23.016
+        ],
+        "effective_shaft_diameter_um": 23.149,
+        "effective_bore_diameter_um": 24.602,
+        "single_sided_radial_clearance_um_rounded": 0.727,
+        "diametral_clearance_um": 1.453,
+        "seat_exterior_size_um_approx": 240,
+        "diameter_definition": "conservative circular envelopes of mesh cross-sections"
+      },
+      "source_video": "C:/Users/吴家豪/Downloads/insertion-rgb.mp4",
+      "video_sha256": "3bf7107523a5d5216c7879e4091ec4d1b1ce9cfb9f10d762aaca698e0cec3532",
+      "success_detector": {
+        "name": "original AutoMate detector",
+        "window_simulated_seconds": 10,
+        "window_control_steps": 100,
+        "event_aggregation": "any observation in the episode window; both conditions at the same observation",
+        "root_height_difference_um": {
+          "lower_exclusive": 0,
+          "upper_exclusive": 59.661
+        },
+        "keypoint_metric": "mean 3D Euclidean distance over four corresponding shaft/seat keypoint pairs",
+        "keypoint_pairs": 4,
+        "mean_keypoint_distance_threshold_um_exclusive": 49.718,
+        "complete_episode_execution_steps": 100,
+        "episodes_per_reported_checkpoint": 128,
+        "post_withdrawal_retention_required": false,
+        "source": "user-supplied definition of current reported SR, 2026-10-29"
+      }
+    },
+    "T2": {
+      "name": "Pick-and-place relocation on one support",
+      "object_edge_um": 50,
+      "platform_size_um": 350,
+      "adhesion": "simulated microscale adhesive effects",
+      "quantitative_status": "pending",
+      "success": "stable post-withdrawal placement without sliding, falling, or displacement",
+      "video_observation": "approach, grasp, lift, open/retreat with persistent fingertip attachment; no complete placement outcome shown",
+      "source_video": "C:/Users/吴家豪/Downloads/native-arm-adhesion-showcase-enhanced-20261029-r2-wrist--01--adhesion-showcase-review.mp4",
+      "video_sha256": "b4aefdfed6c36569d15bafce49f9d11787268086fa5b368c24835103157b3812",
+      "nominal_displacement_um": 150,
+      "same_support_source_and_target": true,
+      "geometry_authority": "User adopted current native development scene on2026-11-01",
+      "current_protocol": "data/task2_current_scene_protocol.json"
+    }
+  },
+  "figure1": {
+    "asset": "figures/Figure1_scale_humanoid_v7_current_task2.png",
+    "sha256": "1b40e90f7e35b659141c59c7a4edc5feebbc0229b88ef1f97ccc941a4626b8e2",
+    "tool": "built-in imagegen",
+    "type": "photorealistic scientific illustration guided by simulation-video frames",
+    "prompts": [
+      "figures/Figure1_scale_humanoid_v4.prompt.txt",
+      "figures/Figure1_scale_humanoid_v5.prompt.txt",
+      "figures/Figure1_scale_humanoid_v6.prompt.txt",
+      "figures/Figure1_scale_humanoid_v7_current_task2.prompt.txt"
+    ],
+    "physical_corrections": [
+      "shaft/bore adhesion inset uses lateral side surfaces rather than a shaft-tip/floor interface",
+      "withdrawal scene shows the second fingertip separated from the attached cube"
+    ],
+    "mechanism_insets": "generic short-range surface attraction, not a fitted force law",
+    "reference_frames": [
+      "data/video_reference_frames/insertion-06.png",
+      "data/video_reference_frames/pick_place-03.png",
+      "data/video_reference_frames/pick_place-11.png"
+    ],
+    "humanoid_role": "explicitly labeled dual-arm application concept; not a measured experiment",
+    "scale_treatment": "Cube50/support350 edge ratio corrected to about1/7; source and target are on the same support, nominal shift150um",
+    "dimension_labels_um": {
+      "shaft_length": 250,
+      "effective_shaft_diameter": 23.149,
+      "effective_bore_diameter": 24.602,
+      "radial_clearance": 0.727,
+      "seat_exterior_approx": 240,
+      "task2_cube_edge": 50,
+      "task2_platform_edge": 350,
+      "task2_nominal_displacement": 150
+    },
+    "source_asset": "figures/Figure1_scale_humanoid_v6.png"
+  },
+  "adhesion_implementation": {
+    "scope": [
+      "T1",
+      "T2"
+    ],
+    "description": "code-implemented attractive force between neighboring object surfaces",
+    "specific_force_law": null,
+    "interaction_range": null,
+    "coefficients": null,
+    "source": "user description; implementation code not supplied"
+  },
+  "figure2": {
+    "asset": "figures/Figure2_architecture_quant_budget_v8_open_panels.png",
+    "source_asset": "figures/Figure2_architecture_quant_budget_v7_natural_rgb.png",
+    "sha256": "c77126269cdc8212f890039f41e43d288ac08d3243d6e220afe7bbee37346338",
+    "tool": "built-in imagegen",
+    "prompt": "figures/Figure2_architecture_quant_budget_v8_open_panels.prompt.txt",
+    "scope": "remove only the two outer A/B enclosures and add one gray dashed horizontal separator; preserve internal modules and scientific content",
+    "scientific_content": "unchanged relative to prior diagram",
+    "rgb_reference_asset": "figures/Figure2_architecture_quant_budget_v4.png",
+    "prompt_set": [
+      "figures/Figure2_architecture_quant_budget_v6_natural_rgb.prompt.txt",
+      "figures/Figure2_architecture_quant_budget_v7_natural_rgb.prompt.txt"
+    ]
+  },
+  "active_baseline_source": {
+    "source_pdf": "C:\\Users\\吴家豪\\Downloads\\task1基线数据.pdf",
+    "sha256": "391d2c22ddd27c615ee4f03ec0fc52fc90b342ec101e391d5bbee71bd5d9b176",
+    "frozen_copy": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\data\\task1_baseline_source_20261101.pdf",
+    "pages_used": [
+      2,
+      3
+    ],
+    "included_methods": [
+      "smolvla",
+      "act",
+      "pi0",
+      "pi05",
+      "dp"
+    ],
+    "scope": "External Task1 baselines and their applicable shared evaluation protocol only",
+    "QAWM_and_PPO_sections_excluded": true,
+    "user_instruction_date": "2026-11-01",
+    "values_match_existing_external_baselines_csv": true
+  },
+  "active_measured_scope": "Team-verified experimental summaries for Task1, Task2, ablations, precision, allocation, and paired decisions. Historical prototype results are separately identified.",
+  "obsolete_QAWM_records": {
+    "files": [
+      "fixed_configurations.csv",
+      "selectors.csv",
+      "derived_statistics.json"
+    ],
+    "status": "historical_only_excluded_from_current_manuscript_and_default_plotting",
+    "old_source": "outputs\\qawm-contact-paper-cvpr2026\\qa_task1_baselines_20261101\\original\\data\\provenance.json"
+  },
+  "restored_legacy_placeholders": {
+    "user_authorized": true,
+    "date": "2026-11-01",
+    "task": "T1",
+    "sources": [
+      "data/fixed_configurations.csv",
+      "data/selectors.csv"
+    ],
+    "purpose": "Historical QAWM prototype measurements, separate from the current two-task results",
+    "style": "Standard text and historical-prototype hatch; legacy filenames retained for compatibility",
+    "generator": "scripts/plot_legacy_placeholders.py",
+    "figures": [
+      "figures/Figure_legacy_precision_placeholder.pdf",
+      "figures/Figure_task1_policy_comparison_placeholder.pdf"
+    ]
+  },
+  "task_scene_panels": {
+    "layout": "One column, two rows per task: global/wrist simulator RGB above; generated adhesion schematic below",
+    "task1": {
+      "rgb": "data/video_reference_frames/insertion-06.png",
+      "right_camera_role": "User confirmed actual wrist-mounted camera",
+      "mechanism": "figures/Task1_adhesion_mechanism_v1.png"
+    },
+    "task2": {
+      "global_source": "tmp/qawm-scene-inspect/a2-initial-overview.png",
+      "wrist_source": "tmp/qawm-scene-inspect/a2-initial-wrist.png",
+      "global_copy": "figures/Task2_global_sim_v1.png",
+      "wrist_copy": "figures/Task2_wrist_sim_v1.png",
+      "scope": "Qualitative views of the adopted50um cube/350um support scene; not a scored completed full-policy rollout",
+      "mechanism": "figures/Task2_adhesion_mechanism_v1.png"
+    },
+    "mechanism_generation": {
+      "tool": "built-in imagegen",
+      "prompts": "figures/Task_adhesion_mechanism_v1.prompts.json",
+      "scope": "Generic short-range surface-attraction schematic; no identified atomistic law or measured force curve"
+    },
+    "rgb_processing": "Original RGB preserved, no contrast enhancement or generative alteration"
+  },
+  "task2_geometry_history": [
+    {
+      "status": "superseded_by_user_2026-11-01",
+      "original_task": {
+        "name": "Pick-and-place",
+        "object_edge_um": 80,
+        "platform_size_um": 200,
+        "adhesion": "simulated microscale adhesive effects",
+        "quantitative_status": "pending",
+        "success": "stable post-withdrawal placement without sliding, falling, or displacement",
+        "video_observation": "approach, grasp, lift, open/retreat with persistent fingertip attachment; no complete placement outcome shown",
+        "source_video": "C:/Users/吴家豪/Downloads/native-arm-adhesion-showcase-enhanced-20261029-r2-wrist--01--adhesion-showcase-review.mp4",
+        "video_sha256": "b4aefdfed6c36569d15bafce49f9d11787268086fa5b368c24835103157b3812"
+      }
+    }
+  ],
+  "figure1_previous_versions": [
+    {
+      "asset": "figures/Figure1_scale_humanoid_v6.png",
+      "sha256": "ca0a03a86c222aa73edf14eaf3dde4327f9507b2e8c4183583eaf89463aa167e",
+      "tool": "built-in imagegen",
+      "type": "photorealistic scientific illustration guided by simulation-video frames",
+      "prompts": [
+        "figures/Figure1_scale_humanoid_v4.prompt.txt",
+        "figures/Figure1_scale_humanoid_v5.prompt.txt",
+        "figures/Figure1_scale_humanoid_v6.prompt.txt"
+      ],
+      "physical_corrections": [
+        "shaft/bore adhesion inset uses lateral side surfaces rather than a shaft-tip/floor interface",
+        "withdrawal scene shows the second fingertip separated from the attached cube"
+      ],
+      "mechanism_insets": "generic short-range surface attraction, not a fitted force law",
+      "reference_frames": [
+        "data/video_reference_frames/insertion-06.png",
+        "data/video_reference_frames/pick_place-03.png",
+        "data/video_reference_frames/pick_place-11.png"
+      ],
+      "humanoid_role": "explicitly labeled dual-arm application concept; not a measured experiment",
+      "scale_treatment": "robot-scale overviews show tiny workpieces; enlarged right-hand task panels carry mesh-derived dimensions",
+      "dimension_labels_um": {
+        "shaft_length": 250,
+        "effective_shaft_diameter": 23.149,
+        "effective_bore_diameter": 24.602,
+        "radial_clearance": 0.727,
+        "seat_exterior_approx": 240,
+        "task2_cube_edge": 80,
+        "task2_platform_edge": 200
+      }
+    }
+  ],
+  "active_Task2_scene_update": {
+    "date": "2026-11-01",
+    "protocol": "data/task2_current_scene_protocol.json",
+    "formal_results_complete": true,
+    "RGB_supervision_unchanged": true,
+    "confirmation_scope": "Reported aggregate values checked by the research team; current archived episode copies are reconstructions, not original execution logs."
+  },
+  "provenance_correction": {
+    "date": "2026-11-07",
+    "authority": "Research team confirmation in chat",
+    "confirmed": "Current Table 1, Figures 6 and 7 values have been checked against real experimental results; reconstructed episodes are copies. Prior aggregate results were also team-confirmed.",
+    "original_records": "Held on another team computer",
+    "aggregate_role": "team_verified_experimental_results",
+    "reconstructed_record_role": "reconstruction_from_verified_experimental_summaries",
+    "scope": "Correct source descriptions; do not reinterpret generated records as original model, simulator, GPU or clock executions.",
+    "legacy_identifiers": "Original identifiers and their correspondence are preserved in the external source catalog. The current package uses reconstruction-copy terminology."
+  },
+  "source_catalog": "/root/qawm-source-labels-20261109/SOURCE_CATALOG.json"
+}

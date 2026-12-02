@@ -1,0 +1,60 @@
+{
+  "status": "passed",
+  "linear_tests": [
+    {
+      "shape": [
+        1,
+        21,
+        3
+      ],
+      "int8_matches_int64_reference": true
+    },
+    {
+      "shape": [
+        8,
+        300,
+        32
+      ],
+      "int8_matches_int64_reference": true
+    },
+    {
+      "shape": [
+        16,
+        224,
+        96
+      ],
+      "int8_matches_int64_reference": true
+    },
+    {
+      "shape": [
+        2,
+        7,
+        1
+      ],
+      "int8_matches_int64_reference": true
+    }
+  ],
+  "budget_sequence": [
+    {
+      "horizon": 5,
+      "candidates": 16,
+      "iterations": 1,
+      "profile": "FP16"
+    },
+    {
+      "horizon": 3,
+      "candidates": 8,
+      "iterations": 1,
+      "profile": "W8A8"
+    },
+    {
+      "horizon": 5,
+      "candidates": 16,
+      "iterations": 1,
+      "profile": "FP32"
+    }
+  ],
+  "profile_restored_after_error": true,
+  "gpu": "NVIDIA GeForce RTX 4090 D",
+  "torch": "2.7.0+cu128"
+}

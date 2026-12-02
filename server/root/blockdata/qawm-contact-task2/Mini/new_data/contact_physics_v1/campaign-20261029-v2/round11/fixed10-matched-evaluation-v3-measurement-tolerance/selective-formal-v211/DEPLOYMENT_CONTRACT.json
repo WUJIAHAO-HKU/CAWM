@@ -1,0 +1,24 @@
+{
+  "schema": "qawm-user-selective-deployment-v211",
+  "epoch": 1793769223.3782957,
+  "user_instruction": "\u90a3\u628a\u6309\u9700\u7cbe\u7b97\u63a5\u5165\u6b63\u5f0f\u8bc4\u6d4b\uff0c\u7136\u540e\u542f\u52a8\u8bc4\u6d4b",
+  "architecture_changed": false,
+  "parameters": 1098888,
+  "optimizer_updates": 0,
+  "training_and_QAT_paused": true,
+  "coarse_substep_s": 0.002,
+  "fine_substep_s": 0.0005,
+  "search_candidates": 16,
+  "physical_integration": "Coarse full batch; fine solve only coarse-failed rows. Keep original NN and geometry batch shapes. Fall back to complete fine batch if contact-step regime changes.",
+  "primary_state_and_feasibility_regression": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/selective-formal-v211/GPU_INDEPENDENT_SELECTIVE_COMPARISON_R10.json",
+    "sha256": "12bfc6a17159b1e633e13e56cd5b22b868cddd2c8bbb501756637d14dac559a2"
+  },
+  "original_aggregate_diagnostic_gate_passed": false,
+  "discrepancy": "One already-rejected candidate control-impulse aggregate differs by9.830706737480772e-17Ns. No rejected flag is promoted; raw discrepancy retained.",
+  "claim": "User-authorized measured selective-runtime study; not bitwise equivalence or established speedup.",
+  "success_rule_changed": false,
+  "raw_failures_retained": true,
+  "no_test_outcome_based_checkpoint_selection": true,
+  "cohort": "Same preregistered32 resets and frozen520 weights. First reset has earlier incomplete attempts; report separate runtime results and the user-requested switch. Do not call it32 wholly unused resets."
+}

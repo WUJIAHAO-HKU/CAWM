@@ -1,0 +1,52 @@
+{
+  "schema": "qawm-independent-task2-reset-contract-v3",
+  "created_at": "2026-10-30T17:01:55.625316+08:00",
+  "parent_campaign_manifest_sha256": "93ac144b18743d39daf995e50f32b34e490da754c766b6ca5d7ae4bffe050f8f",
+  "camera_condition_sha256": "7142e70e8bf69529ef11b7c708c4fe40c1115b7474b3f55a34b15708816502db",
+  "physical_parent_full_condition_sha256": "a029561d56524fa8c1d85ba27eda13ffeec05dc4b650356f64674167d7148da8",
+  "catalogue_file": "reset-catalogue.json",
+  "catalogue_sha256": "0ae0fff68188b6400db6a90bf71092a8f3d02b9959041a0ed3294ccc6a85399c",
+  "scope": "Predeclared nearby ungrasped starts with spatial/height/opening perturbations; not nominal 300um approach and not random object orientations",
+  "reason": "ArmBallEnv.reset(seed) otherwise only sets an identifier and produces the same initial geometry",
+  "api": "ArmBallEnv.reset(seed,hand_offset_m,aperture_m,object_offset_xy_m)",
+  "generation": "numpy Generator(PCG64(episode_seed)); draw objectXY[2],relative handXY[2],handZ,aperture in that order; literal stored values are authoritative",
+  "distributions": {
+    "object_offset_xy_m": [
+      -1.5e-05,
+      1.5e-05
+    ],
+    "relative_hand_xy_m": [
+      -1e-05,
+      1e-05
+    ],
+    "hand_z_offset_m": [
+      2e-05,
+      8e-05
+    ],
+    "aperture_m": [
+      8e-05,
+      0.00014
+    ]
+  },
+  "cube_initial_orientation": "identity; current reset API has no orientation variation",
+  "target_region": "fixed declared scene marker; current API has no target randomization",
+  "object_offset_semantics": "simultaneously translates source object and commanded hand base; independent relative hand offsets then applied",
+  "counts": {
+    "validation": 4,
+    "development": 2
+  },
+  "same_catalogue_for_all_methods_and_fitting_seeds": true,
+  "initial_success": false,
+  "actions": "model-only standard MPPI; no scripted grasp, descent, hold, release or recovery",
+  "invalid_or_invisible_resets": "retain failures and reasons in full assigned denominators; no rejection resampling",
+  "final_test_execution": "Only after frozen trained checkpoints and budget/configuration selection; no test-data training or calibration",
+  "old701_capture": "old-view previously inspected capture excluded; newly collected B2 data has a separate condition-bound identifier",
+  "validation_and_prediction_recording": "seeded random action exploration; label actual split, never training episodes",
+  "outcomes_seen_before_freeze": false,
+  "unchanged_evaluation": "300 controls, last10 stable; original endpoint/QA; architecture FP32 MPPI H10/K128/I2",
+  "parent_reset_contract_sha256": "d643f5f8c0877cd3b16ffa84069b73513ce976696bacff12af7fd9ba48f7fae9",
+  "immutable_prior_catalogues_preserved": true,
+  "validation_use": "Blind qualification only; no tuning/checkpoint selection using711–714 outcomes",
+  "development_use": "901/902 model-only native trials after actual learned-observation/reward/native readiness",
+  "excluded_groups": "801–808 prediction test and202611001–128 final test remain untouched"
+}

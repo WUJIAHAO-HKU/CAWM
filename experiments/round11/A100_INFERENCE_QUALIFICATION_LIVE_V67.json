@@ -1,0 +1,239 @@
+{
+  "OWNER_STATUS.json": {
+    "phase": "all_CPU_GPU_prediction_comparisons_complete",
+    "native_evaluation_source_not_changed": true,
+    "pid": 586625,
+    "epoch": 1793649034.6032279,
+    "formal_SR": null,
+    "rows": [],
+    "steady": []
+  },
+  "CPU_RESULT.json": {
+    "pid": 586628,
+    "device": "cpu",
+    "engineering_only": true,
+    "formal_SR": null,
+    "actual_optimizer_updates": 0,
+    "publication_latency_claimed": false,
+    "additional_Inductor_compilation_disabled": true,
+    "all_tensor_equations_retained": true,
+    "phase": "complete_inference_qualification",
+    "logical_parameters": 1098888,
+    "teacher_checkpoint": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-release-pruning-v42-development-H10/checkpoint.pt",
+      "sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082"
+    },
+    "torch": "2.7.1+cu128",
+    "python": "3.11.14 (main, Oct 14 2025, 21:26:53) [Clang 20.1.4 ]",
+    "GPU": null,
+    "weights_sha256": "ac55def19595bc8aada4824a05e1c318d217bc2a1b75abb693d705526ce148c5",
+    "epoch": 1793648568.2030814,
+    "frames_processed": 1,
+    "stats": {
+      "controls": 1,
+      "deferred_microstep_checks": 50,
+      "deferred_host_checks": 1,
+      "immediate_autograd_controls": 0,
+      "numerical_equivalence_admitted": false,
+      "original_solver_source_sha256": "be752d79548e1d2b51465eeddbab8536f00f691fc41d5614ae8a0d856b8de1d1",
+      "installed_solver_bytecode_reconstruction_verified": true,
+      "source_sha256": "801f63887047ff33c66ccfb0a4561b797d07bc2e73b9b1b325202f5e11b71c47",
+      "all_residual_finite_checks_retained": true,
+      "neural_or_physical_arithmetic_changed": false
+    },
+    "all_forward_tensors_bitwise_equal": true,
+    "weights_changed": false,
+    "neural_architecture_changed": false,
+    "admitted_for_native_evaluation": false,
+    "timing_scope": "Belief+candidate actions to complete predicted states; excludes CNN/MPC/SDK and shares CPU quota with QAT on the other GPU",
+    "rows": [
+      {
+        "frame": 0,
+        "batch": 1,
+        "horizon": 1,
+        "baseline_s": 7.894523210823536,
+        "candidate_s": 7.800268009305,
+        "tensor_count": 111,
+        "all_forward_tensors_bitwise_equal": true
+      }
+    ],
+    "steady": []
+  },
+  "GPU_RESULT.json": {
+    "pid": 586643,
+    "device": "cuda:0",
+    "engineering_only": true,
+    "formal_SR": null,
+    "actual_optimizer_updates": 0,
+    "publication_latency_claimed": false,
+    "additional_Inductor_compilation_disabled": true,
+    "all_tensor_equations_retained": true,
+    "other_GPU_work": "GPU-bd40624f-4248-fb1b-e9b1-000ca511251b, 3442890, 3812 MiB",
+    "selected_GPU_idle_preflight": true,
+    "phase": "complete_inference_qualification",
+    "logical_parameters": 1098888,
+    "teacher_checkpoint": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-release-pruning-v42-development-H10/checkpoint.pt",
+      "sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082"
+    },
+    "torch": "2.7.1+cu128",
+    "python": "3.11.14 (main, Oct 14 2025, 21:26:53) [Clang 20.1.4 ]",
+    "GPU": "NVIDIA A100-SXM4-80GB",
+    "weights_sha256": "ac55def19595bc8aada4824a05e1c318d217bc2a1b75abb693d705526ce148c5",
+    "epoch": 1793649033.7031124,
+    "frames_processed": 166,
+    "stats": {
+      "controls": 45,
+      "deferred_microstep_checks": 3450,
+      "deferred_host_checks": 45,
+      "immediate_autograd_controls": 0,
+      "numerical_equivalence_admitted": false,
+      "original_solver_source_sha256": "be752d79548e1d2b51465eeddbab8536f00f691fc41d5614ae8a0d856b8de1d1",
+      "installed_solver_bytecode_reconstruction_verified": true,
+      "source_sha256": "801f63887047ff33c66ccfb0a4561b797d07bc2e73b9b1b325202f5e11b71c47",
+      "all_residual_finite_checks_retained": true,
+      "neural_or_physical_arithmetic_changed": false
+    },
+    "all_forward_tensors_bitwise_equal": true,
+    "weights_changed": false,
+    "neural_architecture_changed": false,
+    "admitted_for_native_evaluation": false,
+    "timing_scope": "Belief+candidate actions to complete predicted states; excludes CNN/MPC/SDK and shares CPU quota with QAT on the other GPU",
+    "rows": [
+      {
+        "frame": 0,
+        "batch": 1,
+        "horizon": 1,
+        "baseline_s": 4.062917940318584,
+        "candidate_s": 2.5784591659903526,
+        "tensor_count": 111,
+        "all_forward_tensors_bitwise_equal": true
+      },
+      {
+        "frame": 0,
+        "batch": 16,
+        "horizon": 5,
+        "baseline_s": 15.262815646827221,
+        "candidate_s": 13.753151841461658,
+        "tensor_count": 351,
+        "all_forward_tensors_bitwise_equal": true
+      },
+      {
+        "frame": 45,
+        "batch": 1,
+        "horizon": 1,
+        "baseline_s": 2.604173094034195,
+        "candidate_s": 2.5831958800554276,
+        "tensor_count": 111,
+        "all_forward_tensors_bitwise_equal": true
+      },
+      {
+        "frame": 45,
+        "batch": 16,
+        "horizon": 5,
+        "baseline_s": 72.24846002459526,
+        "candidate_s": 65.70501822978258,
+        "tensor_count": 351,
+        "all_forward_tensors_bitwise_equal": true
+      },
+      {
+        "frame": 75,
+        "batch": 1,
+        "horizon": 1,
+        "baseline_s": 2.6102851033210754,
+        "candidate_s": 2.618919588625431,
+        "tensor_count": 111,
+        "all_forward_tensors_bitwise_equal": true
+      },
+      {
+        "frame": 75,
+        "batch": 16,
+        "horizon": 5,
+        "baseline_s": 45.64586214721203,
+        "candidate_s": 45.44159384071827,
+        "tensor_count": 351,
+        "all_forward_tensors_bitwise_equal": true
+      },
+      {
+        "frame": 120,
+        "batch": 1,
+        "horizon": 1,
+        "baseline_s": 2.591602124273777,
+        "candidate_s": 2.5794032514095306,
+        "tensor_count": 111,
+        "all_forward_tensors_bitwise_equal": true
+      },
+      {
+        "frame": 120,
+        "batch": 16,
+        "horizon": 5,
+        "baseline_s": 14.868573196232319,
+        "candidate_s": 15.063661977648735,
+        "tensor_count": 351,
+        "all_forward_tensors_bitwise_equal": true
+      },
+      {
+        "frame": 165,
+        "batch": 1,
+        "horizon": 1,
+        "baseline_s": 2.6062759160995483,
+        "candidate_s": 2.5839019045233727,
+        "tensor_count": 111,
+        "all_forward_tensors_bitwise_equal": true
+      },
+      {
+        "frame": 165,
+        "batch": 16,
+        "horizon": 5,
+        "baseline_s": 15.169178247451782,
+        "candidate_s": 15.493344739079475,
+        "tensor_count": 351,
+        "all_forward_tensors_bitwise_equal": true
+      }
+    ],
+    "steady": [
+      {
+        "repeat": 0,
+        "candidate": false,
+        "seconds": 15.39014171808958,
+        "batch": 16,
+        "horizon": 5
+      },
+      {
+        "repeat": 0,
+        "candidate": true,
+        "seconds": 15.29338725656271,
+        "batch": 16,
+        "horizon": 5
+      },
+      {
+        "repeat": 1,
+        "candidate": false,
+        "seconds": 15.289346799254417,
+        "batch": 16,
+        "horizon": 5
+      },
+      {
+        "repeat": 1,
+        "candidate": true,
+        "seconds": 15.2556943744421,
+        "batch": 16,
+        "horizon": 5
+      },
+      {
+        "repeat": 2,
+        "candidate": false,
+        "seconds": 15.249267399311066,
+        "batch": 16,
+        "horizon": 5
+      },
+      {
+        "repeat": 2,
+        "candidate": true,
+        "seconds": 15.347680293023586,
+        "batch": 16,
+        "horizon": 5
+      }
+    ]
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "pid": 41637,
+  "epoch": 1793690191.3518026,
+  "CPU_only": true,
+  "policy_modified": false,
+  "episodes": [
+    {
+      "seed": 2026112101,
+      "status": {
+        "scope": "fixed10_paired_development",
+        "phase": "full_learned_policy_running",
+        "PID": 41060,
+        "SDK_started": true,
+        "executed_controls": 38,
+        "formal_SR": null,
+        "formal_qualification": false,
+        "optimizer_updates": 0,
+        "plan_sha256": "b4d8ff762fc3edc6c9aef502485f8b59ec909b3a31f5533d9507b30820ac7ef6",
+        "episode_seed": 2026112101,
+        "updated_epoch": 1793690149.7151349,
+        "SDK_start_requested": true,
+        "started_policy_call": 38,
+        "policy_call_started_epoch": 1793690149.7151327,
+        "started_control": 38
+      },
+      "actual_committed_policy_calls": 38,
+      "steady_planning_s": [
+        23.446589212981053,
+        36.35777764199884,
+        43.163700184988556,
+        11.767399387987098,
+        22.119805563997943,
+        28.8885584519885,
+        11.748115768976277,
+        11.805818366992753,
+        12.136816386017017,
+        32.26535076700384
+      ],
+      "mean_steady_planning_s": 28.93327442734861,
+      "latest_public_completion": {
+        "control": 38,
+        "valid": true,
+        "eligible": false,
+        "trigger": false,
+        "input": "Same-frame dualRGB, optical calibration, declared support/CAD and robot telemetry only",
+        "private_diagnostics_or_policy_prediction_used": false,
+        "estimated_object_position_m": [
+          0.003909634932092513,
+          2.4866529003246365e-05,
+          0.00035524035374255114
+        ],
+        "RGB_target_position_m": [
+          0.003987485656488673,
+          -1.6791106680903698e-07,
+          0.0003552771074231714
+        ],
+        "estimated_xy_error_m": 8.177688229951109e-05,
+        "estimated_bottom_gap_m": -7.203357291907857e-07,
+        "conservative_tool_clearance_m": 6.991383677019532e-06,
+        "peak_observed_public_lift_m": 2.818297153621057e-05,
+        "consecutive_public_confirmations": 0,
+        "RGB_fit": {
+          "measured": true,
+          "box_RMS_px": 0.7110947725554666,
+          "triangulation": {
+            "ray_angle_deg": 54.366255050331695,
+            "ray_condition": 4.791586970471258
+          }
+        },
+        "monitor_ms": 52.235679992008954
+      },
+      "latest_public_prediction_check": {
+        "control": 36,
+        "action": [
+          0.39166951179504395,
+          -0.11415141075849533,
+          0.16946181654930115,
+          -0.11739405989646912,
+          -0.08438841253519058
+        ],
+        "predicted_delta_um": [
+          7.8589653968811035,
+          -2.2478489875793457,
+          3.4334661960601807
+        ],
+        "observed_delta_um": [
+          -16.62504005432129,
+          -1.0864696502685547,
+          -17.896818161010742
+        ],
+        "prediction_error_um": 32.493019104003906,
+        "suspected_loss": true,
+        "contact_belief": [
+          0.05275377258658409,
+          0.5105879902839661,
+          5.252049959381111e-07
+        ],
+        "next_contact_belief": [
+          0.001137595740146935,
+          0.008815253153443336,
+          0.003976990934461355
+        ],
+        "hidden_simulator_state_used": false,
+        "diagnostic_only": true
+      }
+    }
+  ],
+  "formal_SR": null,
+  "publisher": {
+    "schema": "qawm-public-completion-xy10um-publisher-v126",
+    "pid": 40999,
+    "epoch": 1793690178.5047061,
+    "primary_xy_tolerance_m": 1e-05,
+    "secondary_xy_tolerance_m": 5e-06,
+    "development_complete": 0,
+    "development_required": 2,
+    "published": [],
+    "formal_SR": null,
+    "phase": "waiting_prespecified_full_development_trials"
+  }
+}

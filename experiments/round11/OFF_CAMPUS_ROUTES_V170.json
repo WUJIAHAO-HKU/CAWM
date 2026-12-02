@@ -1,0 +1,25 @@
+{
+  "schema": "qawm-off-campus-loopback-forward-v170",
+  "pid": 46324,
+  "created_epoch": 1793766339.0020263,
+  "expires_epoch": 1793809538.8702419,
+  "jump_host": "100.103.192.125",
+  "jump_user": "rae",
+  "jump_fingerprint": "SHA256:IiQzJL/Zsqz8E+GC9kW0/o0R3DLCM1J3qw06JjmQJtY",
+  "routes": [
+    {
+      "host": "10.103.9.37",
+      "port": 50791,
+      "local_host": "127.0.0.1",
+      "local_port": 54120
+    },
+    {
+      "host": "219.223.181.7",
+      "port": 25118,
+      "local_host": "127.0.0.1",
+      "local_port": 54121
+    }
+  ],
+  "password_persisted": false,
+  "private_keys_copied": false
+}

@@ -1,0 +1,48 @@
+{
+  "handoff": {
+    "phase": "requires_repair",
+    "error": "RuntimeError('No verified currently running bounded QAT worker to adopt')",
+    "traceback": "Traceback (most recent call last):\n  File \"/opt/qawm-contact/round11/qualified-QAT-owner-v108/fixed10_qat_owner_qualified_v108.py\", line 17, in <module>\n    if not prepare():raise SystemExit(0)\n           ^^^^^^^^^\n  File \"/opt/qawm-contact/round11/qualified-QAT-owner-v108/await_qualified_training_handoff_v108.py\", line 97, in prepare\n    raise RuntimeError('No verified currently running bounded QAT worker to adopt')\nRuntimeError: No verified currently running bounded QAT worker to adopt\n",
+    "pid": 610118,
+    "epoch": 1793667057.9577134
+  },
+  "owner": {
+    "phase": "QAT_full_task_fit_running",
+    "stage": "fit",
+    "block": 4,
+    "gpu": 1,
+    "worker_pid": 607793,
+    "teacher": {
+      "path": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/exports/M0/H10/checkpoint.pt",
+      "sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082"
+    },
+    "actual_status": {
+      "phase": "full_task_or_candidate_backward",
+      "actual_qat_optimizer_updates": {
+        "ordinary": 38,
+        "contact": 38
+      },
+      "profile_updates": {
+        "ordinary": {
+          "FP16": 38,
+          "W8A8": 38
+        },
+        "contact": {
+          "FP16": 38,
+          "W8A8": 38
+        }
+      },
+      "current_component": {
+        "recipe": "contact",
+        "profile": "W8A8",
+        "kind": "ranking",
+        "start": 2,
+        "end": 3
+      },
+      "error": null
+    },
+    "pid": 581269,
+    "epoch": 1793667061.665954
+  },
+  "log": "Traceback (most recent call last):\n  File \"/opt/qawm-contact/round11/qualified-QAT-owner-v108/fixed10_qat_owner_qualified_v108.py\", line 17, in <module>\n    if not prepare():raise SystemExit(0)\n           ^^^^^^^^^\n  File \"/opt/qawm-contact/round11/qualified-QAT-owner-v108/await_qualified_training_handoff_v108.py\", line 97, in prepare\n    raise RuntimeError('No verified currently running bounded QAT worker to adopt')\nRuntimeError: No verified currently running bounded QAT worker to adopt\n"
+}

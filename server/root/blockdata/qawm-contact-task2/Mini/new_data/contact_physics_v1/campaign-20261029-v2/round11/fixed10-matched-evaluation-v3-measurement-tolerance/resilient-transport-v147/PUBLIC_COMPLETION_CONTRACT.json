@@ -1,0 +1,41 @@
+{
+  "schema": "qawm-user-public-completion-fixed1s-v126",
+  "epoch": 1793676849.4997733,
+  "local_time": "2026-11-03T11:34:09.499998+08:00",
+  "user_instruction": "300\u6b65\u4f5c\u4e3a\u8d85\u65f6\u4e0a\u9650\uff1b\u6839\u636e\u53ccRGB\u548c\u673a\u5668\u4eba\u72b6\u6001\u786e\u8ba4\u653e\u7f6e\u3001\u64a4\u79bb\uff1b\u56fa\u5b9a1\u79d2\u7a33\u5b9a\u89c2\u5bdf\uff1b\u6240\u6709\u6a21\u578b\u540c\u4e00\u89c4\u5219",
+  "public_monitor_settings": {
+    "cube_side_m": 5e-05,
+    "xy_tolerance_m": 1e-05,
+    "public_support_tolerance_m": 5e-06,
+    "tool_clearance_m": 2e-05,
+    "observed_lift_m": 2e-05,
+    "confirmation_frames": 2,
+    "observation_controls": 10,
+    "control_hz": 10,
+    "maximum_controls": 300
+  },
+  "maximum_controls_includes_observation": true,
+  "shared_across_all_models_ablations_and_precision_profiles": true,
+  "fresh_two_view_RGB_geometry_and_RGB_square_target_only": true,
+  "declared_CAD_and_public_robot_telemetry_for_conservative_clearance": true,
+  "no_simulator_truth_or_policy_world_prediction_enters_trigger": true,
+  "observation_actions": "Exactly10zero normalized command increments retain the current standard servo references",
+  "physical_dynamics_continue_at600Hz_with60substeps_per_control": true,
+  "no_object_state_writes_or_new_grasp_alignment_release_controller": true,
+  "observation_window_never_extended_or_restarted_using_private_scores": true,
+  "incomplete_window_or_no_public_completion_at300_is_failure": true,
+  "primary_xy_tolerance_m": 1e-05,
+  "secondary_xy_tolerance_m": 5e-06,
+  "unchanged_private_lift_support_clearance_contact_force_speed_angular_and_drift_thresholds": true,
+  "policy_inference_timing_excludes_observation_servo_intervals_monitor_time_logged_separately": true,
+  "model_weights_data_architecture_training_objectives_and_task_MPC_unchanged": true,
+  "CPU_qualification": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/public-stop-v126/CPU_QUALIFICATION_COMPLETE.json",
+    "sha256": "fc61137e837f969ace751b2f46c077a73da712b652f455004c71f7db0945415d"
+  },
+  "public_replay": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/public-stop-v126/PUBLIC_REPLAY_PROOF.json",
+    "sha256": "1e9be0ecc1ad18060569a61a6531550f833981c6dc276054c523b9317eab1012"
+  },
+  "old_fixed_horizon_results_remain_separate": true
+}

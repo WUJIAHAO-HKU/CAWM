@@ -1,0 +1,408 @@
+{
+  "scope": "Complete learned model with separately counted RGB-pose auxiliary repair; TRAIN fitting verification, not native SR",
+  "tests": [
+    {
+      "label": "teacher_lift_H1",
+      "validity": [
+        [
+          true
+        ]
+      ],
+      "positions_m": [
+        [
+          [
+            0.0038452032022178173,
+            -1.9491274088068167e-06,
+            0.00037681107642129064
+          ]
+        ]
+      ],
+      "displacements_um": [
+        [
+          [
+            0.29685908555984497,
+            0.0035161064006388187,
+            3.9881560802459717
+          ]
+        ]
+      ],
+      "predicted_quaternions": [
+        [
+          [
+            0.9999868273735046,
+            0.0006302428082562983,
+            0.004835628438740969,
+            0.0015930369263514876
+          ]
+        ]
+      ],
+      "reward": [
+        [
+          1.2121851444244385
+        ]
+      ],
+      "solver_audits": {
+        "feasible": [
+          true
+        ],
+        "baseline": [
+          true
+        ],
+        "position": [
+          true
+        ],
+        "residual": [
+          true
+        ]
+      },
+      "wall_s_cpu_diagnostic_only": 8.811749040993163
+    },
+    {
+      "label": "mixed_lift_hold_open",
+      "validity": [
+        [
+          true
+        ],
+        [
+          true
+        ],
+        [
+          true
+        ]
+      ],
+      "positions_m": [
+        [
+          [
+            0.0038452032022178173,
+            -1.9491274088068167e-06,
+            0.00037681107642129064
+          ]
+        ],
+        [
+          [
+            0.0038452032022178173,
+            -1.949133320522378e-06,
+            0.0003728065057657659
+          ]
+        ],
+        [
+          [
+            0.0038456476759165525,
+            -1.90712160019757e-06,
+            0.0003552771231625229
+          ]
+        ]
+      ],
+      "displacements_um": [
+        [
+          [
+            0.29685908555984497,
+            0.0035161064006388187,
+            3.9881560802459717
+          ]
+        ],
+        [
+          [
+            0.29685908555984497,
+            0.003510194830596447,
+            -0.01641456037759781
+          ]
+        ],
+        [
+          [
+            0.7413327693939209,
+            0.04552191495895386,
+            -17.54579734802246
+          ]
+        ]
+      ],
+      "predicted_quaternions": [
+        [
+          [
+            0.9999868273735046,
+            0.0006302428082562983,
+            0.004835628438740969,
+            0.0015930369263514876
+          ]
+        ],
+        [
+          [
+            0.9999868273735046,
+            0.0006301348330453038,
+            0.004841545596718788,
+            0.0015930408844724298
+          ]
+        ],
+        [
+          [
+            0.9999983310699463,
+            -1.0378742132388652e-07,
+            4.7224136778822867e-07,
+            0.0018477010307833552
+          ]
+        ]
+      ],
+      "reward": [
+        [
+          1.2121847867965698
+        ],
+        [
+          1.2148423194885254
+        ],
+        [
+          1.2176110744476318
+        ]
+      ],
+      "solver_audits": {
+        "feasible": [
+          true,
+          true,
+          true
+        ],
+        "baseline": [
+          true,
+          true,
+          true
+        ],
+        "position": [
+          true,
+          true,
+          true
+        ],
+        "residual": [
+          true,
+          true,
+          true
+        ]
+      },
+      "wall_s_cpu_diagnostic_only": 9.884719557012431
+    },
+    {
+      "label": "teacher_lift_H5",
+      "validity": [
+        [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      ],
+      "positions_m": [
+        [
+          [
+            0.003845290746539831,
+            -1.971606252482161e-06,
+            0.0003688416036311537
+          ],
+          [
+            0.0038456313777714968,
+            -1.970444827747997e-06,
+            0.0003728415467776358
+          ],
+          [
+            0.0038459880743175745,
+            -1.969546701729996e-06,
+            0.0003768369206227362
+          ],
+          [
+            0.0038463363889604807,
+            -1.9692899968504207e-06,
+            0.00038083342951722443
+          ],
+          [
+            0.003846653737127781,
+            -1.969967343029566e-06,
+            0.00038483666139654815
+          ]
+        ]
+      ],
+      "displacements_um": [
+        [
+          [
+            0.3019813299179077,
+            0.00230602384544909,
+            3.9891748428344727
+          ],
+          [
+            0.6426125764846802,
+            0.0034674485214054585,
+            7.9891180992126465
+          ],
+          [
+            0.9993091225624084,
+            0.0043655745685100555,
+            11.984491348266602
+          ],
+          [
+            1.3476238250732422,
+            0.004622279666364193,
+            15.981000900268555
+          ],
+          [
+            1.664971947669983,
+            0.0039449334144592285,
+            19.98423194885254
+          ]
+        ]
+      ],
+      "predicted_quaternions": [
+        [
+          [
+            0.9999859929084778,
+            0.0005387153360061347,
+            0.005038709845393896,
+            0.0015156191075220704
+          ],
+          [
+            0.9999963045120239,
+            0.000544701935723424,
+            0.0022064524237066507,
+            0.0015236084582284093
+          ],
+          [
+            0.9999982714653015,
+            0.0005422437097877264,
+            -0.0009519922896288335,
+            0.0015312301693484187
+          ],
+          [
+            0.9999909400939941,
+            0.0005262854974716902,
+            -0.003944789059460163,
+            0.0015388771425932646
+          ],
+          [
+            0.9999788403511047,
+            0.0004924201057292521,
+            -0.006309220101684332,
+            0.0015468864003196359
+          ]
+        ]
+      ],
+      "reward": [
+        [
+          1.2185388803482056,
+          1.1526857614517212,
+          1.1099947690963745,
+          1.0754345655441284,
+          1.0458314418792725
+        ]
+      ],
+      "solver_audits": {
+        "feasible": [
+          true
+        ],
+        "baseline": [
+          true
+        ],
+        "position": [
+          true
+        ],
+        "residual": [
+          true
+        ]
+      },
+      "wall_s_cpu_diagnostic_only": 43.23694183200132
+    }
+  ],
+  "checkpoint": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/grasp-root-cause-v1/visual-pose-repair-v1/checkpoint.pt",
+    "sha256": "4e0ff7eafae368bf56dd713f1e3e867dd2268d7cd73ca641e3f8c4fe63dc27a2"
+  },
+  "parameters": 1098888,
+  "actual_visual_auxiliary_updates": 48,
+  "actual_world_optimizer_steps": 320,
+  "observed_grasp": {
+    "position_m": [
+      [
+        0.0038449063431471586,
+        -1.952643515323871e-06,
+        0.0003728229203261435
+      ]
+    ],
+    "quaternion": [
+      [
+        0.9999755620956421,
+        0.0006201587384566665,
+        0.006789466831833124,
+        0.0015792272752150893
+      ]
+    ],
+    "geometry_valid": [
+      [
+        true,
+        true
+      ]
+    ],
+    "velocity_valid": [
+      [
+        true
+      ]
+    ],
+    "raw_CAD_gaps_m": [
+      [
+        -6.243226380320266e-07,
+        -1.8774553609546274e-06,
+        1.7177168047055602e-05
+      ]
+    ]
+  },
+  "repairs": {
+    "boxes": {
+      "schema": "qawm-per-candidate-collapsed-contact-box-v7",
+      "changed": [
+        "finger_normal_tensors",
+        "finger_normal_prepared"
+      ],
+      "thresholds_or_physical_laws_changed": false,
+      "source_sha256": "c017903b4a092209156761f9642bbe952f762061268aef189334485f4f706059"
+    },
+    "geometry": {
+      "schema": "qawm-initial-visual-contact-geometry-offset-v12",
+      "maximum_offset_m": 2e-05,
+      "scope": "Predictor geometric approximation, not native physical slack or independent pose accuracy",
+      "offset_constant_along_rollout": true,
+      "raw_robot_telemetry_unchanged": true,
+      "native_success_criteria_unchanged": true,
+      "source_sha256": "4739269a0be365cca855a8ade924922b6db9d3066023b77a8b8a57c34c620861"
+    },
+    "tracking": {
+      "schema": "qawm-persistent-prismatic-target-tracking-v9",
+      "target": "declared commanded aperture /2",
+      "tracking_error": "target minus actual public finger joint q",
+      "original_speed_stroke_force_limits_retained": true,
+      "no_contact_truth_or_scripted_grasp": true,
+      "source_sha256": "0514ba4a182f0deab3e2c09b92cecf0ff62cd5fa879adb6e332a2ec5db6812c8"
+    },
+    "sticking": {
+      "schema": "qawm-sticking-candidate-floor-feasibility-v13",
+      "original_traction_force_moment_and_normal_checks_retained": true,
+      "free_fall_does_not_preempt_supported_grasp": true,
+      "source_sha256": "dfb6b8f768670290513d5f2c961d01bfdfbabecdd0f5721b427958478f20fb39"
+    },
+    "activation": {
+      "schema": "qawm-matched-native-contact-activation-v19",
+      "previous_m": 1e-08,
+      "contact_activation_m": 2e-06,
+      "source": "Declared frozen native condition, no simulator state",
+      "native_scene_or_success_criteria_changed": false,
+      "source_sha256": "953ec3d0137f5a6a1276919e5e5c1875d49ab1bd62dbfae60d0c3083728b6d24"
+    },
+    "integration": {
+      "schema": "qawm-synchronous-contact-microstep-v21",
+      "all_force_and_residual_terms_retained": true,
+      "object_and_gripper_geometry_evaluated_at_same_start_time": true,
+      "actual_contact_joint_velocity_integrated": true,
+      "force_speed_and_final_feasibility_bounds_unchanged": true,
+      "source_sha256": "8dae0995feb9ca332c8d3b0f7c8f09f9fb02d3755f85dd01d9d9bb1d5b0c9b40"
+    }
+  },
+  "admission": {
+    "ready_for_native_development": true,
+    "teacher_lift_H5_um": 19.984232494607568,
+    "singleton_vs_mixed_difference_um": 0.0,
+    "formal_SR": null,
+    "full_task_success_not_established": true
+  }
+}

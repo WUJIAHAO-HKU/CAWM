@@ -1,0 +1,174 @@
+{
+  "date_local": "2026-11-01T21:02:54.697602+08:00",
+  "classification": "progress",
+  "scope": "Shared-jaw numerical contact repair and automatic handoff preparation; no new formal task result",
+  "architecture_preserved": true,
+  "current_snapshot": {
+    "updated_epoch": 1793539861.7750676,
+    "goal_status": "active",
+    "previous_goal_turn_classification": "progress",
+    "current_goal_turn_classification": "progress",
+    "formal_results_complete": false,
+    "architecture_preserved": true,
+    "training_root": "/opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference",
+    "recipe": {
+      "grounding": 5000,
+      "H1": 100,
+      "H5": 100,
+      "H10": 100,
+      "grounding_effective_batch": 16,
+      "joint_effective_batch": 4
+    },
+    "training": {
+      "M0": {
+        "stage": "H1",
+        "status": {
+          "phase": "forward",
+          "pid": 482032,
+          "phase_updates": {
+            "grounding": 5000,
+            "H1": 77,
+            "H5": 0,
+            "H10": 0
+          },
+          "actual_optimizer_updates_this_block": 20,
+          "elapsed_s": 899.4560965523124,
+          "error": null
+        },
+        "worker_confirmed_live": true,
+        "owner_phase": "training",
+        "owner_source": "matched_experiment_owner_v11_inactive_certificate.py"
+      },
+      "A2": {
+        "stage": "H5",
+        "status": {
+          "phase": "backward",
+          "pid": 476612,
+          "phase_updates": {
+            "grounding": 5000,
+            "H1": 100,
+            "H5": 22,
+            "H10": 0
+          },
+          "actual_optimizer_updates_this_block": 20,
+          "elapsed_s": 4553.810739822686,
+          "error": null
+        },
+        "worker_confirmed_live": true,
+        "owner_phase": "awaiting_existing_owned_training_block",
+        "owner_source": "matched_experiment_owner_v11_inactive_certificate.py"
+      }
+    },
+    "training_execution_backend": {
+      "path": "/opt/qawm-contact/round11/canonical-runtime-v16-inactive-cone-certificate",
+      "manifest_sha256": "c91cc971d6c4cc5ff248111f89739d0b09182db74ef77c7706a87dee7e794f9e",
+      "scope": "Shared-jaw contact completion and consistent baseline certificates; same full NN/data/recipe",
+      "formal_continuation_admitted": true
+    },
+    "completed_development_proofs": {
+      "full_B4_H10": {
+        "root": "/opt/qawm-contact/round11/contact-H10-joint-update-preflight-v6-shared-jaw/probe",
+        "actual_optimizer_updates": 1,
+        "all18_groups_nonzero_and_changed": true,
+        "independent_commit_verification": true,
+        "formal": false
+      },
+      "current_H57_full_B4_H1": {
+        "root": "/opt/qawm-contact/round11/contact-current-M0-H57-certificate-v16/probe",
+        "all_four_windows_pass200_microsteps": true,
+        "optimizer_updates": 0,
+        "formal": false
+      },
+      "inactive_cone_certificate_regression": "/opt/qawm-contact/round11/INACTIVE_CONE_CERTIFICATE_REGRESSION.json"
+    },
+    "QAT": {
+      "phase": "awaiting_matched_full_M0",
+      "formal_QAT_updates": 0,
+      "epoch": 1793539860.6215618,
+      "owner_pid": 481981,
+      "owner_confirmed_live": true,
+      "teacher_backend_SHA_checked_before_launch": true
+    },
+    "data": {
+      "frozen_exploration_batch_collected": true,
+      "training_episodes": 12,
+      "training_dual_view_frames": 204,
+      "safe_transitions": 192,
+      "successful_grasp_release_demonstrations_available": false,
+      "contact_event_positive_labels": 0,
+      "independent_reserved_groups": 12,
+      "independent_frozen_root": "/opt/qawm-contact/round11/independent-prediction-frozen-v1",
+      "independent_test_predictions_inspected": false
+    },
+    "native_export": {
+      "waits_for_actual_complete_M0": true,
+      "full_architecture": true,
+      "development_budget": {
+        "H": 5,
+        "K": 16,
+        "I": 1
+      },
+      "formal_SR": null,
+      "teacher_physics_extensions_SHA_bound": true,
+      "watcher_status": {
+        "phase": "awaiting_complete_contact_rich_M0",
+        "formal_SR": null,
+        "epoch": 1793539844.3759298,
+        "pid": 47504,
+        "watcher_source_sha256": "43f6ccb899927f94dbe8759e3108f2039d57ffb20498970cb8fbc27f8c0e0dc5"
+      },
+      "watcher_confirmed_live": true
+    },
+    "paper_scene_alignment": {
+      "current_native_development": "50um cube,350um support, offset target",
+      "pending_paper_Task2": "80um cube,200um receiving platform",
+      "formal_Task2_geometry_not_yet_unified": true,
+      "never_report_development_as_pending_formal_task": true
+    },
+    "next_actions": [
+      "Keep M0 actual updates progressing through100H1/100H5/100H10; inspect committed gradient evidence if rejected batches return.",
+      "Allow existing A2 GPU1 block to finish; new owner adopts the same v16 backend on the following block without interrupting its current worker.",
+      "Formal ordinary/contact QAT and native H5K16I1 wait on the actually complete M0 checkpoint with matching five-helper SHAs.",
+      "Unify formal Task2 geometry and acquire successful stable grasp/release data, then complete missing ablations/baselines/seeds/independent task and deployment tests."
+    ]
+  },
+  "changes": [
+    "Consistent baseline/residual cone arithmetic certificate; never suppress genuine constraint failures.",
+    "Seven-coordinate finite-mass shared prismatic normal projection completes failed rigid-only contact solves; full original friction, nonpenetration, speed, force and energy audits retained.",
+    "Complete same-B4 H1 control now passes all200 microsteps and all four windows.",
+    "Four captured-input directional derivative checks passed; maximum scaled error4.13e-8.",
+    "Actual complete teacher/two-student CPU restores and reference-physics deepcopy passed; all retain1098888 parameters.",
+    "Complete B4/H10 update v6 is running, after correcting development-harness Tensor/Prediction return-type error.",
+    "Conditional adoption resumes M0 from its real57-update checkpoint and hands over only the A2 supervisor; current A2 worker continues its bounded block.",
+    "QAT waiter and native transfer verify the actual teacher physical helper hashes and require complete5000/100/100/100 teacher counts."
+  ],
+  "unresolved": [
+    "Full formal M0 H1/H5/H10 curriculum remains incomplete; QAT formal updates0 and Task2 full learned grasp/place/release success absent.",
+    "Successful stable-grasp/release data and positive directly visible contact labels remain unavailable.",
+    "Current native50um/350um development geometry differs from pending80um/200um paper Task2; formal task geometry must be unified.",
+    "Remaining matched ablations/baselines, multiple seeds, independent nominal tests and exported QAT/PTQ deployment/resource measurements remain required."
+  ],
+  "latest_update_local": "2026-11-01T21:33:28.648643+08:00",
+  "latest_actual_formal_continuation": {
+    "phase": "verified_formal_recipe_continuation",
+    "phase_updates": {
+      "grounding": 5000,
+      "H1": 79,
+      "H5": 0,
+      "H10": 0
+    },
+    "actual_new_H1_updates_since_repair": 22,
+    "all18_groups_finite_nonzero_and_changed": true,
+    "checkpoint_sha256": "34e63cc00ee699a80f97d816443060e39d0186c7afc2ca987618731f93542f00",
+    "frozen_neural_source_sha256": "7bd396b268362556aa4ee292730128de95715b1e2e9a8f60cf77ca8e1cc56021",
+    "backend_sha256": "c91cc971d6c4cc5ff248111f89739d0b09182db74ef77c7706a87dee7e794f9e",
+    "full_curriculum_complete": false,
+    "formal_task_success_or_SR": false,
+    "epoch": 1793539955.810137
+  },
+  "resolved_since_first_entry": [
+    "Full B4/H10 actual optimizer update committed with all18 learned groups finite/nonzero/changed; independent checkpoint comparison passed.",
+    "Current M0 H57 zero-update cause was loss of baseline cone certificate at unchanged inactive contacts; v16 inherits the original certificate and preserves physical limits.",
+    "Actual formal M0 H1 increased from57 to79 in the frozen recipe; a79-update checkpoint is preserved with source/backend SHA and all18 gradient groups."
+  ]
+}

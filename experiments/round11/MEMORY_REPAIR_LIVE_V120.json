@@ -1,0 +1,37 @@
+{
+  "epoch": 1793670487.6897936,
+  "assignment": {
+    "seed": 2026112101,
+    "command": [
+      "/opt/data/private/qawm_assembly/envs/isaac-glibc235/bin/python",
+      "-u",
+      "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-memory-safe-executor-v114/run_diagnostic_native.py",
+      "--plan",
+      "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-memory-safe-executor-v114-development-H10/plan.json",
+      "--output",
+      "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-memory-safe-executor-v114-development-H10/seed2026112101",
+      "--seed",
+      "2026112101",
+      "--execute"
+    ],
+    "checkpoint_sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082",
+    "epoch": 1793670458.8262997
+  },
+  "status": {
+    "scope": "fixed10_paired_development",
+    "phase": "initializing_native_scene",
+    "PID": 11769,
+    "SDK_started": false,
+    "executed_controls": 0,
+    "formal_SR": null,
+    "formal_qualification": false,
+    "optimizer_updates": 0,
+    "plan_sha256": "0e97f6b32652a7592decea441f6ba0bed09a9a247922676c9962497de5096ed7",
+    "episode_seed": 2026112101,
+    "updated_epoch": 1793670481.3236594,
+    "SDK_start_requested": true
+  },
+  "attempt": null,
+  "log_tail": "[INFO][AppLauncher]: Using device: cuda:0\n[INFO][AppLauncher]: Loading experience file: /opt/data/private/qawm_assembly/repos/IsaacLab/apps/isaaclab.python.headless.rendering.kit\nLoading user config located at: '/tmp/qawm-formal-independent-evaluation/11769-54bgmtg6/user.config.json'\n[Info] [carb] Logging to file: /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-memory-safe-executor-v114-development-H10/seed2026112101/native/isaac.kit.log\n",
+  "GPU": "61844, 408 MiB\n"
+}

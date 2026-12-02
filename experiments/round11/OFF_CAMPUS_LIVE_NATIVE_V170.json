@@ -1,0 +1,4182 @@
+{
+  "epoch": 1793709062.9467967,
+  "owner": {
+    "pid": 48517,
+    "phase": "learned_model_closed_loop_running",
+    "SR": null,
+    "job": "M0-resilient-transport-v147-H10",
+    "epoch": 1793709059.4475203,
+    "GPU_preflight": "61760\n",
+    "variant": "M0",
+    "split": "final_test",
+    "seed": 2026112501,
+    "worker_pid": 58819,
+    "current": {
+      "scope": "fixed10_paired_final_test",
+      "phase": "full_learned_policy_running",
+      "PID": 58819,
+      "SDK_started": true,
+      "executed_controls": 173,
+      "formal_SR": null,
+      "formal_qualification": false,
+      "optimizer_updates": 0,
+      "plan_sha256": "4614061426b01b1af9b8805a61a95cb89d66a594cbba415f011bdc6c9dbae145",
+      "episode_seed": 2026112501,
+      "updated_epoch": 1793709035.5583286,
+      "SDK_start_requested": true,
+      "started_policy_call": 173,
+      "policy_call_started_epoch": 1793709035.5583222,
+      "started_control": 173
+    },
+    "results": [
+      {
+        "variant": "M0",
+        "stage": 10,
+        "split": "development",
+        "interim_training_progress": false,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 100,
+          "H10": 100
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 1,
+        "successes": 0,
+        "completed_attempt_SR": 0.0,
+        "Wilson95CI": [
+          0.0,
+          0.7934506856227626
+        ],
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082",
+        "attempts": [
+          {
+            "episode_seed": 2026112101,
+            "success": false,
+            "outcome": "development_budget_myopia_repair_interruption",
+            "executed_controls": 43,
+            "actual_status": {
+              "scope": "fixed10_paired_development",
+              "phase": "full_learned_policy_running",
+              "PID": 37917,
+              "SDK_started": true,
+              "executed_controls": 43,
+              "formal_SR": null,
+              "formal_qualification": false,
+              "optimizer_updates": 0,
+              "plan_sha256": "a097756b59032f9de0d98b1ce152a0fccb7b5bf099b45b8e088e8cfdd44ffd58",
+              "episode_seed": 2026112101,
+              "updated_epoch": 1793688615.346701,
+              "SDK_start_requested": true,
+              "started_policy_call": 43,
+              "policy_call_started_epoch": 1793688615.3466933,
+              "started_control": 43
+            },
+            "all_recordings_retained": true,
+            "formal_SR": null,
+            "epoch": 1793688650.062868
+          }
+        ]
+      },
+      {
+        "variant": "M0",
+        "stage": 10,
+        "split": "development",
+        "interim_training_progress": false,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 100,
+          "H10": 100
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 2,
+        "successes": 0,
+        "completed_attempt_SR": 0.0,
+        "Wilson95CI": [
+          0.0,
+          0.6576197724933469
+        ],
+        "all_assigned_complete": true,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082",
+        "attempts": [
+          {
+            "episode_seed": 2026112101,
+            "success": false,
+            "outcome": "initializing_native_scene",
+            "executed_controls": 0,
+            "actual_status": {
+              "scope": "fixed10_paired_development",
+              "phase": "initializing_native_scene",
+              "PID": 19278,
+              "SDK_started": false,
+              "executed_controls": 0,
+              "formal_SR": null,
+              "formal_qualification": false,
+              "optimizer_updates": 0,
+              "plan_sha256": "fa164bb0a8f21d807a684ff5be364c0285d8890324037eca3f91a9a44facfcf9",
+              "episode_seed": 2026112101,
+              "updated_epoch": 1793676908.695698,
+              "SDK_start_requested": true
+            },
+            "worker_pid": 19278,
+            "worker_exit_code": 1,
+            "started_epoch": 1793676902.4619792,
+            "ended_epoch": 1793676912.514501,
+            "checkpoint_sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082",
+            "maximum_controls": 300,
+            "termination_protocol": null,
+            "task_controls": null,
+            "observation_controls": null,
+            "trigger_control": null,
+            "hidden_truth_used_by_policy": false,
+            "teacher_actions_used": false
+          },
+          {
+            "episode_seed": 2026112102,
+            "success": false,
+            "outcome": "initializing_native_scene",
+            "executed_controls": 0,
+            "actual_status": {
+              "scope": "fixed10_paired_development",
+              "phase": "initializing_native_scene",
+              "PID": 19285,
+              "SDK_started": false,
+              "executed_controls": 0,
+              "formal_SR": null,
+              "formal_qualification": false,
+              "optimizer_updates": 0,
+              "plan_sha256": "fa164bb0a8f21d807a684ff5be364c0285d8890324037eca3f91a9a44facfcf9",
+              "episode_seed": 2026112102,
+              "updated_epoch": 1793676919.0607572,
+              "SDK_start_requested": true
+            },
+            "worker_pid": 19285,
+            "worker_exit_code": 1,
+            "started_epoch": 1793676912.773038,
+            "ended_epoch": 1793676922.789029,
+            "checkpoint_sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082",
+            "maximum_controls": 300,
+            "termination_protocol": null,
+            "task_controls": null,
+            "observation_controls": null,
+            "trigger_control": null,
+            "hidden_truth_used_by_policy": false,
+            "teacher_actions_used": false
+          }
+        ]
+      },
+      {
+        "variant": "A1",
+        "stage": 10,
+        "split": "development",
+        "interim_training_progress": true,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 10,
+          "H5": 10,
+          "H10": 10
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 0,
+        "successes": 0,
+        "completed_attempt_SR": null,
+        "Wilson95CI": null,
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "095a5ee525f9779eb167a77c7319ab3fa1d47f245addb985f93ad45e168d9c19",
+        "attempts": []
+      },
+      {
+        "variant": "M0",
+        "stage": 10,
+        "split": "development",
+        "interim_training_progress": false,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 100,
+          "H10": 100
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 1,
+        "successes": 0,
+        "completed_attempt_SR": 0.0,
+        "Wilson95CI": [
+          0.0,
+          0.7934506856227626
+        ],
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082",
+        "attempts": [
+          {
+            "episode_seed": 2026112101,
+            "success": false,
+            "outcome": "user_requested_transport_speed_repair_interruption",
+            "executed_controls": 87,
+            "actual_status": {
+              "scope": "fixed10_paired_development",
+              "phase": "full_learned_policy_running",
+              "PID": 20263,
+              "SDK_started": true,
+              "executed_controls": 87,
+              "formal_SR": null,
+              "formal_qualification": false,
+              "optimizer_updates": 0,
+              "plan_sha256": "d8eccebe4d5295973e62327e3c0171e502a20f77e241b404855a7b0939fd76d1",
+              "episode_seed": 2026112101,
+              "updated_epoch": 1793682630.9061823,
+              "SDK_start_requested": true,
+              "started_policy_call": 87,
+              "policy_call_started_epoch": 1793682630.9061801,
+              "started_control": 87
+            },
+            "all_recordings_retained": true,
+            "formal_SR": null,
+            "epoch": 1793682667.91475
+          }
+        ]
+      },
+      {
+        "variant": "M0",
+        "stage": 10,
+        "split": "development",
+        "interim_training_progress": true,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 10,
+          "H10": 10
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 2,
+        "successes": 0,
+        "completed_attempt_SR": 0.0,
+        "Wilson95CI": [
+          0.0,
+          0.6576197724933469
+        ],
+        "all_assigned_complete": true,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "705162c079d26e2fb3b5b57cc48ed2701e112597da685eb8c2a842a9a26b2059",
+        "attempts": [
+          {
+            "episode_seed": 2026112101,
+            "success": false,
+            "outcome": "planning_or_perception_failure",
+            "executed_controls": 28,
+            "actual_status": {
+              "scope": "fixed10_paired_development",
+              "phase": "complete_diagnostic_attempt",
+              "PID": 62255,
+              "SDK_started": true,
+              "executed_controls": 28,
+              "formal_SR": null,
+              "formal_qualification": false,
+              "optimizer_updates": 0,
+              "plan_sha256": "fae30f3e9d9da0ce287e20da21ab829191973159f4422192a57489d4e88ba8ee",
+              "episode_seed": 2026112101,
+              "updated_epoch": 1793609623.957283,
+              "SDK_start_requested": true,
+              "started_policy_call": 28,
+              "policy_call_started_epoch": 1793609622.8537967,
+              "started_control": 28,
+              "success": false,
+              "outcome": "planning_or_perception_failure"
+            },
+            "worker_pid": 62255,
+            "worker_exit_code": 0,
+            "started_epoch": 1793608631.2695806,
+            "ended_epoch": 1793609630.0631475,
+            "checkpoint_sha256": "705162c079d26e2fb3b5b57cc48ed2701e112597da685eb8c2a842a9a26b2059",
+            "full_fixed_horizon_required": 300,
+            "hidden_truth_used_by_policy": false,
+            "teacher_actions_used": false
+          },
+          {
+            "episode_seed": 2026112102,
+            "success": false,
+            "outcome": "planning_or_perception_failure",
+            "executed_controls": 28,
+            "actual_status": {
+              "scope": "fixed10_paired_development",
+              "phase": "complete_diagnostic_attempt",
+              "PID": 826,
+              "SDK_started": true,
+              "executed_controls": 28,
+              "formal_SR": null,
+              "formal_qualification": false,
+              "optimizer_updates": 0,
+              "plan_sha256": "fae30f3e9d9da0ce287e20da21ab829191973159f4422192a57489d4e88ba8ee",
+              "episode_seed": 2026112102,
+              "updated_epoch": 1793611396.0256412,
+              "SDK_start_requested": true,
+              "started_policy_call": 28,
+              "policy_call_started_epoch": 1793611395.2953787,
+              "started_control": 28,
+              "success": false,
+              "outcome": "planning_or_perception_failure"
+            },
+            "worker_pid": 826,
+            "worker_exit_code": 0,
+            "started_epoch": 1793610522.868594,
+            "ended_epoch": 1793611400.235078,
+            "checkpoint_sha256": "705162c079d26e2fb3b5b57cc48ed2701e112597da685eb8c2a842a9a26b2059",
+            "full_fixed_horizon_required": 300,
+            "hidden_truth_used_by_policy": false,
+            "teacher_actions_used": false
+          }
+        ]
+      },
+      {
+        "variant": "A1",
+        "stage": 1,
+        "split": "development",
+        "interim_training_progress": true,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 10,
+          "H5": 0,
+          "H10": 0
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 0,
+        "successes": 0,
+        "completed_attempt_SR": null,
+        "Wilson95CI": null,
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "6583998108cf520b315f642c8a191203607b5992fb5a3061398908d314c78ca5",
+        "attempts": []
+      },
+      {
+        "variant": "A2",
+        "stage": 10,
+        "split": "final_test",
+        "interim_training_progress": false,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 100,
+          "H10": 100
+        },
+        "assigned_episodes": 32,
+        "completed_attempts": 0,
+        "successes": 0,
+        "completed_attempt_SR": null,
+        "Wilson95CI": null,
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "482f1815172b135eda43622b68a55fc92b017b58928fb9dc7dedf352eb8b9031",
+        "attempts": []
+      },
+      {
+        "variant": "A3",
+        "stage": 1,
+        "split": "development",
+        "interim_training_progress": false,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 10,
+          "H10": 10
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 0,
+        "successes": 0,
+        "completed_attempt_SR": null,
+        "Wilson95CI": null,
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "b5840befb13a6c4e389c0e6a841f0499283c9b98cbeac7f2d8e0f2b35d7b3631",
+        "attempts": []
+      },
+      {
+        "variant": "A2",
+        "stage": 10,
+        "split": "development",
+        "interim_training_progress": true,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 10,
+          "H10": 10
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 1,
+        "successes": 0,
+        "completed_attempt_SR": 0.0,
+        "Wilson95CI": [
+          0.0,
+          0.7934506856227626
+        ],
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "ee9962cfd340adb754b7bd2ec8864ddae203a7f470ae3d57c07685f7e50be299",
+        "attempts": [
+          {
+            "episode_seed": 2026112101,
+            "success": false,
+            "outcome": "planning_or_perception_failure",
+            "executed_controls": 0,
+            "actual_status": {
+              "scope": "fixed10_paired_development",
+              "phase": "complete_diagnostic_attempt",
+              "PID": 65242,
+              "SDK_started": true,
+              "executed_controls": 0,
+              "formal_SR": null,
+              "formal_qualification": false,
+              "optimizer_updates": 0,
+              "plan_sha256": "ab9d417fd4bfda257a117fd6ae2a084b0ca774df07bd567af2b4f4441ced5e4d",
+              "episode_seed": 2026112101,
+              "updated_epoch": 1793610517.0239916,
+              "SDK_start_requested": true,
+              "started_policy_call": 0,
+              "policy_call_started_epoch": 1793610514.7069473,
+              "success": false,
+              "outcome": "planning_or_perception_failure"
+            },
+            "worker_pid": 65242,
+            "worker_exit_code": 0,
+            "started_epoch": 1793610235.2255044,
+            "ended_epoch": 1793610522.7341826,
+            "checkpoint_sha256": "ee9962cfd340adb754b7bd2ec8864ddae203a7f470ae3d57c07685f7e50be299",
+            "full_fixed_horizon_required": 300,
+            "hidden_truth_used_by_policy": false,
+            "teacher_actions_used": false
+          }
+        ]
+      },
+      {
+        "variant": "M0",
+        "stage": 10,
+        "split": "development",
+        "interim_training_progress": false,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 100,
+          "H10": 100
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 2,
+        "successes": 0,
+        "completed_attempt_SR": 0.0,
+        "Wilson95CI": [
+          0.0,
+          0.6576197724933469
+        ],
+        "all_assigned_complete": true,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082",
+        "attempts": [
+          {
+            "episode_seed": 2026112101,
+            "success": false,
+            "outcome": "planning_or_perception_failure",
+            "executed_controls": 55,
+            "actual_status": {
+              "scope": "fixed10_paired_development",
+              "phase": "complete_diagnostic_attempt",
+              "PID": 62554,
+              "SDK_started": true,
+              "executed_controls": 55,
+              "formal_SR": null,
+              "formal_qualification": false,
+              "optimizer_updates": 0,
+              "plan_sha256": "6467927bdeab3a1143c02294c8b752bc16f30750b13e6a31f0bf74980aa8cecc",
+              "episode_seed": 2026112101,
+              "updated_epoch": 1793661181.2853239,
+              "SDK_start_requested": true,
+              "started_policy_call": 55,
+              "policy_call_started_epoch": 1793661108.938115,
+              "started_control": 55,
+              "success": false,
+              "outcome": "planning_or_perception_failure"
+            },
+            "worker_pid": 62554,
+            "worker_exit_code": 0,
+            "started_epoch": 1793658085.4000459,
+            "ended_epoch": 1793661187.1951802,
+            "checkpoint_sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082",
+            "full_fixed_horizon_required": 300,
+            "hidden_truth_used_by_policy": false,
+            "teacher_actions_used": false
+          },
+          {
+            "episode_seed": 2026112102,
+            "success": false,
+            "outcome": "fixed_horizon_task_failure",
+            "executed_controls": 300,
+            "actual_status": {
+              "scope": "fixed10_paired_development",
+              "phase": "complete_diagnostic_attempt",
+              "PID": 1491,
+              "SDK_started": true,
+              "executed_controls": 300,
+              "formal_SR": null,
+              "formal_qualification": false,
+              "optimizer_updates": 0,
+              "plan_sha256": "6467927bdeab3a1143c02294c8b752bc16f30750b13e6a31f0bf74980aa8cecc",
+              "episode_seed": 2026112102,
+              "updated_epoch": 1793670453.2773588,
+              "SDK_start_requested": true,
+              "started_policy_call": 299,
+              "policy_call_started_epoch": 1793670382.8353965,
+              "started_control": 300,
+              "success": false,
+              "outcome": "fixed_horizon_task_failure"
+            },
+            "worker_pid": 1491,
+            "worker_exit_code": 0,
+            "started_epoch": 1793661187.8510594,
+            "ended_epoch": 1793670457.8533993,
+            "checkpoint_sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082",
+            "full_fixed_horizon_required": 300,
+            "hidden_truth_used_by_policy": false,
+            "teacher_actions_used": false
+          }
+        ]
+      },
+      {
+        "variant": "A2",
+        "stage": 10,
+        "split": "development",
+        "interim_training_progress": true,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 10,
+          "H5": 10,
+          "H10": 10
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 0,
+        "successes": 0,
+        "completed_attempt_SR": null,
+        "Wilson95CI": null,
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "a1d8424094c1216b19b965c145e9107284f06d24086803d34d385a635eb7da81",
+        "attempts": []
+      },
+      {
+        "variant": "M0",
+        "stage": 10,
+        "split": "final_test",
+        "interim_training_progress": false,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 100,
+          "H10": 100
+        },
+        "assigned_episodes": 32,
+        "completed_attempts": 1,
+        "successes": 0,
+        "completed_attempt_SR": 0.0,
+        "Wilson95CI": [
+          0.0,
+          0.7934506856227626
+        ],
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082",
+        "attempts": [
+          {
+            "episode_seed": 2026111701,
+            "success": false,
+            "outcome": "planning_or_perception_failure",
+            "executed_controls": 75,
+            "actual_status": {
+              "scope": "fixed10_paired_final_test",
+              "phase": "complete_diagnostic_attempt",
+              "PID": 27103,
+              "SDK_started": true,
+              "executed_controls": 75,
+              "formal_SR": null,
+              "formal_qualification": false,
+              "optimizer_updates": 0,
+              "plan_sha256": "3f11b7ad437a0483b7d0a468c6dd6cce213a2adac07edb804efe0d4ff2805f79",
+              "episode_seed": 2026111701,
+              "updated_epoch": 1793633245.9235592,
+              "SDK_start_requested": true,
+              "started_policy_call": 75,
+              "policy_call_started_epoch": 1793633207.5677586,
+              "started_control": 75,
+              "success": false,
+              "outcome": "planning_or_perception_failure"
+            },
+            "worker_pid": 27103,
+            "worker_exit_code": 0,
+            "started_epoch": 1793629697.1039834,
+            "ended_epoch": 1793633249.9244385,
+            "checkpoint_sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082",
+            "full_fixed_horizon_required": 300,
+            "hidden_truth_used_by_policy": false,
+            "teacher_actions_used": false
+          }
+        ]
+      },
+      {
+        "variant": "A2",
+        "stage": 1,
+        "split": "development",
+        "interim_training_progress": false,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 10,
+          "H10": 10
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 0,
+        "successes": 0,
+        "completed_attempt_SR": null,
+        "Wilson95CI": null,
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "d127c7378fc667050f6adf2709983b05ada6a29d4304df5a285bcd85fe9bc755",
+        "attempts": []
+      },
+      {
+        "variant": "A2",
+        "stage": 10,
+        "split": "development",
+        "interim_training_progress": true,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 10,
+          "H10": 10
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 2,
+        "successes": 0,
+        "completed_attempt_SR": 0.0,
+        "Wilson95CI": [
+          0.0,
+          0.6576197724933469
+        ],
+        "all_assigned_complete": true,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "ee9962cfd340adb754b7bd2ec8864ddae203a7f470ae3d57c07685f7e50be299",
+        "attempts": [
+          {
+            "episode_seed": 2026112101,
+            "success": false,
+            "outcome": "planning_or_perception_failure",
+            "executed_controls": 0,
+            "actual_status": {
+              "scope": "fixed10_paired_development",
+              "phase": "complete_diagnostic_attempt",
+              "PID": 2985,
+              "SDK_started": true,
+              "executed_controls": 0,
+              "formal_SR": null,
+              "formal_qualification": false,
+              "optimizer_updates": 0,
+              "plan_sha256": "71f2ddfb2387d9cbe2e64c7fc42730602c368552ee8dc1a30bb0fec6462c3713",
+              "episode_seed": 2026112101,
+              "updated_epoch": 1793611607.28472,
+              "SDK_start_requested": true,
+              "started_policy_call": 0,
+              "policy_call_started_epoch": 1793611605.2654293,
+              "success": false,
+              "outcome": "planning_or_perception_failure"
+            },
+            "worker_pid": 2985,
+            "worker_exit_code": 0,
+            "started_epoch": 1793611460.2758477,
+            "ended_epoch": 1793611614.3181162,
+            "checkpoint_sha256": "ee9962cfd340adb754b7bd2ec8864ddae203a7f470ae3d57c07685f7e50be299",
+            "full_fixed_horizon_required": 300,
+            "hidden_truth_used_by_policy": false,
+            "teacher_actions_used": false
+          },
+          {
+            "episode_seed": 2026112102,
+            "success": false,
+            "outcome": "planning_or_perception_failure",
+            "executed_controls": 0,
+            "actual_status": {
+              "scope": "fixed10_paired_development",
+              "phase": "complete_diagnostic_attempt",
+              "PID": 6852,
+              "SDK_started": true,
+              "executed_controls": 0,
+              "formal_SR": null,
+              "formal_qualification": false,
+              "optimizer_updates": 0,
+              "plan_sha256": "71f2ddfb2387d9cbe2e64c7fc42730602c368552ee8dc1a30bb0fec6462c3713",
+              "episode_seed": 2026112102,
+              "updated_epoch": 1793613546.0642197,
+              "SDK_start_requested": true,
+              "started_policy_call": 0,
+              "policy_call_started_epoch": 1793613543.9433906,
+              "success": false,
+              "outcome": "planning_or_perception_failure"
+            },
+            "worker_pid": 6852,
+            "worker_exit_code": 0,
+            "started_epoch": 1793613302.173507,
+            "ended_epoch": 1793613563.3112202,
+            "checkpoint_sha256": "ee9962cfd340adb754b7bd2ec8864ddae203a7f470ae3d57c07685f7e50be299",
+            "full_fixed_horizon_required": 300,
+            "hidden_truth_used_by_policy": false,
+            "teacher_actions_used": false
+          }
+        ]
+      },
+      {
+        "variant": "M0",
+        "stage": 10,
+        "split": "development",
+        "interim_training_progress": true,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 10,
+          "H10": 10
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 0,
+        "successes": 0,
+        "completed_attempt_SR": null,
+        "Wilson95CI": null,
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "705162c079d26e2fb3b5b57cc48ed2701e112597da685eb8c2a842a9a26b2059",
+        "attempts": []
+      },
+      {
+        "variant": "A1",
+        "stage": 5,
+        "split": "development",
+        "interim_training_progress": false,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 100,
+          "H10": 10
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 0,
+        "successes": 0,
+        "completed_attempt_SR": null,
+        "Wilson95CI": null,
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "92cdc2c4d9d2e19506039ad3f222ccffb1f7e115e881b37049541b7599628e2e",
+        "attempts": []
+      },
+      {
+        "variant": "A2",
+        "stage": 10,
+        "split": "final_test",
+        "interim_training_progress": false,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 100,
+          "H10": 100
+        },
+        "assigned_episodes": 32,
+        "completed_attempts": 0,
+        "successes": 0,
+        "completed_attempt_SR": null,
+        "Wilson95CI": null,
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "482f1815172b135eda43622b68a55fc92b017b58928fb9dc7dedf352eb8b9031",
+        "attempts": []
+      },
+      {
+        "variant": "A1",
+        "stage": 10,
+        "split": "final_test",
+        "interim_training_progress": false,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 100,
+          "H10": 100
+        },
+        "assigned_episodes": 32,
+        "completed_attempts": 0,
+        "successes": 0,
+        "completed_attempt_SR": null,
+        "Wilson95CI": null,
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "610d31dcfdf91a3a8823a2ee9e971ca1b1894e978e82ecf1c0fe4e388999215a",
+        "attempts": []
+      },
+      {
+        "variant": "A3",
+        "stage": 5,
+        "split": "development",
+        "interim_training_progress": true,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 10,
+          "H5": 10,
+          "H10": 0
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 0,
+        "successes": 0,
+        "completed_attempt_SR": null,
+        "Wilson95CI": null,
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "1c2f8f39267ab2bbf2c2705dd5e055507ec5fbf4b28b6d85958030e039b8e8c8",
+        "attempts": []
+      },
+      {
+        "variant": "A3",
+        "stage": 10,
+        "split": "final_test",
+        "interim_training_progress": false,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 100,
+          "H10": 100
+        },
+        "assigned_episodes": 32,
+        "completed_attempts": 0,
+        "successes": 0,
+        "completed_attempt_SR": null,
+        "Wilson95CI": null,
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "a2f63bae803d68b33970329fc22b0799434efc8be7158aa0fbd8599996ace567",
+        "attempts": []
+      },
+      {
+        "variant": "M0",
+        "stage": 5,
+        "split": "development",
+        "interim_training_progress": true,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 10,
+          "H5": 10,
+          "H10": 0
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 0,
+        "successes": 0,
+        "completed_attempt_SR": null,
+        "Wilson95CI": null,
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "1595e1fecf84512265d5321d7232a877088b9b3f5db6a3c770faab60ce69d3d7",
+        "attempts": []
+      },
+      {
+        "variant": "M0",
+        "stage": 1,
+        "split": "development",
+        "interim_training_progress": true,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 69,
+          "H5": 0,
+          "H10": 0
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 0,
+        "successes": 0,
+        "completed_attempt_SR": null,
+        "Wilson95CI": null,
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "b2c44f6cbe04919d99af7237e6aa70473ec0c2ed8d572cebd419ed9c381a2999",
+        "attempts": []
+      },
+      {
+        "variant": "M0",
+        "stage": 10,
+        "split": "final_test",
+        "interim_training_progress": false,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 100,
+          "H10": 100
+        },
+        "assigned_episodes": 32,
+        "completed_attempts": 0,
+        "successes": 0,
+        "completed_attempt_SR": null,
+        "Wilson95CI": null,
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082",
+        "attempts": []
+      },
+      {
+        "variant": "A2",
+        "stage": 5,
+        "split": "development",
+        "interim_training_progress": false,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 100,
+          "H10": 10
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 0,
+        "successes": 0,
+        "completed_attempt_SR": null,
+        "Wilson95CI": null,
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "6ba7f81443ceb7d82585ddd13ef28dcc142533b68d423c1fa77c69197dc55f0e",
+        "attempts": []
+      },
+      {
+        "variant": "M0",
+        "stage": 10,
+        "split": "development",
+        "interim_training_progress": false,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 100,
+          "H10": 100
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 1,
+        "successes": 0,
+        "completed_attempt_SR": 0.0,
+        "Wilson95CI": [
+          0.0,
+          0.7934506856227626
+        ],
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082",
+        "attempts": [
+          {
+            "episode_seed": 2026112101,
+            "success": false,
+            "outcome": "development_budget_myopia_repair_interruption",
+            "executed_controls": 36,
+            "actual_status": {
+              "scope": "fixed10_paired_development",
+              "phase": "full_learned_policy_running",
+              "PID": 35892,
+              "SDK_started": true,
+              "executed_controls": 36,
+              "formal_SR": null,
+              "formal_qualification": false,
+              "optimizer_updates": 0,
+              "plan_sha256": "c731a2a683326d0344c849e7e39e552174294b394a4715fadb38d699c30f6d07",
+              "episode_seed": 2026112101,
+              "updated_epoch": 1793686878.4486697,
+              "SDK_start_requested": true,
+              "started_policy_call": 36,
+              "policy_call_started_epoch": 1793686878.4486682,
+              "started_control": 36
+            },
+            "all_recordings_retained": true,
+            "formal_SR": null,
+            "epoch": 1793686912.2683198
+          }
+        ]
+      },
+      {
+        "variant": "A2",
+        "stage": 1,
+        "split": "development",
+        "interim_training_progress": true,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 10,
+          "H5": 0,
+          "H10": 0
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 0,
+        "successes": 0,
+        "completed_attempt_SR": null,
+        "Wilson95CI": null,
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "b11cde5697bcdbb3ba3717bc4ee24a6a4425bf7d7092a5d1036bec750d313922",
+        "attempts": []
+      },
+      {
+        "variant": "A2",
+        "stage": 1,
+        "split": "development",
+        "interim_training_progress": true,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 10,
+          "H5": 0,
+          "H10": 0
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 0,
+        "successes": 0,
+        "completed_attempt_SR": null,
+        "Wilson95CI": null,
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "fee54967b8621b85a4c34f6b78a526635417eb0bb28a4b9d09b23d873db7239e",
+        "attempts": []
+      },
+      {
+        "variant": "M0",
+        "stage": 10,
+        "split": "development",
+        "interim_training_progress": true,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 10,
+          "H10": 10
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 1,
+        "successes": 0,
+        "completed_attempt_SR": 0.0,
+        "Wilson95CI": [
+          0.0,
+          0.7934506856227626
+        ],
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "4e0ff7eafae368bf56dd713f1e3e867dd2268d7cd73ca641e3f8c4fe63dc27a2",
+        "attempts": [
+          {
+            "episode_seed": 2026112101,
+            "success": false,
+            "outcome": "fixed_horizon_task_failure",
+            "executed_controls": 300,
+            "actual_status": {
+              "scope": "fixed10_paired_development",
+              "phase": "complete_diagnostic_attempt",
+              "PID": 11163,
+              "SDK_started": true,
+              "executed_controls": 300,
+              "formal_SR": null,
+              "formal_qualification": false,
+              "optimizer_updates": 0,
+              "plan_sha256": "9d1b7f680480a9999e53f196170d1447632813a8c99adebaa8bf6784185e163b",
+              "episode_seed": 2026112101,
+              "updated_epoch": 1793628569.775451,
+              "SDK_start_requested": true,
+              "started_policy_call": 299,
+              "policy_call_started_epoch": 1793628504.6444447,
+              "started_control": 300,
+              "success": false,
+              "outcome": "fixed_horizon_task_failure"
+            },
+            "worker_pid": 11163,
+            "worker_exit_code": 0,
+            "started_epoch": 1793615615.8860147,
+            "ended_epoch": 1793628573.5770066,
+            "checkpoint_sha256": "4e0ff7eafae368bf56dd713f1e3e867dd2268d7cd73ca641e3f8c4fe63dc27a2",
+            "full_fixed_horizon_required": 300,
+            "hidden_truth_used_by_policy": false,
+            "teacher_actions_used": false
+          }
+        ]
+      },
+      {
+        "variant": "A3",
+        "stage": 10,
+        "split": "final_test",
+        "interim_training_progress": false,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 100,
+          "H10": 100
+        },
+        "assigned_episodes": 32,
+        "completed_attempts": 0,
+        "successes": 0,
+        "completed_attempt_SR": null,
+        "Wilson95CI": null,
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "a2f63bae803d68b33970329fc22b0799434efc8be7158aa0fbd8599996ace567",
+        "attempts": []
+      },
+      {
+        "variant": "A2",
+        "stage": 1,
+        "split": "development",
+        "interim_training_progress": false,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 0,
+          "H10": 0
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 0,
+        "successes": 0,
+        "completed_attempt_SR": null,
+        "Wilson95CI": null,
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "f162df3c27ac9ba191c5d4e3d0d704bef0be3a88c489883baaa8f4d22390cd8d",
+        "attempts": []
+      },
+      {
+        "variant": "M0",
+        "stage": 10,
+        "split": "development",
+        "interim_training_progress": true,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 10,
+          "H10": 10
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 0,
+        "successes": 0,
+        "completed_attempt_SR": null,
+        "Wilson95CI": null,
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "4e0ff7eafae368bf56dd713f1e3e867dd2268d7cd73ca641e3f8c4fe63dc27a2",
+        "attempts": []
+      },
+      {
+        "variant": "A2",
+        "stage": 5,
+        "split": "development",
+        "interim_training_progress": true,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 10,
+          "H10": 0
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 0,
+        "successes": 0,
+        "completed_attempt_SR": null,
+        "Wilson95CI": null,
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "c05c297f9b0620db7ae93cc78076c6a6bd0031e6d001940f30b9820a4cfd7821",
+        "attempts": []
+      },
+      {
+        "variant": "M0",
+        "stage": 1,
+        "split": "development",
+        "interim_training_progress": true,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 10,
+          "H5": 0,
+          "H10": 0
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 0,
+        "successes": 0,
+        "completed_attempt_SR": null,
+        "Wilson95CI": null,
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "8a892d31ed5cb1460352e5d60de7345bea66bbccaa92dc281b50df1cb316713c",
+        "attempts": []
+      },
+      {
+        "variant": "A2",
+        "stage": 5,
+        "split": "development",
+        "interim_training_progress": true,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 10,
+          "H5": 10,
+          "H10": 0
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 0,
+        "successes": 0,
+        "completed_attempt_SR": null,
+        "Wilson95CI": null,
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "0a1d76eb6b6e71902b679162f8c6854f9f46d69c33245cbb00b2f37fcc14ad5b",
+        "attempts": []
+      },
+      {
+        "variant": "M0",
+        "stage": 1,
+        "split": "development",
+        "interim_training_progress": false,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 0,
+          "H10": 0
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 0,
+        "successes": 0,
+        "completed_attempt_SR": null,
+        "Wilson95CI": null,
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "61f74e5b0903f3421acba0b678d9a5cecb045fe6de4e008dab1a47050e29256d",
+        "attempts": []
+      },
+      {
+        "variant": "M0",
+        "stage": 10,
+        "split": "development",
+        "interim_training_progress": false,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 100,
+          "H10": 100
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 1,
+        "successes": 0,
+        "completed_attempt_SR": 0.0,
+        "Wilson95CI": [
+          0.0,
+          0.7934506856227626
+        ],
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082",
+        "attempts": [
+          {
+            "episode_seed": 2026112101,
+            "success": false,
+            "outcome": "user_authorized_protocol_superseded_development",
+            "executed_controls": 203,
+            "actual_status": {
+              "scope": "fixed10_paired_development",
+              "phase": "full_learned_policy_running",
+              "PID": 11769,
+              "SDK_started": true,
+              "executed_controls": 203,
+              "formal_SR": null,
+              "formal_qualification": false,
+              "optimizer_updates": 0,
+              "plan_sha256": "0e97f6b32652a7592decea441f6ba0bed09a9a247922676c9962497de5096ed7",
+              "episode_seed": 2026112101,
+              "updated_epoch": 1793676860.4656634,
+              "SDK_start_requested": true,
+              "started_policy_call": 203,
+              "policy_call_started_epoch": 1793676860.4656618,
+              "started_control": 203
+            },
+            "worker_pid": 11769,
+            "old_fixed_horizon_required": 300,
+            "all_partial_recordings_retained": true,
+            "interruption_is_not_new_protocol_success": true,
+            "new_protocol": {
+              "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/public-stop-v126/PUBLIC_COMPLETION_CONTRACT.json",
+              "sha256": "d1f734d1d1a5a23d48e8b8616b3e7330ba3bc6449c8f5b326b4943c25d0a9247"
+            },
+            "formal_SR": null
+          }
+        ]
+      },
+      {
+        "variant": "M0",
+        "stage": 10,
+        "split": "development",
+        "interim_training_progress": false,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 100,
+          "H10": 100
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 1,
+        "successes": 0,
+        "completed_attempt_SR": 0.0,
+        "Wilson95CI": [
+          0.0,
+          0.7934506856227626
+        ],
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082",
+        "attempts": [
+          {
+            "episode_seed": 2026112101,
+            "success": false,
+            "outcome": "sensor_calibration_failure",
+            "executed_controls": 169,
+            "actual_status": {
+              "scope": "fixed10_paired_development",
+              "phase": "complete_diagnostic_attempt",
+              "PID": 31759,
+              "SDK_started": true,
+              "executed_controls": 169,
+              "formal_SR": null,
+              "formal_qualification": false,
+              "optimizer_updates": 0,
+              "plan_sha256": "fd1b1268d1118c1081deccdcc0b6f5fa8bd58a0a200185bb7787eeffdaf29335",
+              "episode_seed": 2026112101,
+              "updated_epoch": 1793641516.4554102,
+              "SDK_start_requested": true,
+              "started_policy_call": 168,
+              "policy_call_started_epoch": 1793641471.4912374,
+              "started_control": 169,
+              "success": false,
+              "outcome": "sensor_calibration_failure"
+            },
+            "worker_pid": 31759,
+            "worker_exit_code": 0,
+            "started_epoch": 1793633250.517615,
+            "ended_epoch": 1793641519.8353634,
+            "checkpoint_sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082",
+            "full_fixed_horizon_required": 300,
+            "hidden_truth_used_by_policy": false,
+            "teacher_actions_used": false
+          }
+        ]
+      },
+      {
+        "variant": "M0",
+        "stage": 1,
+        "split": "development",
+        "interim_training_progress": false,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 10,
+          "H10": 10
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 0,
+        "successes": 0,
+        "completed_attempt_SR": null,
+        "Wilson95CI": null,
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "87caa9a32123bde15e39b7085b902b4426f6f024bd48aec76cf48b2828c7a088",
+        "attempts": []
+      },
+      {
+        "variant": "A1",
+        "stage": 10,
+        "split": "final_test",
+        "interim_training_progress": false,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 100,
+          "H10": 100
+        },
+        "assigned_episodes": 32,
+        "completed_attempts": 0,
+        "successes": 0,
+        "completed_attempt_SR": null,
+        "Wilson95CI": null,
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "610d31dcfdf91a3a8823a2ee9e971ca1b1894e978e82ecf1c0fe4e388999215a",
+        "attempts": []
+      },
+      {
+        "variant": "M0",
+        "stage": 10,
+        "split": "development",
+        "interim_training_progress": true,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 10,
+          "H10": 10
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 2,
+        "successes": 0,
+        "completed_attempt_SR": 0.0,
+        "Wilson95CI": [
+          0.0,
+          0.6576197724933469
+        ],
+        "all_assigned_complete": true,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "705162c079d26e2fb3b5b57cc48ed2701e112597da685eb8c2a842a9a26b2059",
+        "attempts": [
+          {
+            "episode_seed": 2026112101,
+            "success": false,
+            "outcome": "interrupted_assigned_attempt",
+            "actual_status": {
+              "scope": "fixed10_paired_development",
+              "phase": "initializing_native_scene",
+              "PID": 2462,
+              "SDK_started": false,
+              "executed_controls": 0,
+              "formal_SR": null,
+              "formal_qualification": false,
+              "optimizer_updates": 0,
+              "plan_sha256": "f06f9b14f27f159f98541972f910e73606c94c2f157e2b11d796737bd58a05fc",
+              "episode_seed": 2026112101,
+              "updated_epoch": 1793611404.7060409,
+              "SDK_start_requested": true
+            },
+            "epoch": 1793611460.2397332
+          },
+          {
+            "episode_seed": 2026112102,
+            "success": false,
+            "outcome": "planning_or_perception_failure",
+            "executed_controls": 34,
+            "actual_status": {
+              "scope": "fixed10_paired_development",
+              "phase": "complete_diagnostic_attempt",
+              "PID": 3640,
+              "SDK_started": true,
+              "executed_controls": 34,
+              "formal_SR": null,
+              "formal_qualification": false,
+              "optimizer_updates": 0,
+              "plan_sha256": "f06f9b14f27f159f98541972f910e73606c94c2f157e2b11d796737bd58a05fc",
+              "episode_seed": 2026112102,
+              "updated_epoch": 1793613282.246823,
+              "SDK_start_requested": true,
+              "started_policy_call": 34,
+              "policy_call_started_epoch": 1793613275.9049687,
+              "started_control": 34,
+              "success": false,
+              "outcome": "planning_or_perception_failure"
+            },
+            "worker_pid": 3640,
+            "worker_exit_code": 0,
+            "started_epoch": 1793611614.6148007,
+            "ended_epoch": 1793613289.7571335,
+            "checkpoint_sha256": "705162c079d26e2fb3b5b57cc48ed2701e112597da685eb8c2a842a9a26b2059",
+            "full_fixed_horizon_required": 300,
+            "hidden_truth_used_by_policy": false,
+            "teacher_actions_used": false
+          }
+        ]
+      },
+      {
+        "variant": "A1",
+        "stage": 1,
+        "split": "development",
+        "interim_training_progress": false,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 10,
+          "H10": 10
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 0,
+        "successes": 0,
+        "completed_attempt_SR": null,
+        "Wilson95CI": null,
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "747e96ce33e042d79ba7db1b6642c8a8a1aebe03b40b49393de0d300ad408467",
+        "attempts": []
+      },
+      {
+        "variant": "M0",
+        "stage": 10,
+        "split": "development",
+        "interim_training_progress": true,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 10,
+          "H5": 10,
+          "H10": 10
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 0,
+        "successes": 0,
+        "completed_attempt_SR": null,
+        "Wilson95CI": null,
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "7460c99f17a9558d7ea8397725da6004b69e52aaac2bbb13f93ea421d8b8db12",
+        "attempts": []
+      },
+      {
+        "variant": "M0",
+        "stage": 10,
+        "split": "development",
+        "interim_training_progress": false,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 100,
+          "H10": 100
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 2,
+        "successes": 1,
+        "completed_attempt_SR": 0.5,
+        "Wilson95CI": [
+          0.09453120573423074,
+          0.9054687942657693
+        ],
+        "all_assigned_complete": true,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082",
+        "attempts": [
+          {
+            "episode_seed": 2026112101,
+            "success": true,
+            "outcome": "success",
+            "executed_controls": 104,
+            "actual_status": {
+              "scope": "fixed10_paired_development",
+              "phase": "complete_diagnostic_attempt",
+              "PID": 48660,
+              "SDK_started": true,
+              "executed_controls": 104,
+              "formal_SR": null,
+              "formal_qualification": false,
+              "optimizer_updates": 0,
+              "plan_sha256": "91b0fa05cedc844a30ba007c1cf5dfb2aee02a9e7dd508fc53da0b9688553873",
+              "episode_seed": 2026112101,
+              "updated_epoch": 1793696539.7149882,
+              "SDK_start_requested": true,
+              "started_policy_call": 93,
+              "policy_call_started_epoch": 1793696477.3772893,
+              "started_control": 104,
+              "success": true,
+              "outcome": "success",
+              "termination_protocol": "public-completion-fixed1s-v126",
+              "task_controls": 94,
+              "observation_controls": 10,
+              "trigger_control": 94
+            },
+            "worker_pid": 48660,
+            "worker_exit_code": 0,
+            "started_epoch": 1793693222.6128473,
+            "ended_epoch": 1793696547.3873453,
+            "checkpoint_sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082",
+            "maximum_controls": 300,
+            "termination_protocol": "public-completion-fixed1s-v126",
+            "task_controls": 94,
+            "observation_controls": 10,
+            "trigger_control": 94,
+            "hidden_truth_used_by_policy": false,
+            "teacher_actions_used": false
+          },
+          {
+            "episode_seed": 2026112102,
+            "success": false,
+            "outcome": "planning_or_perception_failure",
+            "executed_controls": 77,
+            "actual_status": {
+              "scope": "fixed10_paired_development",
+              "phase": "complete_diagnostic_attempt",
+              "PID": 53897,
+              "SDK_started": true,
+              "executed_controls": 77,
+              "formal_SR": null,
+              "formal_qualification": false,
+              "optimizer_updates": 0,
+              "plan_sha256": "91b0fa05cedc844a30ba007c1cf5dfb2aee02a9e7dd508fc53da0b9688553873",
+              "episode_seed": 2026112102,
+              "updated_epoch": 1793700497.6790383,
+              "SDK_start_requested": true,
+              "started_policy_call": 77,
+              "policy_call_started_epoch": 1793700415.629565,
+              "started_control": 77,
+              "success": false,
+              "outcome": "planning_or_perception_failure",
+              "termination_protocol": "public-completion-fixed1s-v126",
+              "task_controls": 77,
+              "observation_controls": 0,
+              "trigger_control": null
+            },
+            "worker_pid": 53897,
+            "worker_exit_code": 0,
+            "started_epoch": 1793696547.8181927,
+            "ended_epoch": 1793700521.3428319,
+            "checkpoint_sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082",
+            "maximum_controls": 300,
+            "termination_protocol": "public-completion-fixed1s-v126",
+            "task_controls": 77,
+            "observation_controls": 0,
+            "trigger_control": null,
+            "hidden_truth_used_by_policy": false,
+            "teacher_actions_used": false
+          }
+        ]
+      },
+      {
+        "variant": "M0",
+        "stage": 10,
+        "split": "development",
+        "interim_training_progress": false,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 100,
+          "H10": 100
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 1,
+        "successes": 0,
+        "completed_attempt_SR": 0.0,
+        "Wilson95CI": [
+          0.0,
+          0.7934506856227626
+        ],
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082",
+        "attempts": [
+          {
+            "episode_seed": 2026112101,
+            "success": false,
+            "outcome": "fixed_horizon_task_failure",
+            "executed_controls": 300,
+            "actual_status": {
+              "scope": "fixed10_paired_development",
+              "phase": "complete_diagnostic_attempt",
+              "PID": 41140,
+              "SDK_started": true,
+              "executed_controls": 300,
+              "formal_SR": null,
+              "formal_qualification": false,
+              "optimizer_updates": 0,
+              "plan_sha256": "b1a381a905db69b2afdf834b1a94e96bfdfe6d4d3853ef456d779aed52c7f9e4",
+              "episode_seed": 2026112101,
+              "updated_epoch": 1793657496.7141848,
+              "SDK_start_requested": true,
+              "started_policy_call": 299,
+              "policy_call_started_epoch": 1793657419.3278713,
+              "started_control": 300,
+              "success": false,
+              "outcome": "fixed_horizon_task_failure"
+            },
+            "worker_pid": 41140,
+            "worker_exit_code": 0,
+            "started_epoch": 1793641520.5441391,
+            "ended_epoch": 1793657502.126535,
+            "checkpoint_sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082",
+            "full_fixed_horizon_required": 300,
+            "hidden_truth_used_by_policy": false,
+            "teacher_actions_used": false
+          }
+        ]
+      },
+      {
+        "variant": "M0",
+        "stage": 10,
+        "split": "development",
+        "interim_training_progress": false,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 100,
+          "H10": 100
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 0,
+        "successes": 0,
+        "completed_attempt_SR": null,
+        "Wilson95CI": null,
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082",
+        "attempts": []
+      },
+      {
+        "variant": "M0",
+        "stage": 1,
+        "split": "development",
+        "interim_training_progress": true,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 10,
+          "H5": 0,
+          "H10": 0
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 0,
+        "successes": 0,
+        "completed_attempt_SR": null,
+        "Wilson95CI": null,
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "7538995613d1da8f8fc28111b5ad62b95631f0a7e848bd1c4898601a09bb0325",
+        "attempts": []
+      },
+      {
+        "variant": "A1",
+        "stage": 5,
+        "split": "development",
+        "interim_training_progress": true,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 10,
+          "H5": 10,
+          "H10": 0
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 0,
+        "successes": 0,
+        "completed_attempt_SR": null,
+        "Wilson95CI": null,
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "099d60ef9df4e4fb6b4a122c4ee59a5e7bf6ef06a91fda5119e123ede90a4831",
+        "attempts": []
+      },
+      {
+        "variant": "M0",
+        "stage": 10,
+        "split": "final_test",
+        "interim_training_progress": false,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 100,
+          "H10": 100
+        },
+        "assigned_episodes": 32,
+        "completed_attempts": 0,
+        "successes": 0,
+        "completed_attempt_SR": null,
+        "Wilson95CI": null,
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "faa6552c796c58ec4f0cedc6b0e08f270723366b25c3ad827be309badfb29b09",
+        "attempts": []
+      },
+      {
+        "variant": "A2",
+        "stage": 1,
+        "split": "development",
+        "interim_training_progress": true,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 59,
+          "H5": 0,
+          "H10": 0
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 0,
+        "successes": 0,
+        "completed_attempt_SR": null,
+        "Wilson95CI": null,
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "e789853e0c0da6073f049ba2dc4b6b108da3f111516cd3adc3d988c2aa0e9771",
+        "attempts": []
+      },
+      {
+        "variant": "A3",
+        "stage": 10,
+        "split": "development",
+        "interim_training_progress": true,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 10,
+          "H5": 10,
+          "H10": 10
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 0,
+        "successes": 0,
+        "completed_attempt_SR": null,
+        "Wilson95CI": null,
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "b6b94053d8a449ba6ecfc2817531531b04afa32e3ed3be0aafda0a77a2d1a80c",
+        "attempts": []
+      },
+      {
+        "variant": "M0",
+        "stage": 5,
+        "split": "development",
+        "interim_training_progress": true,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 10,
+          "H10": 0
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 1,
+        "successes": 0,
+        "completed_attempt_SR": 0.0,
+        "Wilson95CI": [
+          0.0,
+          0.7934506856227626
+        ],
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "c4170e2619d5b01afb5ecf461f0f766538d458fe81d0c72fc9432f6611ae7917",
+        "attempts": [
+          {
+            "episode_seed": 2026112101,
+            "success": false,
+            "outcome": "planning_or_perception_failure",
+            "executed_controls": 42,
+            "actual_status": {
+              "scope": "fixed10_paired_development",
+              "phase": "complete_diagnostic_attempt",
+              "PID": 55584,
+              "SDK_started": true,
+              "executed_controls": 42,
+              "formal_SR": null,
+              "formal_qualification": false,
+              "optimizer_updates": 0,
+              "plan_sha256": "1ded8cbcc76807ebde21c5cf91c4e077cfb072cf60046adc3aeb219af77f02b9",
+              "episode_seed": 2026112101,
+              "updated_epoch": 1793606208.1955957,
+              "SDK_start_requested": true,
+              "started_policy_call": 42,
+              "policy_call_started_epoch": 1793605936.7455015,
+              "started_control": 42,
+              "success": false,
+              "outcome": "planning_or_perception_failure"
+            },
+            "worker_pid": 55584,
+            "worker_exit_code": 0,
+            "started_epoch": 1793603829.0319555,
+            "ended_epoch": 1793606211.9908366,
+            "checkpoint_sha256": "c4170e2619d5b01afb5ecf461f0f766538d458fe81d0c72fc9432f6611ae7917",
+            "full_fixed_horizon_required": 300,
+            "hidden_truth_used_by_policy": false,
+            "teacher_actions_used": false
+          }
+        ]
+      },
+      {
+        "variant": "M0",
+        "stage": 10,
+        "split": "final_test",
+        "interim_training_progress": false,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 100,
+          "H10": 100
+        },
+        "assigned_episodes": 32,
+        "completed_attempts": 0,
+        "successes": 0,
+        "completed_attempt_SR": null,
+        "Wilson95CI": null,
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "faa6552c796c58ec4f0cedc6b0e08f270723366b25c3ad827be309badfb29b09",
+        "attempts": []
+      },
+      {
+        "variant": "A3",
+        "stage": 1,
+        "split": "development",
+        "interim_training_progress": true,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 10,
+          "H5": 0,
+          "H10": 0
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 0,
+        "successes": 0,
+        "completed_attempt_SR": null,
+        "Wilson95CI": null,
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "ec2ca97d4777453a07e44abae61328457282a2cbf7d20469c04787e312acab07",
+        "attempts": []
+      },
+      {
+        "variant": "M0",
+        "stage": 10,
+        "split": "development",
+        "interim_training_progress": false,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 100,
+          "H10": 100
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 2,
+        "successes": 0,
+        "completed_attempt_SR": 0.0,
+        "Wilson95CI": [
+          0.0,
+          0.6576197724933469
+        ],
+        "all_assigned_complete": true,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082",
+        "attempts": [
+          {
+            "episode_seed": 2026112101,
+            "success": false,
+            "outcome": "planning_or_perception_failure",
+            "executed_controls": 45,
+            "actual_status": {
+              "scope": "fixed10_paired_development",
+              "phase": "complete_diagnostic_attempt",
+              "PID": 41060,
+              "SDK_started": true,
+              "executed_controls": 45,
+              "formal_SR": null,
+              "formal_qualification": false,
+              "optimizer_updates": 0,
+              "plan_sha256": "b4d8ff762fc3edc6c9aef502485f8b59ec909b3a31f5533d9507b30820ac7ef6",
+              "episode_seed": 2026112101,
+              "updated_epoch": 1793690504.211272,
+              "SDK_start_requested": true,
+              "started_policy_call": 45,
+              "policy_call_started_epoch": 1793690484.560077,
+              "started_control": 45,
+              "success": false,
+              "outcome": "planning_or_perception_failure",
+              "termination_protocol": "public-completion-fixed1s-v126",
+              "task_controls": 45,
+              "observation_controls": 0,
+              "trigger_control": null
+            },
+            "worker_pid": 41060,
+            "worker_exit_code": 0,
+            "started_epoch": 1793688670.3654222,
+            "ended_epoch": 1793690526.43627,
+            "checkpoint_sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082",
+            "maximum_controls": 300,
+            "termination_protocol": "public-completion-fixed1s-v126",
+            "task_controls": 45,
+            "observation_controls": 0,
+            "trigger_control": null,
+            "hidden_truth_used_by_policy": false,
+            "teacher_actions_used": false
+          },
+          {
+            "episode_seed": 2026112102,
+            "success": false,
+            "outcome": "planning_or_perception_failure",
+            "executed_controls": 64,
+            "actual_status": {
+              "scope": "fixed10_paired_development",
+              "phase": "complete_diagnostic_attempt",
+              "PID": 44337,
+              "SDK_started": true,
+              "executed_controls": 64,
+              "formal_SR": null,
+              "formal_qualification": false,
+              "optimizer_updates": 0,
+              "plan_sha256": "b4d8ff762fc3edc6c9aef502485f8b59ec909b3a31f5533d9507b30820ac7ef6",
+              "episode_seed": 2026112102,
+              "updated_epoch": 1793693001.198625,
+              "SDK_start_requested": true,
+              "started_policy_call": 64,
+              "policy_call_started_epoch": 1793692938.3141298,
+              "started_control": 64,
+              "success": false,
+              "outcome": "planning_or_perception_failure",
+              "termination_protocol": "public-completion-fixed1s-v126",
+              "task_controls": 64,
+              "observation_controls": 0,
+              "trigger_control": null
+            },
+            "worker_pid": 44337,
+            "worker_exit_code": 0,
+            "started_epoch": 1793690592.8868785,
+            "ended_epoch": 1793693037.4624472,
+            "checkpoint_sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082",
+            "maximum_controls": 300,
+            "termination_protocol": "public-completion-fixed1s-v126",
+            "task_controls": 64,
+            "observation_controls": 0,
+            "trigger_control": null,
+            "hidden_truth_used_by_policy": false,
+            "teacher_actions_used": false
+          }
+        ]
+      },
+      {
+        "variant": "M0",
+        "stage": 5,
+        "split": "development",
+        "interim_training_progress": false,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 100,
+          "H10": 10
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 0,
+        "successes": 0,
+        "completed_attempt_SR": null,
+        "Wilson95CI": null,
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "65d2b521c16b9af716de1dc014406687dbbe681b18ad8855a32d2b5f1dddca40",
+        "attempts": []
+      },
+      {
+        "variant": "A2",
+        "stage": 5,
+        "split": "development",
+        "interim_training_progress": true,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 10,
+          "H10": 0
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 0,
+        "successes": 0,
+        "completed_attempt_SR": null,
+        "Wilson95CI": null,
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "c05c297f9b0620db7ae93cc78076c6a6bd0031e6d001940f30b9820a4cfd7821",
+        "attempts": []
+      }
+    ],
+    "attempt": {
+      "episode_seed": 2026112102,
+      "success": false,
+      "outcome": "planning_or_perception_failure",
+      "executed_controls": 77,
+      "actual_status": {
+        "scope": "fixed10_paired_development",
+        "phase": "complete_diagnostic_attempt",
+        "PID": 53897,
+        "SDK_started": true,
+        "executed_controls": 77,
+        "formal_SR": null,
+        "formal_qualification": false,
+        "optimizer_updates": 0,
+        "plan_sha256": "91b0fa05cedc844a30ba007c1cf5dfb2aee02a9e7dd508fc53da0b9688553873",
+        "episode_seed": 2026112102,
+        "updated_epoch": 1793700497.6790383,
+        "SDK_start_requested": true,
+        "started_policy_call": 77,
+        "policy_call_started_epoch": 1793700415.629565,
+        "started_control": 77,
+        "success": false,
+        "outcome": "planning_or_perception_failure",
+        "termination_protocol": "public-completion-fixed1s-v126",
+        "task_controls": 77,
+        "observation_controls": 0,
+        "trigger_control": null
+      },
+      "worker_pid": 53897,
+      "worker_exit_code": 0,
+      "started_epoch": 1793696547.8181927,
+      "ended_epoch": 1793700521.3428319,
+      "checkpoint_sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082",
+      "maximum_controls": 300,
+      "termination_protocol": "public-completion-fixed1s-v126",
+      "task_controls": 77,
+      "observation_controls": 0,
+      "trigger_control": null,
+      "hidden_truth_used_by_policy": false,
+      "teacher_actions_used": false
+    }
+  },
+  "family": {
+    "schema": "qawm-active-immutable-evaluation-family-control-v93",
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/resilient-transport-v147",
+    "package": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-resilient-transport-v147",
+      "sha256": "7acd4be02dfeb95a45077ddfc33a7cec5fa3f68b85455ff87888cc67ca76780c"
+    },
+    "static_constraint": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/public-stop-v126/CONSTRAINT_CONTRACT.json",
+      "sha256": "8b40625f447136f0c95bf1611a700d48a47475ace138adb32a1d69f52baa1327"
+    },
+    "development_job": "M0-resilient-transport-v147-development-H10",
+    "formal_job_names": {
+      "M0": "M0-resilient-transport-v147-H10",
+      "A1": "A1-resilient-transport-v147-H10",
+      "A2": "A2-resilient-transport-v147-H10",
+      "A3": "A3-resilient-transport-v147-H10"
+    },
+    "endpoint_metric_contract": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/resilient-transport-v147/EVALUATION_ENDPOINT_CONTRACT.json",
+      "sha256": "2f5a09f980147638ae0d451aedefcb7063d9398f3c7a1129596701e29f498166"
+    },
+    "public_completion_contract": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/resilient-transport-v147/PUBLIC_COMPLETION_CONTRACT.json",
+      "sha256": "d1f734d1d1a5a23d48e8b8616b3e7330ba3bc6449c8f5b326b4943c25d0a9247"
+    },
+    "primary_xy_tolerance_m": 1e-05,
+    "secondary_xy_tolerance_m": 5e-06,
+    "epoch": 1793693127.7570648
+  },
+  "trial_directory": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501",
+  "trial_files": [
+    "public-observation-136.pt",
+    "public-observation-115.pt",
+    "public-observation-116.pt",
+    "public-observation-172.pt",
+    "public-observation-134.pt",
+    "public-observation-120.pt",
+    "public-observation-169.pt",
+    "public-observation-108.pt",
+    "public-observation-037.pt",
+    "public-observation-023.pt",
+    "public-observation-163.pt",
+    "public-observation-110.pt",
+    "public-observation-125.pt",
+    "public-observation-160.pt",
+    "public-observation-075.pt",
+    "public-observation-100.pt",
+    "public-observation-151.pt",
+    "public-observation-101.pt",
+    "public-observation-079.pt",
+    "public-observation-059.pt",
+    "public-observation-129.pt",
+    "public-observation-074.pt",
+    "public-observation-092.pt",
+    "public-observation-066.pt",
+    "public-observation-058.pt",
+    "public-observation-072.pt",
+    "public-observation-114.pt",
+    "public-observation-113.pt",
+    "public-observation-084.pt",
+    "public-observation-056.pt",
+    "public-observation-127.pt",
+    "public-observation-077.pt",
+    "public-observation-087.pt",
+    "public-observation-107.pt",
+    "public-observation-137.pt",
+    "public-observation-104.pt",
+    "public-observation-135.pt",
+    "public-observation-049.pt",
+    "native",
+    "public-observation-131.pt",
+    "public-observation-117.pt",
+    "public-observation-124.pt",
+    "public-observation-132.pt",
+    "public-observation-093.pt",
+    "public-observation-052.pt",
+    "status.json",
+    "public-observation-085.pt",
+    "public-observation-111.pt",
+    "public-observation-009.pt",
+    "public-observation-096.pt",
+    "public-observation-015.pt",
+    "public-observation-014.pt",
+    "public-observation-000.pt",
+    "public-observation-012.pt",
+    "public-observation-122.pt",
+    "public-observation-082.pt",
+    "public-observation-019.pt",
+    "public-observation-081.pt",
+    "public-observation-154.pt",
+    "public-observation-080.pt",
+    "public-observation-008.pt",
+    "public-observation-126.pt",
+    "public-observation-076.pt",
+    "public-observation-070.pt",
+    "public-observation-152.pt",
+    "public-observation-097.pt",
+    "public-observation-062.pt",
+    "public-observation-103.pt",
+    "public-observation-007.pt",
+    "public-observation-044.pt",
+    "public-observation-027.pt",
+    "public-observation-147.pt",
+    "public-observation-043.pt",
+    "public-observation-036.pt",
+    "public-observation-018.pt",
+    "public-observation-078.pt",
+    "public-observation-158.pt",
+    "public-observation-143.pt",
+    "public-observation-001.pt",
+    "public-observation-010.pt",
+    "public-observation-068.pt",
+    "public-observation-020.pt",
+    "public-observation-021.pt",
+    "public-observation-040.pt",
+    "public-policy-calls.jsonl",
+    "public-observation-088.pt",
+    "public-observation-069.pt",
+    "public-observation-073.pt",
+    "public-completion-monitor.jsonl",
+    "public-observation-039.pt",
+    "public-observation-032.pt",
+    "public-observation-064.pt",
+    "public-observation-140.pt",
+    "public-observation-121.pt",
+    "public-observation-042.pt",
+    "public-observation-156.pt",
+    "public-observation-145.pt",
+    "public-observation-002.pt",
+    "public-observation-026.pt",
+    "public-observation-083.pt",
+    "public-observation-089.pt",
+    "public-observation-033.pt",
+    "public-observation-016.pt",
+    "public-observation-148.pt",
+    "public-observation-105.pt",
+    "public-observation-053.pt",
+    "public-observation-035.pt",
+    "public-observation-171.pt",
+    "public-observation-099.pt",
+    "public-observation-098.pt",
+    "public-observation-034.pt",
+    "public-observation-017.pt",
+    "public-observation-024.pt",
+    "public-observation-028.pt",
+    "public-observation-130.pt",
+    "bridge-control-times.jsonl",
+    "public-observation-005.pt",
+    "public-observation-173.pt",
+    "public-observation-057.pt",
+    "public-observation-170.pt",
+    "public-observation-149.pt",
+    "public-observation-106.pt",
+    "public-observation-166.pt",
+    "public-observation-067.pt",
+    "public-observation-047.pt",
+    "public-observation-155.pt",
+    "public-observation-046.pt",
+    "public-observation-055.pt",
+    "public-observation-051.pt",
+    "public-observation-041.pt",
+    "public-completion-monitor-contract.json",
+    "public-observation-138.pt",
+    "public-observation-086.pt",
+    "public-observation-168.pt",
+    "public-observation-025.pt",
+    "public-observation-029.pt",
+    "public-observation-071.pt",
+    "public-observation-011.pt",
+    "public-observation-153.pt",
+    "public-observation-119.pt",
+    "public-observation-133.pt",
+    "public-observation-165.pt",
+    "public-observation-048.pt",
+    "hardware-and-parameters.json",
+    "public-observation-004.pt",
+    "public-observation-090.pt",
+    "public-observation-109.pt",
+    "public-observation-030.pt",
+    "public-observation-128.pt",
+    "public-observation-162.pt",
+    "public-observation-144.pt",
+    "public-observation-063.pt",
+    "public-observation-038.pt",
+    "public-observation-123.pt",
+    "public-observation-118.pt",
+    "public-observation-141.pt",
+    "public-observation-091.pt",
+    "public-observation-031.pt",
+    "public-observation-159.pt",
+    "public-observation-164.pt",
+    "public-observation-150.pt",
+    "public-observation-022.pt",
+    "public-observation-061.pt",
+    "public-observation-095.pt",
+    "public-observation-060.pt",
+    "public-observation-065.pt",
+    "ATTEMPT_STARTED.json",
+    "public-observation-139.pt",
+    "public-observation-094.pt",
+    "public-observation-054.pt",
+    "public-observation-013.pt",
+    "public-observation-146.pt",
+    "public-observation-003.pt",
+    "public-observation-006.pt",
+    "public-observation-142.pt",
+    "public-observation-102.pt",
+    "public-observation-157.pt",
+    "public-observation-045.pt",
+    "public-observation-161.pt",
+    "public-observation-050.pt",
+    "public-observation-112.pt",
+    "public-observation-167.pt"
+  ],
+  "status": {
+    "scope": "fixed10_paired_final_test",
+    "phase": "full_learned_policy_running",
+    "PID": 58819,
+    "SDK_started": true,
+    "executed_controls": 173,
+    "formal_SR": null,
+    "formal_qualification": false,
+    "optimizer_updates": 0,
+    "plan_sha256": "4614061426b01b1af9b8805a61a95cb89d66a594cbba415f011bdc6c9dbae145",
+    "episode_seed": 2026112501,
+    "updated_epoch": 1793709035.5583286,
+    "SDK_start_requested": true,
+    "started_policy_call": 173,
+    "policy_call_started_epoch": 1793709035.5583222,
+    "started_control": 173
+  },
+  "PAIRED_ATTEMPT.json": {
+    "read_error": "FileNotFoundError"
+  },
+  "ENDPOINT_XY5_XY10_PUBLIC_STOP_V126.json": {
+    "read_error": "FileNotFoundError"
+  },
+  "public-completion-monitor-contract.json": {
+    "settings": {
+      "cube_side_m": 5e-05,
+      "xy_tolerance_m": 1e-05,
+      "public_support_tolerance_m": 5e-06,
+      "tool_clearance_m": 2e-05,
+      "observed_lift_m": 2e-05,
+      "confirmation_frames": 2,
+      "observation_controls": 10,
+      "control_hz": 10,
+      "maximum_controls": 300
+    },
+    "CAD_sha256": "a499c5d85762693bcf77d85e0d2e649eab7194e63b84bd7997f89e73885d7624",
+    "role": "Shared protocol monitor; no alignment/grasp/transport/release actions",
+    "support_gate_is_visual_measurement_tolerance_not_final_scoring_threshold": true,
+    "tool_clearance_is_lower_bound_from_declared_tool_boxes_and_cube_enclosing_sphere": true,
+    "final_success_scored_independently_after_fixed_observation": true
+  },
+  "latest_public_monitor": [
+    {
+      "control": 171,
+      "valid": true,
+      "eligible": false,
+      "trigger": false,
+      "input": "Same-frame dualRGB, optical calibration, declared support/CAD and robot telemetry only",
+      "private_diagnostics_or_policy_prediction_used": false,
+      "estimated_object_position_m": [
+        0.0038743076191440893,
+        -9.22741548563472e-06,
+        0.00035338258990298964
+      ],
+      "RGB_target_position_m": [
+        0.003987633617799704,
+        7.471216449108638e-08,
+        0.0003552771074231714
+      ],
+      "estimated_xy_error_m": 0.00011370713060363258,
+      "estimated_bottom_gap_m": -3.9709279392066695e-06,
+      "conservative_tool_clearance_m": 5.173319326391392e-06,
+      "peak_observed_public_lift_m": 4.8210609476442176e-05,
+      "consecutive_public_confirmations": 0,
+      "RGB_fit": {
+        "measured": true,
+        "box_RMS_px": 0.15271704578729,
+        "triangulation": {
+          "ray_angle_deg": 54.71102232459964,
+          "ray_condition": 4.7359765142270644
+        }
+      },
+      "monitor_ms": 52.07915400387719
+    },
+    {
+      "control": 172,
+      "valid": true,
+      "eligible": false,
+      "trigger": false,
+      "input": "Same-frame dualRGB, optical calibration, declared support/CAD and robot telemetry only",
+      "private_diagnostics_or_policy_prediction_used": false,
+      "estimated_object_position_m": [
+        0.0038744190259223797,
+        -9.32113277421959e-06,
+        0.00035454026076363413
+      ],
+      "RGB_target_position_m": [
+        0.003987633617799704,
+        7.471216449108638e-08,
+        0.0003552771074231714
+      ],
+      "estimated_xy_error_m": 0.0001136038103060867,
+      "estimated_bottom_gap_m": -2.8690842561701992e-06,
+      "conservative_tool_clearance_m": 1.7280406902843746e-06,
+      "peak_observed_public_lift_m": 4.8210609476442176e-05,
+      "consecutive_public_confirmations": 0,
+      "RGB_fit": {
+        "measured": true,
+        "box_RMS_px": 0.24878642441445978,
+        "triangulation": {
+          "ray_angle_deg": 54.887578050452035,
+          "ray_condition": 4.707905274406621
+        }
+      },
+      "monitor_ms": 30.323240003781393
+    },
+    {
+      "control": 173,
+      "valid": true,
+      "eligible": false,
+      "trigger": false,
+      "input": "Same-frame dualRGB, optical calibration, declared support/CAD and robot telemetry only",
+      "private_diagnostics_or_policy_prediction_used": false,
+      "estimated_object_position_m": [
+        0.0038746397804639123,
+        -9.137241506055897e-06,
+        0.0003544310360323221
+      ],
+      "RGB_target_position_m": [
+        0.003987633617799704,
+        7.471216449108638e-08,
+        0.0003552771074231714
+      ],
+      "estimated_xy_error_m": 0.0001133687230513584,
+      "estimated_bottom_gap_m": -2.94264746345572e-06,
+      "conservative_tool_clearance_m": 1.316001124414566e-06,
+      "peak_observed_public_lift_m": 4.8210609476442176e-05,
+      "consecutive_public_confirmations": 0,
+      "RGB_fit": {
+        "measured": true,
+        "box_RMS_px": 0.18868875189165307,
+        "triangulation": {
+          "ray_angle_deg": 54.73767560910197,
+          "ray_condition": 4.731721306167658
+        }
+      },
+      "monitor_ms": 44.19741401216015
+    }
+  ],
+  "private_scoring_only": [
+    {
+      "name": "private-control-172.json",
+      "values": {
+        "schema": "native-mini-arm-review-diagnostic-v2",
+        "episode_id": 2026112501,
+        "step": 172,
+        "physics_ticks": 10320,
+        "sim_time_s": 17.200000000000003,
+        "phase": "initialization",
+        "physics_rate_contact_summary": null,
+        "object_position_m": [
+          0.003874871414154768,
+          -9.762810805113986e-06,
+          0.0003552771231625229
+        ],
+        "object_velocity_m_s": [
+          2.4602107373539184e-07,
+          3.131619052965107e-08,
+          -2.779711216760461e-08
+        ],
+        "object_radius_m": null,
+        "object_shape": "cube",
+        "object_size_m": [
+          4.9999999999999996e-05,
+          4.9999999999999996e-05,
+          4.9999999999999996e-05
+        ],
+        "object_quaternion_wxyz": [
+          0.9179291725158691,
+          9.675317187429755e-07,
+          9.54245251705288e-07,
+          0.3967440724372864
+        ],
+        "support": {
+          "shape": "cube",
+          "size_m": 0.00035,
+          "center_m": [
+            0.003912744649393528,
+            0.0,
+            0.00015527712038537894
+          ],
+          "top_z_m": 0.00033027712038537893,
+          "fixed": true,
+          "rigid_body_api": false,
+          "collision_path": "/World/FixedSupportCube/geometry/mesh",
+          "material": {
+            "style": "Machined steel v4",
+            "finish": "brushed",
+            "finish_name": "cool satin stainless steel",
+            "shape": "cube",
+            "base_color_multiplier": [
+              0.78,
+              0.84,
+              0.91
+            ],
+            "roughness_base": 0.31,
+            "textures": {
+              "basecolor": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/appearance/machined-steel-v4/brushed/brushed_basecolor.png",
+              "roughness": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/appearance/machined-steel-v4/brushed/brushed_roughness.png"
+            },
+            "collision_modified": false,
+            "shell_radius_ratio": 1.0005,
+            "roughness_scope": "Visual only; no contact or geometry displacement",
+            "texture_seed": 271026
+          }
+        },
+        "support_runtime": {
+          "center_m": [
+            0.003912744760513306,
+            0.0,
+            0.00015527711808681487
+          ],
+          "displacement_m": 1.111435491977378e-10,
+          "rigid_body_api": false
+        },
+        "support_top_z_m": 0.00033027712038537893,
+        "support_gap_m": -8.516196995444016e-11,
+        "table_gap_semantics": "Legacy alias: oriented object lower extent to support top plane",
+        "object_angular_velocity_rad_s": [
+          -0.0007109014550223947,
+          -0.0034790588542819023,
+          7.878891483414918e-05
+        ],
+        "grasp_reference_offset_z_m": 3.0000000000000004e-05,
+        "contact_law": "Native PhysX dry contact plus synthetic finite-range attraction",
+        "adhesion_audit": {
+          "config": {
+            "mode": "synthetic-finite-range",
+            "enabled": true,
+            "range_m": 5e-07,
+            "solver_overlap_tolerance_m": 1e-07,
+            "table_peak_n": 2e-09,
+            "finger_peak_n": 4e-09,
+            "law": "finite-range quadratic attraction; only tolerates the declared small solver overlap bound",
+            "provenance": "synthetic diagnostic parameters; no material pull-off calibration"
+          },
+          "pair_forces_n": {
+            "table": [
+              -0.0,
+              -0.0,
+              -2e-09
+            ],
+            "left_finger": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "right_finger": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "pair_magnitudes_n": {
+            "table": 2e-09,
+            "left_finger": 0.0,
+            "right_finger": 0.0
+          },
+          "material_calibrated": false,
+          "pair_sources": {
+            "table": "support-gap",
+            "left_finger": "none",
+            "right_finger": "none"
+          },
+          "pair_gaps_m": {
+            "table": -8.541845625392448e-11,
+            "left_finger": null,
+            "right_finger": null
+          },
+          "applied_to_contact_or_submicron_precontact_geometry": true,
+          "never_policy_input": true
+        },
+        "tabletop_collision_z_m": -1.972287961462106e-05,
+        "table_gap_m": -8.516196995444016e-11,
+        "commanded_position_m": [
+          0.0038550705796665113,
+          -6.134281220504214e-06,
+          0.0004464900329842098
+        ],
+        "actual_pinch_position_m": [
+          0.003855121089145541,
+          -6.11281120654894e-06,
+          0.00044651413918472826
+        ],
+        "commanded_aperture_m": 3.470228971687698e-05,
+        "finger_joint_positions_m": [
+          1.7008160284603946e-05,
+          1.700816756056156e-05
+        ],
+        "finger_joint_velocities_m_s": [
+          1.509548928879667e-05,
+          1.5095946764631663e-05
+        ],
+        "finger_tip_positions_m": [
+          [
+            0.003855125558641223,
+            -2.5620942425544073e-05,
+            0.0004465142176985253
+          ],
+          [
+            0.0038551167154275132,
+            1.3395382557536627e-05,
+            0.000446514235179332
+          ]
+        ],
+        "arm_joint_positions_rad": [
+          -0.3738000988960266,
+          -0.5920955538749695,
+          0.4534880816936493,
+          -2.960153102874756,
+          0.3632848858833313,
+          2.3827412128448486,
+          0.5265066027641296
+        ],
+        "arm_reference_velocity_rad_s": [
+          0.013657736058236834,
+          -0.03028517055536639,
+          -0.006093815900520827,
+          -0.032394696013415825,
+          0.012286442942877063,
+          -0.00019476397135065326,
+          -0.004849569647658036
+        ],
+        "arm_tracking_error_m": 5.994395611355354e-08,
+        "finger_applied_effort_n": [
+          2.999999892949745e-08,
+          2.999999892949745e-08
+        ],
+        "mass_audit": {
+          "finger_inertial_model": {
+            "mode": "legacy",
+            "applied": false
+          },
+          "initial_raw_ball_mass": 0.000974999915342778,
+          "normalization_applied": false,
+          "expected_ball_mass_kg": 9.749999999999998e-10,
+          "ball_com_local_stage": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "ball_inertia_kg_m2": [
+            [
+              4.06250034767689e-19,
+              0.0,
+              0.0,
+              0.0,
+              4.06250034767689e-19,
+              0.0,
+              0.0,
+              0.0,
+              4.06250034767689e-19
+            ]
+          ],
+          "analytic_sphere_inertia_kg_m2": null,
+          "analytic_object_inertia_kg_m2": 4.0624999999999986e-19,
+          "object_shape": "cube",
+          "actual_ball_mass_kg": 9.74999915342778e-10,
+          "robot_body_masses_kg": {
+            "panda_link0": 1.2300176877033664e-06,
+            "panda_link1": 9.708367542771157e-06,
+            "panda_link2": 1.2635273378691636e-06,
+            "panda_link3": 6.305867827904876e-06,
+            "panda_link4": 7.0076066549518146e-06,
+            "panda_link5": 2.3944257918628864e-06,
+            "panda_link6": 3.2549903608014574e-06,
+            "panda_link7": 1.4365663218995905e-06,
+            "force_sensor": 1.9531249506599124e-08,
+            "panda_hand": 1.4257813063522917e-06,
+            "panda_leftfinger": 2.9863365853088908e-05,
+            "panda_rightfinger": 2.9863365853088908e-05,
+            "panda_fingertip_centered": 1.9531249447618526e-12
+          },
+          "finger_dynamics_reference_robot_scale": 0.1
+        },
+        "asset_sha256": {
+          "Mini/assets/runtime/franka_mini.usd": "41a8724549d22967e69d29b0fa101254bb9e1f8dc67eda931a5ae2a3fc22434a",
+          "Mini/assets/runtime/table/table.usd": "024d03e90422da383f7560b431e06728442c2d4adecf76b14a10fd84e29d4ccf",
+          "Mini/kinematics.py": "91c0f0468a188f0be2da218528d164df33ed77a7b6d2f89203c88c93a9c1c9ee"
+        },
+        "reset_ik_error_m": 3.257015159613163e-19,
+        "table_alignment": {
+          "scope": "Instance-only translation of original table Cube collider; source assets, visible mesh and collider dimensions unchanged",
+          "original_collision_top_m": -3.750000000000053e-05,
+          "aligned_collision_top_m": -1.972287961462106e-05,
+          "visual_top_source_m": -1.972287961462106e-05,
+          "visual_top_target_m": -1.972307828059283e-05,
+          "collider_translation_delta_world_m": [
+            0.0,
+            0.0,
+            1.7777120385379477e-05
+          ],
+          "table_visual_slope_tolerance_m": 1.9866597177412016e-10
+        },
+        "table_contact_settings": {
+          "original_contact_offset_m": 9.999999776482582e-06,
+          "instance_contact_offset_m": 2e-06,
+          "rest_offset_m": 0.0,
+          "original_cached_convex_hull_preserved": true,
+          "source_asset_modified": false,
+          "physics_material_path": "/World/Table/Collisions/TableSurface",
+          "representation": "analytic-box matching original world bounds",
+          "original_collision_disabled_in_instance": true,
+          "box_min_m": [
+            -0.0030762501946748236,
+            -0.005687500340616773,
+            -0.012519722879614621
+          ],
+          "box_max_m": [
+            0.012923750194674828,
+            0.0056875002070398886,
+            -1.9722879614620937e-05
+          ]
+        },
+        "needle_collision_audit": [
+          {
+            "path": "/World/Robot/panda_leftfinger/MiniNeedle",
+            "original_sdf_resolution": null,
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "source_asset_modified": false,
+            "collision_enabled": true,
+            "collision_role": "retained_original_shaft"
+          },
+          {
+            "path": "/World/Robot/panda_leftfinger/MiniNeedleTip",
+            "original_sdf_resolution": 1024,
+            "resolution": 1024,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "source_asset_modified": false,
+            "collision_enabled": false,
+            "collision_role": "disabled_original_SDF"
+          },
+          {
+            "path": "/World/Robot/panda_rightfinger/MiniNeedle",
+            "original_sdf_resolution": null,
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "source_asset_modified": false,
+            "collision_enabled": true,
+            "collision_role": "retained_original_shaft"
+          },
+          {
+            "path": "/World/Robot/panda_rightfinger/MiniNeedleTip",
+            "original_sdf_resolution": 1024,
+            "resolution": 1024,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "source_asset_modified": false,
+            "collision_enabled": false,
+            "collision_role": "disabled_original_SDF"
+          },
+          {
+            "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab00",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab01",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab02",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab03",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab04",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab05",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab06",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab07",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab08",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab09",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab10",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab11",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab12",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab13",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab14",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab15",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab16",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab17",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab18",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab19",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab20",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab21",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab22",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab23",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab00",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab01",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab02",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab03",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab04",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab05",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab06",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab07",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab08",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab09",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab10",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab11",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab12",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab13",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab14",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab15",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab16",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab17",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab18",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab19",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab20",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab21",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab22",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab23",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          }
+        ],
+        "finger_cfm_audit": [
+          {
+            "path": "/World/Robot/panda_leftfinger",
+            "original_cfm_scale": 0.02500000037252903,
+            "effective_cfm_scale": 0.0
+          },
+          {
+            "path": "/World/Robot/panda_rightfinger",
+            "original_cfm_scale": 0.02500000037252903,
+            "effective_cfm_scale": 0.0
+          }
+        ],
+        "reset_history": {
+          "declared_source_m": [
+            0.0038377446493935274,
+            0.0,
+            0.00035537712038537895
+          ],
+          "pre_reset_position_m": [
+            0.003837744938209653,
+            1.3126335955682134e-12,
+            0.00035527715226635337
+          ],
+          "pre_reset_velocity_m_s": [
+            -5.012593362607731e-08,
+            -3.268333514938604e-08,
+            -5.7531690522694134e-09
+          ],
+          "pre_reset_angular_velocity_rad_s": [
+            -0.0003537146549206227,
+            -0.0006610904238186777,
+            -2.4550467969675083e-06
+          ],
+          "spawn_at_declared_source": true,
+          "curriculum": {
+            "hand_offset_m": [
+              8.066197004980988e-06,
+              5.647577615686818e-06,
+              0.0003223267731106579
+            ],
+            "object_offset_xy_m": [
+              -2.3242668909200276e-06,
+              3.6726473300888916e-06
+            ],
+            "aperture_m": 0.00017909559597035547,
+            "nominal": false
+          }
+        },
+        "contact_view": {
+          "sensor_count": 1,
+          "filter_count": 1,
+          "sensor_paths": [
+            "/World/Cube"
+          ],
+          "filter_paths": [
+            [
+              "/World/FixedSupportCube/geometry/mesh"
+            ]
+          ]
+        },
+        "review_camera_calibration": "Fixed hand-mounted wrist view, 24mm focal length, >=7.5mm aperture; no ball tracking",
+        "fixed_detail_calibration": "Fixed source-target midpoint plus 150 um height, covers declared 300 um lift",
+        "review_light_intensity": {
+          "dome": 1200.0,
+          "distant_key": 1200.0
+        },
+        "steel_softboxes": [
+          {
+            "name": "Front",
+            "position_m": [
+              0.004037744649393527,
+              -0.0015,
+              0.001155377120385379
+            ],
+            "width_m": 0.0014,
+            "height_m": 0.00055,
+            "intensity": 1800.0
+          },
+          {
+            "name": "Side",
+            "position_m": [
+              0.005137744649393527,
+              0.0004,
+              0.0009553771203853788
+            ],
+            "width_m": 0.0005,
+            "height_m": 0.0012,
+            "intensity": 1400.0
+          },
+          {
+            "name": "Rim",
+            "position_m": [
+              0.0028377446493935274,
+              0.0004,
+              0.001455377120385379
+            ],
+            "width_m": 0.0009,
+            "height_m": 0.00035,
+            "intensity": 1600.0
+          }
+        ],
+        "studio_environment_texture": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/appearance/machined-steel-v3/studio-reflections-v1.png",
+        "robot_gravity_disabled": true,
+        "arm_servo_model": "ideal-reference",
+        "post_reset_arm_state_write": true,
+        "fingers_and_ball": "dynamic; no weld or post-reset state correction",
+        "material": {
+          "style": "Machined steel v4",
+          "finish": "gold-pvd",
+          "finish_name": "satin gold PVD-coated steel",
+          "shape": "cube",
+          "base_color_multiplier": [
+            1.0,
+            0.66,
+            0.28
+          ],
+          "roughness_base": 0.24,
+          "textures": {
+            "basecolor": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/appearance/machined-steel-v4/gold-pvd/gold_pvd_basecolor.png",
+            "roughness": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/appearance/machined-steel-v4/gold-pvd/gold_pvd_roughness.png"
+          },
+          "collision_modified": false,
+          "shell_radius_ratio": 1.0005,
+          "roughness_scope": "Visual only; no contact or geometry displacement",
+          "texture_seed": 271026
+        },
+        "qualifications": "Scene inspection only; contact/time-step fidelity and task success unqualified; no learning",
+        "native_tip_proxy": {
+          "geometry_condition_sha256": "83ec2371c35f0348162cc5dea2cb1921cef09f2cab7214656a9d767f1ffc03e3",
+          "tip_convex_shape_count": 48,
+          "mass_COM_inertia_drives_preserved": true,
+          "finger_contact_buffer_capacity": 256
+        },
+        "tool_minimum_surface_gap_m": 1.6237027192325154e-05,
+        "finger_contact_counts": [
+          0,
+          0
+        ],
+        "finger_adhesion_forces_n": [
+          0.0,
+          0.0
+        ],
+        "independent_mesh_geometry_QA": {
+          "sample_hz": 10,
+          "physics_hz": 600,
+          "actual_physics_substeps": 60,
+          "full_rate_QA_claimed": false,
+          "minimum_outer_CAD_gap_m": 1.6237027192325154e-05,
+          "minimum_support_gap_m": -5.605814647048168e-11,
+          "original_mesh_crossing": false,
+          "passed": true
+        }
+      }
+    },
+    {
+      "name": "private-control-173.json",
+      "values": {
+        "schema": "native-mini-arm-review-diagnostic-v2",
+        "episode_id": 2026112501,
+        "step": 173,
+        "physics_ticks": 10380,
+        "sim_time_s": 17.3,
+        "phase": "initialization",
+        "physics_rate_contact_summary": null,
+        "object_position_m": [
+          0.003874871414154768,
+          -9.762810805113986e-06,
+          0.0003552771231625229
+        ],
+        "object_velocity_m_s": [
+          2.4581515845056856e-07,
+          3.129182601924185e-08,
+          -2.783215080626178e-08
+        ],
+        "object_radius_m": null,
+        "object_shape": "cube",
+        "object_size_m": [
+          4.9999999999999996e-05,
+          4.9999999999999996e-05,
+          4.9999999999999996e-05
+        ],
+        "object_quaternion_wxyz": [
+          0.9179292321205139,
+          1.0277631190547254e-06,
+          9.249259278476529e-07,
+          0.39674392342567444
+        ],
+        "support": {
+          "shape": "cube",
+          "size_m": 0.00035,
+          "center_m": [
+            0.003912744649393528,
+            0.0,
+            0.00015527712038537894
+          ],
+          "top_z_m": 0.00033027712038537893,
+          "fixed": true,
+          "rigid_body_api": false,
+          "collision_path": "/World/FixedSupportCube/geometry/mesh",
+          "material": {
+            "style": "Machined steel v4",
+            "finish": "brushed",
+            "finish_name": "cool satin stainless steel",
+            "shape": "cube",
+            "base_color_multiplier": [
+              0.78,
+              0.84,
+              0.91
+            ],
+            "roughness_base": 0.31,
+            "textures": {
+              "basecolor": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/appearance/machined-steel-v4/brushed/brushed_basecolor.png",
+              "roughness": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/appearance/machined-steel-v4/brushed/brushed_roughness.png"
+            },
+            "collision_modified": false,
+            "shell_radius_ratio": 1.0005,
+            "roughness_scope": "Visual only; no contact or geometry displacement",
+            "texture_seed": 271026
+          }
+        },
+        "support_runtime": {
+          "center_m": [
+            0.003912744760513306,
+            0.0,
+            0.00015527711808681487
+          ],
+          "displacement_m": 1.111435491977378e-10,
+          "rigid_body_api": false
+        },
+        "support_top_z_m": 0.00033027712038537893,
+        "support_gap_m": -8.480429287746464e-11,
+        "table_gap_semantics": "Legacy alias: oriented object lower extent to support top plane",
+        "object_angular_velocity_rad_s": [
+          -0.0007226637681014836,
+          -0.0034871799871325493,
+          7.892169378465042e-05
+        ],
+        "grasp_reference_offset_z_m": 3.0000000000000004e-05,
+        "contact_law": "Native PhysX dry contact plus synthetic finite-range attraction",
+        "adhesion_audit": {
+          "config": {
+            "mode": "synthetic-finite-range",
+            "enabled": true,
+            "range_m": 5e-07,
+            "solver_overlap_tolerance_m": 1e-07,
+            "table_peak_n": 2e-09,
+            "finger_peak_n": 4e-09,
+            "law": "finite-range quadratic attraction; only tolerates the declared small solver overlap bound",
+            "provenance": "synthetic diagnostic parameters; no material pull-off calibration"
+          },
+          "pair_forces_n": {
+            "table": [
+              -0.0,
+              -0.0,
+              -2e-09
+            ],
+            "left_finger": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "right_finger": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "pair_magnitudes_n": {
+            "table": 2e-09,
+            "left_finger": 0.0,
+            "right_finger": 0.0
+          },
+          "material_calibrated": false,
+          "pair_sources": {
+            "table": "support-gap",
+            "left_finger": "none",
+            "right_finger": "none"
+          },
+          "pair_gaps_m": {
+            "table": -8.501443997290924e-11,
+            "left_finger": null,
+            "right_finger": null
+          },
+          "applied_to_contact_or_submicron_precontact_geometry": true,
+          "never_policy_input": true
+        },
+        "tabletop_collision_z_m": -1.972287961462106e-05,
+        "table_gap_m": -8.480429287746464e-11,
+        "commanded_position_m": [
+          0.0038455074733680737,
+          -1.4464340272017862e-05,
+          0.00044236960352797593
+        ],
+        "actual_pinch_position_m": [
+          0.0038454621098935604,
+          -1.4467380424321163e-05,
+          0.00044235706445761025
+        ],
+        "commanded_aperture_m": 3.314137445537009e-05,
+        "finger_joint_positions_m": [
+          1.6743291780585423e-05,
+          1.674328996159602e-05
+        ],
+        "finger_joint_velocities_m_s": [
+          -7.590358109155204e-06,
+          -7.590491350129014e-06
+        ],
+        "finger_tip_positions_m": [
+          [
+            0.003845476276730955,
+            -3.371073696908604e-05,
+            0.0004423570315745251
+          ],
+          [
+            0.003845447643635696,
+            4.775837026703318e-06,
+            0.0004423572718959012
+          ]
+        ],
+        "arm_joint_positions_rad": [
+          -0.3737952411174774,
+          -0.5939324498176575,
+          0.4519195556640625,
+          -2.962719202041626,
+          0.3632781207561493,
+          2.383204460144043,
+          0.5240761041641235
+        ],
+        "arm_reference_velocity_rad_s": [
+          -2.9806945911481364e-06,
+          -0.01827958840354693,
+          -0.015679502252896604,
+          -0.025525945121085414,
+          -9.903704429881088e-05,
+          0.0047060887640171245,
+          -0.024290848344032945
+        ],
+        "arm_tracking_error_m": 4.7162650811593305e-08,
+        "finger_applied_effort_n": [
+          -2.999999892949745e-08,
+          -2.999999892949745e-08
+        ],
+        "mass_audit": {
+          "finger_inertial_model": {
+            "mode": "legacy",
+            "applied": false
+          },
+          "initial_raw_ball_mass": 0.000974999915342778,
+          "normalization_applied": false,
+          "expected_ball_mass_kg": 9.749999999999998e-10,
+          "ball_com_local_stage": [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "ball_inertia_kg_m2": [
+            [
+              4.06250034767689e-19,
+              0.0,
+              0.0,
+              0.0,
+              4.06250034767689e-19,
+              0.0,
+              0.0,
+              0.0,
+              4.06250034767689e-19
+            ]
+          ],
+          "analytic_sphere_inertia_kg_m2": null,
+          "analytic_object_inertia_kg_m2": 4.0624999999999986e-19,
+          "object_shape": "cube",
+          "actual_ball_mass_kg": 9.74999915342778e-10,
+          "robot_body_masses_kg": {
+            "panda_link0": 1.2300176877033664e-06,
+            "panda_link1": 9.708367542771157e-06,
+            "panda_link2": 1.2635273378691636e-06,
+            "panda_link3": 6.305867827904876e-06,
+            "panda_link4": 7.0076066549518146e-06,
+            "panda_link5": 2.3944257918628864e-06,
+            "panda_link6": 3.2549903608014574e-06,
+            "panda_link7": 1.4365663218995905e-06,
+            "force_sensor": 1.9531249506599124e-08,
+            "panda_hand": 1.4257813063522917e-06,
+            "panda_leftfinger": 2.9863365853088908e-05,
+            "panda_rightfinger": 2.9863365853088908e-05,
+            "panda_fingertip_centered": 1.9531249447618526e-12
+          },
+          "finger_dynamics_reference_robot_scale": 0.1
+        },
+        "asset_sha256": {
+          "Mini/assets/runtime/franka_mini.usd": "41a8724549d22967e69d29b0fa101254bb9e1f8dc67eda931a5ae2a3fc22434a",
+          "Mini/assets/runtime/table/table.usd": "024d03e90422da383f7560b431e06728442c2d4adecf76b14a10fd84e29d4ccf",
+          "Mini/kinematics.py": "91c0f0468a188f0be2da218528d164df33ed77a7b6d2f89203c88c93a9c1c9ee"
+        },
+        "reset_ik_error_m": 3.257015159613163e-19,
+        "table_alignment": {
+          "scope": "Instance-only translation of original table Cube collider; source assets, visible mesh and collider dimensions unchanged",
+          "original_collision_top_m": -3.750000000000053e-05,
+          "aligned_collision_top_m": -1.972287961462106e-05,
+          "visual_top_source_m": -1.972287961462106e-05,
+          "visual_top_target_m": -1.972307828059283e-05,
+          "collider_translation_delta_world_m": [
+            0.0,
+            0.0,
+            1.7777120385379477e-05
+          ],
+          "table_visual_slope_tolerance_m": 1.9866597177412016e-10
+        },
+        "table_contact_settings": {
+          "original_contact_offset_m": 9.999999776482582e-06,
+          "instance_contact_offset_m": 2e-06,
+          "rest_offset_m": 0.0,
+          "original_cached_convex_hull_preserved": true,
+          "source_asset_modified": false,
+          "physics_material_path": "/World/Table/Collisions/TableSurface",
+          "representation": "analytic-box matching original world bounds",
+          "original_collision_disabled_in_instance": true,
+          "box_min_m": [
+            -0.0030762501946748236,
+            -0.005687500340616773,
+            -0.012519722879614621
+          ],
+          "box_max_m": [
+            0.012923750194674828,
+            0.0056875002070398886,
+            -1.9722879614620937e-05
+          ]
+        },
+        "needle_collision_audit": [
+          {
+            "path": "/World/Robot/panda_leftfinger/MiniNeedle",
+            "original_sdf_resolution": null,
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "source_asset_modified": false,
+            "collision_enabled": true,
+            "collision_role": "retained_original_shaft"
+          },
+          {
+            "path": "/World/Robot/panda_leftfinger/MiniNeedleTip",
+            "original_sdf_resolution": 1024,
+            "resolution": 1024,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "source_asset_modified": false,
+            "collision_enabled": false,
+            "collision_role": "disabled_original_SDF"
+          },
+          {
+            "path": "/World/Robot/panda_rightfinger/MiniNeedle",
+            "original_sdf_resolution": null,
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "source_asset_modified": false,
+            "collision_enabled": true,
+            "collision_role": "retained_original_shaft"
+          },
+          {
+            "path": "/World/Robot/panda_rightfinger/MiniNeedleTip",
+            "original_sdf_resolution": 1024,
+            "resolution": 1024,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "source_asset_modified": false,
+            "collision_enabled": false,
+            "collision_role": "disabled_original_SDF"
+          },
+          {
+            "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab00",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab01",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab02",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab03",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab04",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab05",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab06",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab07",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab08",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab09",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab10",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab11",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab12",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab13",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab14",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab15",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab16",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab17",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab18",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab19",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab20",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab21",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab22",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab23",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab00",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab01",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab02",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab03",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab04",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab05",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab06",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab07",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab08",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab09",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab10",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab11",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab12",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab13",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab14",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab15",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab16",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab17",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab18",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab19",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab20",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab21",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab22",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          },
+          {
+            "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab23",
+            "resolution": null,
+            "contact_offset_m": 2e-06,
+            "rest_offset_m": 0.0,
+            "collision_enabled": true,
+            "collision_role": "native_convex_tip_slab"
+          }
+        ],
+        "finger_cfm_audit": [
+          {
+            "path": "/World/Robot/panda_leftfinger",
+            "original_cfm_scale": 0.02500000037252903,
+            "effective_cfm_scale": 0.0
+          },
+          {
+            "path": "/World/Robot/panda_rightfinger",
+            "original_cfm_scale": 0.02500000037252903,
+            "effective_cfm_scale": 0.0
+          }
+        ],
+        "reset_history": {
+          "declared_source_m": [
+            0.0038377446493935274,
+            0.0,
+            0.00035537712038537895
+          ],
+          "pre_reset_position_m": [
+            0.003837744938209653,
+            1.3126335955682134e-12,
+            0.00035527715226635337
+          ],
+          "pre_reset_velocity_m_s": [
+            -5.012593362607731e-08,
+            -3.268333514938604e-08,
+            -5.7531690522694134e-09
+          ],
+          "pre_reset_angular_velocity_rad_s": [
+            -0.0003537146549206227,
+            -0.0006610904238186777,
+            -2.4550467969675083e-06
+          ],
+          "spawn_at_declared_source": true,
+          "curriculum": {
+            "hand_offset_m": [
+              8.066197004980988e-06,
+              5.647577615686818e-06,
+              0.0003223267731106579
+            ],
+            "object_offset_xy_m": [
+              -2.3242668909200276e-06,
+              3.6726473300888916e-06
+            ],
+            "aperture_m": 0.00017909559597035547,
+            "nominal": false
+          }
+        },
+        "contact_view": {
+          "sensor_count": 1,
+          "filter_count": 1,
+          "sensor_paths": [
+            "/World/Cube"
+          ],
+          "filter_paths": [
+            [
+              "/World/FixedSupportCube/geometry/mesh"
+            ]
+          ]
+        },
+        "review_camera_calibration": "Fixed hand-mounted wrist view, 24mm focal length, >=7.5mm aperture; no ball tracking",
+        "fixed_detail_calibration": "Fixed source-target midpoint plus 150 um height, covers declared 300 um lift",
+        "review_light_intensity": {
+          "dome": 1200.0,
+          "distant_key": 1200.0
+        },
+        "steel_softboxes": [
+          {
+            "name": "Front",
+            "position_m": [
+              0.004037744649393527,
+              -0.0015,
+              0.001155377120385379
+            ],
+            "width_m": 0.0014,
+            "height_m": 0.00055,
+            "intensity": 1800.0
+          },
+          {
+            "name": "Side",
+            "position_m": [
+              0.005137744649393527,
+              0.0004,
+              0.0009553771203853788
+            ],
+            "width_m": 0.0005,
+            "height_m": 0.0012,
+            "intensity": 1400.0
+          },
+          {
+            "name": "Rim",
+            "position_m": [
+              0.0028377446493935274,
+              0.0004,
+              0.001455377120385379
+            ],
+            "width_m": 0.0009,
+            "height_m": 0.00035,
+            "intensity": 1600.0
+          }
+        ],
+        "studio_environment_texture": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/appearance/machined-steel-v3/studio-reflections-v1.png",
+        "robot_gravity_disabled": true,
+        "arm_servo_model": "ideal-reference",
+        "post_reset_arm_state_write": true,
+        "fingers_and_ball": "dynamic; no weld or post-reset state correction",
+        "material": {
+          "style": "Machined steel v4",
+          "finish": "gold-pvd",
+          "finish_name": "satin gold PVD-coated steel",
+          "shape": "cube",
+          "base_color_multiplier": [
+            1.0,
+            0.66,
+            0.28
+          ],
+          "roughness_base": 0.24,
+          "textures": {
+            "basecolor": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/appearance/machined-steel-v4/gold-pvd/gold_pvd_basecolor.png",
+            "roughness": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/appearance/machined-steel-v4/gold-pvd/gold_pvd_roughness.png"
+          },
+          "collision_modified": false,
+          "shell_radius_ratio": 1.0005,
+          "roughness_scope": "Visual only; no contact or geometry displacement",
+          "texture_seed": 271026
+        },
+        "qualifications": "Scene inspection only; contact/time-step fidelity and task success unqualified; no learning",
+        "native_tip_proxy": {
+          "geometry_condition_sha256": "83ec2371c35f0348162cc5dea2cb1921cef09f2cab7214656a9d767f1ffc03e3",
+          "tip_convex_shape_count": 48,
+          "mass_COM_inertia_drives_preserved": true,
+          "finger_contact_buffer_capacity": 256
+        },
+        "tool_minimum_surface_gap_m": 1.2080069337231306e-05,
+        "finger_contact_counts": [
+          0,
+          0
+        ],
+        "finger_adhesion_forces_n": [
+          0.0,
+          0.0
+        ],
+        "independent_mesh_geometry_QA": {
+          "sample_hz": 10,
+          "physics_hz": 600,
+          "actual_physics_substeps": 60,
+          "full_rate_QA_claimed": false,
+          "minimum_outer_CAD_gap_m": 1.2080069337231306e-05,
+          "minimum_support_gap_m": -5.5700470216822184e-11,
+          "original_mesh_crossing": false,
+          "passed": true
+        }
+      }
+    }
+  ],
+  "gpu": "NVIDIA GeForce RTX 4090, 24564 MiB, 19699 MiB, 34 %",
+  "pressure-contractions-v155": [],
+  "candidate-partition-qualification-v167": []
+}

@@ -1,0 +1,1020 @@
+{
+  "last": {
+    "index": 72,
+    "action": {
+      "length": 5,
+      "first": -0.5317018032073975
+    },
+    "record": {
+      "timing": {
+        "policy_ms": 26938.67775402032,
+        "observe_ms": 130.56881102966145,
+        "planning_ms": 26808.108942990657,
+        "first_in_episode": false,
+        "batch": 1,
+        "scope": "CUDA-synchronized permitted GPU-ready input to GPU-ready learned-MPPI action; excludes bridge/sim/storage/H2D",
+        "budget": {
+          "horizon": 5,
+          "candidates": 16,
+          "iterations": 1,
+          "noise_std": 0.35,
+          "temperature": 1.0,
+          "discount": 0.99,
+          "profile": "FP32"
+        },
+        "device": "cuda:0",
+        "deadline_ms": 100,
+        "deadline_missed": true,
+        "call_succeeded": true,
+        "development_only": true,
+        "first_only_declared_stationary_reset_prior": false,
+        "later_missing_velocity_zero_filled": false,
+        "executor_agreement_preflight_included": false,
+        "nominal_budget": {
+          "horizon": 5,
+          "candidates": 16,
+          "iterations": 1,
+          "noise_std": 0.35,
+          "temperature": 1.0,
+          "discount": 0.99,
+          "profile": "FP32"
+        },
+        "budget_allocation": {
+          "schema": "qawm-public-belief-development-budget-v140",
+          "settings": {
+            "default_horizon": 5,
+            "transport_horizon": 3,
+            "minimum_lift_m": 5e-06,
+            "maximum_finger_gap_m": 2e-06,
+            "minimum_target_distance_m": 2.5e-05
+          },
+          "source_sha256": "60a78ef5e5d976f29268f02b4236de2716380f6524f2c691260c5d36075f5e1d",
+          "learned_or_PPO_allocator": false,
+          "all_NN_and_physical_modules_retained": true,
+          "task_actions_or_candidates_overridden": false,
+          "hidden_simulator_input": false,
+          "common_all_float_ablation_and_precision_profiles": true,
+          "selected_horizon": 5,
+          "nominal_budget": {
+            "horizon": 5,
+            "candidates": 16,
+            "iterations": 1,
+            "noise_std": 0.35,
+            "temperature": 1.0,
+            "discount": 0.99,
+            "profile": "FP32"
+          },
+          "selected_budget": {
+            "horizon": 5,
+            "candidates": 16,
+            "iterations": 1,
+            "noise_std": 0.35,
+            "temperature": 1.0,
+            "discount": 0.99,
+            "profile": "FP32"
+          },
+          "estimated_gaps_m": {
+            "length": 1,
+            "first": {
+              "length": 3,
+              "first": 2.6417219487484545e-05
+            }
+          },
+          "visually_estimated_xy_distance_m": {
+            "length": 1,
+            "first": 2.3081800463842228e-05
+          }
+        }
+      },
+      "planner": {
+        "optimizer": "MPPI",
+        "budget": {
+          "horizon": 5,
+          "candidates": 16,
+          "iterations": 1,
+          "noise_std": 0.35,
+          "temperature": 1.0,
+          "discount": 0.99,
+          "profile": "FP32"
+        },
+        "mode": "hybrid",
+        "iterations": {
+          "length": 1,
+          "first": {
+            "iteration": 0,
+            "proposals": {
+              "length": 16,
+              "first": {
+                "length": 5,
+                "first": {
+                  "length": 5,
+                  "first": -0.2504390478134155
+                }
+              }
+            },
+            "scores": {
+              "length": 16,
+              "first": -1.1720514297485352
+            },
+            "feasible": {
+              "length": 16,
+              "first": true
+            },
+            "feasible_count": 15,
+            "weights": {
+              "length": 16,
+              "first": 0.04226435720920563
+            },
+            "updated_nominal_sequence": {
+              "length": 5,
+              "first": {
+                "length": 5,
+                "first": -0.5317018032073975
+              }
+            },
+            "search_bank": 0
+          }
+        },
+        "analytic_task_controller": false,
+        "best_sample_substitution": false,
+        "importance_correction": "matching stationary AR1 Gaussian reference likelihood ratio",
+        "bounded_sampling": "projected Gaussian perturbations",
+        "proposal_distribution": {
+          "temporal_correlation": 0.8,
+          "marginal_noise_std_source": "unchanged MPPI budget",
+          "covariance": "sigma^2*rho^abs(t-s), independent control dimensions",
+          "full_rank": true,
+          "importance_correction": "matching stationary AR1 Gaussian reference likelihood ratio",
+          "action_bounds": "same projected-Gaussian approximation as the baseline",
+          "task_directions_or_action_scripts": false,
+          "NN_or_physical_modules_removed": false,
+          "source_sha256": "813544c6a7f6dc013656284e9c1ebdbb8afee5757882def8c6a96b79c3073c74",
+          "development_only": true
+        },
+        "returned_sequence": {
+          "length": 5,
+          "first": {
+            "length": 5,
+            "first": -0.5317018032073975
+          }
+        },
+        "returned_score": -0.973853588104248,
+        "returned_feasible": true,
+        "returned_mean_re_evaluated": true,
+        "horizon": 5,
+        "candidates": 16,
+        "iterations_count": 1,
+        "outcome": "plan_ready",
+        "first_action": {
+          "length": 5,
+          "first": -0.5317018032073975
+        },
+        "bounded_search_restart": {
+          "maximum_restarts": 1,
+          "trigger": "no_feasible_candidates",
+          "restart": "clear optimizer warm sequence; retain the caller RNG state and draw a fresh AR1 catalogue",
+          "same_complete_model_and_constraints": true,
+          "task_action_template": false,
+          "forced_hold_or_action_fallback": false,
+          "actual_extra_candidate_and_rollout_work_recorded": true,
+          "development_only": true,
+          "source_sha256": "91a4cd2b61be081c0f4acd6ab29084b59a2c752371cd3e02780dd99a8cfce7c4",
+          "banks": {
+            "length": 1,
+            "first": {
+              "record": {
+                "optimizer": "MPPI",
+                "budget": {
+                  "horizon": 5,
+                  "candidates": 16,
+                  "iterations": 1,
+                  "noise_std": 0.35,
+                  "temperature": 1.0,
+                  "discount": 0.99,
+                  "profile": "FP32"
+                },
+                "mode": "hybrid",
+                "iterations": {
+                  "length": 1,
+                  "first": {
+                    "iteration": 0,
+                    "proposals": {
+                      "length": 16,
+                      "first": {
+                        "length": 5,
+                        "first": {
+                          "length": 5,
+                          "first": -0.2504390478134155
+                        }
+                      }
+                    },
+                    "scores": {
+                      "length": 16,
+                      "first": -1.1720514297485352
+                    },
+                    "feasible": {
+                      "length": 16,
+                      "first": true
+                    },
+                    "feasible_count": 15,
+                    "weights": {
+                      "length": 16,
+                      "first": 0.04226435720920563
+                    },
+                    "updated_nominal_sequence": {
+                      "length": 5,
+                      "first": {
+                        "length": 5,
+                        "first": -0.5317018032073975
+                      }
+                    }
+                  }
+                },
+                "analytic_task_controller": false,
+                "best_sample_substitution": false,
+                "importance_correction": "matching stationary AR1 Gaussian reference likelihood ratio",
+                "bounded_sampling": "projected Gaussian perturbations",
+                "qualification_scope": "development_diagnostic_execution",
+                "proposal_distribution": {
+                  "temporal_correlation": 0.8,
+                  "marginal_noise_std_source": "unchanged MPPI budget",
+                  "covariance": "sigma^2*rho^abs(t-s), independent control dimensions",
+                  "full_rank": true,
+                  "importance_correction": "matching stationary AR1 Gaussian reference likelihood ratio",
+                  "action_bounds": "same projected-Gaussian approximation as the baseline",
+                  "task_directions_or_action_scripts": false,
+                  "NN_or_physical_modules_removed": false,
+                  "source_sha256": "813544c6a7f6dc013656284e9c1ebdbb8afee5757882def8c6a96b79c3073c74",
+                  "development_only": true
+                },
+                "returned_sequence": {
+                  "length": 5,
+                  "first": {
+                    "length": 5,
+                    "first": -0.5317018032073975
+                  }
+                },
+                "returned_score": -0.973853588104248,
+                "returned_feasible": true,
+                "returned_mean_re_evaluated": true,
+                "horizon": 5,
+                "candidates": 16,
+                "iterations_count": 1,
+                "outcome": "plan_ready",
+                "first_action": {
+                  "length": 5,
+                  "first": -0.5317018032073975
+                }
+              },
+              "work": {
+                "model_imagine_calls": 2,
+                "trajectory_sequences_requested": 17,
+                "predicted_controls_requested": 85
+              },
+              "wall_s": 26.803754755994305
+            }
+          },
+          "restarts_used": 0,
+          "actual_candidate_sequences": 16,
+          "work": {
+            "model_imagine_calls": 2,
+            "trajectory_sequences_requested": 17,
+            "predicted_controls_requested": 85
+          },
+          "configured_budget_per_bank": {
+            "horizon": 5,
+            "candidates": 16,
+            "iterations": 1,
+            "noise_std": 0.35,
+            "temperature": 1.0,
+            "discount": 0.99,
+            "profile": "FP32"
+          },
+          "returned_action_requires_original_full_model_validation": true
+        },
+        "planning_IO_resilience": {
+          "schema": "qawm-transactional-planning-IO-v146",
+          "maximum_retries": 2,
+          "transient_errno": {
+            "length": 4,
+            "first": 5
+          },
+          "source_sha256": "e92cd5e0c069ff590accc7c03e746ede02d5a3b8162ce87aee5c55168e785096",
+          "journal_path": "/tmp/qawm-planning-io-journals/planning-io-18390.jsonl",
+          "restore_rng_and_warm_sequence": true,
+          "task_actions_overridden": false,
+          "physical_validity_and_success_rules_unchanged": true,
+          "all_failed_work_in_action_wall_time": true,
+          "retries_used": 0,
+          "attempts": {
+            "length": 1,
+            "first": {
+              "attempt": 0,
+              "success": true,
+              "requested_work": {
+                "imagine_calls_requested": 2,
+                "sequences_requested": 17,
+                "controls_requested": 85
+              },
+              "wall_s": 26.804453286982607
+            }
+          },
+          "total_requested_work": {
+            "imagine_calls_requested": 2,
+            "sequences_requested": 17,
+            "controls_requested": 85
+          }
+        },
+        "budget_allocation": {
+          "schema": "qawm-public-belief-development-budget-v140",
+          "settings": {
+            "default_horizon": 5,
+            "transport_horizon": 3,
+            "minimum_lift_m": 5e-06,
+            "maximum_finger_gap_m": 2e-06,
+            "minimum_target_distance_m": 2.5e-05
+          },
+          "source_sha256": "60a78ef5e5d976f29268f02b4236de2716380f6524f2c691260c5d36075f5e1d",
+          "learned_or_PPO_allocator": false,
+          "all_NN_and_physical_modules_retained": true,
+          "task_actions_or_candidates_overridden": false,
+          "hidden_simulator_input": false,
+          "common_all_float_ablation_and_precision_profiles": true,
+          "selected_horizon": 5,
+          "nominal_budget": {
+            "horizon": 5,
+            "candidates": 16,
+            "iterations": 1,
+            "noise_std": 0.35,
+            "temperature": 1.0,
+            "discount": 0.99,
+            "profile": "FP32"
+          },
+          "selected_budget": {
+            "horizon": 5,
+            "candidates": 16,
+            "iterations": 1,
+            "noise_std": 0.35,
+            "temperature": 1.0,
+            "discount": 0.99,
+            "profile": "FP32"
+          },
+          "estimated_gaps_m": {
+            "length": 1,
+            "first": {
+              "length": 3,
+              "first": 2.6417219487484545e-05
+            }
+          },
+          "visually_estimated_xy_distance_m": {
+            "length": 1,
+            "first": 2.3081800463842228e-05
+          }
+        },
+        "predicted_return_scaling": {
+          "length": 1,
+          "first": {
+            "score_standard_deviation": 0.19577082991600037,
+            "nominal_temperature": 1.0,
+            "actual_temperature": 0.19577082991600037,
+            "normalization_applied": true,
+            "effective_candidates": 6.598581790924072,
+            "maximum_weight": 0.28643128275871277,
+            "inputs": "predicted task returns and the existing feasibility mask only",
+            "development_only": true
+          }
+        },
+        "visual_observability": {
+          "length": 2,
+          "first": {
+            "observability_validity": {
+              "length": 16,
+              "first": {
+                "length": 5,
+                "first": true
+              }
+            },
+            "projected_corner_bounds_px": {
+              "length": 16,
+              "first": {
+                "length": 5,
+                "first": {
+                  "length": 2,
+                  "first": {
+                    "length": 2,
+                    "first": {
+                      "length": 2,
+                      "first": 260.0423889160156
+                    }
+                  }
+                }
+              }
+            },
+            "physical_step_validity_unchanged": {
+              "length": 16,
+              "first": {
+                "length": 5,
+                "first": true
+              }
+            },
+            "robot_command_domain_validity": {
+              "length": 16,
+              "first": {
+                "length": 5,
+                "first": true
+              }
+            },
+            "declared_robot_command_domain": {
+              "aperture_min_m": 0.0,
+              "aperture_max_m": 0.00095,
+              "command_height_above_support_min_m": 0.0,
+              "float32_command_guard_m": 2e-08
+            },
+            "margin_px": 8.0,
+            "occlusion_prediction_claimed": false
+          }
+        },
+        "adaptive_integration": {
+          "near_substep_s": 0.002,
+          "adaptive_integration": {
+            "schema": "qawm-independent-adaptive-candidate-results-v2",
+            "coarse_substep_s": 0.002,
+            "fine_substep_s": 0.0005,
+            "controls": 590,
+            "retries": 41,
+            "actual_microsteps_including_retries": 37700,
+            "accepted_coarse_rows": 4963,
+            "refined_rows": 52,
+            "attempts": {
+              "length": 590,
+              "first": {
+                "coarse_feasible": {
+                  "length": 16,
+                  "first": true
+                },
+                "coarse_microsteps": 50,
+                "retry": false,
+                "accepted_source": {
+                  "length": 16,
+                  "first": "coarse"
+                },
+                "returned_feasible": {
+                  "length": 16,
+                  "first": true
+                }
+              }
+            },
+            "training_or_QAT_admitted": false,
+            "all_neural_layers_physical_laws_iterations_and_feasibility_thresholds_retained": true,
+            "source_sha256": "5ab7452759140f5d6b0e3a3052b2583ad558105a361998bee169d8eda40142b6"
+          },
+          "scope": "Independent per-candidate acceptance; current version retains whole-batch fine computation"
+        },
+        "warm_gaussian_reference": {
+          "schema": "qawm-warm-Gaussian-reference-v1",
+          "alpha": 0.05,
+          "reference_mean": "(1-alpha)*shifted_previous_MPC_sequence",
+          "covariance": "same full-rank AR1 covariance as the proposals",
+          "model_or_task_directions_changed": false,
+          "selected_using_development_only": true,
+          "source_sha256": "1909f0a32195e2317e3fdb695f10e0ef76b411dc38d36263b62b2583e56db2bc",
+          "calls": 74
+        },
+        "exact_invalid_prefix_pruning": {
+          "schema": "qawm-exact-infeasible-prefix-pruning-v1",
+          "source_sha256": "8b640b8e61183a22394c8b7b51d6e6aed92aac20e64fc380a1d4399d13c35c74",
+          "valid_and_training_trajectories_unchanged": true,
+          "remaining_states_for_rejected_trajectories_not_fabricated": true
+        },
+        "temporal_RGB_measurement": {
+          "length": 1,
+          "first": {
+            "raw_stereo_valid": true,
+            "views": {
+              "length": 2,
+              "first": {
+                "view": 0,
+                "accepted": false,
+                "features": 29,
+                "bidirectional_features": 1,
+                "reason": "insufficient_bidirectional_features"
+              }
+            },
+            "both_current_RGB_tracks_accepted": false,
+            "confidence_or_geometry_flags_overridden": false,
+            "current_RGB_tracks_accepted": 0,
+            "new_neural_stereo_anchor": true,
+            "tracked_stereo_valid": true
+          }
+        },
+        "visual_task_potential": {
+          "schema": "qawm-predicted-visual-terminal-task-score-precision-v89",
+          "settings": {
+            "distance_scale_m": 5e-05,
+            "goal_xy_scale_m": 5e-06,
+            "lift_scale_m": 2e-05,
+            "release_clearance_m": 2e-05,
+            "transport_xy_scale_m": 2.5e-05,
+            "goal_weight": 2.0,
+            "reach_weight": 1.0,
+            "lift_weight": 1.0,
+            "release_weight": 0.25,
+            "goal_xy_tolerance_m": 5e-06,
+            "support_gap_tolerance_m": 5e-07,
+            "penetration_tolerance_m": 1e-07,
+            "support_transition_scale_m": 5e-07
+          },
+          "source_sha256": "1641d6a493e18bbf132b91d89770ba5dec476f680e1d18ce8f67a84ced33e17f",
+          "neural_architecture_or_weights_changed": false,
+          "learned_reward_retained": true,
+          "scripted_action_generator": false,
+          "simulator_state_or_outcomes_used": false,
+          "training_supervision_changed": false,
+          "formal_evaluation_qualified": false,
+          "change": "Retain3D goal, reach, lift and release; add explicitXY precision at the existing5um task scale",
+          "last_terminal_components": {
+            "goal": {
+              "length": 1,
+              "first": -4.237859725952148
+            },
+            "goal_3d": {
+              "length": 1,
+              "first": -0.7667296528816223
+            },
+            "goal_xy_precision": {
+              "length": 1,
+              "first": -3.471130132675171
+            },
+            "reach": {
+              "length": 1,
+              "first": -0.4967820942401886
+            },
+            "lift": {
+              "length": 1,
+              "first": 0.0
+            },
+            "release": {
+              "length": 1,
+              "first": 3.2122250104293926e-07
+            },
+            "predicted_goal_distance_m": {
+              "length": 1,
+              "first": 2.3360660634352826e-05
+            },
+            "predicted_mean_finger_gap_m": {
+              "length": 1,
+              "first": 3.217127232346684e-05
+            },
+            "predicted_minimum_finger_gap_m": {
+              "length": 1,
+              "first": 3.2158917747437954e-05
+            },
+            "predicted_lift_height_m": {
+              "length": 1,
+              "first": 0.0
+            },
+            "predicted_goal_xy_m": {
+              "length": 1,
+              "first": 2.3360660634352826e-05
+            },
+            "predicted_support_membership": {
+              "length": 1,
+              "first": 1.0
+            },
+            "predicted_completed_region_membership": {
+              "length": 1,
+              "first": 1.392297576785495e-06
+            }
+          }
+        },
+        "support_RGB_geometry": {
+          "length": 1,
+          "first": {
+            "orientation_independent_cube_lower_bound": true,
+            "known_support_footprint": {
+              "length": 1,
+              "first": true
+            },
+            "raw_center_height_above_support_m": {
+              "length": 1,
+              "first": 2.8370472136884928e-05
+            },
+            "raw_lower_bound_violation_m": {
+              "length": 1,
+              "first": 0.0
+            },
+            "current_RGB_correction_applied": {
+              "length": 1,
+              "first": false
+            },
+            "accepted_vertical_correction_m": {
+              "length": 1,
+              "first": 0.0
+            },
+            "constrained_reprojection_error_px": {
+              "length": 1,
+              "first": {
+                "length": 2,
+                "first": 0.19882512092590332
+              }
+            },
+            "maximum_reprojection_error_px": 10.0,
+            "contact_or_visibility_truth_used": false,
+            "geometry_valid_flags_promoted": false
+          }
+        },
+        "geometry_acceptance": {
+          "schema": "qawm-explicit-reprojection-acceptance-v1",
+          "max_object_reprojection_px": 10.0,
+          "source_sha256": "a62880b6ed44c0f897da0a18bbe3b8de6d16432c32d7425e75985734c3c93a41",
+          "original_coordinate_solver_and_iterations_retained": true,
+          "validity_recomputed_by_original_solver": true,
+          "positive_depth_parallax_conditioning_finiteness_and_visibility_checks_retained": true,
+          "neural_parameters_or_physics_solver_changed": false,
+          "goal_plane_tolerance_changed": false
+        },
+        "contact_consistent_RGB_observer": {
+          "length": 1,
+          "first": {
+            "rejected_current_RGB_pose": {
+              "length": 1,
+              "first": {
+                "length": 1,
+                "first": false
+              }
+            },
+            "estimated_CAD_gaps_m": {
+              "length": 1,
+              "first": {
+                "length": 3,
+                "first": 2.6417219487484545e-05
+              }
+            },
+            "previous_evidence_present": true,
+            "tracker_anchor_invalidated": false
+          }
+        },
+        "oriented_support_observation": {
+          "length": 1,
+          "first": {
+            "correction_applied": {
+              "length": 1,
+              "first": false
+            },
+            "orientation_extent_m": {
+              "length": 1,
+              "first": 2.5149935027002357e-05
+            },
+            "required_height_correction_m": {
+              "length": 1,
+              "first": 0.0
+            },
+            "constrained_reprojection_px": {
+              "length": 1,
+              "first": {
+                "length": 2,
+                "first": 0.19882512092590332
+              }
+            },
+            "original_fresh": {
+              "length": 1,
+              "first": true
+            },
+            "known_support_footprint": {
+              "length": 1,
+              "first": true
+            }
+          }
+        },
+        "grasp_dynamics_repair": {
+          "schema": "qawm-complete-grasp-dynamics-repair-v22",
+          "math": {
+            "boxes": {
+              "schema": "qawm-per-candidate-collapsed-contact-box-v7",
+              "changed": {
+                "length": 2,
+                "first": "finger_normal_tensors"
+              },
+              "thresholds_or_physical_laws_changed": false,
+              "source_sha256": "c017903b4a092209156761f9642bbe952f762061268aef189334485f4f706059"
+            },
+            "sticking": {
+              "schema": "qawm-sticking-candidate-floor-feasibility-v13",
+              "original_traction_force_moment_and_normal_checks_retained": true,
+              "free_fall_does_not_preempt_supported_grasp": true,
+              "source_sha256": "dfb6b8f768670290513d5f2c961d01bfdfbabecdd0f5721b427958478f20fb39"
+            },
+            "activation": {
+              "schema": "qawm-matched-native-contact-activation-v19",
+              "previous_m": 2e-06,
+              "contact_activation_m": 2e-06,
+              "source": "Declared frozen native condition, no simulator state",
+              "native_scene_or_success_criteria_changed": false,
+              "source_sha256": "953ec3d0137f5a6a1276919e5e5c1875d49ab1bd62dbfae60d0c3083728b6d24"
+            }
+          },
+          "kinematics": {
+            "estimated_geometry": {
+              "schema": "qawm-initial-visual-contact-geometry-offset-v12",
+              "maximum_offset_m": 2e-05,
+              "scope": "Predictor geometric approximation, not native physical slack or independent pose accuracy",
+              "offset_constant_along_rollout": true,
+              "raw_robot_telemetry_unchanged": true,
+              "native_success_criteria_unchanged": true,
+              "source_sha256": "4739269a0be365cca855a8ade924922b6db9d3066023b77a8b8a57c34c620861"
+            },
+            "target_coordinates": {
+              "schema": "qawm-persistent-prismatic-target-tracking-v9",
+              "target": "declared commanded aperture /2",
+              "tracking_error": "target minus actual public finger joint q",
+              "original_speed_stroke_force_limits_retained": true,
+              "no_contact_truth_or_scripted_grasp": true,
+              "source_sha256": "0514ba4a182f0deab3e2c09b92cecf0ff62cd5fa879adb6e332a2ec5db6812c8"
+            },
+            "synchronous_integration": {
+              "schema": "qawm-synchronous-contact-microstep-v21",
+              "all_force_and_residual_terms_retained": true,
+              "object_and_gripper_geometry_evaluated_at_same_start_time": true,
+              "actual_contact_joint_velocity_integrated": true,
+              "force_speed_and_final_feasibility_bounds_unchanged": true,
+              "source_sha256": "8dae0995feb9ca332c8d3b0f7c8f09f9fb02d3755f85dd01d9d9bb1d5b0c9b40"
+            }
+          },
+          "estimated_geometry_approximation": true,
+          "native_scene_or_endpoint_changed": false,
+          "reference": {
+            "math": {
+              "boxes": {
+                "already_installed": true
+              },
+              "sticking": {
+                "already_installed": true
+              },
+              "activation": {
+                "schema": "qawm-matched-native-contact-activation-v19",
+                "previous_m": 2e-06,
+                "contact_activation_m": 2e-06,
+                "source": "Declared frozen native condition, no simulator state",
+                "native_scene_or_success_criteria_changed": false,
+                "source_sha256": "953ec3d0137f5a6a1276919e5e5c1875d49ab1bd62dbfae60d0c3083728b6d24"
+              }
+            },
+            "kinematics": {
+              "estimated_geometry": {
+                "schema": "qawm-initial-visual-contact-geometry-offset-v12",
+                "maximum_offset_m": 2e-05,
+                "scope": "Predictor geometric approximation, not native physical slack or independent pose accuracy",
+                "offset_constant_along_rollout": true,
+                "raw_robot_telemetry_unchanged": true,
+                "native_success_criteria_unchanged": true,
+                "source_sha256": "4739269a0be365cca855a8ade924922b6db9d3066023b77a8b8a57c34c620861"
+              },
+              "target_coordinates": {
+                "schema": "qawm-persistent-prismatic-target-tracking-v9",
+                "target": "declared commanded aperture /2",
+                "tracking_error": "target minus actual public finger joint q",
+                "original_speed_stroke_force_limits_retained": true,
+                "no_contact_truth_or_scripted_grasp": true,
+                "source_sha256": "0514ba4a182f0deab3e2c09b92cecf0ff62cd5fa879adb6e332a2ec5db6812c8"
+              }
+            }
+          },
+          "neural_architecture_or_weights_changed": false,
+          "source_sha256": "ff570c7e5ade9eb66d918f9ab4713e3b3fcc6b42e1fd127e8932e1fa25f6e1d5"
+        },
+        "rigid_position_v182": {
+          "schema": "qawm-uniform-position-inference-v182",
+          "primary": {
+            "schema": "qawm-rigid-body-position-candidate-v181",
+            "generalized_dof": 7,
+            "cube_inertia_metric": true,
+            "neural_architecture_changed": false,
+            "force_and_joint_bounds_changed": false,
+            "solver_iterations_changed": false,
+            "admitted": true,
+            "all_support_vertices_fallback": true,
+            "maximum_constraint_rows": 13,
+            "scope": "same checkpoint-bound transition in reference and accelerated planners"
+          },
+          "reference": {
+            "schema": "qawm-rigid-body-position-candidate-v181",
+            "generalized_dof": 7,
+            "cube_inertia_metric": true,
+            "neural_architecture_changed": false,
+            "force_and_joint_bounds_changed": false,
+            "solver_iterations_changed": false,
+            "admitted": true,
+            "all_support_vertices_fallback": true,
+            "maximum_constraint_rows": 13
+          },
+          "source_bindings": {
+            "rotational_position.py": "827b043e78751c567ec204befedfa5a19155765ea5d21096c75e3d39076e7e42",
+            "full_support_position.py": "ac9db2360e9b6130e19f3d570b84959ace3121b5e1873040f058a122adeb4d98"
+          },
+          "neural_weights_unchanged": true,
+          "both_engines_use_same_repaired_equations": true
+        },
+        "static_residual_context_cache": {
+          "callbacks": 38200,
+          "raw_head_evaluations": 1090,
+          "cache_hits": 37110,
+          "training_or_reference_bypasses": 500,
+          "source_sha256": "a0f0bb02c97ac32ec5db50f2ad39dfc2d8ccac72c9a8e50ae25dfc8af24cdb45",
+          "original_method_source_sha256": "e9a7a8cad4c7eed71d1e18cbc9e25347101c91adbac0547769a16fe4738c69fa",
+          "load_adapter_still_evaluated_every_microstep": true,
+          "all_physical_steps_and_modules_retained": true,
+          "autograd_cache_enabled": false,
+          "deployment_admitted": false
+        },
+        "physics_optimization": {
+          "complete_original_normal_KKT_graph": true,
+          "partial_core_fusion": false,
+          "all_active_bases_retained": true,
+          "actual_signature_checks": {
+            "(True, 16, 0.002, False, 'torch.float32')": {
+              "accepted": true,
+              "grad_enabled": false,
+              "batch": 16,
+              "dt": 0.002,
+              "dtype": "torch.float32",
+              "complete_active_basis_enumeration": true,
+              "boundary_KKT_branch_unchanged": true,
+              "physical_constraints_removed": false,
+              "forward_bitwise_identical": true,
+              "VJP_equal": true,
+              "epoch": 1793742226.1282759,
+              "with_history": true
+            },
+            "(True, 1, 0.002, False, 'torch.float32')": {
+              "accepted": true,
+              "grad_enabled": false,
+              "batch": 1,
+              "dt": 0.002,
+              "dtype": "torch.float32",
+              "complete_active_basis_enumeration": true,
+              "boundary_KKT_branch_unchanged": true,
+              "physical_constraints_removed": false,
+              "forward_bitwise_identical": true,
+              "VJP_equal": true,
+              "epoch": 1793742238.9980752,
+              "with_history": true
+            },
+            "(False, 1, 0.002, False, 'torch.float64')": {
+              "accepted": true,
+              "grad_enabled": false,
+              "batch": 1,
+              "dt": 0.002,
+              "dtype": "torch.float64",
+              "complete_active_basis_enumeration": true,
+              "boundary_KKT_branch_unchanged": true,
+              "physical_constraints_removed": false,
+              "forward_bitwise_identical": true,
+              "VJP_equal": true,
+              "epoch": 1793742525.2052054,
+              "with_history": false
+            },
+            "(True, 16, 0.0005, False, 'torch.float32')": {
+              "accepted": true,
+              "grad_enabled": false,
+              "batch": 16,
+              "dt": 0.0005,
+              "dtype": "torch.float32",
+              "complete_active_basis_enumeration": true,
+              "boundary_KKT_branch_unchanged": true,
+              "physical_constraints_removed": false,
+              "forward_bitwise_identical": true,
+              "VJP_equal": true,
+              "epoch": 1793742527.4937124,
+              "with_history": true
+            },
+            "(False, 1, 0.0005, False, 'torch.float64')": {
+              "accepted": true,
+              "grad_enabled": false,
+              "batch": 1,
+              "dt": 0.0005,
+              "dtype": "torch.float64",
+              "complete_active_basis_enumeration": true,
+              "boundary_KKT_branch_unchanged": true,
+              "physical_constraints_removed": false,
+              "forward_bitwise_identical": true,
+              "VJP_equal": true,
+              "epoch": 1793742535.5885556,
+              "with_history": false
+            }
+          },
+          "geometry_execution": {
+            "constant_allocations": 14,
+            "constant_hits": 274,
+            "captured_calls": 402631,
+            "first_signature_checks": {
+              "length": 8,
+              "first": {
+                "method": "full_CAD_SAT",
+                "batch": 1,
+                "dtype": "torch.float32",
+                "device": "cuda:0",
+                "all_outputs_bitwise_identical": true
+              }
+            },
+            "neural_architecture_changed": false,
+            "physical_iterations_changed": false,
+            "CAD_or_constraints_changed": false,
+            "training_uses_original_autograd": true
+          },
+          "normal_projection_graph_calls": 38786
+        },
+        "authorization_scope": "development_diagnostic_execution",
+        "transport_retention_cost": {
+          "schema": "qawm-contact-gated-transport-retention-cost-v142",
+          "settings": {
+            "weight": 10.0,
+            "height_scale_m": 5e-06,
+            "transport_xy_scale_m": 2.5e-05,
+            "near_contact_scale_m": 5e-06,
+            "minimum_lift_m": 5e-06
+          },
+          "source_sha256": "93f95bd10b79d9de1582ec637eb26c5336f6a549c0901ac23929cb4aa5937d5e",
+          "role": "Additional deployment MPC task cost; learned world-model reward retained",
+          "source": "Predicted physical states, visual target, candidate actions only",
+          "actual_actions_overridden": false,
+          "success_gates_changed": false,
+          "NN_architecture_or_weights_changed": false,
+          "training_or_QAT_loss_unchanged": true,
+          "QAT_rank_analysis_must_report_base_and_final_scores": true,
+          "scope": "Prospective development choice; matched across float/ablations/precision profiles"
+        },
+        "declared_tool_static_clearance": {
+          "calls": 148,
+          "source_sha256": "eafc038400876f4320a8828d7e47efa6ff4acec40014177462cb4568f30f7710",
+          "declared_contact_offset_m": 2e-06,
+          "tracking_guard_m": 5e-07,
+          "clearance_m": 4.5e-06,
+          "roundoff_m": 2e-08,
+          "finger_bounds_m": {
+            "length": 2,
+            "first": {
+              "length": 2,
+              "first": 0.0
+            }
+          },
+          "source": "Declared robot CAD + public robot state + known static support calibration",
+          "object_state_or_contact_truth_used": false,
+          "physical_predictions_changed": false,
+          "rollouts": {
+            "length": 2,
+            "first": {
+              "validity": {
+                "length": 16,
+                "first": {
+                  "length": 5,
+                  "first": true
+                }
+              },
+              "minimum_end_clearance_m": {
+                "length": 16,
+                "first": {
+                  "length": 5,
+                  "first": 8.610679651610553e-05
+                }
+              }
+            }
+          }
+        },
+        "qualified_original_tensor_fusion": {
+          "schema": "qawm-qualified-original-tiny-QP-fusion-memory-v114",
+          "source_sha256": "cc1764e1d657421d602d7c6a1407edde619868fcdd77ccb50d466d5b583ccf61",
+          "proof": {
+            "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/fused-tiny-QP-native-v94/NATIVE_NUMERICAL_PROOF.json",
+            "sha256": "bc34dcc43d6609bdf41639f6c86eab8f900bf6ac137f44c7e6a962530e4a1a86"
+          },
+          "compile_options": {
+            "calls": 56,
+            "enable_fp_fusion": false
+          },
+          "signature_checks": {
+            "length": 3,
+            "first": {
+              "signature": "(((16, 10), 'torch.float32', 'cuda:0'), ((16, 10, 3), 'torch.float32', 'cuda:0'), ((16, 10, 3), 'torch.float32', 'cuda:0'), ((16, 10, 3), 'torch.float32', 'cuda:0'), ((16, 3), 'torch.float32', 'cuda:0'), ((16, 3), 'torch.float32', 'cuda:0'), ((16, 2, 3), 'torch.float32', 'cuda:0'), ((16, 1), 'torch.float32', 'cuda:0'), ((16, 10, 3), 'torch.float32', 'cuda:0'), ('constant', 0.002))",
+              "all_outputs_bitwise_equal": true
+            }
+          },
+          "actual_core_calls": 37700,
+          "numerical_equations_constraints_substeps_iterations_and_NN_unchanged": true,
+          "fused_runtime_active": true,
+          "reference_comparison_uses_eager_original": true,
+          "duplicate_reference_CUDA_graph_pools_created": false,
+          "exact_signature_mismatch_policy": "Use original complete tensor executor and report the declined optimization",
+          "first_signature_reference_comparison_included_in_cold_timing": true
+        }
+      }
+    }
+  },
+  "files": [
+    "model-037.pt",
+    "model-020.pt",
+    "model-014.pt",
+    "model-038.pt",
+    "model-035.pt",
+    "model-061.pt"
+  ]
+}

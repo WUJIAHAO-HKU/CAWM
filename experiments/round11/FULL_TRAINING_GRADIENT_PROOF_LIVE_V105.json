@@ -1,0 +1,39 @@
+{
+  "pid": 599552,
+  "formal_SR": null,
+  "actual_optimizer_updates": 0,
+  "training_admitted": false,
+  "engineering_only": true,
+  "rows": [],
+  "phase": "actual_task_forward_backward",
+  "GPU": "NVIDIA A100-SXM4-80GB",
+  "torch": "2.7.1+cu128",
+  "original_live_QAT_snapshot_sha256": "b8a8dc3b680a642dbb1b7e5eb2d91fba1693ece54326288078916123babefb15",
+  "actual_QAT_commits_at_snapshot": 23,
+  "teacher": {
+    "path": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/exports/M0/H10/checkpoint.pt",
+    "sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082"
+  },
+  "live_QAT_worker_unchanged": true,
+  "epoch": 1793657469.6139755,
+  "H": 1,
+  "recipe": "ordinary",
+  "profile": "FP16",
+  "mode": "fused",
+  "log_tail": "",
+  "QAT": {
+    "phase": "full_task_or_candidate_backward",
+    "actual_qat_optimizer_updates": {
+      "ordinary": 23,
+      "contact": 23
+    },
+    "current_component": {
+      "recipe": "contact",
+      "profile": "FP16",
+      "kind": "ranking",
+      "start": 2,
+      "end": 3
+    },
+    "error": null
+  }
+}

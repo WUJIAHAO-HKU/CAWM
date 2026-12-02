@@ -1,0 +1,28 @@
+{
+  "data_origin": "synthetic",
+  "execution_source": "synthetic_generator",
+  "paper_metric_source": false,
+  "variant": "off_target",
+  "control_hz": 10,
+  "physics_sampling_hz": 600,
+  "duration_s": 10,
+  "cube_edge_m": 5e-05,
+  "target_m": [
+    7.5e-05,
+    0,
+    2.5e-05
+  ],
+  "support_width_m": 0.00035,
+  "mass_kg": 9.837500000000002e-10,
+  "adhesion_formula": "synthetic effective pull: -25 nN * (2 nm / (max(gap,0)+2 nm))^2, right force direction +x",
+  "force_model": "hand-designed gaps and surrogate reaction; unmodeled force balances prescribed acceleration",
+  "images": "schematic pinhole projection, not Isaac RGB",
+  "training_link": null,
+  "action_scale_per_control": [
+    2e-05,
+    2e-05,
+    2e-05,
+    0.2,
+    2e-05
+  ]
+}

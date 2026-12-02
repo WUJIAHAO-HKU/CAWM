@@ -1,0 +1,32 @@
+{
+  "schema": "qawm-a3-finite-gradient-training-resume-v40",
+  "owner_pid": 570064,
+  "epoch": 1793632568.6551418,
+  "amendment": {
+    "schema": "qawm-nonfinite-batch-rejection-resume-v40",
+    "source_checkpoint": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/runs/A3/H1/checkpoint.pt",
+    "source_checkpoint_sha256": "269aaa0fe5df2aca9441584720b1625e35f349601d979793bcca94513925a80c",
+    "source_full_source_sha256": "30bbd2311f4bbc3504435ac7707f68c5198ee948de11b02460b90a22e6d2a6b7",
+    "target_full_source_sha256": "930a66399969be902916130c5e67f8e2c15886ca0eb8a62c2e8e4c4c45e6d661",
+    "variant": "A3",
+    "source_counts": {
+      "grounding": 0,
+      "H1": 6,
+      "H5": 0,
+      "H10": 0
+    },
+    "only_changed_training_behavior": "A whole nonfinite-gradient effective batch is rejected and logged before optimizer; next sampler draw resumes; finite batches unchanged",
+    "losses_lr_batch_horizons_data_model_physics_unchanged": true,
+    "valid_updates_count_only": true,
+    "epoch": 1793632568.6531491
+  },
+  "new_trainer": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/entry-finite-gradient-v40/train_full_joint.py",
+  "source_hashes": {
+    "h10_resume_amendment.py": "becb92dd88ff084f6a10e49c50a153f48e3bcf26e0347259b1bcb5a86b74a433",
+    "training_recipe.py": "fd9dab2ef867c8cc16400e98471ab710bd1b756191b5a4868c0342d37556b15b",
+    "train_full_joint.py": "85397d884d8f562b3cf63dd849af033d9f8ea374d827844db85e54e9ef68f3cd"
+  },
+  "all_losses_and_modules_preserved": true,
+  "status": "actual_full_objective_training_resumed; nonfinite_batches_rejected_not_counted",
+  "formal_SR": null
+}

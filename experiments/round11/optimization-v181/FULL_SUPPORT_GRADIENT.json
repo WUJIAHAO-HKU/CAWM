@@ -1,0 +1,125 @@
+{
+  "schema": "qawm-full-support-actual-state-VJP-v181",
+  "epoch": 1793733134.6474397,
+  "all_gradients_finite": true,
+  "feasible": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "input_gradients": {
+    "object_position_m": {
+      "used": true,
+      "finite": true,
+      "max_abs": 40043.52734375
+    },
+    "object_velocity_m_s": {
+      "used": false,
+      "finite": true,
+      "max_abs": 0.0
+    },
+    "object_yaw_rad": {
+      "used": false,
+      "finite": true,
+      "max_abs": 0.0
+    },
+    "finger_tip_m": {
+      "used": false,
+      "finite": true,
+      "max_abs": 0.0
+    },
+    "finger_velocity_m_s": {
+      "used": false,
+      "finite": true,
+      "max_abs": 0.0
+    },
+    "commanded_position_m": {
+      "used": false,
+      "finite": true,
+      "max_abs": 0.0
+    },
+    "commanded_yaw_rad": {
+      "used": false,
+      "finite": true,
+      "max_abs": 0.0
+    },
+    "commanded_aperture_m": {
+      "used": false,
+      "finite": true,
+      "max_abs": 0.0
+    },
+    "support_plane_z_m": {
+      "used": true,
+      "finite": true,
+      "max_abs": 41934.98046875
+    },
+    "support_center_xy_m": {
+      "used": false,
+      "finite": true,
+      "max_abs": 0.0
+    },
+    "support_half_width_m": {
+      "used": false,
+      "finite": true,
+      "max_abs": 0.0
+    },
+    "tabletop_plane_z_m": {
+      "used": true,
+      "finite": true,
+      "max_abs": 0.0
+    },
+    "contact_probability": {
+      "used": false,
+      "finite": true,
+      "max_abs": 0.0
+    },
+    "object_quaternion_wxyz": {
+      "used": true,
+      "finite": true,
+      "max_abs": 2.7504072189331055
+    },
+    "object_angular_velocity_rad_s": {
+      "used": false,
+      "finite": true,
+      "max_abs": 0.0
+    },
+    "finger_rotation_m": {
+      "used": true,
+      "finite": true,
+      "max_abs": 167.3345947265625
+    },
+    "hand_position_m": {
+      "used": true,
+      "finite": true,
+      "max_abs": 19940.3203125
+    },
+    "finger_angular_velocity_rad_s": {
+      "used": false,
+      "finite": true,
+      "max_abs": 0.0
+    },
+    "finger_joint_position_m": {
+      "used": true,
+      "finite": true,
+      "max_abs": 40000.0
+    },
+    "finger_rotation_reference_m": {
+      "used": false,
+      "finite": true,
+      "max_abs": 0.0
+    },
+    "yaw_reference_rad": {
+      "used": false,
+      "finite": true,
+      "max_abs": 0.0
+    },
+    "estimated_finger_gap_bias_m": {
+      "used": true,
+      "finite": true,
+      "max_abs": 49833.12109375
+    }
+  },
+  "source_sha256": "ac9db2360e9b6130e19f3d570b84959ace3121b5e1873040f058a122adeb4d98",
+  "scope": "First actual failing one-plane microstep of H10 training-window replay; no optimization or simulator state inputs"
+}

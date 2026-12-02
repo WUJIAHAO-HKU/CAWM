@@ -1,0 +1,133 @@
+{
+  "schema": "qawm-declared-tool-static-clearance-CPU-v65",
+  "epoch": 1793648036.0984855,
+  "tests": [
+    {
+      "name": "recorded_command169_crosses_support",
+      "valid": [
+        false
+      ],
+      "minimum_end_clearance_m": [
+        -1.07672531157732e-06
+      ]
+    },
+    {
+      "name": "clear_nominal_gripper_pose",
+      "valid": [
+        true
+      ],
+      "minimum_end_clearance_m": [
+        5.0000089686363935e-06
+      ]
+    },
+    {
+      "name": "below_support_top_but_outside_its_footprint",
+      "valid": [
+        true
+      ],
+      "minimum_end_clearance_m": [
+        0.0003349999897181988
+      ]
+    },
+    {
+      "name": "table_collision_even_outside_support",
+      "valid": [
+        false
+      ],
+      "minimum_end_clearance_m": [
+        -1.0000112524721771e-06
+      ]
+    },
+    {
+      "name": "margin_recovery_without_task_action",
+      "valid": [
+        true
+      ],
+      "minimum_end_clearance_m": [
+        5.0000089686363935e-06
+      ]
+    },
+    {
+      "name": "further_margin_loss_rejected",
+      "valid": [
+        false
+      ],
+      "minimum_end_clearance_m": [
+        1.8129067029803991e-06
+      ]
+    },
+    {
+      "name": "left_endpoint_clear",
+      "valid": [
+        true
+      ],
+      "minimum_end_clearance_m": [
+        0.0003349999897181988
+      ]
+    },
+    {
+      "name": "right_endpoint_clear",
+      "valid": [
+        true
+      ],
+      "minimum_end_clearance_m": [
+        0.0003349999897181988
+      ]
+    },
+    {
+      "name": "swept_support_crossing_rejected",
+      "valid": [
+        false
+      ],
+      "minimum_end_clearance_m": [
+        -1.4999997802078724e-05
+      ]
+    },
+    {
+      "name": "independent_candidate_batch",
+      "valid": [
+        true,
+        false,
+        true
+      ],
+      "minimum_end_clearance_m": [
+        5.0000089686363935e-06,
+        -1.07672531157732e-06,
+        0.0003349999897181988
+      ]
+    }
+  ],
+  "CUDA_started": false,
+  "robot_CAD": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-transfer-v18/runtime/declared-robot-colliders.json",
+    "sha256": "a499c5d85762693bcf77d85e0d2e649eab7194e63b84bd7997f89e73885d7624"
+  },
+  "known_prismatic_bounds": {
+    "asset_sha256": "41a8724549d22967e69d29b0fa101254bb9e1f8dc67eda931a5ae2a3fc22434a",
+    "asset": "/opt/data/private/qawm_assembly/Mini/assets/runtime/franka_mini.usd",
+    "simulation_units_per_m": 1000,
+    "declared_finger_bounds": [
+      {
+        "name": "panda_finger_joint1",
+        "lower_m": 0.0,
+        "upper_m": 0.0004999999701976776
+      },
+      {
+        "name": "panda_finger_joint2",
+        "lower_m": 0.0,
+        "upper_m": 0.0004999999701976776
+      }
+    ],
+    "CUDA_started": false
+  },
+  "clearance_m": 4.5e-06,
+  "roundoff_m": 2e-08,
+  "original_failing_command169_rejected": true,
+  "nominal_geometry_accepted": true,
+  "outside_support_lower_height_allowed": true,
+  "batch_independence_verified": true,
+  "object_state_used": false,
+  "optimizer_updates": 0,
+  "formal_SR": null,
+  "source_sha256": "eafc038400876f4320a8828d7e47efa6ff4acec40014177462cb4568f30f7710"
+}

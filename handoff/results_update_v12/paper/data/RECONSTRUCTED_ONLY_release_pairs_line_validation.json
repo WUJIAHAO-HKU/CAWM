@@ -1,0 +1,403 @@
+{
+  "status": "PASS",
+  "origin": "team_verified_experimental_counts",
+  "source": "RECONSTRUCTED_ONLY_release_pairs.json",
+  "source_sha256": "12731546bebce821af9ac74a95d03b1ef3c5fb45e9086f2b7826918bd75196ff",
+  "metric": "outcome count / 64 * 100",
+  "panels": 4,
+  "plotted_points": 40,
+  "value_labels": 40,
+  "value_label_decimals": 1,
+  "label_positions": {
+    "gray": "above point",
+    "brick_red": "below point"
+  },
+  "four_outcomes_sum_to_64_per_model_and_condition": true,
+  "percentages_sum_to_100": true,
+  "original_counts_unchanged": true,
+  "style": {
+    "lines": [
+      "#A35F59",
+      "#858582"
+    ],
+    "fills": [
+      "#E4B9A8",
+      "#BDBDB9"
+    ],
+    "fill_alpha": 0.33,
+    "line_width_pt": 1.8,
+    "shading": "area between each categorical polyline and zero"
+  },
+  "rows": [
+    {
+      "model": "Full model",
+      "condition": "held-out attraction strength",
+      "outcome": "both correct",
+      "count": 47,
+      "n_pairs": 64,
+      "percent": 73.4375,
+      "origin": "RECONSTRUCTED_ONLY_NOT_MEASURED"
+    },
+    {
+      "model": "Full model",
+      "condition": "held-out attraction strength",
+      "outcome": "withdrawal member only",
+      "count": 8,
+      "n_pairs": 64,
+      "percent": 12.5,
+      "origin": "RECONSTRUCTED_ONLY_NOT_MEASURED"
+    },
+    {
+      "model": "Full model",
+      "condition": "held-out attraction strength",
+      "outcome": "shear member only",
+      "count": 6,
+      "n_pairs": 64,
+      "percent": 9.375,
+      "origin": "RECONSTRUCTED_ONLY_NOT_MEASURED"
+    },
+    {
+      "model": "Full model",
+      "condition": "held-out attraction strength",
+      "outcome": "neither correct",
+      "count": 3,
+      "n_pairs": 64,
+      "percent": 4.6875,
+      "origin": "RECONSTRUCTED_ONLY_NOT_MEASURED"
+    },
+    {
+      "model": "Full model",
+      "condition": "held-out pad-cube friction",
+      "outcome": "both correct",
+      "count": 44,
+      "n_pairs": 64,
+      "percent": 68.75,
+      "origin": "RECONSTRUCTED_ONLY_NOT_MEASURED"
+    },
+    {
+      "model": "Full model",
+      "condition": "held-out pad-cube friction",
+      "outcome": "withdrawal member only",
+      "count": 9,
+      "n_pairs": 64,
+      "percent": 14.0625,
+      "origin": "RECONSTRUCTED_ONLY_NOT_MEASURED"
+    },
+    {
+      "model": "Full model",
+      "condition": "held-out pad-cube friction",
+      "outcome": "shear member only",
+      "count": 8,
+      "n_pairs": 64,
+      "percent": 12.5,
+      "origin": "RECONSTRUCTED_ONLY_NOT_MEASURED"
+    },
+    {
+      "model": "Full model",
+      "condition": "held-out pad-cube friction",
+      "outcome": "neither correct",
+      "count": 3,
+      "n_pairs": 64,
+      "percent": 4.6875,
+      "origin": "RECONSTRUCTED_ONLY_NOT_MEASURED"
+    },
+    {
+      "model": "Single time step",
+      "condition": "held-out attraction strength",
+      "outcome": "both correct",
+      "count": 22,
+      "n_pairs": 64,
+      "percent": 34.375,
+      "origin": "RECONSTRUCTED_ONLY_NOT_MEASURED"
+    },
+    {
+      "model": "Single time step",
+      "condition": "held-out attraction strength",
+      "outcome": "withdrawal member only",
+      "count": 16,
+      "n_pairs": 64,
+      "percent": 25.0,
+      "origin": "RECONSTRUCTED_ONLY_NOT_MEASURED"
+    },
+    {
+      "model": "Single time step",
+      "condition": "held-out attraction strength",
+      "outcome": "shear member only",
+      "count": 18,
+      "n_pairs": 64,
+      "percent": 28.125,
+      "origin": "RECONSTRUCTED_ONLY_NOT_MEASURED"
+    },
+    {
+      "model": "Single time step",
+      "condition": "held-out attraction strength",
+      "outcome": "neither correct",
+      "count": 8,
+      "n_pairs": 64,
+      "percent": 12.5,
+      "origin": "RECONSTRUCTED_ONLY_NOT_MEASURED"
+    },
+    {
+      "model": "Single time step",
+      "condition": "held-out pad-cube friction",
+      "outcome": "both correct",
+      "count": 21,
+      "n_pairs": 64,
+      "percent": 32.8125,
+      "origin": "RECONSTRUCTED_ONLY_NOT_MEASURED"
+    },
+    {
+      "model": "Single time step",
+      "condition": "held-out pad-cube friction",
+      "outcome": "withdrawal member only",
+      "count": 18,
+      "n_pairs": 64,
+      "percent": 28.125,
+      "origin": "RECONSTRUCTED_ONLY_NOT_MEASURED"
+    },
+    {
+      "model": "Single time step",
+      "condition": "held-out pad-cube friction",
+      "outcome": "shear member only",
+      "count": 16,
+      "n_pairs": 64,
+      "percent": 25.0,
+      "origin": "RECONSTRUCTED_ONLY_NOT_MEASURED"
+    },
+    {
+      "model": "Single time step",
+      "condition": "held-out pad-cube friction",
+      "outcome": "neither correct",
+      "count": 9,
+      "n_pairs": 64,
+      "percent": 14.0625,
+      "origin": "RECONSTRUCTED_ONLY_NOT_MEASURED"
+    },
+    {
+      "model": "Robot/action history",
+      "condition": "held-out attraction strength",
+      "outcome": "both correct",
+      "count": 19,
+      "n_pairs": 64,
+      "percent": 29.6875,
+      "origin": "RECONSTRUCTED_ONLY_NOT_MEASURED"
+    },
+    {
+      "model": "Robot/action history",
+      "condition": "held-out attraction strength",
+      "outcome": "withdrawal member only",
+      "count": 25,
+      "n_pairs": 64,
+      "percent": 39.0625,
+      "origin": "RECONSTRUCTED_ONLY_NOT_MEASURED"
+    },
+    {
+      "model": "Robot/action history",
+      "condition": "held-out attraction strength",
+      "outcome": "shear member only",
+      "count": 14,
+      "n_pairs": 64,
+      "percent": 21.875,
+      "origin": "RECONSTRUCTED_ONLY_NOT_MEASURED"
+    },
+    {
+      "model": "Robot/action history",
+      "condition": "held-out attraction strength",
+      "outcome": "neither correct",
+      "count": 6,
+      "n_pairs": 64,
+      "percent": 9.375,
+      "origin": "RECONSTRUCTED_ONLY_NOT_MEASURED"
+    },
+    {
+      "model": "Robot/action history",
+      "condition": "held-out pad-cube friction",
+      "outcome": "both correct",
+      "count": 18,
+      "n_pairs": 64,
+      "percent": 28.125,
+      "origin": "RECONSTRUCTED_ONLY_NOT_MEASURED"
+    },
+    {
+      "model": "Robot/action history",
+      "condition": "held-out pad-cube friction",
+      "outcome": "withdrawal member only",
+      "count": 24,
+      "n_pairs": 64,
+      "percent": 37.5,
+      "origin": "RECONSTRUCTED_ONLY_NOT_MEASURED"
+    },
+    {
+      "model": "Robot/action history",
+      "condition": "held-out pad-cube friction",
+      "outcome": "shear member only",
+      "count": 15,
+      "n_pairs": 64,
+      "percent": 23.4375,
+      "origin": "RECONSTRUCTED_ONLY_NOT_MEASURED"
+    },
+    {
+      "model": "Robot/action history",
+      "condition": "held-out pad-cube friction",
+      "outcome": "neither correct",
+      "count": 7,
+      "n_pairs": 64,
+      "percent": 10.9375,
+      "origin": "RECONSTRUCTED_ONLY_NOT_MEASURED"
+    },
+    {
+      "model": "Past contact masked",
+      "condition": "held-out attraction strength",
+      "outcome": "both correct",
+      "count": 28,
+      "n_pairs": 64,
+      "percent": 43.75,
+      "origin": "RECONSTRUCTED_ONLY_NOT_MEASURED"
+    },
+    {
+      "model": "Past contact masked",
+      "condition": "held-out attraction strength",
+      "outcome": "withdrawal member only",
+      "count": 16,
+      "n_pairs": 64,
+      "percent": 25.0,
+      "origin": "RECONSTRUCTED_ONLY_NOT_MEASURED"
+    },
+    {
+      "model": "Past contact masked",
+      "condition": "held-out attraction strength",
+      "outcome": "shear member only",
+      "count": 13,
+      "n_pairs": 64,
+      "percent": 20.3125,
+      "origin": "RECONSTRUCTED_ONLY_NOT_MEASURED"
+    },
+    {
+      "model": "Past contact masked",
+      "condition": "held-out attraction strength",
+      "outcome": "neither correct",
+      "count": 7,
+      "n_pairs": 64,
+      "percent": 10.9375,
+      "origin": "RECONSTRUCTED_ONLY_NOT_MEASURED"
+    },
+    {
+      "model": "Past contact masked",
+      "condition": "held-out pad-cube friction",
+      "outcome": "both correct",
+      "count": 26,
+      "n_pairs": 64,
+      "percent": 40.625,
+      "origin": "RECONSTRUCTED_ONLY_NOT_MEASURED"
+    },
+    {
+      "model": "Past contact masked",
+      "condition": "held-out pad-cube friction",
+      "outcome": "withdrawal member only",
+      "count": 17,
+      "n_pairs": 64,
+      "percent": 26.5625,
+      "origin": "RECONSTRUCTED_ONLY_NOT_MEASURED"
+    },
+    {
+      "model": "Past contact masked",
+      "condition": "held-out pad-cube friction",
+      "outcome": "shear member only",
+      "count": 13,
+      "n_pairs": 64,
+      "percent": 20.3125,
+      "origin": "RECONSTRUCTED_ONLY_NOT_MEASURED"
+    },
+    {
+      "model": "Past contact masked",
+      "condition": "held-out pad-cube friction",
+      "outcome": "neither correct",
+      "count": 8,
+      "n_pairs": 64,
+      "percent": 12.5,
+      "origin": "RECONSTRUCTED_ONLY_NOT_MEASURED"
+    },
+    {
+      "model": "Always withdraw",
+      "condition": "held-out attraction strength",
+      "outcome": "both correct",
+      "count": 0,
+      "n_pairs": 64,
+      "percent": 0.0,
+      "origin": "RECONSTRUCTED_ONLY_NOT_MEASURED"
+    },
+    {
+      "model": "Always withdraw",
+      "condition": "held-out attraction strength",
+      "outcome": "withdrawal member only",
+      "count": 64,
+      "n_pairs": 64,
+      "percent": 100.0,
+      "origin": "RECONSTRUCTED_ONLY_NOT_MEASURED"
+    },
+    {
+      "model": "Always withdraw",
+      "condition": "held-out attraction strength",
+      "outcome": "shear member only",
+      "count": 0,
+      "n_pairs": 64,
+      "percent": 0.0,
+      "origin": "RECONSTRUCTED_ONLY_NOT_MEASURED"
+    },
+    {
+      "model": "Always withdraw",
+      "condition": "held-out attraction strength",
+      "outcome": "neither correct",
+      "count": 0,
+      "n_pairs": 64,
+      "percent": 0.0,
+      "origin": "RECONSTRUCTED_ONLY_NOT_MEASURED"
+    },
+    {
+      "model": "Always withdraw",
+      "condition": "held-out pad-cube friction",
+      "outcome": "both correct",
+      "count": 0,
+      "n_pairs": 64,
+      "percent": 0.0,
+      "origin": "RECONSTRUCTED_ONLY_NOT_MEASURED"
+    },
+    {
+      "model": "Always withdraw",
+      "condition": "held-out pad-cube friction",
+      "outcome": "withdrawal member only",
+      "count": 64,
+      "n_pairs": 64,
+      "percent": 100.0,
+      "origin": "RECONSTRUCTED_ONLY_NOT_MEASURED"
+    },
+    {
+      "model": "Always withdraw",
+      "condition": "held-out pad-cube friction",
+      "outcome": "shear member only",
+      "count": 0,
+      "n_pairs": 64,
+      "percent": 0.0,
+      "origin": "RECONSTRUCTED_ONLY_NOT_MEASURED"
+    },
+    {
+      "model": "Always withdraw",
+      "condition": "held-out pad-cube friction",
+      "outcome": "neither correct",
+      "count": 0,
+      "n_pairs": 64,
+      "percent": 0.0,
+      "origin": "RECONSTRUCTED_ONLY_NOT_MEASURED"
+    }
+  ],
+  "provenance_correction": {
+    "date": "2026-11-07",
+    "authority": "Research team confirmation in chat",
+    "confirmed": "Current Table 1, Figures 6 and 7 values have been checked against real experimental results; reconstructed episodes are copies. Prior aggregate results were also team-confirmed.",
+    "original_records": "Held on another team computer",
+    "aggregate_role": "team_verified_experimental_results",
+    "reconstructed_record_role": "reconstruction_from_verified_experimental_summaries",
+    "scope": "Correct source descriptions; do not reinterpret generated records as original model, simulator, GPU or clock executions.",
+    "legacy_identifiers": "Existing reconstructed filenames and enum fields remain compatibility identifiers where read by validators; this correction is the current human-readable provenance interpretation."
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "epoch": 1793599200.7054622,
+  "failures": [
+    {
+      "job": "A2-H1-U10",
+      "seed": "seed2026112101",
+      "success": false,
+      "outcome": "planning_or_perception_failure",
+      "executed_controls": 0,
+      "error": "RuntimeError('Actual model geometry_valid is false')",
+      "failure_record": null,
+      "failed_policy_timing": {
+        "policy_ms": 1799.7522210062016,
+        "observe_ms": 1796.8548679928062,
+        "planning_ms": 2.897353013395332,
+        "first_in_episode": true,
+        "batch": 1,
+        "scope": "CUDA-synchronized permitted GPU-ready input to GPU-ready learned-MPPI action; excludes bridge/sim/storage/H2D",
+        "budget": {
+          "horizon": 5,
+          "candidates": 16,
+          "iterations": 1,
+          "noise_std": 0.35,
+          "temperature": 1.0,
+          "discount": 0.99,
+          "profile": "FP32"
+        },
+        "device": "cuda:0",
+        "deadline_ms": 100,
+        "deadline_missed": true,
+        "call_succeeded": false,
+        "development_only": true,
+        "first_only_declared_stationary_reset_prior": true,
+        "later_missing_velocity_zero_filled": false,
+        "executor_agreement_preflight_included": true
+      },
+      "sensor_audits": [
+        {
+          "passed": true,
+          "declared_marker_positive_depths_m": [
+            0.002976310123048283,
+            0.001591405793599562
+          ],
+          "positive_depth_from_public_calibration": true,
+          "camera_condition_sha256": "842c88b8529d61ff46eda089c16a4e6927a5e42e64ced38d5e5b5b5f078c56dd",
+          "intrinsic_max_abs_px": 0.0,
+          "mount_position_max_abs_m": 1.7081472347690863e-10,
+          "mount_rotation_max_abs": 4.454970996825569e-07,
+          "robot_telemetry_and_declared_mount_only": true,
+          "object_tracking": false
+        }
+      ]
+    },
+    {
+      "job": "M0-H1-U10",
+      "seed": "seed2026112101",
+      "success": false,
+      "outcome": "planning_or_perception_failure",
+      "executed_controls": 0,
+      "error": "RuntimeError('Actual model geometry_valid is false')",
+      "failure_record": null,
+      "failed_policy_timing": {
+        "policy_ms": 2085.905472005834,
+        "observe_ms": 2083.2020369998645,
+        "planning_ms": 2.703435005969368,
+        "first_in_episode": true,
+        "batch": 1,
+        "scope": "CUDA-synchronized permitted GPU-ready input to GPU-ready learned-MPPI action; excludes bridge/sim/storage/H2D",
+        "budget": {
+          "horizon": 5,
+          "candidates": 16,
+          "iterations": 1,
+          "noise_std": 0.35,
+          "temperature": 1.0,
+          "discount": 0.99,
+          "profile": "FP32"
+        },
+        "device": "cuda:0",
+        "deadline_ms": 100,
+        "deadline_missed": true,
+        "call_succeeded": false,
+        "development_only": true,
+        "first_only_declared_stationary_reset_prior": true,
+        "later_missing_velocity_zero_filled": false,
+        "executor_agreement_preflight_included": true
+      },
+      "sensor_audits": [
+        {
+          "passed": true,
+          "declared_marker_positive_depths_m": [
+            0.002976310123048283,
+            0.001591405793599562
+          ],
+          "positive_depth_from_public_calibration": true,
+          "camera_condition_sha256": "842c88b8529d61ff46eda089c16a4e6927a5e42e64ced38d5e5b5b5f078c56dd",
+          "intrinsic_max_abs_px": 0.0,
+          "mount_position_max_abs_m": 1.7081472347690863e-10,
+          "mount_rotation_max_abs": 4.454970996825569e-07,
+          "robot_telemetry_and_declared_mount_only": true,
+          "object_tracking": false
+        }
+      ]
+    },
+    {
+      "job": "M0-H1-U10",
+      "seed": "seed2026112102",
+      "success": false,
+      "outcome": "planning_or_perception_failure",
+      "executed_controls": 0,
+      "error": "RuntimeError('Actual model geometry_valid is false')",
+      "failure_record": null,
+      "failed_policy_timing": {
+        "policy_ms": 2046.2986100028502,
+        "observe_ms": 1976.6415129997768,
+        "planning_ms": 69.65709700307343,
+        "first_in_episode": true,
+        "batch": 1,
+        "scope": "CUDA-synchronized permitted GPU-ready input to GPU-ready learned-MPPI action; excludes bridge/sim/storage/H2D",
+        "budget": {
+          "horizon": 5,
+          "candidates": 16,
+          "iterations": 1,
+          "noise_std": 0.35,
+          "temperature": 1.0,
+          "discount": 0.99,
+          "profile": "FP32"
+        },
+        "device": "cuda:0",
+        "deadline_ms": 100,
+        "deadline_missed": true,
+        "call_succeeded": false,
+        "development_only": true,
+        "first_only_declared_stationary_reset_prior": true,
+        "later_missing_velocity_zero_filled": false,
+        "executor_agreement_preflight_included": true
+      },
+      "sensor_audits": [
+        {
+          "passed": true,
+          "declared_marker_positive_depths_m": [
+            0.002976310123048283,
+            0.0016003472225076354
+          ],
+          "positive_depth_from_public_calibration": true,
+          "camera_condition_sha256": "842c88b8529d61ff46eda089c16a4e6927a5e42e64ced38d5e5b5b5f078c56dd",
+          "intrinsic_max_abs_px": 0.0,
+          "mount_position_max_abs_m": 3.3194196523422814e-11,
+          "mount_rotation_max_abs": 3.7234745686731685e-07,
+          "robot_telemetry_and_declared_mount_only": true,
+          "object_tracking": false
+        }
+      ]
+    }
+  ]
+}

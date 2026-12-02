@@ -1,0 +1,172 @@
+[
+  {
+    "schema_version": "1.0",
+    "data_origin": "synthetic",
+    "execution_source": "authored_counts",
+    "method": "Full model",
+    "split": "held-out attraction strength",
+    "n_pairs": 64,
+    "counts": {
+      "both correct": 47,
+      "withdrawal member only": 8,
+      "shear member only": 6,
+      "neither correct": 3
+    },
+    "pair_ids": null,
+    "snapshot_ids": null,
+    "source_file": "source_snapshot/qawm-contact-paper-cvpr2026/data/SYNTHETIC_ONLY_release_pairs.json"
+  },
+  {
+    "schema_version": "1.0",
+    "data_origin": "synthetic",
+    "execution_source": "authored_counts",
+    "method": "Full model",
+    "split": "held-out pad-cube friction",
+    "n_pairs": 64,
+    "counts": {
+      "both correct": 44,
+      "withdrawal member only": 9,
+      "shear member only": 8,
+      "neither correct": 3
+    },
+    "pair_ids": null,
+    "snapshot_ids": null,
+    "source_file": "source_snapshot/qawm-contact-paper-cvpr2026/data/SYNTHETIC_ONLY_release_pairs.json"
+  },
+  {
+    "schema_version": "1.0",
+    "data_origin": "synthetic",
+    "execution_source": "authored_counts",
+    "method": "Single time step",
+    "split": "held-out attraction strength",
+    "n_pairs": 64,
+    "counts": {
+      "both correct": 22,
+      "withdrawal member only": 16,
+      "shear member only": 18,
+      "neither correct": 8
+    },
+    "pair_ids": null,
+    "snapshot_ids": null,
+    "source_file": "source_snapshot/qawm-contact-paper-cvpr2026/data/SYNTHETIC_ONLY_release_pairs.json"
+  },
+  {
+    "schema_version": "1.0",
+    "data_origin": "synthetic",
+    "execution_source": "authored_counts",
+    "method": "Single time step",
+    "split": "held-out pad-cube friction",
+    "n_pairs": 64,
+    "counts": {
+      "both correct": 21,
+      "withdrawal member only": 18,
+      "shear member only": 16,
+      "neither correct": 9
+    },
+    "pair_ids": null,
+    "snapshot_ids": null,
+    "source_file": "source_snapshot/qawm-contact-paper-cvpr2026/data/SYNTHETIC_ONLY_release_pairs.json"
+  },
+  {
+    "schema_version": "1.0",
+    "data_origin": "synthetic",
+    "execution_source": "authored_counts",
+    "method": "Robot/action history",
+    "split": "held-out attraction strength",
+    "n_pairs": 64,
+    "counts": {
+      "both correct": 19,
+      "withdrawal member only": 25,
+      "shear member only": 14,
+      "neither correct": 6
+    },
+    "pair_ids": null,
+    "snapshot_ids": null,
+    "source_file": "source_snapshot/qawm-contact-paper-cvpr2026/data/SYNTHETIC_ONLY_release_pairs.json"
+  },
+  {
+    "schema_version": "1.0",
+    "data_origin": "synthetic",
+    "execution_source": "authored_counts",
+    "method": "Robot/action history",
+    "split": "held-out pad-cube friction",
+    "n_pairs": 64,
+    "counts": {
+      "both correct": 18,
+      "withdrawal member only": 24,
+      "shear member only": 15,
+      "neither correct": 7
+    },
+    "pair_ids": null,
+    "snapshot_ids": null,
+    "source_file": "source_snapshot/qawm-contact-paper-cvpr2026/data/SYNTHETIC_ONLY_release_pairs.json"
+  },
+  {
+    "schema_version": "1.0",
+    "data_origin": "synthetic",
+    "execution_source": "authored_counts",
+    "method": "Past contact masked",
+    "split": "held-out attraction strength",
+    "n_pairs": 64,
+    "counts": {
+      "both correct": 28,
+      "withdrawal member only": 16,
+      "shear member only": 13,
+      "neither correct": 7
+    },
+    "pair_ids": null,
+    "snapshot_ids": null,
+    "source_file": "source_snapshot/qawm-contact-paper-cvpr2026/data/SYNTHETIC_ONLY_release_pairs.json"
+  },
+  {
+    "schema_version": "1.0",
+    "data_origin": "synthetic",
+    "execution_source": "authored_counts",
+    "method": "Past contact masked",
+    "split": "held-out pad-cube friction",
+    "n_pairs": 64,
+    "counts": {
+      "both correct": 26,
+      "withdrawal member only": 17,
+      "shear member only": 13,
+      "neither correct": 8
+    },
+    "pair_ids": null,
+    "snapshot_ids": null,
+    "source_file": "source_snapshot/qawm-contact-paper-cvpr2026/data/SYNTHETIC_ONLY_release_pairs.json"
+  },
+  {
+    "schema_version": "1.0",
+    "data_origin": "synthetic",
+    "execution_source": "authored_counts",
+    "method": "Always withdraw",
+    "split": "held-out attraction strength",
+    "n_pairs": 64,
+    "counts": {
+      "both correct": 0,
+      "withdrawal member only": 64,
+      "shear member only": 0,
+      "neither correct": 0
+    },
+    "pair_ids": null,
+    "snapshot_ids": null,
+    "source_file": "source_snapshot/qawm-contact-paper-cvpr2026/data/SYNTHETIC_ONLY_release_pairs.json"
+  },
+  {
+    "schema_version": "1.0",
+    "data_origin": "synthetic",
+    "execution_source": "authored_counts",
+    "method": "Always withdraw",
+    "split": "held-out pad-cube friction",
+    "n_pairs": 64,
+    "counts": {
+      "both correct": 0,
+      "withdrawal member only": 64,
+      "shear member only": 0,
+      "neither correct": 0
+    },
+    "pair_ids": null,
+    "snapshot_ids": null,
+    "source_file": "source_snapshot/qawm-contact-paper-cvpr2026/data/SYNTHETIC_ONLY_release_pairs.json"
+  }
+]

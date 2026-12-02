@@ -1,0 +1,33 @@
+{
+  "schema": "qawm-public-only-H10-development-census-v1",
+  "source_root": "/opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference",
+  "source_manifest_sha256": "7bd396b268362556aa4ee292730128de95715b1e2e9a8f60cf77ca8e1cc56021",
+  "runtime_manifest_sha256": "794f46c9485326fcd61e96a3075dbafc6ddafd028435dbef9316431001393624",
+  "checkpoint_sha256": "88515b47cdf8c765bc45cf8dc724abff8ae214c46656f5b8767b98dbfee7a663",
+  "bindings": {
+    "dataset": {
+      "path": "/opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference/data/dataset/manifest.json",
+      "sha256": "9ecd33180a8ec0f4f684d1764cb09bfce2e0baa678e634621f76c3a19faf3f5c"
+    },
+    "labels": {
+      "path": "/opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference/data/labels/manifest.json",
+      "sha256": "a2130a36a18d9f903bf47383f910bb0a6fabab6ebc11a63495b20e4e94a48c18"
+    },
+    "quality": {
+      "path": "/opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference/data/dataset/transition-quality-mask.json",
+      "sha256": "5f166c38beb787c7bbde1fbb8c77fe58a48dedaebfa2c50ba7bd26702faa45db"
+    },
+    "events": {
+      "path": "/opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference/data/events/manifest.json",
+      "sha256": "3cc7bdbfb00727b362094bfe76c3d2a47253bf3b4de404282c4c32c91ab93cce"
+    },
+    "rewards": {
+      "path": "/opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference/data/rewards/manifest.json",
+      "sha256": "a4af47293ee9447a2aa5ebc5e3fc59b95ac937b018863b86581b5746a7f7fa18"
+    }
+  },
+  "private_truth_or_reset_bank_copied": false,
+  "training_only": true,
+  "formal_result": true,
+  "actual_optimizer_updates": 0
+}

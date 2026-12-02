@@ -1,0 +1,119 @@
+{
+  "phase": "complete",
+  "pid": 41394,
+  "optimizer_updates": 0,
+  "formal_result": true,
+  "epoch": 1793532460.4874861,
+  "elapsed_s": 43.108561515808105,
+  "rows": [
+    {
+      "episode_id": "2026111401",
+      "start": 0
+    },
+    {
+      "episode_id": "2026111401",
+      "start": 1
+    },
+    {
+      "episode_id": "2026111401",
+      "start": 2
+    },
+    {
+      "episode_id": "2026111401",
+      "start": 3
+    },
+    {
+      "episode_id": "2026111402",
+      "start": 0
+    },
+    {
+      "episode_id": "2026111402",
+      "start": 1
+    },
+    {
+      "episode_id": "2026111402",
+      "start": 2
+    },
+    {
+      "episode_id": "2026111402",
+      "start": 3
+    },
+    {
+      "episode_id": "2026111404",
+      "start": 0
+    },
+    {
+      "episode_id": "2026111404",
+      "start": 1
+    },
+    {
+      "episode_id": "2026111404",
+      "start": 2
+    },
+    {
+      "episode_id": "2026111404",
+      "start": 3
+    }
+  ],
+  "batch": 12,
+  "parent_phase_updates": {
+    "grounding": 5000,
+    "H1": 22,
+    "H5": 0,
+    "H10": 0
+  },
+  "checkpoint_sha256": "88515b47cdf8c765bc45cf8dc724abff8ae214c46656f5b8767b98dbfee7a663",
+  "neural_ready": 12,
+  "physics_microsteps": 200,
+  "recovery": {
+    "calls": 22,
+    "attempted_rows": 13,
+    "rescued_rows": 7,
+    "original_valid_rows_retained": 39,
+    "physical_thresholds_changed": false,
+    "training_source_or_architecture_changed": false
+  },
+  "first_projection_failure_rows": 8,
+  "first_residual_failure_rows": 8,
+  "step_validity": [
+    [
+      false
+    ],
+    [
+      false
+    ],
+    [
+      false
+    ],
+    [
+      false
+    ],
+    [
+      false
+    ],
+    [
+      false
+    ],
+    [
+      false
+    ],
+    [
+      false
+    ],
+    [
+      true
+    ],
+    [
+      true
+    ],
+    [
+      true
+    ],
+    [
+      true
+    ]
+  ],
+  "source": "past dual RGB and declared robot/calibration only",
+  "future_RGB_input": false,
+  "architecture_or_physical_constraints_changed": false
+}

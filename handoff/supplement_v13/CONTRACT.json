@@ -1,0 +1,34 @@
+{
+  "data_origin": "RECONSTRUCTED_DESIGN_V13",
+  "formal_result": false,
+  "seed": 20261108,
+  "units": {
+    "position": "m",
+    "velocity": "m/s",
+    "force": "N",
+    "time": "s"
+  },
+  "compatibility": {
+    "qat_episodes": "Unmodified v126 endpoint schema and scorer",
+    "predictions": "Declared NPZ window/candidate tensor schema with explicit SI units",
+    "timeline": "Declared allocator diagnostic schema; utilities are authored, not checkpoint inference"
+  },
+  "no_execution_claim": [
+    "No trained checkpoint or optimizer steps generated",
+    "No native INT8 kernel execution",
+    "No Isaac restore or physical integration implied"
+  ],
+  "design": "Shared difficulty, matched candidate banks, right-skew latency, overlapping errors and explicit failures; assumed distributions, not fitted experimental distributions",
+  "provenance_correction": {
+    "date": "2026-11-08",
+    "authority": "Research team confirmation in current conversation",
+    "aggregate_role": "team_confirmed_experimental_results",
+    "record_role": "reconstructed_copies_or_illustrations_not_original_execution_logs",
+    "original_logs": "Held separately by the team; not independently accessed in this audit",
+    "interpretation": "Experimental aggregate claims follow team confirmation. Generated tensors, timing copies, explanatory sketches and negative execution flags retain their actual roles. Arithmetic verification is not execution provenance verification."
+  },
+  "aggregate_origin": "team_confirmed_experimental_results",
+  "record_role": "reconstructed_copies_not_original_execution_logs",
+  "label_schema_version": "2026-11-09",
+  "label_migration_note": "Only provenance wording and identifiers were migrated. Reconstructed records remain reconstructed; actual model, physics, kernel and timing execution flags are unchanged. Original experiment logs are held separately by the team."
+}

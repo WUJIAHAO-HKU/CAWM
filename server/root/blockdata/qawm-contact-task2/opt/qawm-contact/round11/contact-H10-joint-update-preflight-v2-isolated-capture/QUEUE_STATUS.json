@@ -1,0 +1,25 @@
+{
+  "phase": "failed",
+  "pid": 50534,
+  "formal": true,
+  "actual_optimizer_updates": 0,
+  "epoch": 1793534464.3135898,
+  "child_pid": 51593,
+  "command": [
+    "/root/blockdata/fruit-picking/runtime/conda_envs/isaacsim51/bin/python3.11",
+    "-u",
+    "/root/blockdata/qawm-contact-task2/opt/qawm-contact/round11/canonical-runtime-v12-offload-capture-isolation/run_canonical_backend.py",
+    "/root/blockdata/qawm-contact-task2/opt/qawm-contact/round11/contact-H10-joint-update-preflight-v2-isolated-capture/source/contact_H10_joint_update_preflight.py",
+    "--model-source",
+    "/root/blockdata/qawm-contact-task2/opt/qawm-contact/round11/contact-H10-joint-update-preflight-v2-isolated-capture/inputs/source",
+    "--runtime",
+    "/root/blockdata/qawm-contact-task2/opt/qawm-contact/round11/contact-H10-joint-update-preflight-v2-isolated-capture/inputs/runtime",
+    "--output",
+    "/root/blockdata/qawm-contact-task2/opt/qawm-contact/round11/contact-H10-joint-update-preflight-v2-isolated-capture/update",
+    "--horizon",
+    "10"
+  ],
+  "GPU_UUID": "GPU-bd798f21-ea01-cdb2-b6e2-d87f5d15c564",
+  "error": "RuntimeError(\"Full joint update failed: RuntimeError('CUDA error: operation failed due to a previous error during capture\\\\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\\\\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\\\\nCompile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.\\\\n')\")",
+  "traceback": "Traceback (most recent call last):\n  File \"/root/blockdata/qawm-contact-task2/opt/qawm-contact/round11/contact-H10-joint-update-preflight-v2-isolated-capture/queue.py\", line 30, in <module>\n    if code or result.get('phase')!='complete' or result.get('actual_optimizer_updates')!=1:raise RuntimeError('Full joint update failed: '+str(result.get('error')))\nRuntimeError: Full joint update failed: RuntimeError('CUDA error: operation failed due to a previous error during capture\\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\\nCompile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.\\n')\n"
+}

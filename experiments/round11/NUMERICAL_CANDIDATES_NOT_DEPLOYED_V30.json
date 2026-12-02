@@ -1,0 +1,31 @@
+{
+  "schema": "qawm-numerical-candidates-not-deployed-v30",
+  "candidates": [
+    {
+      "version": 28,
+      "source_sha256": "08bb2779b30aefce7055ec7e043b4c9f92fe1ec82677facb62a4c6ff45a681fc",
+      "report_sha256": "bd511d23af4202e02ef3516c241ddc370000c922a8a42964f96a99c7c833d22b",
+      "complete_controls": 16,
+      "all_feasible": true,
+      "final_lift_from_initial_visual_estimate_um": 14.958466636016965,
+      "max_lift_from_initial_visual_estimate_um": 14.958466636016965,
+      "deployed": false,
+      "reason": "The full16-controlTRAINforecast still has an artificial drop during lift; no reliable improvement over the active profile"
+    },
+    {
+      "version": 30,
+      "source_sha256": "d843343742219a7cfa25de125ba8ccf7fbba24d074ae2811a125cb54d37a5fa8",
+      "report_sha256": "e2841e0e68264711cfaad4eb91c32069afabc4d4ee4e1fe97278b26dc633d3f9",
+      "complete_controls": 16,
+      "all_feasible": true,
+      "final_lift_from_initial_visual_estimate_um": 11.707452358677983,
+      "max_lift_from_initial_visual_estimate_um": 11.707452358677983,
+      "deployed": false,
+      "reason": "The full16-controlTRAINforecast still has an artificial drop during lift; no reliable improvement over the active profile"
+    }
+  ],
+  "active_training_or_native_policy_changed": false,
+  "epoch": 1793617740.7101023,
+  "force_normalization_hypothesis": "Converting live impulse features to a fixed reference duration is physically motivated, but this candidate alone does not solve the observed long-horizon sticking loss. No formal claim or training change.",
+  "fine_trace_v26": "Separate bounded0.5msreference trace; any timeout leaves only a partial trace, never a complete16-control result."
+}

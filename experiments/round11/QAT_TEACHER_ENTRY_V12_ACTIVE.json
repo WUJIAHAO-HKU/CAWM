@@ -1,0 +1,30 @@
+{
+  "phase": "awaiting_actual_complete_M0_with_verified_trainer_entry",
+  "pid": 528403,
+  "previous_owner": [
+    {
+      "pid": 527923,
+      "args": [
+        "/opt/qawm-contact/envs/train/bin/python",
+        "-u",
+        "/opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference/qat_owner_v11_contact_budget_status.py",
+        "QAT"
+      ]
+    }
+  ],
+  "source": {
+    "path": "/opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference/qat_owner_v12_float_entry_binding.py",
+    "sha256": "a9408b06bb4c703ff47acd98ac339443e4419e248a7dc9c05ba6cd985603a419"
+  },
+  "QAT_source_manifest_sha256": "49afd08b4bd829c6cce46aac101806b2ae2b59cf8165912c1fc641c0797bc01d",
+  "formal_QAT_updates": 0,
+  "actual_teacher_required": {
+    "grounding": 5000,
+    "H1": 100,
+    "H5": 100,
+    "H10": 100
+  },
+  "full_architecture_and_effective_B4_unchanged": true,
+  "current_float_and_native_workers_interrupted": false,
+  "epoch": 1793582786.9197652
+}

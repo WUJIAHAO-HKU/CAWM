@@ -1,0 +1,59 @@
+{
+  "phase": "complete",
+  "actual_GPU_failure_fixtures": [
+    {
+      "fixture": "GPU-rejected-cone-00.pt",
+      "sha256": "8f4bdf240ce1910f47cc65940655ef50916d384b78ba8d8df89ad4741dc71591",
+      "old_rejected_contacts": 1,
+      "new_rejected_contacts": 0,
+      "positive_load_contacts_bitwise_unchanged": true,
+      "maximum_removed_velocity_m_s": 6.152966442863445e-17
+    },
+    {
+      "fixture": "GPU-rejected-cone-01.pt",
+      "sha256": "04052c4f0e48b1932bbdcb311c2829f8f8d66bd10d913508032097335d8aa9fb",
+      "old_rejected_contacts": 1,
+      "new_rejected_contacts": 0,
+      "positive_load_contacts_bitwise_unchanged": true,
+      "maximum_removed_velocity_m_s": 6.152966442863445e-17
+    },
+    {
+      "fixture": "GPU-rejected-cone-02.pt",
+      "sha256": "781bd31bae736f855001a67c7e7a44e57af7239294b245e9254a97437c1edfff",
+      "old_rejected_contacts": 1,
+      "new_rejected_contacts": 0,
+      "positive_load_contacts_bitwise_unchanged": true,
+      "maximum_removed_velocity_m_s": 6.152966442863445e-17
+    },
+    {
+      "fixture": "GPU-rejected-cone-03.pt",
+      "sha256": "1fe21e13c94baaebee24a402e626319a9dbc723a155869de55784aeba14c5b11",
+      "old_rejected_contacts": 1,
+      "new_rejected_contacts": 0,
+      "positive_load_contacts_bitwise_unchanged": true,
+      "maximum_removed_velocity_m_s": 6.152966442863445e-17
+    },
+    {
+      "fixture": "GPU-rejected-cone-04.pt",
+      "sha256": "7c0e6fd46ba23c8fb7199d050e1d866b354826adebe2312a114666b8f8ad58fe",
+      "old_rejected_contacts": 1,
+      "new_rejected_contacts": 0,
+      "positive_load_contacts_bitwise_unchanged": true,
+      "maximum_removed_velocity_m_s": 6.152967104607935e-17
+    },
+    {
+      "fixture": "GPU-rejected-cone-05.pt",
+      "sha256": "fb32661c5f476db3cb85663c243e9a94b3ee60c5a41eae4eededac4c8fb25f5a",
+      "old_rejected_contacts": 1,
+      "new_rejected_contacts": 0,
+      "positive_load_contacts_bitwise_unchanged": true,
+      "maximum_removed_velocity_m_s": 6.152966442863445e-17
+    }
+  ],
+  "zero_load_linear_and_angular_momentum_correction": true,
+  "zero_load_tangent_derivative_zero": true,
+  "loaded_contact_gradient_retained": true,
+  "no_tolerance_force_or_iteration_change": true,
+  "full_model_GPU_training_gate": "pending",
+  "scope": "Numerical repair verification; not task success or a trained new-runtime checkpoint"
+}

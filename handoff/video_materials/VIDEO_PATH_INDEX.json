@@ -1,0 +1,552 @@
+{
+  "original_local_directory": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\repaired-M0-success-v192",
+  "original_source_files": {
+    "record_model_visualization_v128.py": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\record_model_visualization_v128.py",
+    "render_model_visualization_v129.py": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\render_model_visualization_v129.py",
+    "activate_recorded_public_stop_v128.py": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\activate_recorded_public_stop_v128.py"
+  },
+  "original_runtime": "M0 400 updates, development seed 2026112101, nominal adhesion",
+  "original_wall_seconds": 2398.9405692639994,
+  "original_simulated_seconds": 7.7,
+  "superseded_v216": {
+    "new_source_directory": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\video-full-architecture-v216",
+    "new_video_type": "SCRIPTED_PHYSICS_DEMONSTRATION_WITH_ILLUSTRATIVE_OVERLAYS_NOT_MODEL_RESULTS",
+    "new_outputs": [
+      "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\video-full-architecture-v216\\illustrative-videos\\ILLUSTRATIVE_01_dualRGB_history_contact.mp4",
+      "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\video-full-architecture-v216\\illustrative-videos\\ILLUSTRATIVE_02_candidate_futures.mp4",
+      "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\video-full-architecture-v216\\illustrative-videos\\ILLUSTRATIVE_03_budget_allocation.mp4"
+    ],
+    "new_simulation_result": {
+      "scope": "mechanical_development_diagnostic",
+      "seed": 2026112101,
+      "follow_after_open": true,
+      "follow_lift_um": 17.259095329791307,
+      "detachment_observed": true,
+      "retained_on_support_1s": true,
+      "last_second_drift_um": 0.0009313225746154785,
+      "passed": true
+    },
+    "new_simulated_seconds": 8.3,
+    "new_playback_seconds": 33.6,
+    "raw_NPZ_location": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/video-full-architecture-v216/scripted-mechanism-eb-r4/frames",
+    "raw_NPZ_files_in_package": false,
+    "frame_retrieval": "Use the authorized EBCloud connection and RAW_FRAME_MANIFEST.json; original RGB NPZ files remain on the server.",
+    "status": "Deprecated low-rate scripted visualization; retained for provenance, not the continuous-physics delivery."
+  },
+  "current_continuous_physics_delivery": {
+    "run": "flat-symmetric-full-r8",
+    "type": "SCRIPTED_PHYSICS_WITH_ILLUSTRATIVE_OVERLAYS_NOT_MODEL_RESULTS",
+    "scene": "50 um cube, original 350 um flat support, symmetric opening at fixed commanded wrist pose; no slots",
+    "status": "Recorded, decoded and checked; scripted demonstration, not learned-policy evaluation",
+    "local_directory": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\video-flat-release-v218\\flat-symmetric-full-r8-videos",
+    "local_archive": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\video-flat-release-v218\\flat-symmetric-full-r8-flat-platform-delivery.zip",
+    "local_sources": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\video-flat-release-v218",
+    "remote_sources": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/video-flat-release-v218",
+    "remote_raw_RGB": "/root/blockdata/qawm-video-v218/flat-symmetric-full-r8/frames",
+    "outputs": [
+      "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\video-flat-release-v218\\flat-symmetric-full-r8-videos\\00_physics_realtime.mp4",
+      "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\video-flat-release-v218\\flat-symmetric-full-r8-videos\\01_dualRGB_history_contact.mp4",
+      "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\video-flat-release-v218\\flat-symmetric-full-r8-videos\\02_candidate_futures.mp4",
+      "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\video-flat-release-v218\\flat-symmetric-full-r8-videos\\03_budget_allocation.mp4"
+    ],
+    "result": {
+      "release_in_supported_shear": true,
+      "follow_after_open_um": 6.25167740508914,
+      "detached": true,
+      "goal_error_um": 1.2744212762115608,
+      "stable_drift_um": 2.6716406864579767e-06,
+      "support_gap_um": -8.596291650988445e-05,
+      "passed": true,
+      "scene": "flat platform without slots",
+      "scripted": true,
+      "physics_ticks": 31080,
+      "frames": 3108,
+      "simulated_seconds": 25.900000000000002
+    },
+    "local_decode_QA": [
+      {
+        "file": "00_physics_realtime.mp4",
+        "fps": 60.0,
+        "frames": 1554,
+        "decoded": 1554,
+        "duration_s": 25.9
+      },
+      {
+        "file": "01_dualRGB_history_contact.mp4",
+        "fps": 30.0,
+        "frames": 3108,
+        "decoded": 3108,
+        "duration_s": 103.6
+      },
+      {
+        "file": "02_candidate_futures.mp4",
+        "fps": 30.0,
+        "frames": 3108,
+        "decoded": 3108,
+        "duration_s": 103.6
+      },
+      {
+        "file": "03_budget_allocation.mp4",
+        "fps": 30.0,
+        "frames": 3108,
+        "decoded": 3108,
+        "duration_s": 103.6
+      }
+    ],
+    "sampling": {
+      "RGB_Hz": 120,
+      "physics_Hz": 1200,
+      "normal_fps": 60,
+      "slow_fps": 30,
+      "slow_playback": 0.25,
+      "repeated_frames_added": false,
+      "optical_flow_used": false
+    },
+    "description": "Simulator-state feedback script; recorded RGB and contact dynamics. History, probabilities, candidate hypotheses and allocation schedule are illustrative."
+  },
+  "active_flat_platform_revision": {
+    "source_directory": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\video-flat-release-v218",
+    "scope": "Scripted physical demonstration, not model results",
+    "requirements": [
+      "flat platform without slots",
+      "symmetric opening at fixed wrist pose",
+      "visible object response to adhesion",
+      "forward/downward supported release",
+      "10 um final XY tolerance",
+      "120 Hz physical RGB capture"
+    ],
+    "status": "Completed, see current_continuous_physics_delivery",
+    "current_run": "flat-symmetric-full-r8",
+    "prior_results": {
+      "flat-short-r2": "Passed release-only diagnostic, but used wrist compensation holding right finger fixed; superseded by symmetric opening requirement.",
+      "flat-full-r3": "Stopped by true needle-clearance guard during approach. No complete video.",
+      "flat-symmetric-short-r4": "Symmetric opening verified; detached and stable, but final error 19.955 um failed the 10 um target tolerance.",
+      "flat-symmetric-align-short-r5": "Detached and stable, but final XY error about 14.38 um; failed 10 um tolerance.",
+      "flat-symmetric-return-short-r6": "Detached during supported shear; stable, but final XY error 55.8777 um; failed 10 um tolerance.",
+      "flat-symmetric-full-r7": "Not launched: r6 failed the predeclared target tolerance."
+    }
+  },
+  "superseded_continuous_deliveries": [
+    {
+      "run": "dense-fixture-r39",
+      "type": "SCRIPTED_PHYSICS_WITH_ILLUSTRATIVE_OVERLAYS_NOT_MODEL_RESULTS",
+      "scene": "50 um cube, 350 um support, original target location, visible passive needle-clearance slots",
+      "scene_scope": "Isolated demonstration variant; does not replace the original benchmark or trained-model evidence.",
+      "local_directory": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\video-full-architecture-v217\\dense-fixture-r39-videos",
+      "local_archive": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\video-full-architecture-v217\\dense-fixture-r39-continuous-physics-delivery.zip",
+      "local_sources": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\video-full-architecture-v217",
+      "remote_sources": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/video-full-architecture-v217",
+      "remote_raw_RGB": "/root/blockdata/qawm-video-v217/dense-fixture-r39/frames",
+      "outputs": [
+        "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\video-full-architecture-v217\\dense-fixture-r39-videos\\00_physics_realtime.mp4",
+        "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\video-full-architecture-v217\\dense-fixture-r39-videos\\01_dualRGB_history_contact.mp4",
+        "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\video-full-architecture-v217\\dense-fixture-r39-videos\\02_candidate_futures.mp4",
+        "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\video-full-architecture-v217\\dense-fixture-r39-videos\\03_budget_allocation.mp4"
+      ],
+      "per_physics_tick_record": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\video-full-architecture-v217\\dense-fixture-r39-videos\\physics_ticks.jsonl.gz",
+      "RGB_timeline": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\video-full-architecture-v217\\dense-fixture-r39-videos\\timeline.jsonl.gz",
+      "result": {
+        "follow_after_open_um": 0.15608384273946285,
+        "detached": true,
+        "goal_error_um": 0.007671365430980868,
+        "stable_drift_um": 4.348876814219693e-05,
+        "support_gap_um": -5.4075362429902496e-05,
+        "passed": true,
+        "physics_ticks": 34640,
+        "frames": 3465,
+        "simulated_seconds": 28.866666666666667
+      },
+      "sampling": {
+        "RGB_Hz": 120,
+        "physics_Hz": 1200,
+        "normal_fps": 60,
+        "slow_fps": 30,
+        "slow_playback": 0.25,
+        "repeated_frames_added": false,
+        "optical_flow_used": false
+      },
+      "local_decode_QA": [
+        {
+          "file": "00_physics_realtime.mp4",
+          "fps": 60.0,
+          "frames": 1733,
+          "decoded": 1733,
+          "duration_s": 28.883333333333333
+        },
+        {
+          "file": "01_dualRGB_history_contact.mp4",
+          "fps": 30.0,
+          "frames": 3465,
+          "decoded": 3465,
+          "duration_s": 115.5
+        },
+        {
+          "file": "02_candidate_futures.mp4",
+          "fps": 30.0,
+          "frames": 3465,
+          "decoded": 3465,
+          "duration_s": 115.5
+        },
+        {
+          "file": "03_budget_allocation.mp4",
+          "fps": 30.0,
+          "frames": 3465,
+          "decoded": 3465,
+          "duration_s": 115.5
+        }
+      ],
+      "description": "RGB, object motion and forces are recorded physics. History, graph probabilities, candidate alternatives and budget schedules are illustrative.",
+      "status": "Superseded: user rejected the slotted receiving fixture. Retain only as prior development provenance."
+    }
+  ],
+  "local_vdw_mechanism_v219": {
+    "directory": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\video-local-vdw-v219",
+    "scope": "Uncalibrated dispersion-only air scenario; independent local rigid-body simulation with schematic views",
+    "video": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\video-local-vdw-v219\\full_local_vdw_60fps.mp4",
+    "release": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\video-local-vdw-v219\\release_local_vdw_4x.mp4",
+    "records": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\video-local-vdw-v219\\local_vdw_delivery.zip",
+    "full_native_Isaac_evaluation": false,
+    "material_measured": false
+  },
+  "isaac_live_vdw_dual_rgb_v220": {
+    "run": "native-r1",
+    "scope": "Original Isaac scene / cameras with scripted arm and live external contact dynamics",
+    "video": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\isaac-vdw-rgb-v220\\native-r1\\full_dual_rgb.mp4",
+    "release": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\isaac-vdw-rgb-v220\\native-r1\\release_dual_rgb_4x.mp4",
+    "archive": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\isaac-vdw-rgb-v220\\native-r1-isaac-dual-rgb.zip",
+    "remote": "/root/blockdata/qawm-video-v220/native-r1",
+    "result": {
+      "frames": 3108,
+      "physics_seconds": 25.9,
+      "right_open_um": 18.519464840515248,
+      "left_open_um": -18.63211699519696,
+      "original_point_follow_um": 18.51904439812838,
+      "stable_xy_error_um": 0.6256429143236997,
+      "stable_drift_um": 5.60174129304869e-09,
+      "final_separated": true,
+      "stable_support": true,
+      "last_release_s": 21.71191223958333,
+      "max_mount_error_um": 0.010282964618249112,
+      "lift_um": 32.87589315603887,
+      "max_cube_readback_um": 0.0003367625991114396,
+      "passed": true
+    }
+  },
+  "vdw_three_visualizations_v221": {
+    "source": "isaac-vdw-rgb-v220/native-r1",
+    "files": [
+      "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\vdw-visualizations-v221\\01_dualRGB_GRU_contact_graph.mp4",
+      "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\vdw-visualizations-v221\\02_candidate_trajectories_world_model.mp4",
+      "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\vdw-visualizations-v221\\03_illustrative_budget_allocation.mp4"
+    ],
+    "archive": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\vdw-visualizations-v221\\vdw_three_visualizations.zip",
+    "evidence": "Offline frozen M0 posterior and sampled imagination; independent local physics branches; illustrative precision requests",
+    "qa": {
+      "01_dualRGB_GRU_contact_graph.mp4": {
+        "sha256": "7bd8842c055562806cd0cccf9eb0110fb96e2b48a7e908355bd403c5771bd93c",
+        "frames": 1554,
+        "fps": 30.0,
+        "seconds": 51.8
+      },
+      "02_candidate_trajectories_world_model.mp4": {
+        "sha256": "c2b8c998855854b55c9fcc70ab6a84a5216f05cfddfc2fc4545db1d301b4ab9e",
+        "frames": 1554,
+        "fps": 30.0,
+        "seconds": 51.8
+      },
+      "03_illustrative_budget_allocation.mp4": {
+        "sha256": "1bd2eaafd781f8e35f03403b3e8bf61097cfb5c16184e5e9d3dd44a746cf9157",
+        "frames": 1554,
+        "fps": 30.0,
+        "seconds": 51.8
+      },
+      "m0": {
+        "anchors": 10,
+        "imagined": 8,
+        "valid_through_three_steps": 50
+      },
+      "native_frames": 3108,
+      "duration_sim_s": 25.9
+    }
+  },
+  "vdw_revised_v222": {
+    "directory": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\vdw-revised-v222",
+    "archives": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\vdw-revised-v222\\revised_visualizations.zip",
+    "scope": "New noisy scripted Isaac take; gated M0 contact estimates and simulator state; scored offline M0 and local contact candidate search",
+    "result": {
+      "frames": 3108,
+      "physics_seconds": 25.9,
+      "right_open_um": 18.49850218101288,
+      "left_open_um": -18.536168510341973,
+      "original_point_follow_um": 17.643880358863036,
+      "stable_xy_error_um": 0.1462459987343261,
+      "stable_drift_um": 3.6445970523144864e-09,
+      "final_separated": true,
+      "stable_support": true,
+      "last_release_s": 21.698876822916667,
+      "max_mount_error_um": 0.011985288955041482,
+      "lift_um": 33.47507858096536,
+      "max_cube_readback_um": 0.00034518755878197116,
+      "passed": true
+    },
+    "qa": {
+      "01_contact_graph.mp4": {
+        "decoded": 1554,
+        "sha256": "3ea8159b97b090988db24f3fe9e32a9fc655759f4caf61e2df0607f87abb3c08",
+        "seconds": 51.8
+      },
+      "02_candidate_futures.mp4": {
+        "decoded": 1554,
+        "sha256": "5b141ef651ad09f66baa33e83916c2721cd845afdd7b4cef6de406df04b0ddf8",
+        "seconds": 51.8
+      },
+      "03_budget.mp4": {
+        "decoded": 1554,
+        "sha256": "7f8f92855a8293ae50f912a994b80cbee9f8d89e34040be9bb8dc8e404665816",
+        "seconds": 51.8
+      },
+      "native-r1/full_dual_rgb.mp4": {
+        "decoded": 1554,
+        "sha256": "1c068e87bbccb85f0883003157291bff61d46926e30b6d4825f4e404a87c7b73",
+        "seconds": 25.9
+      },
+      "sample_12s": {
+        "raw_contact_head": 0.994105339050293,
+        "geometry_gated_platform": 2.0301432757108273e-10
+      },
+      "search": {
+        "local_anchors": 48,
+        "m0_anchors": 6,
+        "m0_qualified": [
+          5.5,
+          9.5,
+          14.0,
+          18.7,
+          20.9,
+          24.5
+        ]
+      }
+    },
+    "outputs": [
+      "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\vdw-revised-v222\\01_contact_graph.mp4",
+      "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\vdw-revised-v222\\02_candidate_futures.mp4",
+      "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\vdw-revised-v222\\03_budget.mp4",
+      "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\vdw-revised-v222\\native-r1\\full_dual_rgb.mp4"
+    ]
+  },
+  "v223_QAT_and_spin": {
+    "directory": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\qat-contact-v223",
+    "scope": "Scripted Isaac; effective torsional patch assumption; measured paired QAT imaginary neural subgraph precision errors; illustrative compute requests",
+    "qat": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\qat-contact-v223\\03_QAT_precision_atlas.mp4",
+    "comparison": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\qat-contact-v223\\spin_comparison.mp4",
+    "capture": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\qat-contact-v223\\native-r1\\full_dual_rgb.mp4",
+    "archive": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\qat-contact-v223\\QAT_and_contact_revision.zip",
+    "qa": {
+      "qat_video": {
+        "frames": 1554,
+        "fps": 30,
+        "sha256": "aa8f2838dc0c7254a6d89ccf6049d70a8297cc8ed9b7b8700f5dc7f49baebdf4"
+      },
+      "raw_video": {
+        "frames": 1554,
+        "fps": 60,
+        "sha256": "1200576136916a6a0172a803a9f9c3dab0ec41b8db3af45fb13cfbe7c110fa80"
+      },
+      "transport_peak_rad_s": {
+        "original": 69.04688311629238,
+        "finite_patch": 1.2520029086443794
+      },
+      "controls": {
+        "spin-0-32000": {
+          "peak_rad_s": 69.04688311630885,
+          "cumulative_revolutions": 25.745947568989557,
+          "final_xy_um": 0.14624599873399435,
+          "terminal_right_attraction_nN": 0.0
+        },
+        "spin-0-64000": {
+          "peak_rad_s": 69.04484441790603,
+          "cumulative_revolutions": 25.744919897658214,
+          "final_xy_um": 0.15389996674575032,
+          "terminal_right_attraction_nN": 0.0
+        },
+        "spin-0.05-32000": {
+          "peak_rad_s": 1.2520029086443556,
+          "cumulative_revolutions": 0.34696355772396753,
+          "final_xy_um": 0.5596730832806307,
+          "terminal_right_attraction_nN": 0.0
+        },
+        "spin-0.2-32000": {
+          "peak_rad_s": 0.10298337667264529,
+          "cumulative_revolutions": 0.007630676407151476,
+          "final_xy_um": 0.21638312368201013,
+          "terminal_right_attraction_nN": 0.0
+        },
+        "spin-0.5-32000": {
+          "peak_rad_s": 0.015022377695687851,
+          "cumulative_revolutions": 0.0016451655140818637,
+          "final_xy_um": 0.28508578900907594,
+          "terminal_right_attraction_nN": 0.0
+        }
+      },
+      "mean_hidden_absolute_error": {
+        "FP16": 2.3421437112523967e-05,
+        "W8A8": 0.002078673692368385
+      },
+      "spin_clip": {
+        "frames": 294,
+        "fps": 30,
+        "sha256": "2b4747af6aad6cc362c48a6c8889a36c13f2a68364698e4fd03912bb1b97e8fa"
+      }
+    }
+  },
+  "v224_support_observer_slow_pickplace": {
+    "directory": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\support-slow-v224",
+    "outputs": [
+      "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\support-slow-v224\\01_contact_graph.mp4",
+      "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\support-slow-v224\\02_candidate_futures.mp4",
+      "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\support-slow-v224\\03_QAT_precision_atlas.mp4"
+    ],
+    "archive": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\support-slow-v224\\three_videos_v224.zip",
+    "qa": {
+      "01_contact_graph.mp4": {
+        "sha256": "532d922d7ac89d4d87a844a89412010b2c3fb8897e1f08276b0a7219df2a170b",
+        "decoded": 2331,
+        "seconds": 77.7
+      },
+      "02_candidate_futures.mp4": {
+        "sha256": "c0c3c20092426929492efccfcc841fe7dc8bd115bdb1fcc5ac7b8520a9c16cce",
+        "decoded": 2331,
+        "seconds": 77.7
+      },
+      "03_QAT_precision_atlas.mp4": {
+        "sha256": "66cc005e562acac6c46d59a3c0db8b3d0a0cd7fe487a1b00715582d66e181f21",
+        "decoded": 2331,
+        "seconds": 77.7
+      },
+      "native-r1/full_dual_rgb.mp4": {
+        "sha256": "98efe660749cb85bd67f85bfb5f34363ff7381c54a0f6a20b918117cb0cf65e5",
+        "decoded": 2331,
+        "seconds": 38.85
+      },
+      "support": {
+        "all": {
+          "n": 388,
+          "known": 388,
+          "TP": 299,
+          "FN": 8,
+          "FP": 4,
+          "TN": 77
+        },
+        "initial": {
+          "n": 89,
+          "known": 89,
+          "TP": 89,
+          "FN": 0,
+          "FP": 0,
+          "TN": 0
+        },
+        "clear_lift": {
+          "n": 76,
+          "known": 76,
+          "TP": 0,
+          "FN": 0,
+          "FP": 0,
+          "TN": 76
+        },
+        "last": {
+          "n": 10,
+          "known": 10,
+          "TP": 10,
+          "FN": 0,
+          "FP": 0,
+          "TN": 0
+        },
+        "fit_accepted": 356
+      },
+      "anchors": {
+        "local": 69,
+        "M0": 6,
+        "QAT": 80
+      }
+    }
+  },
+  "v225_inside_target_edge_pickplace": {
+    "directory": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\edge-placement-v225",
+    "outputs": [
+      "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\edge-placement-v225\\native-r1\\full_dual_rgb.mp4",
+      "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\edge-placement-v225\\01_contact_graph.mp4",
+      "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\edge-placement-v225\\02_candidate_futures.mp4",
+      "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\edge-placement-v225\\03_QAT_precision_atlas.mp4"
+    ],
+    "archive": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\edge-placement-v225\\three_videos_v225.zip",
+    "edge_placement": {
+      "first_placement": {
+        "t": 23.608333333333334,
+        "xy_um": [
+          -22.989961954657712,
+          -6.900705488368249
+        ],
+        "inset_um": 9.010038045342288
+      },
+      "separation": {
+        "t": 32.55,
+        "xy_um": [
+          25.987083244634988,
+          12.324694404289932
+        ],
+        "inset_um": 6.012916755365012
+      },
+      "end": {
+        "t": 38.85,
+        "xy_um": [
+          25.987083244634988,
+          12.324694447263557
+        ],
+        "inset_um": 6.012916755365012
+      },
+      "min_inset_after_touch_um": 5.395539742272696,
+      "max_xy_motion_after_separation_um": 4.297362465877086e-08,
+      "passed": true
+    },
+    "execution": "scripted Isaac demonstration; frozen model predictions and QAT probes offline",
+    "recording_sources": {
+      "pipeline.sh": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\edge-placement-v225\\pipeline.sh",
+      "capture.py": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\edge-placement-v225\\capture.py",
+      "encode.py": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\edge-placement-v225\\encode.py",
+      "belief.py": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\edge-placement-v225\\belief.py",
+      "design.py": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\edge-placement-v225\\design.py",
+      "m0_forecast.py": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\edge-placement-v225\\m0_forecast.py",
+      "search.cpp": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\edge-placement-v225\\search.cpp",
+      "qat_belief.py": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\edge-placement-v225\\qat_belief.py",
+      "qat_probe.py": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\edge-placement-v225\\qat_probe.py",
+      "film.py": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\edge-placement-v225\\film.py"
+    },
+    "paper": {
+      "main.pdf": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\main.pdf",
+      "main.tex": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\main.tex",
+      "supplementary.pdf": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\supplementary.pdf",
+      "supplementary.tex": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\supplementary.tex"
+    },
+    "remote_directory": "/root/blockdata/qawm-video-v225"
+  },
+  "new_outputs": [
+    "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\video-full-architecture-v216\\illustrative-videos\\ILLUSTRATIVE_01_dualRGB_history_contact.mp4",
+    "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\video-full-architecture-v216\\illustrative-videos\\ILLUSTRATIVE_02_candidate_futures.mp4",
+    "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\video-full-architecture-v216\\illustrative-videos\\ILLUSTRATIVE_03_budget_allocation.mp4"
+  ],
+  "new_simulation_result": {
+    "scope": "mechanical_development_diagnostic",
+    "seed": 2026112101,
+    "follow_after_open": true,
+    "follow_lift_um": 17.259095329791307,
+    "detachment_observed": true,
+    "retained_on_support_1s": true,
+    "last_second_drift_um": 0.0009313225746154785,
+    "passed": true
+  },
+  "new_simulated_seconds": 8.3,
+  "new_playback_seconds": 33.6,
+  "raw_NPZ_location": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/video-full-architecture-v216/scripted-mechanism-eb-r4/frames",
+  "raw_NPZ_files_in_package": false,
+  "frame_retrieval": "Use the authorized EBCloud connection and RAW_FRAME_MANIFEST.json; original RGB NPZ files remain on the server."
+}

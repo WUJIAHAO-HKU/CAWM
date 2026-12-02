@@ -1,0 +1,14 @@
+{
+  "schema": "qawm-user-speed-priority-20261102-v1",
+  "epoch": 1793555064.0748553,
+  "user_priority": "Fast completion of the complete paper mainline; do not continue expanding direct-positive diagnostics",
+  "label_history_proposal": "Not admitted and not applied to active/future formal data; existing RGB supervision stays in force",
+  "preserve_full_architecture": true,
+  "main_and_ablation_training_continues": true,
+  "formal_update_budgets_unchanged": true,
+  "real_counters_only": true,
+  "fabricated_results": false,
+  "native_gpu_schedule": "Finish the already active episode, run the exact detached-rank reuse full-MPPI check, automatically resume fixed remaining TRAIN seeds",
+  "QAT": "Calibrate and train automatically from the actual completed full M0 checkpoint using the bound final H10 dataset/backend",
+  "closed_loop": "Automatically bind the actual completed teacher; preserve complete grasp-place-release-retreat endpoint and fresh independent evaluations"
+}

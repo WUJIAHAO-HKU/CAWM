@@ -1,0 +1,161 @@
+{
+  "pid": 63907,
+  "phase": "candidate_partition_checks_passed",
+  "device": "cpu",
+  "cases": [
+    {
+      "controls": [
+        55,
+        55
+      ],
+      "H": 1,
+      "candidates_per_history": 1,
+      "total_candidate_batch": 2,
+      "same_model_weights": true,
+      "same_episode_camera_calibration": true,
+      "total_candidates_unchanged": true,
+      "serial_forecast_s": [
+        11.23363858598168,
+        8.763902039005188
+      ],
+      "batch_forecast_s": 9.21027206198778,
+      "cold_and_warm_not_separated": true,
+      "integration_throughput_speedup_not_claimed": true,
+      "groups": [
+        {
+          "history": 0,
+          "valid_count": 1,
+          "validity_equal": true,
+          "tensor_errors": {
+            "object_position_m": {
+              "error": 0.0,
+              "allowed": 1e-08,
+              "passed": true
+            },
+            "object_velocity_m_s": {
+              "error": 0.0,
+              "allowed": 1e-07,
+              "passed": true
+            },
+            "object_quaternion_wxyz": {
+              "error": 2.4556356947869062e-11,
+              "allowed": 1e-05,
+              "passed": true
+            },
+            "object_angular_velocity_rad_s": {
+              "error": 3.6638780898101686e-10,
+              "allowed": 0.0001,
+              "passed": true
+            },
+            "contact_probability": {
+              "error": 1.1920928955078125e-07,
+              "allowed": 1e-05,
+              "passed": true
+            },
+            "event_logits": {
+              "error": 1.9073486328125e-06,
+              "allowed": 1e-05,
+              "passed": true
+            },
+            "reward": {
+              "error": 5.960464477539063e-08,
+              "allowed": 1e-05,
+              "passed": true
+            },
+            "uncertainty": {
+              "error": 1.7763568394002505e-14,
+              "allowed": 1e-08,
+              "passed": true
+            },
+            "residual_impulse": {
+              "error": 0.0,
+              "allowed": 1e-18,
+              "passed": true
+            }
+          },
+          "score_error": 0.0,
+          "first_action_error": 0.0,
+          "passed": true
+        },
+        {
+          "history": 1,
+          "valid_count": 1,
+          "validity_equal": true,
+          "tensor_errors": {
+            "object_position_m": {
+              "error": 0.0,
+              "allowed": 1e-08,
+              "passed": true
+            },
+            "object_velocity_m_s": {
+              "error": 0.0,
+              "allowed": 1e-07,
+              "passed": true
+            },
+            "object_quaternion_wxyz": {
+              "error": 1.1641532182693481e-10,
+              "allowed": 1e-05,
+              "passed": true
+            },
+            "object_angular_velocity_rad_s": {
+              "error": 5.3290705182007514e-11,
+              "allowed": 0.0001,
+              "passed": true
+            },
+            "contact_probability": {
+              "error": 1.1920928955078125e-07,
+              "allowed": 1e-05,
+              "passed": true
+            },
+            "event_logits": {
+              "error": 9.5367431640625e-07,
+              "allowed": 1e-05,
+              "passed": true
+            },
+            "reward": {
+              "error": 5.960464477539063e-08,
+              "allowed": 1e-05,
+              "passed": true
+            },
+            "uncertainty": {
+              "error": 2.8421709430404007e-13,
+              "allowed": 1e-08,
+              "passed": true
+            },
+            "residual_impulse": {
+              "error": 0.0,
+              "allowed": 1e-18,
+              "passed": true
+            }
+          },
+          "score_error": 0.0,
+          "first_action_error": 0.0,
+          "passed": true
+        }
+      ],
+      "joint_first_action_error": 0.0,
+      "all_candidates_share_one_MPC_normalization": true,
+      "CPU_or_GPU_kernels_not_yet_run_in_parallel": true,
+      "passed": true
+    }
+  ],
+  "new_optimizer_updates": 0,
+  "current_actor_or_package_modified": false,
+  "independent_test_data_read": false,
+  "task_success_or_SR_claim": false,
+  "standalone_policy_latency_claim": false,
+  "scope": "Same-episode candidate partition isolation; prepares lightweight rollout workers without another Isaac instance",
+  "epoch": 1793704738.9808238,
+  "controls": [
+    55,
+    55
+  ],
+  "K": 1,
+  "H": 1,
+  "NN_weights_unchanged": true,
+  "NN_weights_sha256": "ac55def19595bc8aada4824a05e1c318d217bc2a1b75abb693d705526ce148c5",
+  "sampler_state_unchanged": true,
+  "logical_parameters": 1098888,
+  "peak_allocated_bytes": null,
+  "parallel_worker_transport_and_throughput_qualification_still_required": true
+}

@@ -1,0 +1,1300 @@
+{
+  "job": "M0-H1-U10",
+  "source_episode": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v2-reprojection10px/jobs/M0-H1-U10/seed2026112101",
+  "rows": [
+    {
+      "index": 0,
+      "action": [
+        -0.03996563330292702,
+        -0.08420716226100922,
+        -0.23085834085941315,
+        -0.11397134512662888,
+        0.029681004583835602
+      ],
+      "all_planner_keys": [
+        "optimizer",
+        "budget",
+        "mode",
+        "iterations",
+        "analytic_task_controller",
+        "best_sample_substitution",
+        "importance_correction",
+        "bounded_sampling",
+        "proposal_distribution",
+        "returned_sequence",
+        "returned_score",
+        "returned_feasible",
+        "returned_mean_re_evaluated",
+        "horizon",
+        "candidates",
+        "iterations_count",
+        "outcome",
+        "first_action",
+        "bounded_search_restart",
+        "executor_agreement",
+        "predicted_return_scaling",
+        "visual_observability",
+        "adaptive_integration",
+        "temporal_RGB_measurement",
+        "visual_task_potential",
+        "support_RGB_geometry",
+        "geometry_acceptance",
+        "contact_consistent_RGB_observer",
+        "static_residual_context_cache",
+        "physics_optimization",
+        "authorization_scope"
+      ],
+      "returned_score": -0.048580169677734375,
+      "score_banks": [
+        {
+          "feasible_count": 16,
+          "top_scores": [
+            0.028079509735107422,
+            0.013190746307373047,
+            -0.012898921966552734
+          ],
+          "top_first_actions": [
+            [
+              0.0023008775897324085,
+              -0.3909832835197449,
+              -0.32075414061546326,
+              0.34054213762283325,
+              0.13549773395061493
+            ],
+            [
+              0.011929858475923538,
+              -0.19165551662445068,
+              -0.3952585458755493,
+              -0.4337240755558014,
+              -0.2552592158317566
+            ],
+            [
+              -0.5451402068138123,
+              -0.4119856357574463,
+              -0.5937646627426147,
+              -0.49400946497917175,
+              -0.26339250802993774
+            ]
+          ],
+          "weights": [
+            0.03401016816496849,
+            0.06824687123298645,
+            0.013542118482291698,
+            0.011168258264660835,
+            0.1659153550863266,
+            0.04023430123925209,
+            0.018711194396018982,
+            0.07535199820995331,
+            0.04251553490757942,
+            0.08665041625499725,
+            0.039597366005182266,
+            0.055441103875637054,
+            0.024485787376761436,
+            0.12474197149276733,
+            0.004143178462982178,
+            0.19524437189102173
+          ]
+        }
+      ],
+      "visual_potential": {
+        "schema": "qawm-predicted-visual-terminal-task-score-v1",
+        "settings": {
+          "distance_scale_m": 5e-05,
+          "goal_xy_scale_m": 5e-06,
+          "lift_scale_m": 2e-05,
+          "release_clearance_m": 2e-05,
+          "transport_xy_scale_m": 2.5e-05,
+          "goal_weight": 2.0,
+          "reach_weight": 1.0,
+          "lift_weight": 1.0,
+          "release_weight": 0.25
+        },
+        "source_sha256": "395050cf4a41c82ef04366b3fb3052f76b46d7fd65f52e83e0a48f627f22204e",
+        "neural_architecture_or_weights_changed": false,
+        "learned_reward_retained": true,
+        "scripted_action_generator": false,
+        "simulator_state_or_outcomes_used": false,
+        "training_supervision_changed": false,
+        "formal_evaluation_qualified": false,
+        "last_terminal_components": {
+          "goal": [
+            -2.8690261840820312
+          ],
+          "reach": [
+            -1.7105140686035156
+          ],
+          "lift": [
+            0.0013068495318293571
+          ],
+          "release": [
+            0.0
+          ],
+          "predicted_goal_distance_m": [
+            0.00015988002996891737
+          ],
+          "predicted_mean_finger_gap_m": [
+            0.00022659022943116724
+          ],
+          "predicted_lift_height_m": [
+            2.6180714485235512e-08
+          ],
+          "predicted_goal_xy_m": [
+            0.00015988002996891737
+          ]
+        }
+      },
+      "return_scaling": [
+        {
+          "score_standard_deviation": 0.09146876633167267,
+          "nominal_temperature": 1.0,
+          "actual_temperature": 0.09146876633167267,
+          "normalization_applied": true,
+          "effective_candidates": 9.128055572509766,
+          "maximum_weight": 0.19524437189102173,
+          "inputs": "predicted task returns and the existing feasibility mask only",
+          "development_only": true
+        }
+      ],
+      "support_RGB": [
+        {
+          "orientation_independent_cube_lower_bound": true,
+          "known_support_footprint": [
+            true
+          ],
+          "raw_center_height_above_support_m": [
+            2.9441696824505925e-05
+          ],
+          "raw_lower_bound_violation_m": [
+            0.0
+          ],
+          "current_RGB_correction_applied": [
+            false
+          ],
+          "accepted_vertical_correction_m": [
+            0.0
+          ],
+          "constrained_reprojection_error_px": [
+            [
+              8.401594161987305,
+              2.8384287357330322
+            ]
+          ],
+          "maximum_reprojection_error_px": 10.0,
+          "contact_or_visibility_truth_used": false,
+          "geometry_valid_flags_promoted": false
+        }
+      ],
+      "temporal_RGB": [
+        {
+          "raw_stereo_valid": true,
+          "views": [],
+          "both_current_RGB_tracks_accepted": false,
+          "confidence_or_geometry_flags_overridden": false,
+          "current_RGB_tracks_accepted": 0,
+          "new_neural_stereo_anchor": true,
+          "tracked_stereo_valid": true
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "action": [
+        -0.009306300431489944,
+        0.11001725494861603,
+        -0.055420778691768646,
+        -0.3330093324184418,
+        -0.1838909387588501
+      ],
+      "all_planner_keys": [
+        "optimizer",
+        "budget",
+        "mode",
+        "iterations",
+        "analytic_task_controller",
+        "best_sample_substitution",
+        "importance_correction",
+        "bounded_sampling",
+        "proposal_distribution",
+        "returned_sequence",
+        "returned_score",
+        "returned_feasible",
+        "returned_mean_re_evaluated",
+        "horizon",
+        "candidates",
+        "iterations_count",
+        "outcome",
+        "first_action",
+        "bounded_search_restart",
+        "predicted_return_scaling",
+        "visual_observability",
+        "adaptive_integration",
+        "temporal_RGB_measurement",
+        "visual_task_potential",
+        "support_RGB_geometry",
+        "geometry_acceptance",
+        "contact_consistent_RGB_observer",
+        "static_residual_context_cache",
+        "physics_optimization",
+        "authorization_scope"
+      ],
+      "returned_score": -0.010918140411376953,
+      "score_banks": [
+        {
+          "feasible_count": 16,
+          "top_scores": [
+            0.09211874008178711,
+            0.07202672958374023,
+            0.0713205337524414
+          ],
+          "top_first_actions": [
+            [
+              0.36752477288246155,
+              -0.11788024008274078,
+              -0.9086740612983704,
+              -0.22298400104045868,
+              -0.013297870755195618
+            ],
+            [
+              -0.1365848183631897,
+              0.2459011822938919,
+              -0.5726069211959839,
+              -0.42281365394592285,
+              0.4729425311088562
+            ],
+            [
+              -0.6522442102432251,
+              -0.17983025312423706,
+              -0.515893280506134,
+              -0.5430596470832825,
+              0.22105203568935394
+            ]
+          ],
+          "weights": [
+            0.02162710763514042,
+            0.003981003072112799,
+            0.05240072309970856,
+            0.18642744421958923,
+            0.007300754077732563,
+            0.020161449909210205,
+            0.031094321981072426,
+            0.025261152535676956,
+            0.166325643658638,
+            0.03442027047276497,
+            0.04062075540423393,
+            0.2650483548641205,
+            0.11668987572193146,
+            0.019318953156471252,
+            0.005492016673088074,
+            0.0038301802705973387
+          ]
+        }
+      ],
+      "visual_potential": {
+        "schema": "qawm-predicted-visual-terminal-task-score-v1",
+        "settings": {
+          "distance_scale_m": 5e-05,
+          "goal_xy_scale_m": 5e-06,
+          "lift_scale_m": 2e-05,
+          "release_clearance_m": 2e-05,
+          "transport_xy_scale_m": 2.5e-05,
+          "goal_weight": 2.0,
+          "reach_weight": 1.0,
+          "lift_weight": 1.0,
+          "release_weight": 0.25
+        },
+        "source_sha256": "395050cf4a41c82ef04366b3fb3052f76b46d7fd65f52e83e0a48f627f22204e",
+        "neural_architecture_or_weights_changed": false,
+        "learned_reward_retained": true,
+        "scripted_action_generator": false,
+        "simulator_state_or_outcomes_used": false,
+        "training_supervision_changed": false,
+        "formal_evaluation_qualified": false,
+        "last_terminal_components": {
+          "goal": [
+            -2.880983352661133
+          ],
+          "reach": [
+            -1.699281930923462
+          ],
+          "lift": [
+            0.0013055038871243596
+          ],
+          "release": [
+            0.0
+          ],
+          "predicted_goal_distance_m": [
+            0.00016113858146127313
+          ],
+          "predicted_mean_finger_gap_m": [
+            0.00022350091603584588
+          ],
+          "predicted_lift_height_m": [
+            2.615161065477878e-08
+          ],
+          "predicted_goal_xy_m": [
+            0.00016113858146127313
+          ]
+        }
+      },
+      "return_scaling": [
+        {
+          "score_standard_deviation": 0.06615034490823746,
+          "nominal_temperature": 1.0,
+          "actual_temperature": 0.06615034490823746,
+          "normalization_applied": true,
+          "effective_candidates": 6.458545684814453,
+          "maximum_weight": 0.2650483548641205,
+          "inputs": "predicted task returns and the existing feasibility mask only",
+          "development_only": true
+        }
+      ],
+      "support_RGB": [
+        {
+          "orientation_independent_cube_lower_bound": true,
+          "known_support_footprint": [
+            true
+          ],
+          "raw_center_height_above_support_m": [
+            2.6172609068453312e-05
+          ],
+          "raw_lower_bound_violation_m": [
+            0.0
+          ],
+          "current_RGB_correction_applied": [
+            false
+          ],
+          "accepted_vertical_correction_m": [
+            0.0
+          ],
+          "constrained_reprojection_error_px": [
+            [
+              6.541714191436768,
+              2.2021548748016357
+            ]
+          ],
+          "maximum_reprojection_error_px": 10.0,
+          "contact_or_visibility_truth_used": false,
+          "geometry_valid_flags_promoted": false
+        }
+      ],
+      "temporal_RGB": [
+        {
+          "raw_stereo_valid": true,
+          "views": [
+            {
+              "view": 0,
+              "accepted": false,
+              "features": 4,
+              "bidirectional_features": 4,
+              "inliers": 3,
+              "inlier_fraction": 0.75,
+              "affine_scale": 0.983274794310989,
+              "neural_difference_px": 2.2374393199539515,
+              "reason": "motion_or_neural_ROI_check_failed"
+            },
+            {
+              "view": 1,
+              "accepted": false,
+              "features": 33,
+              "bidirectional_features": 26,
+              "inliers": 17,
+              "inlier_fraction": 0.6538461538461539,
+              "affine_scale": 1.008956651946063,
+              "neural_difference_px": 0.9764156243408569,
+              "reason": "motion_or_neural_ROI_check_failed"
+            }
+          ],
+          "both_current_RGB_tracks_accepted": false,
+          "confidence_or_geometry_flags_overridden": false,
+          "current_RGB_tracks_accepted": 0,
+          "new_neural_stereo_anchor": true,
+          "tracked_stereo_valid": true
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "action": [
+        -0.03400720655918121,
+        -0.980146586894989,
+        0.04011289402842522,
+        -0.7038722634315491,
+        -0.25179171562194824
+      ],
+      "all_planner_keys": [
+        "optimizer",
+        "budget",
+        "mode",
+        "iterations",
+        "analytic_task_controller",
+        "best_sample_substitution",
+        "importance_correction",
+        "bounded_sampling",
+        "proposal_distribution",
+        "returned_sequence",
+        "returned_score",
+        "returned_feasible",
+        "returned_mean_re_evaluated",
+        "horizon",
+        "candidates",
+        "iterations_count",
+        "outcome",
+        "first_action",
+        "bounded_search_restart",
+        "predicted_return_scaling",
+        "visual_observability",
+        "adaptive_integration",
+        "temporal_RGB_measurement",
+        "visual_task_potential",
+        "support_RGB_geometry",
+        "geometry_acceptance",
+        "contact_consistent_RGB_observer",
+        "static_residual_context_cache",
+        "physics_optimization",
+        "authorization_scope"
+      ],
+      "returned_score": -0.0856313705444336,
+      "score_banks": [
+        {
+          "feasible_count": 16,
+          "top_scores": [
+            0.12075281143188477,
+            0.09888219833374023,
+            0.056328773498535156
+          ],
+          "top_first_actions": [
+            [
+              0.19741396605968475,
+              -0.7295569777488708,
+              -0.38170096278190613,
+              -0.8738430142402649,
+              0.34572505950927734
+            ],
+            [
+              0.09857118129730225,
+              -1.0,
+              -0.3050546646118164,
+              0.028109610080718994,
+              -0.17537592351436615
+            ],
+            [
+              0.0642985999584198,
+              -0.7721980214118958,
+              -0.6908736228942871,
+              -0.31200796365737915,
+              0.3631608486175537
+            ]
+          ],
+          "weights": [
+            1.1793640624091495e-05,
+            0.08872875571250916,
+            8.742997579247458e-07,
+            0.0004293884558137506,
+            4.0523504139855504e-05,
+            1.2237041380203095e-09,
+            1.230571524502011e-05,
+            0.015047007240355015,
+            7.148291274461371e-07,
+            1.8763428311086017e-10,
+            8.266020756764192e-09,
+            1.0600968636254038e-07,
+            0.00019723386503756046,
+            0.8934139013290405,
+            0.0017812589649111032,
+            0.0003360136179253459
+          ]
+        }
+      ],
+      "visual_potential": {
+        "schema": "qawm-predicted-visual-terminal-task-score-v1",
+        "settings": {
+          "distance_scale_m": 5e-05,
+          "goal_xy_scale_m": 5e-06,
+          "lift_scale_m": 2e-05,
+          "release_clearance_m": 2e-05,
+          "transport_xy_scale_m": 2.5e-05,
+          "goal_weight": 2.0,
+          "reach_weight": 1.0,
+          "lift_weight": 1.0,
+          "release_weight": 0.25
+        },
+        "source_sha256": "395050cf4a41c82ef04366b3fb3052f76b46d7fd65f52e83e0a48f627f22204e",
+        "neural_architecture_or_weights_changed": false,
+        "learned_reward_retained": true,
+        "scripted_action_generator": false,
+        "simulator_state_or_outcomes_used": false,
+        "training_supervision_changed": false,
+        "formal_evaluation_qualified": false,
+        "last_terminal_components": {
+          "goal": [
+            -2.890106439590454
+          ],
+          "reach": [
+            -1.7260245084762573
+          ],
+          "lift": [
+            0.0013070355635136366
+          ],
+          "release": [
+            0.0
+          ],
+          "predicted_goal_distance_m": [
+            0.00016210389730986208
+          ],
+          "predicted_mean_finger_gap_m": [
+            0.00023091371986083686
+          ],
+          "predicted_lift_height_m": [
+            2.6180714485235512e-08
+          ],
+          "predicted_goal_xy_m": [
+            0.00016210389730986208
+          ]
+        }
+      },
+      "return_scaling": [
+        {
+          "score_standard_deviation": 0.0666433721780777,
+          "nominal_temperature": 1.0,
+          "actual_temperature": 0.0666433721780777,
+          "normalization_applied": true,
+          "effective_candidates": 1.2402468919754028,
+          "maximum_weight": 0.8934139013290405,
+          "inputs": "predicted task returns and the existing feasibility mask only",
+          "development_only": true
+        }
+      ],
+      "support_RGB": [
+        {
+          "orientation_independent_cube_lower_bound": true,
+          "known_support_footprint": [
+            true
+          ],
+          "raw_center_height_above_support_m": [
+            2.623401815071702e-05
+          ],
+          "raw_lower_bound_violation_m": [
+            0.0
+          ],
+          "current_RGB_correction_applied": [
+            false
+          ],
+          "accepted_vertical_correction_m": [
+            0.0
+          ],
+          "constrained_reprojection_error_px": [
+            [
+              7.008711814880371,
+              2.326693534851074
+            ]
+          ],
+          "maximum_reprojection_error_px": 10.0,
+          "contact_or_visibility_truth_used": false,
+          "geometry_valid_flags_promoted": false
+        }
+      ],
+      "temporal_RGB": [
+        {
+          "raw_stereo_valid": true,
+          "views": [
+            {
+              "view": 0,
+              "accepted": true,
+              "features": 7,
+              "bidirectional_features": 7,
+              "inliers": 6,
+              "inlier_fraction": 0.8571428571428571,
+              "affine_scale": 0.9889678082081524,
+              "neural_difference_px": 0.736030036969677,
+              "patch_correlation": 0.9951766271200766,
+              "reason": "current_bidirectional_RGB_measurement",
+              "pixel": [
+                230.4281814900233,
+                193.00052321905451
+              ]
+            },
+            {
+              "view": 1,
+              "accepted": false,
+              "features": 60,
+              "bidirectional_features": 59,
+              "inliers": 43,
+              "inlier_fraction": 0.7288135593220338,
+              "affine_scale": 1.0095209372456493,
+              "neural_difference_px": 0.16864176948174214,
+              "reason": "motion_or_neural_ROI_check_failed"
+            }
+          ],
+          "both_current_RGB_tracks_accepted": false,
+          "confidence_or_geometry_flags_overridden": false,
+          "current_RGB_tracks_accepted": 1,
+          "new_neural_stereo_anchor": true,
+          "tracked_stereo_valid": true
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "action": [
+        0.06225579231977463,
+        0.4096979796886444,
+        -0.9987885355949402,
+        0.3961174190044403,
+        -0.2937542796134949
+      ],
+      "all_planner_keys": [
+        "optimizer",
+        "budget",
+        "mode",
+        "iterations",
+        "analytic_task_controller",
+        "best_sample_substitution",
+        "importance_correction",
+        "bounded_sampling",
+        "proposal_distribution",
+        "returned_sequence",
+        "returned_score",
+        "returned_feasible",
+        "returned_mean_re_evaluated",
+        "horizon",
+        "candidates",
+        "iterations_count",
+        "outcome",
+        "first_action",
+        "bounded_search_restart",
+        "predicted_return_scaling",
+        "visual_observability",
+        "adaptive_integration",
+        "temporal_RGB_measurement",
+        "visual_task_potential",
+        "support_RGB_geometry",
+        "geometry_acceptance",
+        "contact_consistent_RGB_observer",
+        "static_residual_context_cache",
+        "physics_optimization",
+        "authorization_scope"
+      ],
+      "returned_score": 0.6535518169403076,
+      "score_banks": [
+        {
+          "feasible_count": 16,
+          "top_scores": [
+            0.6647727489471436,
+            0.47449469566345215,
+            0.4680502414703369
+          ],
+          "top_first_actions": [
+            [
+              0.04621465504169464,
+              0.3996972441673279,
+              -1.0,
+              0.3862895965576172,
+              -0.3198966383934021
+            ],
+            [
+              0.4729032516479492,
+              0.5616229176521301,
+              -0.8951510787010193,
+              0.3151789903640747,
+              -0.41632840037345886
+            ],
+            [
+              0.35727810859680176,
+              0.5976445078849792,
+              -0.9783011078834534,
+              0.581924557685852,
+              0.19083887338638306
+            ]
+          ],
+          "weights": [
+            1.1051325826683112e-10,
+            0.0003574901493266225,
+            3.003783177662274e-16,
+            9.235756555153393e-14,
+            2.9945226742711384e-08,
+            1.0139099575114802e-14,
+            1.872490607013333e-09,
+            1.2376972780003825e-09,
+            0.9483755230903625,
+            2.0490952579166333e-07,
+            0.051257502287626266,
+            1.2589140884269878e-12,
+            9.186408533423673e-06,
+            9.800548393668063e-12,
+            1.943263466808176e-10,
+            3.323379627051537e-10
+          ]
+        }
+      ],
+      "visual_potential": {
+        "schema": "qawm-predicted-visual-terminal-task-score-v1",
+        "settings": {
+          "distance_scale_m": 5e-05,
+          "goal_xy_scale_m": 5e-06,
+          "lift_scale_m": 2e-05,
+          "release_clearance_m": 2e-05,
+          "transport_xy_scale_m": 2.5e-05,
+          "goal_weight": 2.0,
+          "reach_weight": 1.0,
+          "lift_weight": 1.0,
+          "release_weight": 0.25
+        },
+        "source_sha256": "395050cf4a41c82ef04366b3fb3052f76b46d7fd65f52e83e0a48f627f22204e",
+        "neural_architecture_or_weights_changed": false,
+        "learned_reward_retained": true,
+        "scripted_action_generator": false,
+        "simulator_state_or_outcomes_used": false,
+        "training_supervision_changed": false,
+        "formal_evaluation_qualified": false,
+        "last_terminal_components": {
+          "goal": [
+            -2.8428354263305664
+          ],
+          "reach": [
+            -1.0403435230255127
+          ],
+          "lift": [
+            0.0013065972598269582
+          ],
+          "release": [
+            0.0
+          ],
+          "predicted_goal_distance_m": [
+            0.00015714947949163616
+          ],
+          "predicted_mean_finger_gap_m": [
+            9.150944970315322e-05
+          ],
+          "predicted_lift_height_m": [
+            2.6180714485235512e-08
+          ],
+          "predicted_goal_xy_m": [
+            0.00015714947949163616
+          ]
+        }
+      },
+      "return_scaling": [
+        {
+          "score_standard_deviation": 0.10837259143590927,
+          "nominal_temperature": 1.0,
+          "actual_temperature": 0.10837259143590927,
+          "normalization_applied": true,
+          "effective_candidates": 1.1085939407348633,
+          "maximum_weight": 0.9483755230903625,
+          "inputs": "predicted task returns and the existing feasibility mask only",
+          "development_only": true
+        }
+      ],
+      "support_RGB": [
+        {
+          "orientation_independent_cube_lower_bound": true,
+          "known_support_footprint": [
+            true
+          ],
+          "raw_center_height_above_support_m": [
+            2.7221773052588105e-05
+          ],
+          "raw_lower_bound_violation_m": [
+            0.0
+          ],
+          "current_RGB_correction_applied": [
+            false
+          ],
+          "accepted_vertical_correction_m": [
+            0.0
+          ],
+          "constrained_reprojection_error_px": [
+            [
+              6.5179901123046875,
+              2.1213958263397217
+            ]
+          ],
+          "maximum_reprojection_error_px": 10.0,
+          "contact_or_visibility_truth_used": false,
+          "geometry_valid_flags_promoted": false
+        }
+      ],
+      "temporal_RGB": [
+        {
+          "raw_stereo_valid": true,
+          "views": [
+            {
+              "view": 0,
+              "accepted": true,
+              "features": 4,
+              "bidirectional_features": 4,
+              "inliers": 4,
+              "inlier_fraction": 1.0,
+              "affine_scale": 0.9995017328995798,
+              "neural_difference_px": 0.7964088037020036,
+              "patch_correlation": 0.9990711017720536,
+              "reason": "current_bidirectional_RGB_measurement",
+              "pixel": [
+                229.88723439420997,
+                192.46446504629228
+              ]
+            },
+            {
+              "view": 1,
+              "accepted": false,
+              "features": 11,
+              "bidirectional_features": 11,
+              "inliers": 5,
+              "inlier_fraction": 0.45454545454545453,
+              "affine_scale": 1.0119403935621096,
+              "neural_difference_px": 2.1302945640713578,
+              "reason": "motion_or_neural_ROI_check_failed"
+            }
+          ],
+          "both_current_RGB_tracks_accepted": false,
+          "confidence_or_geometry_flags_overridden": false,
+          "current_RGB_tracks_accepted": 1,
+          "new_neural_stereo_anchor": true,
+          "tracked_stereo_valid": true
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "action": [
+        -0.11209231615066528,
+        -0.5413259267807007,
+        -0.1643531769514084,
+        0.9929884672164917,
+        0.04524049162864685
+      ],
+      "all_planner_keys": [
+        "optimizer",
+        "budget",
+        "mode",
+        "iterations",
+        "analytic_task_controller",
+        "best_sample_substitution",
+        "importance_correction",
+        "bounded_sampling",
+        "proposal_distribution",
+        "returned_sequence",
+        "returned_score",
+        "returned_feasible",
+        "returned_mean_re_evaluated",
+        "horizon",
+        "candidates",
+        "iterations_count",
+        "outcome",
+        "first_action",
+        "bounded_search_restart",
+        "predicted_return_scaling",
+        "visual_observability",
+        "adaptive_integration",
+        "temporal_RGB_measurement",
+        "visual_task_potential",
+        "support_RGB_geometry",
+        "geometry_acceptance",
+        "contact_consistent_RGB_observer",
+        "static_residual_context_cache",
+        "physics_optimization",
+        "authorization_scope"
+      ],
+      "returned_score": 0.7229406833648682,
+      "score_banks": [
+        {
+          "feasible_count": 16,
+          "top_scores": [
+            1.1008305549621582,
+            1.0572750568389893,
+            0.8687598705291748
+          ],
+          "top_first_actions": [
+            [
+              -0.6278666257858276,
+              -0.24476027488708496,
+              -0.44955915212631226,
+              1.0,
+              -0.6331800818443298
+            ],
+            [
+              -0.7251443862915039,
+              -0.5884534120559692,
+              -0.7904351353645325,
+              1.0,
+              -0.009452633559703827
+            ],
+            [
+              -0.9171126484870911,
+              -0.38341692090034485,
+              -0.3599756062030792,
+              0.6886635422706604,
+              0.01580899953842163
+            ]
+          ],
+          "weights": [
+            3.248494749641395e-06,
+            3.9664922951487824e-05,
+            9.509885217084957e-07,
+            2.678213377294014e-06,
+            3.3583692129468545e-05,
+            0.02655600756406784,
+            0.6121976971626282,
+            4.517662244296616e-09,
+            3.4806103599294147e-07,
+            3.0281637464213418e-06,
+            3.145654261516029e-07,
+            0.3489391803741455,
+            6.122305507005876e-08,
+            0.01025872491300106,
+            0.0014065365539863706,
+            0.0005580008146353066
+          ]
+        }
+      ],
+      "visual_potential": {
+        "schema": "qawm-predicted-visual-terminal-task-score-v1",
+        "settings": {
+          "distance_scale_m": 5e-05,
+          "goal_xy_scale_m": 5e-06,
+          "lift_scale_m": 2e-05,
+          "release_clearance_m": 2e-05,
+          "transport_xy_scale_m": 2.5e-05,
+          "goal_weight": 2.0,
+          "reach_weight": 1.0,
+          "lift_weight": 1.0,
+          "release_weight": 0.25
+        },
+        "source_sha256": "395050cf4a41c82ef04366b3fb3052f76b46d7fd65f52e83e0a48f627f22204e",
+        "neural_architecture_or_weights_changed": false,
+        "learned_reward_retained": true,
+        "scripted_action_generator": false,
+        "simulator_state_or_outcomes_used": false,
+        "training_supervision_changed": false,
+        "formal_evaluation_qualified": false,
+        "last_terminal_components": {
+          "goal": [
+            -2.801870346069336
+          ],
+          "reach": [
+            -1.0054779052734375
+          ],
+          "lift": [
+            0.001306151389144361
+          ],
+          "release": [
+            0.0
+          ],
+          "predicted_goal_distance_m": [
+            0.00015294969489332289
+          ],
+          "predicted_mean_finger_gap_m": [
+            8.66606569616124e-05
+          ],
+          "predicted_lift_height_m": [
+            2.6180714485235512e-08
+          ],
+          "predicted_goal_xy_m": [
+            0.00015294969489332289
+          ]
+        }
+      },
+      "return_scaling": [
+        {
+          "score_standard_deviation": 0.13158439099788666,
+          "nominal_temperature": 1.0,
+          "actual_temperature": 0.13158439099788666,
+          "normalization_applied": true,
+          "effective_candidates": 2.010627031326294,
+          "maximum_weight": 0.6121976971626282,
+          "inputs": "predicted task returns and the existing feasibility mask only",
+          "development_only": true
+        }
+      ],
+      "support_RGB": [
+        {
+          "orientation_independent_cube_lower_bound": true,
+          "known_support_footprint": [
+            true
+          ],
+          "raw_center_height_above_support_m": [
+            2.719028270803392e-05
+          ],
+          "raw_lower_bound_violation_m": [
+            0.0
+          ],
+          "current_RGB_correction_applied": [
+            false
+          ],
+          "accepted_vertical_correction_m": [
+            0.0
+          ],
+          "constrained_reprojection_error_px": [
+            [
+              6.580429553985596,
+              1.9892756938934326
+            ]
+          ],
+          "maximum_reprojection_error_px": 10.0,
+          "contact_or_visibility_truth_used": false,
+          "geometry_valid_flags_promoted": false
+        }
+      ],
+      "temporal_RGB": [
+        {
+          "raw_stereo_valid": true,
+          "views": [
+            {
+              "view": 0,
+              "accepted": true,
+              "features": 4,
+              "bidirectional_features": 4,
+              "inliers": 4,
+              "inlier_fraction": 1.0,
+              "affine_scale": 0.9899026122863027,
+              "neural_difference_px": 4.160909742602591,
+              "patch_correlation": 0.99779347451949,
+              "reason": "current_bidirectional_RGB_measurement",
+              "pixel": [
+                229.89201974919806,
+                192.47922817503198
+              ]
+            },
+            {
+              "view": 1,
+              "accepted": false,
+              "features": 42,
+              "bidirectional_features": 28,
+              "inliers": 16,
+              "inlier_fraction": 0.5714285714285714,
+              "affine_scale": 1.0034271713011236,
+              "neural_difference_px": 0.512852276740118,
+              "reason": "motion_or_neural_ROI_check_failed"
+            }
+          ],
+          "both_current_RGB_tracks_accepted": false,
+          "confidence_or_geometry_flags_overridden": false,
+          "current_RGB_tracks_accepted": 1,
+          "new_neural_stereo_anchor": true,
+          "tracked_stereo_valid": true
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "action": [
+        0.28450050950050354,
+        0.00985163077712059,
+        -0.7035856246948242,
+        -0.2600763738155365,
+        0.1093660220503807
+      ],
+      "all_planner_keys": [
+        "optimizer",
+        "budget",
+        "mode",
+        "iterations",
+        "analytic_task_controller",
+        "best_sample_substitution",
+        "importance_correction",
+        "bounded_sampling",
+        "proposal_distribution",
+        "returned_sequence",
+        "returned_score",
+        "returned_feasible",
+        "returned_mean_re_evaluated",
+        "horizon",
+        "candidates",
+        "iterations_count",
+        "outcome",
+        "first_action",
+        "bounded_search_restart",
+        "predicted_return_scaling",
+        "visual_observability",
+        "adaptive_integration",
+        "temporal_RGB_measurement",
+        "visual_task_potential",
+        "support_RGB_geometry",
+        "geometry_acceptance",
+        "contact_consistent_RGB_observer",
+        "static_residual_context_cache",
+        "physics_optimization",
+        "authorization_scope"
+      ],
+      "returned_score": 1.1371314525604248,
+      "score_banks": [
+        {
+          "feasible_count": 16,
+          "top_scores": [
+            1.31276273727417,
+            1.1147029399871826,
+            1.106313943862915
+          ],
+          "top_first_actions": [
+            [
+              -0.29161137342453003,
+              0.3776639699935913,
+              -0.9800307154655457,
+              -0.0893576517701149,
+              -0.137690469622612
+            ],
+            [
+              0.36263495683670044,
+              -0.039653003215789795,
+              -0.66875159740448,
+              -0.2821442484855652,
+              0.14202049374580383
+            ],
+            [
+              -0.5245200395584106,
+              0.13938771188259125,
+              -0.2760704755783081,
+              -0.8586580157279968,
+              0.42016395926475525
+            ]
+          ],
+          "weights": [
+            2.1167885279282928e-05,
+            2.457384834997356e-05,
+            3.3894139050971717e-06,
+            8.988186891656369e-06,
+            2.15506133827148e-06,
+            0.00015561928739771247,
+            2.921680453127351e-09,
+            0.0010456352028995752,
+            2.2013907141626987e-07,
+            0.0010809762170538306,
+            3.226401304345927e-06,
+            0.11630502343177795,
+            4.4093326323491056e-08,
+            0.8813419938087463,
+            7.020330031082267e-06,
+            8.127012951497647e-10
+          ]
+        }
+      ],
+      "visual_potential": {
+        "schema": "qawm-predicted-visual-terminal-task-score-v1",
+        "settings": {
+          "distance_scale_m": 5e-05,
+          "goal_xy_scale_m": 5e-06,
+          "lift_scale_m": 2e-05,
+          "release_clearance_m": 2e-05,
+          "transport_xy_scale_m": 2.5e-05,
+          "goal_weight": 2.0,
+          "reach_weight": 1.0,
+          "lift_weight": 1.0,
+          "release_weight": 0.25
+        },
+        "source_sha256": "395050cf4a41c82ef04366b3fb3052f76b46d7fd65f52e83e0a48f627f22204e",
+        "neural_architecture_or_weights_changed": false,
+        "learned_reward_retained": true,
+        "scripted_action_generator": false,
+        "simulator_state_or_outcomes_used": false,
+        "training_supervision_changed": false,
+        "formal_evaluation_qualified": false,
+        "last_terminal_components": {
+          "goal": [
+            -2.798109531402588
+          ],
+          "reach": [
+            -0.6157750487327576
+          ],
+          "lift": [
+            0.001306107034906745
+          ],
+          "release": [
+            0.0
+          ],
+          "predicted_goal_distance_m": [
+            0.00015256842016242445
+          ],
+          "predicted_mean_finger_gap_m": [
+            4.255453677615151e-05
+          ],
+          "predicted_lift_height_m": [
+            2.6180714485235512e-08
+          ],
+          "predicted_goal_xy_m": [
+            0.00015256842016242445
+          ]
+        }
+      },
+      "return_scaling": [
+        {
+          "score_standard_deviation": 0.17618244886398315,
+          "nominal_temperature": 1.0,
+          "actual_temperature": 0.17618244886398315,
+          "normalization_applied": true,
+          "effective_candidates": 1.2653535604476929,
+          "maximum_weight": 0.8813419938087463,
+          "inputs": "predicted task returns and the existing feasibility mask only",
+          "development_only": true
+        }
+      ],
+      "support_RGB": [
+        {
+          "orientation_independent_cube_lower_bound": true,
+          "known_support_footprint": [
+            true
+          ],
+          "raw_center_height_above_support_m": [
+            2.7367699658498168e-05
+          ],
+          "raw_lower_bound_violation_m": [
+            0.0
+          ],
+          "current_RGB_correction_applied": [
+            false
+          ],
+          "accepted_vertical_correction_m": [
+            0.0
+          ],
+          "constrained_reprojection_error_px": [
+            [
+              6.605403423309326,
+              1.9375617504119873
+            ]
+          ],
+          "maximum_reprojection_error_px": 10.0,
+          "contact_or_visibility_truth_used": false,
+          "geometry_valid_flags_promoted": false
+        }
+      ],
+      "temporal_RGB": [
+        {
+          "raw_stereo_valid": true,
+          "views": [
+            {
+              "view": 0,
+              "accepted": true,
+              "features": 4,
+              "bidirectional_features": 4,
+              "inliers": 4,
+              "inlier_fraction": 1.0,
+              "affine_scale": 0.9867856888177717,
+              "neural_difference_px": 5.191272137872859,
+              "patch_correlation": 0.9968338199531,
+              "reason": "current_bidirectional_RGB_measurement",
+              "pixel": [
+                229.9102382676831,
+                192.51656029892789
+              ]
+            },
+            {
+              "view": 1,
+              "accepted": false,
+              "features": 40,
+              "bidirectional_features": 34,
+              "inliers": 20,
+              "inlier_fraction": 0.5882352941176471,
+              "affine_scale": 0.9991661299574571,
+              "neural_difference_px": 1.4388593744193867,
+              "reason": "motion_or_neural_ROI_check_failed"
+            }
+          ],
+          "both_current_RGB_tracks_accepted": false,
+          "confidence_or_geometry_flags_overridden": false,
+          "current_RGB_tracks_accepted": 1,
+          "new_neural_stereo_anchor": true,
+          "tracked_stereo_valid": true
+        }
+      ]
+    }
+  ]
+}

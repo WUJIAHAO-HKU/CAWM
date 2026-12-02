@@ -1,0 +1,263 @@
+{
+  "H1": {
+    "base300": {
+      "all": {
+        "n": 100,
+        "median": 1.7724868655204773,
+        "mean": 1.956069169640541,
+        "max": 6.770089626312256,
+        "gt100": 0,
+        "gt10000": 0
+      },
+      "last20": {
+        "n": 20,
+        "median": 1.4904528856277466,
+        "mean": 1.5100869506597518,
+        "max": 3.006711483001709,
+        "gt100": 0,
+        "gt10000": 0
+      },
+      "maximum_gradient_scalar": {
+        "n": 100,
+        "median": 60.86896514892578,
+        "mean": 22475.513002500535,
+        "max": 2240371.75,
+        "gt100": 23,
+        "gt10000": 1
+      },
+      "rows_where_global_clip_is_certain": 100
+    },
+    "continue600": {
+      "all": {
+        "n": 100,
+        "median": 1.331932783126831,
+        "mean": 61737.501964427676,
+        "max": 5250123.0,
+        "gt100": 3,
+        "gt10000": 3
+      },
+      "last20": {
+        "n": 20,
+        "median": 13.994319915771484,
+        "mean": 308678.4676555291,
+        "max": 5250123.0,
+        "gt100": 3,
+        "gt10000": 3
+      },
+      "maximum_gradient_scalar": {
+        "n": 100,
+        "median": 45.742692947387695,
+        "mean": 38766484.19730984,
+        "max": 3388437248.0,
+        "gt100": 19,
+        "gt10000": 4
+      },
+      "rows_where_global_clip_is_certain": 100
+    },
+    "largest_spikes": [
+      {
+        "update": 196,
+        "episode": [
+          "202611040020",
+          "202611040010",
+          "202611040012",
+          "202611040001"
+        ],
+        "starts": [
+          23,
+          51,
+          20,
+          32
+        ],
+        "loss": 5250123.0,
+        "max_gradient": 3388437248.0
+      },
+      {
+        "update": 189,
+        "episode": [
+          "202611030002",
+          "202611040020",
+          "202611040006",
+          "202611040001"
+        ],
+        "starts": [
+          15,
+          33,
+          19,
+          11
+        ],
+        "loss": 690485.3125,
+        "max_gradient": 417215104.0
+      },
+      {
+        "update": 190,
+        "episode": [
+          "202611040012",
+          "202611030002",
+          "202611040003",
+          "202611040016"
+        ],
+        "starts": [
+          52,
+          29,
+          30,
+          7
+        ],
+        "loss": 232553.546875,
+        "max_gradient": 70589736.0
+      }
+    ]
+  },
+  "H5": {
+    "base300": {
+      "all": {
+        "n": 100,
+        "median": 1.6908963322639465,
+        "mean": 4.9136304530501365,
+        "max": 60.979042053222656,
+        "gt100": 0,
+        "gt10000": 0
+      },
+      "last20": {
+        "n": 20,
+        "median": 1.3030053973197937,
+        "mean": 3.0449376463890077,
+        "max": 24.260831832885742,
+        "gt100": 0,
+        "gt10000": 0
+      },
+      "maximum_gradient_scalar": {
+        "n": 100,
+        "median": 52.48278617858887,
+        "mean": 491.51273423194885,
+        "max": 39724.66015625,
+        "gt100": 23,
+        "gt10000": 1
+      },
+      "rows_where_global_clip_is_certain": 99
+    },
+    "continue600": {
+      "all": {
+        "n": 10,
+        "median": 72.70269775390625,
+        "mean": 5258.637140786648,
+        "max": 25731.98828125,
+        "gt100": 4,
+        "gt10000": 2
+      },
+      "last20": {
+        "n": 10,
+        "median": 72.70269775390625,
+        "mean": 5258.637140786648,
+        "max": 25731.98828125,
+        "gt100": 4,
+        "gt10000": 2
+      },
+      "maximum_gradient_scalar": {
+        "n": 10,
+        "median": 6789.881561279297,
+        "mean": 7781341.571582603,
+        "max": 52783172.0,
+        "gt100": 9,
+        "gt10000": 5
+      },
+      "rows_where_global_clip_is_certain": 10
+    },
+    "largest_spikes": [
+      {
+        "update": 104,
+        "episode": [
+          "202611040010",
+          "202611040005",
+          "202611030002",
+          "202611040005"
+        ],
+        "starts": [
+          25,
+          45,
+          20,
+          52
+        ],
+        "loss": 25731.98828125,
+        "max_gradient": 24633586.0
+      },
+      {
+        "update": 105,
+        "episode": [
+          "202611040001",
+          "202611040001",
+          "202611040010",
+          "202611040005"
+        ],
+        "starts": [
+          2,
+          3,
+          53,
+          25
+        ],
+        "loss": 25300.458984375,
+        "max_gradient": 52783172.0
+      },
+      {
+        "update": 107,
+        "episode": [
+          "202611040020",
+          "202611040005",
+          "202611040002",
+          "202611040020"
+        ],
+        "starts": [
+          23,
+          7,
+          6,
+          21
+        ],
+        "loss": 1168.3709716796875,
+        "max_gradient": 28181.431640625
+      }
+    ]
+  },
+  "QAT": {
+    "updates": 173,
+    "window_key_example": "[{'episode_id': '202611040003', 'start': 11, 'public_shard_sha256': '551393cfbfb58453fbcbb9bea3ca5f1891b3eee8b3f68823126a80be7cd60a13'}, {'episode_id': '202611040002', 'start': 27, 'public_shard_sha256': 'fea4da2d7c3c19738d81420b2728fc7c63c19239cb3fd9e7d7466e85eb43defd'}, {'episode_id': '202611040010', 'start': 49, 'public_shard_sha256': '194d7b30f25323c2ccbdeb01687fdfba77d2fcc740fcbb21392eb8bc9d00af8e'}, {'episode_id': '202611040005', 'start': 49, 'public_shard_sha256': '2c9df34690088e9e3fa60ba5b3b06d6c3bd7d444d4152b9763c4ca8b60b9ec79'}]",
+    "1": {
+      "records": 58,
+      "unique_batches": 58,
+      "repeat_max": 1
+    },
+    "5": {
+      "records": 58,
+      "unique_batches": 58,
+      "repeat_max": 1
+    },
+    "10": {
+      "records": 57,
+      "unique_batches": 57,
+      "repeat_max": 1
+    }
+  },
+  "interpretation": {
+    "snapshot": "2026-11-04 01:48 Asia/Shanghai",
+    "protocol_diff_base_vs_continue_M0_H1": [
+      "target_phase_updates 100 -> 200"
+    ],
+    "learning_rates_unchanged": {
+      "vision": 1e-05,
+      "other": 0.0001
+    },
+    "motion_loss_definition": "Mean squared 2D reprojection distance / (1 pixel)^2 over supported views; plain square loss, weight1",
+    "largest_M0_H1_projected_RMS_px": 2291.3146881212106,
+    "clip_max_global_norm": 10.0,
+    "clip_scale_upper_bound_at_H1_196": 2.9512129834785714e-09,
+    "gradient_recording": "Per-module max absolute gradient is before global clipping; no claim that optimizer applied an unbounded update",
+    "verified": "Large loss and gradient spikes in imagined-motion training; logged geometry and physical QA all true at largest H1 spike; current visual loss remains1.807",
+    "unresolved": [
+      "Exact first failing state within image-to-geometry-to-physics-to-projection pipeline",
+      "Whether outlier is numerical transition, contact mode sensitivity, or weak-reference mismatch",
+      "Fixed-window pre/post-checkpoint prediction degradation; no frozen validation curve available"
+    ],
+    "QAT": "Frozen300 M0 teacher; recipe weights actually change; every selected H has distinct batch tuples; no evidence of repeated-batch logging masquerading as progress",
+    "next_step": "Replay identified training windows on frozen checkpoints, log each state/depth/force and pre/post-clip contribution; then bounded matched training-recipe comparison without changing architecture or suppressing recorded failures",
+    "mutations": "No running training/evaluation, architecture, checkpoints or loss recipe changed by this audit"
+  }
+}

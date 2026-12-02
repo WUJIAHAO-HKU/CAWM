@@ -1,0 +1,70 @@
+{
+  "epoch": 1793688650.064457,
+  "user_instruction": "Repairnewcostfarapproachsideeffect; gatebybothfingerproximityandlift; fullarchitectureunchanged",
+  "phase": "owned_development_stopped_gpu_available_for_repair",
+  "owner_pid": 37859,
+  "worker_pid": 37917,
+  "old_owner_process": {
+    "cmd": "/opt/data/private/qawm_assembly/envs/isaac-glibc235/bin/python -u /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/fixed10_native_evaluation_owner_public_stop_v128.py ",
+    "state": "S",
+    "start_ticks": "20688432"
+  },
+  "old_worker_process": {
+    "cmd": "/opt/data/private/qawm_assembly/envs/isaac-glibc235/bin/python -u /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-transport-budget-v140/run_diagnostic_native.py --plan /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-transport-budget-v140-development-H10/plan.json --output /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-transport-budget-v140-development-H10/seed2026112101 --seed 2026112101 --execute ",
+    "state": "R",
+    "start_ticks": "20688498"
+  },
+  "latest_public_monitor": {
+    "control": 43,
+    "valid": true,
+    "eligible": false,
+    "trigger": false,
+    "input": "Same-frame dualRGB, optical calibration, declared support/CAD and robot telemetry only",
+    "private_diagnostics_or_policy_prediction_used": false,
+    "estimated_object_position_m": [
+      0.003837629497179434,
+      -7.754687102564271e-07,
+      0.00035582517494218074
+    ],
+    "RGB_target_position_m": [
+      0.0039874987071145136,
+      -1.0850011431856135e-07,
+      0.0003552771074231714
+    ],
+    "estimated_xy_error_m": 0.00014987069404547696,
+    "estimated_bottom_gap_m": -3.850287268444511e-07,
+    "conservative_tool_clearance_m": 2.1331870270986775e-05,
+    "peak_observed_public_lift_m": 0.0,
+    "consecutive_public_confirmations": 0,
+    "RGB_fit": {
+      "measured": true,
+      "box_RMS_px": 0.6229272286471408,
+      "triangulation": {
+        "ray_angle_deg": 55.50215718624528,
+        "ray_condition": 4.612282410239572
+      }
+    },
+    "monitor_ms": 38.65131101338193
+  },
+  "old_plan": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-transport-budget-v140-development-H10/plan.json",
+  "all_raw_recordings_retained": true,
+  "independent_tests_untouched": true,
+  "A100_training_untouched": true,
+  "actual_status": {
+    "scope": "fixed10_paired_development",
+    "phase": "full_learned_policy_running",
+    "PID": 37917,
+    "SDK_started": true,
+    "executed_controls": 43,
+    "formal_SR": null,
+    "formal_qualification": false,
+    "optimizer_updates": 0,
+    "plan_sha256": "a097756b59032f9de0d98b1ce152a0fccb7b5bf099b45b8e088e8cfdd44ffd58",
+    "episode_seed": 2026112101,
+    "updated_epoch": 1793688615.346701,
+    "SDK_start_requested": true,
+    "started_policy_call": 43,
+    "policy_call_started_epoch": 1793688615.3466933,
+    "started_control": 43
+  }
+}

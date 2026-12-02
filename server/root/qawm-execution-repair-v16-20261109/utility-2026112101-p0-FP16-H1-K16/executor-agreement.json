@@ -1,0 +1,1240 @@
+{
+  "phase": "accepted",
+  "reference_wall_s": 48.32431824877858,
+  "reference_workspace_released_before_accelerated": true,
+  "reference_memory_before_release": {
+    "allocated": 18664448,
+    "reserved": 56623104
+  },
+  "memory_after_reference_release": {
+    "allocated": 18573312,
+    "reserved": 31457280
+  },
+  "accelerated_wall_s": 48.29243032447994,
+  "max_action_difference": 0.0,
+  "candidate_and_mean_feasibility_equal": true,
+  "reference_error": null,
+  "accelerated_error": null,
+  "reference_record": {
+    "optimizer": "MPPI",
+    "budget": {
+      "horizon": 1,
+      "candidates": 16,
+      "iterations": 1,
+      "noise_std": 0.35,
+      "temperature": 1.0,
+      "discount": 0.99,
+      "profile": "FP16"
+    },
+    "mode": "hybrid",
+    "iterations": [
+      {
+        "iteration": 0,
+        "proposals": [
+          [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          [
+            [
+              0.2950626313686371,
+              -0.15490861237049103,
+              -0.15695106983184814,
+              -0.09259945899248123,
+              -0.29928743839263916
+            ]
+          ],
+          [
+            [
+              0.2059534788131714,
+              -0.142459437251091,
+              0.567671537399292,
+              0.11272209137678146,
+              0.03549019619822502
+            ]
+          ],
+          [
+            [
+              -0.3525469899177551,
+              -0.28403717279434204,
+              -0.02059195749461651,
+              -0.15220856666564941,
+              0.07563792169094086
+            ]
+          ],
+          [
+            [
+              -0.07532186806201935,
+              0.22726911306381226,
+              -0.876284122467041,
+              -0.15159231424331665,
+              -0.5173560380935669
+            ]
+          ],
+          [
+            [
+              0.004738256800919771,
+              -0.25298231840133667,
+              -0.14316967129707336,
+              -0.377187579870224,
+              0.30111241340637207
+            ]
+          ],
+          [
+            [
+              0.05684404820203781,
+              -0.15433751046657562,
+              -0.20550163090229034,
+              0.5627567172050476,
+              0.08959919959306717
+            ]
+          ],
+          [
+            [
+              0.507957398891449,
+              0.2814638912677765,
+              0.31368935108184814,
+              -0.0875009074807167,
+              -0.06528359651565552
+            ]
+          ],
+          [
+            [
+              -0.47555357217788696,
+              -0.5110766291618347,
+              -0.4202137291431427,
+              0.3648504614830017,
+              0.5570376515388489
+            ]
+          ],
+          [
+            [
+              -0.07755394279956818,
+              0.6033605337142944,
+              -0.2449456751346588,
+              -0.11595635116100311,
+              -0.3523259460926056
+            ]
+          ],
+          [
+            [
+              -0.397556871175766,
+              0.359003484249115,
+              0.02828037180006504,
+              -0.015265606343746185,
+              0.5275161862373352
+            ]
+          ],
+          [
+            [
+              0.34872058033943176,
+              -0.6283681988716125,
+              0.5264990329742432,
+              0.030262799933552742,
+              0.042540621012449265
+            ]
+          ],
+          [
+            [
+              -0.20667311549186707,
+              0.058572761714458466,
+              0.5404199957847595,
+              -0.13067688047885895,
+              0.5066608190536499
+            ]
+          ],
+          [
+            [
+              -0.031548406928777695,
+              0.4634231626987457,
+              -0.27818700671195984,
+              0.08542070537805557,
+              -0.4360581636428833
+            ]
+          ],
+          [
+            [
+              -0.659392774105072,
+              -0.5054376125335693,
+              -0.419093519449234,
+              0.12711721658706665,
+              0.48068442940711975
+            ]
+          ],
+          [
+            [
+              -0.17812125384807587,
+              0.5794252753257751,
+              0.3331882357597351,
+              0.7367565035820007,
+              0.11974973231554031
+            ]
+          ]
+        ],
+        "scores": [
+          -11.081557273864746,
+          -11.071352005004883,
+          -11.118422508239746,
+          -11.079812049865723,
+          -11.023303985595703,
+          -11.072205543518066,
+          -11.068071365356445,
+          -11.101822853088379,
+          -11.052827835083008,
+          -11.065876007080078,
+          -11.083711624145508,
+          -11.114606857299805,
+          -11.116019248962402,
+          -11.064053535461426,
+          -11.053820610046387,
+          -11.103266716003418
+        ],
+        "feasible": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "feasible_count": 16,
+        "weights": [
+          0.034446269273757935,
+          0.051432572305202484,
+          0.00809547770768404,
+          0.03689052164554596,
+          0.3395548164844513,
+          0.04973674938082695,
+          0.05850649252533913,
+          0.015539000742137432,
+          0.1064755767583847,
+          0.06377576291561127,
+          0.03165120258927345,
+          0.00940448883920908,
+          0.00889694131910801,
+          0.06850873678922653,
+          0.10240324586629868,
+          0.01468221377581358
+        ],
+        "updated_nominal_sequence": [
+          [
+            -0.14930765330791473,
+            0.01886727660894394,
+            -0.422844797372818,
+            0.011643879115581512,
+            -0.08922875672578812
+          ]
+        ],
+        "search_bank": 0
+      }
+    ],
+    "analytic_task_controller": false,
+    "best_sample_substitution": false,
+    "importance_correction": "matching stationary AR1 Gaussian reference likelihood ratio",
+    "bounded_sampling": "projected Gaussian perturbations",
+    "qualification_scope": "frozen_current_independent_evaluation_v199",
+    "proposal_distribution": {
+      "temporal_correlation": 0.8,
+      "marginal_noise_std_source": "unchanged MPPI budget",
+      "covariance": "sigma^2*rho^abs(t-s), independent control dimensions",
+      "full_rank": true,
+      "importance_correction": "matching stationary AR1 Gaussian reference likelihood ratio",
+      "action_bounds": "same projected-Gaussian approximation as the baseline",
+      "task_directions_or_action_scripts": false,
+      "NN_or_physical_modules_removed": false,
+      "source_sha256": "813544c6a7f6dc013656284e9c1ebdbb8afee5757882def8c6a96b79c3073c74",
+      "development_only": true
+    },
+    "returned_sequence": [
+      [
+        -0.14930765330791473,
+        0.01886727660894394,
+        -0.422844797372818,
+        0.011643879115581512,
+        -0.08922875672578812
+      ]
+    ],
+    "returned_score": -11.05423355102539,
+    "returned_feasible": true,
+    "returned_mean_re_evaluated": true,
+    "horizon": 1,
+    "candidates": 16,
+    "iterations_count": 1,
+    "outcome": "plan_ready",
+    "first_action": [
+      -0.14930765330791473,
+      0.01886727660894394,
+      -0.422844797372818,
+      0.011643879115581512,
+      -0.08922875672578812
+    ],
+    "bounded_search_restart": {
+      "maximum_restarts": 1,
+      "trigger": "no_feasible_candidates",
+      "restart": "clear optimizer warm sequence; retain the caller RNG state and draw a fresh AR1 catalogue",
+      "same_complete_model_and_constraints": true,
+      "task_action_template": false,
+      "forced_hold_or_action_fallback": false,
+      "actual_extra_candidate_and_rollout_work_recorded": true,
+      "development_only": true,
+      "source_sha256": "91a4cd2b61be081c0f4acd6ab29084b59a2c752371cd3e02780dd99a8cfce7c4",
+      "banks": [
+        {
+          "record": {
+            "optimizer": "MPPI",
+            "budget": {
+              "horizon": 1,
+              "candidates": 16,
+              "iterations": 1,
+              "noise_std": 0.35,
+              "temperature": 1.0,
+              "discount": 0.99,
+              "profile": "FP16"
+            },
+            "mode": "hybrid",
+            "iterations": [
+              {
+                "iteration": 0,
+                "proposals": [
+                  [
+                    [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  [
+                    [
+                      0.2950626313686371,
+                      -0.15490861237049103,
+                      -0.15695106983184814,
+                      -0.09259945899248123,
+                      -0.29928743839263916
+                    ]
+                  ],
+                  [
+                    [
+                      0.2059534788131714,
+                      -0.142459437251091,
+                      0.567671537399292,
+                      0.11272209137678146,
+                      0.03549019619822502
+                    ]
+                  ],
+                  [
+                    [
+                      -0.3525469899177551,
+                      -0.28403717279434204,
+                      -0.02059195749461651,
+                      -0.15220856666564941,
+                      0.07563792169094086
+                    ]
+                  ],
+                  [
+                    [
+                      -0.07532186806201935,
+                      0.22726911306381226,
+                      -0.876284122467041,
+                      -0.15159231424331665,
+                      -0.5173560380935669
+                    ]
+                  ],
+                  [
+                    [
+                      0.004738256800919771,
+                      -0.25298231840133667,
+                      -0.14316967129707336,
+                      -0.377187579870224,
+                      0.30111241340637207
+                    ]
+                  ],
+                  [
+                    [
+                      0.05684404820203781,
+                      -0.15433751046657562,
+                      -0.20550163090229034,
+                      0.5627567172050476,
+                      0.08959919959306717
+                    ]
+                  ],
+                  [
+                    [
+                      0.507957398891449,
+                      0.2814638912677765,
+                      0.31368935108184814,
+                      -0.0875009074807167,
+                      -0.06528359651565552
+                    ]
+                  ],
+                  [
+                    [
+                      -0.47555357217788696,
+                      -0.5110766291618347,
+                      -0.4202137291431427,
+                      0.3648504614830017,
+                      0.5570376515388489
+                    ]
+                  ],
+                  [
+                    [
+                      -0.07755394279956818,
+                      0.6033605337142944,
+                      -0.2449456751346588,
+                      -0.11595635116100311,
+                      -0.3523259460926056
+                    ]
+                  ],
+                  [
+                    [
+                      -0.397556871175766,
+                      0.359003484249115,
+                      0.02828037180006504,
+                      -0.015265606343746185,
+                      0.5275161862373352
+                    ]
+                  ],
+                  [
+                    [
+                      0.34872058033943176,
+                      -0.6283681988716125,
+                      0.5264990329742432,
+                      0.030262799933552742,
+                      0.042540621012449265
+                    ]
+                  ],
+                  [
+                    [
+                      -0.20667311549186707,
+                      0.058572761714458466,
+                      0.5404199957847595,
+                      -0.13067688047885895,
+                      0.5066608190536499
+                    ]
+                  ],
+                  [
+                    [
+                      -0.031548406928777695,
+                      0.4634231626987457,
+                      -0.27818700671195984,
+                      0.08542070537805557,
+                      -0.4360581636428833
+                    ]
+                  ],
+                  [
+                    [
+                      -0.659392774105072,
+                      -0.5054376125335693,
+                      -0.419093519449234,
+                      0.12711721658706665,
+                      0.48068442940711975
+                    ]
+                  ],
+                  [
+                    [
+                      -0.17812125384807587,
+                      0.5794252753257751,
+                      0.3331882357597351,
+                      0.7367565035820007,
+                      0.11974973231554031
+                    ]
+                  ]
+                ],
+                "scores": [
+                  -11.081557273864746,
+                  -11.071352005004883,
+                  -11.118422508239746,
+                  -11.079812049865723,
+                  -11.023303985595703,
+                  -11.072205543518066,
+                  -11.068071365356445,
+                  -11.101822853088379,
+                  -11.052827835083008,
+                  -11.065876007080078,
+                  -11.083711624145508,
+                  -11.114606857299805,
+                  -11.116019248962402,
+                  -11.064053535461426,
+                  -11.053820610046387,
+                  -11.103266716003418
+                ],
+                "feasible": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "feasible_count": 16,
+                "weights": [
+                  0.034446269273757935,
+                  0.051432572305202484,
+                  0.00809547770768404,
+                  0.03689052164554596,
+                  0.3395548164844513,
+                  0.04973674938082695,
+                  0.05850649252533913,
+                  0.015539000742137432,
+                  0.1064755767583847,
+                  0.06377576291561127,
+                  0.03165120258927345,
+                  0.00940448883920908,
+                  0.00889694131910801,
+                  0.06850873678922653,
+                  0.10240324586629868,
+                  0.01468221377581358
+                ],
+                "updated_nominal_sequence": [
+                  [
+                    -0.14930765330791473,
+                    0.01886727660894394,
+                    -0.422844797372818,
+                    0.011643879115581512,
+                    -0.08922875672578812
+                  ]
+                ]
+              }
+            ],
+            "analytic_task_controller": false,
+            "best_sample_substitution": false,
+            "importance_correction": "matching stationary AR1 Gaussian reference likelihood ratio",
+            "bounded_sampling": "projected Gaussian perturbations",
+            "qualification_scope": "frozen_current_independent_evaluation_v199",
+            "proposal_distribution": {
+              "temporal_correlation": 0.8,
+              "marginal_noise_std_source": "unchanged MPPI budget",
+              "covariance": "sigma^2*rho^abs(t-s), independent control dimensions",
+              "full_rank": true,
+              "importance_correction": "matching stationary AR1 Gaussian reference likelihood ratio",
+              "action_bounds": "same projected-Gaussian approximation as the baseline",
+              "task_directions_or_action_scripts": false,
+              "NN_or_physical_modules_removed": false,
+              "source_sha256": "813544c6a7f6dc013656284e9c1ebdbb8afee5757882def8c6a96b79c3073c74",
+              "development_only": true
+            },
+            "returned_sequence": [
+              [
+                -0.14930765330791473,
+                0.01886727660894394,
+                -0.422844797372818,
+                0.011643879115581512,
+                -0.08922875672578812
+              ]
+            ],
+            "returned_score": -11.05423355102539,
+            "returned_feasible": true,
+            "returned_mean_re_evaluated": true,
+            "horizon": 1,
+            "candidates": 16,
+            "iterations_count": 1,
+            "outcome": "plan_ready",
+            "first_action": [
+              -0.14930765330791473,
+              0.01886727660894394,
+              -0.422844797372818,
+              0.011643879115581512,
+              -0.08922875672578812
+            ]
+          },
+          "work": {
+            "model_imagine_calls": 2,
+            "trajectory_sequences_requested": 17,
+            "predicted_controls_requested": 17
+          },
+          "wall_s": 48.32358268648386
+        }
+      ],
+      "restarts_used": 0,
+      "actual_candidate_sequences": 16,
+      "work": {
+        "model_imagine_calls": 2,
+        "trajectory_sequences_requested": 17,
+        "predicted_controls_requested": 17
+      },
+      "configured_budget_per_bank": {
+        "horizon": 1,
+        "candidates": 16,
+        "iterations": 1,
+        "noise_std": 0.35,
+        "temperature": 1.0,
+        "discount": 0.99,
+        "profile": "FP16"
+      },
+      "returned_action_requires_original_full_model_validation": true
+    },
+    "planning_IO_resilience": {
+      "schema": "qawm-transactional-planning-IO-v146",
+      "maximum_retries": 2,
+      "transient_errno": [
+        5,
+        16,
+        110,
+        116
+      ],
+      "source_sha256": "e92cd5e0c069ff590accc7c03e746ede02d5a3b8162ce87aee5c55168e785096",
+      "journal_path": "/tmp/qawm-planning-io-journals/planning-io-39482.jsonl",
+      "restore_rng_and_warm_sequence": true,
+      "task_actions_overridden": false,
+      "physical_validity_and_success_rules_unchanged": true,
+      "all_failed_work_in_action_wall_time": true,
+      "retries_used": 0,
+      "attempts": [
+        {
+          "attempt": 0,
+          "success": true,
+          "requested_work": {
+            "imagine_calls_requested": 2,
+            "sequences_requested": 17,
+            "controls_requested": 17
+          },
+          "wall_s": 48.323953257873654
+        }
+      ],
+      "total_requested_work": {
+        "imagine_calls_requested": 2,
+        "sequences_requested": 17,
+        "controls_requested": 17
+      }
+    }
+  },
+  "accelerated_record": {
+    "optimizer": "MPPI",
+    "budget": {
+      "horizon": 1,
+      "candidates": 16,
+      "iterations": 1,
+      "noise_std": 0.35,
+      "temperature": 1.0,
+      "discount": 0.99,
+      "profile": "FP16"
+    },
+    "mode": "hybrid",
+    "iterations": [
+      {
+        "iteration": 0,
+        "proposals": [
+          [
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          [
+            [
+              0.2950626313686371,
+              -0.15490861237049103,
+              -0.15695106983184814,
+              -0.09259945899248123,
+              -0.29928743839263916
+            ]
+          ],
+          [
+            [
+              0.2059534788131714,
+              -0.142459437251091,
+              0.567671537399292,
+              0.11272209137678146,
+              0.03549019619822502
+            ]
+          ],
+          [
+            [
+              -0.3525469899177551,
+              -0.28403717279434204,
+              -0.02059195749461651,
+              -0.15220856666564941,
+              0.07563792169094086
+            ]
+          ],
+          [
+            [
+              -0.07532186806201935,
+              0.22726911306381226,
+              -0.876284122467041,
+              -0.15159231424331665,
+              -0.5173560380935669
+            ]
+          ],
+          [
+            [
+              0.004738256800919771,
+              -0.25298231840133667,
+              -0.14316967129707336,
+              -0.377187579870224,
+              0.30111241340637207
+            ]
+          ],
+          [
+            [
+              0.05684404820203781,
+              -0.15433751046657562,
+              -0.20550163090229034,
+              0.5627567172050476,
+              0.08959919959306717
+            ]
+          ],
+          [
+            [
+              0.507957398891449,
+              0.2814638912677765,
+              0.31368935108184814,
+              -0.0875009074807167,
+              -0.06528359651565552
+            ]
+          ],
+          [
+            [
+              -0.47555357217788696,
+              -0.5110766291618347,
+              -0.4202137291431427,
+              0.3648504614830017,
+              0.5570376515388489
+            ]
+          ],
+          [
+            [
+              -0.07755394279956818,
+              0.6033605337142944,
+              -0.2449456751346588,
+              -0.11595635116100311,
+              -0.3523259460926056
+            ]
+          ],
+          [
+            [
+              -0.397556871175766,
+              0.359003484249115,
+              0.02828037180006504,
+              -0.015265606343746185,
+              0.5275161862373352
+            ]
+          ],
+          [
+            [
+              0.34872058033943176,
+              -0.6283681988716125,
+              0.5264990329742432,
+              0.030262799933552742,
+              0.042540621012449265
+            ]
+          ],
+          [
+            [
+              -0.20667311549186707,
+              0.058572761714458466,
+              0.5404199957847595,
+              -0.13067688047885895,
+              0.5066608190536499
+            ]
+          ],
+          [
+            [
+              -0.031548406928777695,
+              0.4634231626987457,
+              -0.27818700671195984,
+              0.08542070537805557,
+              -0.4360581636428833
+            ]
+          ],
+          [
+            [
+              -0.659392774105072,
+              -0.5054376125335693,
+              -0.419093519449234,
+              0.12711721658706665,
+              0.48068442940711975
+            ]
+          ],
+          [
+            [
+              -0.17812125384807587,
+              0.5794252753257751,
+              0.3331882357597351,
+              0.7367565035820007,
+              0.11974973231554031
+            ]
+          ]
+        ],
+        "scores": [
+          -11.081557273864746,
+          -11.071352005004883,
+          -11.118422508239746,
+          -11.079812049865723,
+          -11.023303985595703,
+          -11.072205543518066,
+          -11.068071365356445,
+          -11.101822853088379,
+          -11.052827835083008,
+          -11.065876007080078,
+          -11.083711624145508,
+          -11.114606857299805,
+          -11.116019248962402,
+          -11.064053535461426,
+          -11.053820610046387,
+          -11.103266716003418
+        ],
+        "feasible": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "feasible_count": 16,
+        "weights": [
+          0.034446269273757935,
+          0.051432572305202484,
+          0.00809547770768404,
+          0.03689052164554596,
+          0.3395548164844513,
+          0.04973674938082695,
+          0.05850649252533913,
+          0.015539000742137432,
+          0.1064755767583847,
+          0.06377576291561127,
+          0.03165120258927345,
+          0.00940448883920908,
+          0.00889694131910801,
+          0.06850873678922653,
+          0.10240324586629868,
+          0.01468221377581358
+        ],
+        "updated_nominal_sequence": [
+          [
+            -0.14930765330791473,
+            0.01886727660894394,
+            -0.422844797372818,
+            0.011643879115581512,
+            -0.08922875672578812
+          ]
+        ],
+        "search_bank": 0
+      }
+    ],
+    "analytic_task_controller": false,
+    "best_sample_substitution": false,
+    "importance_correction": "matching stationary AR1 Gaussian reference likelihood ratio",
+    "bounded_sampling": "projected Gaussian perturbations",
+    "qualification_scope": "frozen_current_independent_evaluation_v199",
+    "proposal_distribution": {
+      "temporal_correlation": 0.8,
+      "marginal_noise_std_source": "unchanged MPPI budget",
+      "covariance": "sigma^2*rho^abs(t-s), independent control dimensions",
+      "full_rank": true,
+      "importance_correction": "matching stationary AR1 Gaussian reference likelihood ratio",
+      "action_bounds": "same projected-Gaussian approximation as the baseline",
+      "task_directions_or_action_scripts": false,
+      "NN_or_physical_modules_removed": false,
+      "source_sha256": "813544c6a7f6dc013656284e9c1ebdbb8afee5757882def8c6a96b79c3073c74",
+      "development_only": true
+    },
+    "returned_sequence": [
+      [
+        -0.14930765330791473,
+        0.01886727660894394,
+        -0.422844797372818,
+        0.011643879115581512,
+        -0.08922875672578812
+      ]
+    ],
+    "returned_score": -11.05423355102539,
+    "returned_feasible": true,
+    "returned_mean_re_evaluated": true,
+    "horizon": 1,
+    "candidates": 16,
+    "iterations_count": 1,
+    "outcome": "plan_ready",
+    "first_action": [
+      -0.14930765330791473,
+      0.01886727660894394,
+      -0.422844797372818,
+      0.011643879115581512,
+      -0.08922875672578812
+    ],
+    "bounded_search_restart": {
+      "maximum_restarts": 1,
+      "trigger": "no_feasible_candidates",
+      "restart": "clear optimizer warm sequence; retain the caller RNG state and draw a fresh AR1 catalogue",
+      "same_complete_model_and_constraints": true,
+      "task_action_template": false,
+      "forced_hold_or_action_fallback": false,
+      "actual_extra_candidate_and_rollout_work_recorded": true,
+      "development_only": true,
+      "source_sha256": "91a4cd2b61be081c0f4acd6ab29084b59a2c752371cd3e02780dd99a8cfce7c4",
+      "banks": [
+        {
+          "record": {
+            "optimizer": "MPPI",
+            "budget": {
+              "horizon": 1,
+              "candidates": 16,
+              "iterations": 1,
+              "noise_std": 0.35,
+              "temperature": 1.0,
+              "discount": 0.99,
+              "profile": "FP16"
+            },
+            "mode": "hybrid",
+            "iterations": [
+              {
+                "iteration": 0,
+                "proposals": [
+                  [
+                    [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  ],
+                  [
+                    [
+                      0.2950626313686371,
+                      -0.15490861237049103,
+                      -0.15695106983184814,
+                      -0.09259945899248123,
+                      -0.29928743839263916
+                    ]
+                  ],
+                  [
+                    [
+                      0.2059534788131714,
+                      -0.142459437251091,
+                      0.567671537399292,
+                      0.11272209137678146,
+                      0.03549019619822502
+                    ]
+                  ],
+                  [
+                    [
+                      -0.3525469899177551,
+                      -0.28403717279434204,
+                      -0.02059195749461651,
+                      -0.15220856666564941,
+                      0.07563792169094086
+                    ]
+                  ],
+                  [
+                    [
+                      -0.07532186806201935,
+                      0.22726911306381226,
+                      -0.876284122467041,
+                      -0.15159231424331665,
+                      -0.5173560380935669
+                    ]
+                  ],
+                  [
+                    [
+                      0.004738256800919771,
+                      -0.25298231840133667,
+                      -0.14316967129707336,
+                      -0.377187579870224,
+                      0.30111241340637207
+                    ]
+                  ],
+                  [
+                    [
+                      0.05684404820203781,
+                      -0.15433751046657562,
+                      -0.20550163090229034,
+                      0.5627567172050476,
+                      0.08959919959306717
+                    ]
+                  ],
+                  [
+                    [
+                      0.507957398891449,
+                      0.2814638912677765,
+                      0.31368935108184814,
+                      -0.0875009074807167,
+                      -0.06528359651565552
+                    ]
+                  ],
+                  [
+                    [
+                      -0.47555357217788696,
+                      -0.5110766291618347,
+                      -0.4202137291431427,
+                      0.3648504614830017,
+                      0.5570376515388489
+                    ]
+                  ],
+                  [
+                    [
+                      -0.07755394279956818,
+                      0.6033605337142944,
+                      -0.2449456751346588,
+                      -0.11595635116100311,
+                      -0.3523259460926056
+                    ]
+                  ],
+                  [
+                    [
+                      -0.397556871175766,
+                      0.359003484249115,
+                      0.02828037180006504,
+                      -0.015265606343746185,
+                      0.5275161862373352
+                    ]
+                  ],
+                  [
+                    [
+                      0.34872058033943176,
+                      -0.6283681988716125,
+                      0.5264990329742432,
+                      0.030262799933552742,
+                      0.042540621012449265
+                    ]
+                  ],
+                  [
+                    [
+                      -0.20667311549186707,
+                      0.058572761714458466,
+                      0.5404199957847595,
+                      -0.13067688047885895,
+                      0.5066608190536499
+                    ]
+                  ],
+                  [
+                    [
+                      -0.031548406928777695,
+                      0.4634231626987457,
+                      -0.27818700671195984,
+                      0.08542070537805557,
+                      -0.4360581636428833
+                    ]
+                  ],
+                  [
+                    [
+                      -0.659392774105072,
+                      -0.5054376125335693,
+                      -0.419093519449234,
+                      0.12711721658706665,
+                      0.48068442940711975
+                    ]
+                  ],
+                  [
+                    [
+                      -0.17812125384807587,
+                      0.5794252753257751,
+                      0.3331882357597351,
+                      0.7367565035820007,
+                      0.11974973231554031
+                    ]
+                  ]
+                ],
+                "scores": [
+                  -11.081557273864746,
+                  -11.071352005004883,
+                  -11.118422508239746,
+                  -11.079812049865723,
+                  -11.023303985595703,
+                  -11.072205543518066,
+                  -11.068071365356445,
+                  -11.101822853088379,
+                  -11.052827835083008,
+                  -11.065876007080078,
+                  -11.083711624145508,
+                  -11.114606857299805,
+                  -11.116019248962402,
+                  -11.064053535461426,
+                  -11.053820610046387,
+                  -11.103266716003418
+                ],
+                "feasible": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true
+                ],
+                "feasible_count": 16,
+                "weights": [
+                  0.034446269273757935,
+                  0.051432572305202484,
+                  0.00809547770768404,
+                  0.03689052164554596,
+                  0.3395548164844513,
+                  0.04973674938082695,
+                  0.05850649252533913,
+                  0.015539000742137432,
+                  0.1064755767583847,
+                  0.06377576291561127,
+                  0.03165120258927345,
+                  0.00940448883920908,
+                  0.00889694131910801,
+                  0.06850873678922653,
+                  0.10240324586629868,
+                  0.01468221377581358
+                ],
+                "updated_nominal_sequence": [
+                  [
+                    -0.14930765330791473,
+                    0.01886727660894394,
+                    -0.422844797372818,
+                    0.011643879115581512,
+                    -0.08922875672578812
+                  ]
+                ]
+              }
+            ],
+            "analytic_task_controller": false,
+            "best_sample_substitution": false,
+            "importance_correction": "matching stationary AR1 Gaussian reference likelihood ratio",
+            "bounded_sampling": "projected Gaussian perturbations",
+            "qualification_scope": "frozen_current_independent_evaluation_v199",
+            "proposal_distribution": {
+              "temporal_correlation": 0.8,
+              "marginal_noise_std_source": "unchanged MPPI budget",
+              "covariance": "sigma^2*rho^abs(t-s), independent control dimensions",
+              "full_rank": true,
+              "importance_correction": "matching stationary AR1 Gaussian reference likelihood ratio",
+              "action_bounds": "same projected-Gaussian approximation as the baseline",
+              "task_directions_or_action_scripts": false,
+              "NN_or_physical_modules_removed": false,
+              "source_sha256": "813544c6a7f6dc013656284e9c1ebdbb8afee5757882def8c6a96b79c3073c74",
+              "development_only": true
+            },
+            "returned_sequence": [
+              [
+                -0.14930765330791473,
+                0.01886727660894394,
+                -0.422844797372818,
+                0.011643879115581512,
+                -0.08922875672578812
+              ]
+            ],
+            "returned_score": -11.05423355102539,
+            "returned_feasible": true,
+            "returned_mean_re_evaluated": true,
+            "horizon": 1,
+            "candidates": 16,
+            "iterations_count": 1,
+            "outcome": "plan_ready",
+            "first_action": [
+              -0.14930765330791473,
+              0.01886727660894394,
+              -0.422844797372818,
+              0.011643879115581512,
+              -0.08922875672578812
+            ]
+          },
+          "work": {
+            "model_imagine_calls": 2,
+            "trajectory_sequences_requested": 17,
+            "predicted_controls_requested": 17
+          },
+          "wall_s": 48.29184703156352
+        }
+      ],
+      "restarts_used": 0,
+      "actual_candidate_sequences": 16,
+      "work": {
+        "model_imagine_calls": 2,
+        "trajectory_sequences_requested": 17,
+        "predicted_controls_requested": 17
+      },
+      "configured_budget_per_bank": {
+        "horizon": 1,
+        "candidates": 16,
+        "iterations": 1,
+        "noise_std": 0.35,
+        "temperature": 1.0,
+        "discount": 0.99,
+        "profile": "FP16"
+      },
+      "returned_action_requires_original_full_model_validation": true
+    },
+    "planning_IO_resilience": {
+      "schema": "qawm-transactional-planning-IO-v146",
+      "maximum_retries": 2,
+      "transient_errno": [
+        5,
+        16,
+        110,
+        116
+      ],
+      "source_sha256": "e92cd5e0c069ff590accc7c03e746ede02d5a3b8162ce87aee5c55168e785096",
+      "journal_path": "/tmp/qawm-planning-io-journals/planning-io-39482.jsonl",
+      "restore_rng_and_warm_sequence": true,
+      "task_actions_overridden": false,
+      "physical_validity_and_success_rules_unchanged": true,
+      "all_failed_work_in_action_wall_time": true,
+      "retries_used": 0,
+      "attempts": [
+        {
+          "attempt": 0,
+          "success": true,
+          "requested_work": {
+            "imagine_calls_requested": 2,
+            "sequences_requested": 17,
+            "controls_requested": 17
+          },
+          "wall_s": 48.292188135907054
+        }
+      ],
+      "total_requested_work": {
+        "imagine_calls_requested": 2,
+        "sequences_requested": 17,
+        "controls_requested": 17
+      }
+    }
+  },
+  "exact_same_belief_generator_and_warm_sequence": true,
+  "executed_actions_during_check": 0,
+  "scope": "Completed teacher first native development planning input; first policy timing includes this calibration",
+  "formal_task_success_claimed": false
+}

@@ -1,0 +1,129 @@
+{
+  "pid": 37744,
+  "phase": "native_full_model_development_started",
+  "epoch": 1793686933.0862622,
+  "publisher_pid": 37856,
+  "native_owner_pid": 37859,
+  "quant_followup_pid": 37857,
+  "video_coordinator_pid": 37862,
+  "active_family": {
+    "schema": "qawm-active-immutable-evaluation-family-control-v93",
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/transport-budget-v140",
+    "package": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-transport-budget-v140",
+      "sha256": "44d7931d1e9a3c6d315f304c71ad7eba351d09b7ad8c071b90aa3c91fefabb7d"
+    },
+    "static_constraint": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/public-stop-v126/CONSTRAINT_CONTRACT.json",
+      "sha256": "8b40625f447136f0c95bf1611a700d48a47475ace138adb32a1d69f52baa1327"
+    },
+    "development_job": "M0-transport-budget-v140-development-H10",
+    "formal_job_names": {
+      "M0": "M0-transport-budget-v140-H10",
+      "A1": "A1-transport-budget-v140-H10",
+      "A2": "A2-transport-budget-v140-H10",
+      "A3": "A3-transport-budget-v140-H10"
+    },
+    "endpoint_metric_contract": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/transport-budget-v140/EVALUATION_ENDPOINT_CONTRACT.json",
+      "sha256": "2f5a09f980147638ae0d451aedefcb7063d9398f3c7a1129596701e29f498166"
+    },
+    "public_completion_contract": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/transport-budget-v140/PUBLIC_COMPLETION_CONTRACT.json",
+      "sha256": "d1f734d1d1a5a23d48e8b8616b3e7330ba3bc6449c8f5b326b4943c25d0a9247"
+    },
+    "primary_xy_tolerance_m": 1e-05,
+    "secondary_xy_tolerance_m": 5e-06,
+    "epoch": 1793686933.0757325
+  },
+  "full_model_checkpoint": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-transport-budget-v140-development-H10/checkpoint.pt",
+    "sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082"
+  },
+  "development_replay": [
+    {
+      "frame": 0,
+      "budget": {
+        "horizon": 3,
+        "candidates": 16,
+        "iterations": 1,
+        "noise_std": 0.35,
+        "temperature": 1.0,
+        "discount": 0.99,
+        "profile": "FP32"
+      },
+      "candidate_bank": {
+        "wall_s": 12.463114853977459,
+        "feasible_count": 16,
+        "sequences": 16,
+        "evaluated_horizon": 3,
+        "cost_max": 2.86879563331604
+      },
+      "returned_sequence": {
+        "wall_s": 19.244336128002033,
+        "feasible_count": 1,
+        "sequences": 1,
+        "evaluated_horizon": 3,
+        "cost_max": 0.009834572672843933
+      },
+      "bank_plus_returned_wall_s": 31.70745098197949
+    },
+    {
+      "frame": 23,
+      "budget": {
+        "horizon": 3,
+        "candidates": 16,
+        "iterations": 1,
+        "noise_std": 0.35,
+        "temperature": 1.0,
+        "discount": 0.99,
+        "profile": "FP32"
+      },
+      "candidate_bank": {
+        "wall_s": 21.21722916798899,
+        "feasible_count": 14,
+        "sequences": 16,
+        "evaluated_horizon": 3,
+        "cost_max": 2.814072847366333
+      },
+      "returned_sequence": {
+        "wall_s": 6.143088537995936,
+        "feasible_count": 1,
+        "sequences": 1,
+        "evaluated_horizon": 3,
+        "cost_max": 0.0
+      },
+      "bank_plus_returned_wall_s": 27.360317705984926
+    },
+    {
+      "frame": 28,
+      "budget": {
+        "horizon": 3,
+        "candidates": 16,
+        "iterations": 1,
+        "noise_std": 0.35,
+        "temperature": 1.0,
+        "discount": 0.99,
+        "profile": "FP32"
+      },
+      "candidate_bank": {
+        "wall_s": 5.05849167300039,
+        "feasible_count": 15,
+        "sequences": 16,
+        "evaluated_horizon": 3,
+        "cost_max": 1.5241619348526
+      },
+      "returned_sequence": {
+        "wall_s": 5.509659565985203,
+        "feasible_count": 1,
+        "sequences": 1,
+        "evaluated_horizon": 3,
+        "cost_max": 0.2833763659000397
+      },
+      "bank_plus_returned_wall_s": 10.568151238985592
+    }
+  ],
+  "actual_success_still_pending": true,
+  "A100_training_untouched": true,
+  "rejected_engines_not_deployed": true
+}

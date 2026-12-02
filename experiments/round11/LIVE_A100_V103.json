@@ -1,0 +1,26 @@
+{
+  "pid": 599400,
+  "formal_SR": null,
+  "actual_optimizer_updates": 0,
+  "training_admitted": false,
+  "engineering_only": true,
+  "rows": [],
+  "phase": "requires_repair",
+  "GPU": "NVIDIA A100-SXM4-80GB",
+  "torch": "2.7.1+cu128",
+  "original_live_QAT_snapshot_sha256": "b7c2852a54fcfe2991f9a0bc96d72236d34206c5728e98f5e5615b57517ff494",
+  "actual_QAT_commits_at_snapshot": 23,
+  "teacher": {
+    "path": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/exports/M0/H10/checkpoint.pt",
+    "sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082"
+  },
+  "live_QAT_worker_unchanged": true,
+  "epoch": 1793657362.267684,
+  "H": 1,
+  "recipe": "ordinary",
+  "profile": "FP16",
+  "mode": "original",
+  "error": "AttributeError(\"'SwitchableFullVisualQAWMContact' object has no attribute '_qat_last_prediction'\")",
+  "traceback": "Traceback (most recent call last):\n  File \"/opt/qawm-contact/round11/full-training-gradient-qualification-v101/qualify_full_training_gradients_v101.py\", line 171, in main\n    results.append(evaluate(models[recipe+'_'+mode],task))\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/qawm-contact/round11/full-training-gradient-qualification-v101/qualify_full_training_gradients_v101.py\", line 120, in evaluate\n    record = operation(model)\n             ^^^^^^^^^^^^^^^^\n  File \"/opt/qawm-contact/round11/full-training-gradient-qualification-v101/qualify_full_training_gradients_v101.py\", line 166, in task\n    return backward_task(model,recipe,profile,chosen,teacher,bundle['prediction'],3,horizon,'cuda:0',.5,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/source-chain-contract-v56/training.py\", line 56, in backward_task\n    prediction=model._qat_last_prediction\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/qawm-contact/envs/train/lib/python3.11/site-packages/torch/nn/modules/module.py\", line 1940, in __getattr__\n    raise AttributeError(\nAttributeError: 'SwitchableFullVisualQAWMContact' object has no attribute '_qat_last_prediction'\n",
+  "log": "Traceback (most recent call last):\n  File \"/opt/qawm-contact/round11/canonical-runtime-v44-multi-model/run_canonical_backend.py\", line 100, in <module>\n    sys.argv=[str(entry),*args];runpy.run_path(str(entry),run_name='__main__')\n                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<frozen runpy>\", line 291, in run_path\n  File \"<frozen runpy>\", line 98, in _run_module_code\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/opt/qawm-contact/round11/full-training-gradient-qualification-v101/qualify_full_training_gradients_v101.py\", line 200, in <module>\n    main()\n  File \"/opt/qawm-contact/round11/full-training-gradient-qualification-v101/qualify_full_training_gradients_v101.py\", line 171, in main\n    results.append(evaluate(models[recipe+'_'+mode],task))\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/qawm-contact/round11/full-training-gradient-qualification-v101/qualify_full_training_gradients_v101.py\", line 120, in evaluate\n    record = operation(model)\n             ^^^^^^^^^^^^^^^^\n  File \"/opt/qawm-contact/round11/full-training-gradient-qualification-v101/qualify_full_training_gradients_v101.py\", line 166, in task\n    return backward_task(model,recipe,profile,chosen,teacher,bundle['prediction'],3,horizon,'cuda:0',.5,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/source-chain-contract-v56/training.py\", line 56, in backward_task\n    prediction=model._qat_last_prediction\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/qawm-contact/envs/train/lib/python3.11/site-packages/torch/nn/modules/module.py\", line 1940, in __getattr__\n    raise AttributeError(\nAttributeError: 'SwitchableFullVisualQAWMContact' object has no attribute '_qat_last_prediction'\n"
+}

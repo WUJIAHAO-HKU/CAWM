@@ -1,0 +1,76 @@
+{
+  "disclosure": "SCRIPTED PHYSICS + ILLUSTRATIVE OVERLAYS; NOT MODEL RESULTS",
+  "unique_RGB_samples": 3465,
+  "capture_Hz": 120,
+  "slow_motion_fps": 30,
+  "realtime_fps": 60,
+  "repeated_frames_added": false,
+  "optical_flow_used": false,
+  "result": {
+    "follow_after_open_um": 0.15608384273946285,
+    "detached": true,
+    "goal_error_um": 0.007671365430980868,
+    "stable_drift_um": 4.348876814219693e-05,
+    "support_gap_um": -5.4075362429902496e-05,
+    "passed": true,
+    "physics_ticks": 34640,
+    "frames": 3465,
+    "simulated_seconds": 28.866666666666667
+  },
+  "files": [
+    {
+      "name": "00_physics_realtime.mp4",
+      "sha256": "0f6c5bd8c65728ea7b1cf367d270fa3bdf0ae940fd9f169b6e38c8ff150b7d26",
+      "bytes": 3011905
+    },
+    {
+      "name": "01_dualRGB_history_contact.mp4",
+      "sha256": "42be05962a20244d34d9476df3c0f503522018120dcf470e3c3f5a5c35331af7",
+      "bytes": 20670262
+    },
+    {
+      "name": "02_candidate_futures.mp4",
+      "sha256": "60064e0aefc8f6a6a4475fb95e7ed833dc52afde2b3dfffc8ae76e842516f243",
+      "bytes": 20301456
+    },
+    {
+      "name": "03_budget_allocation.mp4",
+      "sha256": "3973f0d92a4ae76b22d1c53ad47e00e37d1a757c4a654caa9d55c99e5fe82372",
+      "bytes": 19945752
+    }
+  ],
+  "stage_start_times_s": {
+    "APPROACH": 0.0,
+    "GRASP": 3.716666666666667,
+    "LIFT": 6.775,
+    "TRANSPORT TO TARGET": 7.175000000000001,
+    "LOWER ON TARGET": 9.991666666666667,
+    "OPENING STILL ADHERES": 11.383333333333335,
+    "SUPPORTED RELEASE": 16.175,
+    "WITHDRAW": 23.416666666666668,
+    "STABLE OBSERVATION": 27.875000000000004
+  },
+  "rendering_sources_sha256": {
+    "render_substeps.py": "07aeac431354fcbe6a6c5d2d9ad543b73b3750644ef6def7a214ec48a5fb2c65",
+    "viz_layout.py": "958866c84787756f45673b77d674d431f0c615831b5887e96edaede19a9c8b3a"
+  },
+  "records": [
+    {
+      "name": "physics_ticks.jsonl.gz",
+      "bytes": 21435102,
+      "sha256": "df17c12fdc4ef18128f2c61fcda18e2e76fb5dc4b62e011457e49c01dba4abf6"
+    },
+    {
+      "name": "timeline.jsonl.gz",
+      "bytes": 545255,
+      "sha256": "7c4606e6eb8927c40a553efb2998b0bd43561e92ab612d4fc5c96317871c3100"
+    }
+  ],
+  "capture_sources": {
+    "script_snapshot.py": "e9c60629700c4eac8c44497d161915bc41986aeafa415973207d32d646a2596c",
+    "demo_bridge_snapshot.py": "1d05f6ec59e2278ee35e879e5b476df13a1c20ea975aab755b8ac7c9dc52b317",
+    "release_fixture_snapshot.py": "c2a517c103dbafc8e6ef466931546e626bbf3ff1a70a163b9632d929203a6694"
+  },
+  "original_RGB_directory": "/root/blockdata/qawm-video-v217/dense-fixture-r39/frames",
+  "physics_record_fields": "Every physics step: timestamp, pose, linear/angular velocity, commanded action, adhesive forces, contact/friction force sums and torques, separation, bond events."
+}

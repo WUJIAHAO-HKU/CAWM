@@ -1,0 +1,164 @@
+{
+  "schema": "qawm-native-task2-baseline-audit-v1",
+  "audit_date_local": "2026-10-29",
+  "server_package": "/opt/data/private/qawm_assembly/baseline/checkpoint-packages/completed-baselines-20261025",
+  "scope": "source/metadata inspection plus isolated CPU factory tests; checkpoint payloads not independently rehashed or loaded",
+  "existing_task1_data": {
+    "train_episodes": 4198,
+    "validation_episodes": 525,
+    "RGB": "one wrist RGB96",
+    "selected_state": {
+      "dimension": 14,
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "layout": [
+        "joint_position_7",
+        "estimated_socket_position_m_3",
+        "estimated_socket_quaternion_wxyz_4"
+      ],
+      "units": "joint radians, environment-local world-aligned position metres, unit quaternion wxyz",
+      "excluded": [
+        "exact socket pose",
+        "exact derived goal",
+        "diagnostic geometry",
+        "outcome labels",
+        "sensor raw state"
+      ]
+    },
+    "actions": 6,
+    "success_filter": "old_detector_success == true; complete100-action trajectories retained",
+    "behavior_ancestry": "User intentionally accepted historical collector weights; current policy inputs use effective noisy pose.",
+    "source_terminal_phase": "failed",
+    "source_root": "/opt/data/private/qawm_assembly/Mini/new_data/frozen-qawm-collection-20261021-172810",
+    "new_cube_BC_data": false
+  },
+  "act": {
+    "author_commit": "742c753c0d4a5d87076c8f69e5628c79a8cc5488",
+    "native_source": "/opt/data/private/qawm_assembly/baseline/checkpoint-packages/completed-baselines-20261025/act/source",
+    "task1_result": {
+      "status": "passed",
+      "seed": 0,
+      "epochs": 2000,
+      "steps": 1050000,
+      "best_epoch": 160,
+      "best_validation_loss": 0.314101684951421,
+      "elapsed_seconds": 129507.74859964848,
+      "reload_max_abs_difference": 0.0,
+      "selection": "Validation objective only; final test unused during training",
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "checkpoint_sha256": {
+        "initial": "502273d5f93273be694749354e441a9ffae3a1613bfa85f40520a1db38b40022",
+        "best": "c5fe8bd8e647a24e00baf973aaff64dd8cf89a023ba86f6109dc55b9476809cb",
+        "latest": "317dfabc9c6c20a2b821d9a66e81b374a55db5e35fbc2b8e9c5880ebe7aff800"
+      }
+    },
+    "task2_factory_CPU": {
+      "passed": true,
+      "class_name": "detr.models.detr_vae.DETRVAE",
+      "input_state": 96,
+      "cameras": 2,
+      "image_size": 512,
+      "output": [
+        1,
+        100,
+        5
+      ],
+      "resident_module_parameters": 83997830,
+      "optimizer_updates": 0,
+      "backbone": "released ImageNet ResNet18",
+      "Task1_fitted_weights_loaded": false,
+      "dependencies": "envs/wam + read-only existing OpenPI Python-site for IPython; native source + detr path; actual ResNet cache",
+      "native_training_loss_finite": true,
+      "native_backward_gradients_finite": true,
+      "qualification_input": "synthetic numerical fixture only, not an imitation training dataset"
+    }
+  },
+  "dp": {
+    "native_source": "/opt/data/private/qawm_assembly/baseline/checkpoint-packages/completed-baselines-20261025/dp/source",
+    "task1_stop": {
+      "status": "paused_overfitting_as_configured",
+      "checked_at": "2026-10-26T14:46:44.574459+08:00",
+      "paused_at": "2026-10-26T02:55:21.586065+08:00",
+      "updates": 189131,
+      "epochs_completed": 31,
+      "best_updates": 91515,
+      "best_ema_val_loss": 0.2244370667417417,
+      "latest_ema_val_loss": 0.2463005044270465,
+      "relative_worsening_percent": 9.741455813296174,
+      "best_checkpoint_action_mse": 0.27059614658355713,
+      "latest_action_mse": 0.2595226876437664,
+      "retained_checkpoints": 11,
+      "guard_exit": {
+        "returncode": 0,
+        "reason": null,
+        "wall_seconds": 45558.469357672,
+        "owned_process_start_ticks": {
+          "386204": 17962893
+        },
+        "peak_working_gib": 17.622615814208984,
+        "peak_pressure_gib": 17.622615814208984,
+        "peak_usage_gib": 30.87624740600586
+      },
+      "no_automatic_resume": true,
+      "verification_scope": "Read writer integrity receipts and checked file existence/sizes; no new independent rehash or tensor reload."
+    },
+    "task2_factory_CPU": {
+      "passed": true,
+      "class_name": "diffusion_policy.policy.diffusion_unet_image_policy.DiffusionUnetImagePolicy",
+      "input_state": 96,
+      "cameras": 2,
+      "image_size": 512,
+      "action_dim": 5,
+      "horizon": 16,
+      "observation_steps": 2,
+      "execution_steps": 8,
+      "native_loss_finite": true,
+      "resident_module_parameters_including_normalizer": 334316911,
+      "EMA_copy_constructed": false,
+      "optimizer_updates": 0,
+      "backbones": "two native ResNet18 copies, weights=None",
+      "dependencies": "envs/wam + read-only existing baseline/runtime-deps/dp-20261027/python-site",
+      "qualification_input": "synthetic numerical fixture only, not an imitation training dataset"
+    }
+  },
+  "pi05": {
+    "native_source": "/opt/data/private/openpi",
+    "task1_training": {
+      "phase": "native_training_complete_validation_pending",
+      "updated_unix": 1792826841.7370985,
+      "optimizer_updates": 30000,
+      "global_batch_size": 32,
+      "fsdp_devices": 2,
+      "final_native_checkpoint_step": 29999
+    },
+    "native_reference": "JAX/OpenPI LoRA, 2-device FSDP, global batch32",
+    "task2_status": "input adapter prepared; tokenizer/data loader/JAX save-restore qualification pending",
+    "raw_RGB": 512,
+    "native_encoder_RGB": 224,
+    "state": "all public96 normalized and discretely tokenized before native32 placeholder",
+    "action": "5 native commands padded to native32",
+    "suggested_max_token_len": 512,
+    "absent_third_view_masked": true
+  },
+  "task2_BC": {
+    "status": "blocked_no_independent_successful_demonstrations",
+    "random_exploration_is_formal_BC": false,
+    "source_data_required": "public-input human_visual_demo or learned_policy with separately hashed stable post-withdrawal evaluator evidence",
+    "reader_tests": "8 passed in 4.10s; isolated CPU fixtures only, no training corpus or success-rate result"
+  },
+  "baseline_training_started": false
+}

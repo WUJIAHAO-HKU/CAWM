@@ -1,0 +1,545 @@
+{
+  "schema": "qawm-actual-A2-native-and-CPU-resource-progress-v1",
+  "recorded_at": "2026-11-02T07:54:46.648838+08:00",
+  "actual_training_counts": {
+    "M0": {
+      "grounding": 5000,
+      "H1": 100,
+      "H5": 100,
+      "H10": 28
+    },
+    "A2": {
+      "grounding": 5000,
+      "H1": 100,
+      "H5": 100,
+      "H10": 36
+    }
+  },
+  "actual_CPU_quota_cores": 2.0,
+  "own_additional_seeds_preserved": [
+    {
+      "variant": "M0",
+      "seed": 1,
+      "actual_committed": {
+        "grounding": 114,
+        "H1": 0,
+        "H5": 0,
+        "H10": 0
+      },
+      "status": "failed"
+    },
+    {
+      "variant": "M0",
+      "seed": 2,
+      "actual_committed": {
+        "grounding": 105,
+        "H1": 0,
+        "H5": 0,
+        "H10": 0
+      },
+      "status": "failed"
+    },
+    {
+      "variant": "A2",
+      "seed": 1,
+      "actual_committed": {
+        "grounding": 99,
+        "H1": 0,
+        "H5": 0,
+        "H10": 0
+      },
+      "status": "failed"
+    },
+    {
+      "variant": "A2",
+      "seed": 2,
+      "actual_committed": {
+        "grounding": 108,
+        "H1": 0,
+        "H5": 0,
+        "H10": 0
+      },
+      "status": "failed"
+    }
+  ],
+  "quota_aware_resumption": {
+    "phase": "awaiting_actual_CPU_quota_increase",
+    "pid": 522194,
+    "GPU_jobs_started": 0,
+    "formal_Task2_SR": null,
+    "resources": {
+      "actual_quota_cores": 2.0,
+      "quota_source": "/sys/fs/cgroup/cpu/cpu.cfs_quota_us",
+      "affinity_visible_CPUs": 112,
+      "reserved_GPU_host_cores": 4,
+      "threads_per_CPU_worker": 3,
+      "worker_slots": 0
+    },
+    "completed": [],
+    "children": [],
+    "existing_M0_A2_GPU_jobs_changed": false,
+    "world_model_joint_updates_in_this_owner": 0,
+    "epoch": 1793577264.2540538
+  },
+  "native32_terminal": {
+    "scope": "development_diagnostic_execution",
+    "phase": "complete_diagnostic_attempt",
+    "PID": 1596,
+    "SDK_started": true,
+    "executed_controls": 26,
+    "formal_SR": null,
+    "formal_qualification": false,
+    "optimizer_updates": 0,
+    "plan_sha256": "21da85109e3e78e6fdc69365a6013a4258280a3ed8df622d66adb824367e6da6",
+    "episode_seed": 202610902,
+    "updated_epoch": 1793576236.0677028,
+    "SDK_start_requested": true,
+    "started_policy_call": 26,
+    "policy_call_started_epoch": 1793576170.7925644,
+    "started_control": 26,
+    "success": false,
+    "outcome": "planning_or_perception_failure"
+  },
+  "native32_QA": {
+    "physics_hz": 4000,
+    "expected_physics_ticks_per_control": 400,
+    "controls": 26,
+    "actual_shadow_snapshots": 3,
+    "shadow_contact_cases": 0,
+    "passed_shadow_snapshots": 3,
+    "physical_simulation_or_action_changed": false,
+    "QA_subsampling": false,
+    "private_diagnostics_to_policy_or_training": false,
+    "authoritative_contact_reference_frames": 2117,
+    "captured_contact_summaries_equal": 2117,
+    "captured_contact_summary_differences_retained": 0,
+    "contact_frame_audit": "Original live reference snapshot for every contact-positive frame",
+    "source_sha256": "fab4b0a18c52d9b4173b87f9cd7d08e993e2c3cb30bafe754d2406fa4e407833",
+    "last_control": 26,
+    "last_simulation_and_capture_wall_s": 17.68592831400747,
+    "last_buffer_copy_and_contact_reconstruction_wall_s": 0.18948161198932212,
+    "last_batch_geometry_wall_s": 1.5924088680039858,
+    "actual_retained_physics_ticks_in_control": 400
+  },
+  "native32_RGB_progress": {
+    "phase": "complete",
+    "pid": 11669,
+    "optimizer_updates": 0,
+    "executed_actions": 0,
+    "GPU_used": false,
+    "simulator_truth_used": false,
+    "episode_split": "development",
+    "never_training_authorized": true,
+    "formal_Task2_SR": null,
+    "epoch": 1793577244.3133695,
+    "frames": 27,
+    "checkpoint_sha256": "58056e61b327ba4cab3ccd857dbd6d50a4ccfe1a296ada07d3ea717c163ec2a8",
+    "actual_checkpoint_updates": {
+      "grounding": 5000,
+      "H1": 100,
+      "H5": 100,
+      "H10": 0
+    },
+    "estimated_progress_only_not_privileged_accuracy_or_success": true,
+    "first_estimate": {
+      "frame": 0,
+      "geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "velocity_valid": [
+        [
+          true
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.003835511626675725,
+          6.33942954664235e-06,
+          0.00035527709405869246
+        ]
+      ],
+      "estimated_object_velocity_m_s": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "estimated_object_quaternion_wxyz": [
+        [
+          0.9999992251396179,
+          -5.836284253746271e-05,
+          -0.0011078771203756332,
+          0.0005398390349000692
+        ]
+      ],
+      "estimated_goal_position_m": [
+        [
+          0.0039873868227005005,
+          1.0020388572229422e-06,
+          0.00035527709405869246
+        ]
+      ],
+      "public_finger_tip_m": [
+        [
+          [
+            0.0038346569053828716,
+            -6.271731399465352e-05,
+            0.0004409148823469877
+          ],
+          [
+            0.0038346569053828716,
+            7.176897634053603e-05,
+            0.0004409148823469877
+          ]
+        ]
+      ],
+      "public_gripper_center_m": [
+        [
+          0.0038346569053828716,
+          4.525831172941253e-06,
+          0.0004409148823469877
+        ]
+      ],
+      "object_goal_distance_um": [
+        151.9689483642578
+      ],
+      "tool_object_distance_um": [
+        85.6612548828125
+      ],
+      "aperture_um": null,
+      "contact_probability": null
+    },
+    "last_estimate": {
+      "frame": 26,
+      "geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "velocity_valid": [
+        [
+          true
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.0038484404794871807,
+          -2.2715363229508512e-05,
+          0.00036254010046832263
+        ]
+      ],
+      "estimated_object_velocity_m_s": [
+        [
+          1.1092051863670349e-05,
+          -2.3509237507823855e-05,
+          8.594070095568895e-06
+        ]
+      ],
+      "estimated_object_quaternion_wxyz": [
+        [
+          0.9999992847442627,
+          -6.62545207887888e-05,
+          -0.0011054356582462788,
+          0.0005137295229360461
+        ]
+      ],
+      "estimated_goal_position_m": [
+        [
+          0.003989575896412134,
+          -2.644106587013084e-07,
+          0.00035527709405869246
+        ]
+      ],
+      "public_finger_tip_m": [
+        [
+          [
+            0.0038659125566482544,
+            -7.176042709033936e-05,
+            0.0004127195570617914
+          ],
+          [
+            0.0038701582234352827,
+            3.1178994959191186e-06,
+            0.0004127197898924351
+          ]
+        ]
+      ],
+      "public_gripper_center_m": [
+        [
+          0.0038680355064570904,
+          -3.432126322877593e-05,
+          0.00041271967347711325
+        ]
+      ],
+      "object_goal_distance_um": [
+        143.09437561035156
+      ],
+      "tool_object_distance_um": [
+        55.1058235168457
+      ],
+      "aperture_um": null,
+      "contact_probability": null
+    }
+  },
+  "actual_A2_native": {
+    "scope": "development_diagnostic_execution",
+    "phase": "full_learned_policy_running",
+    "PID": 10277,
+    "SDK_started": true,
+    "executed_controls": 0,
+    "formal_SR": null,
+    "formal_qualification": false,
+    "optimizer_updates": 0,
+    "plan_sha256": "1b6b36cdae3d3f8988b3cc995ca2ccc68a7ad6a45c7d1c34b2211d287dcd8256",
+    "episode_seed": 202610902,
+    "updated_epoch": 1793577144.0792327,
+    "SDK_start_requested": true,
+    "started_policy_call": 0,
+    "policy_call_started_epoch": 1793577144.0792198
+  },
+  "actual_A2_native_owner": {
+    "phase": "intermediate_H5_native_closed_loop_running",
+    "pid": 10257,
+    "formal_SR": null,
+    "intermediate_checkpoint": true,
+    "worker_pid": 10277,
+    "output": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/A2-H5-native-development-v1/seed202610902",
+    "epoch": 1793577013.8483303
+  },
+  "actual_A2_processes": {
+    "owner": {
+      "pid": 10257,
+      "live": true,
+      "command": [
+        "/opt/data/private/qawm_assembly/envs/isaac-glibc235/bin/python",
+        "-u",
+        "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/A2-H5-native-development-v1/run_H5_native_development_owner.py"
+      ]
+    },
+    "worker": {
+      "pid": 10277,
+      "live": true,
+      "command": [
+        "/opt/data/private/qawm_assembly/envs/isaac-glibc235/bin/python",
+        "-u",
+        "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/A2-H5-native-development-v1/package/run_diagnostic_native.py",
+        "--plan",
+        "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/A2-H5-native-development-v1/plan.json",
+        "--output",
+        "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/A2-H5-native-development-v1/seed202610902",
+        "--seed",
+        "202610902",
+        "--execute"
+      ]
+    }
+  },
+  "A2_actual_CPU_current_RGB_proof": {
+    "phase": "actual_A2_native_pipeline_constructed_with_current_RGB",
+    "pid": 7168,
+    "GPU_jobs_started": 0,
+    "optimizer_updates": 0,
+    "executed_actions": 0,
+    "formal_Task2_SR": null,
+    "epoch": 1793576175.2619798,
+    "inventory": {
+      "variant": "A2",
+      "model_class": "FullVisualQAWMContact",
+      "graph_class": "PooledRelationMLP",
+      "posterior_class": "GRUCell",
+      "neural_parameters": 988136,
+      "trained_active_parameters": 988136,
+      "actual_training_updates": {
+        "grounding": 5000,
+        "H1": 100,
+        "H5": 100,
+        "H10": 0
+      },
+      "variant_helper_sha256": "8f8b3f0aac880178d3e1d8387c9babb322502df051ea3725b2a7bc9a1975070f",
+      "checkpoint_not_relabelled": true,
+      "ablation_definition": {
+        "change": "pooled relation MLP replaces message passing",
+        "interpretation": "same visual/geometric inputs and node/edge output dimensions"
+      }
+    },
+    "parameters": {
+      "logical_parameters": 988136,
+      "resident_PyTorch_parameters": 988136,
+      "resident_parameter_bytes": 3952544,
+      "resident_buffer_bytes": 27,
+      "per_module": {
+        "vision": 100162,
+        "graph": 111360,
+        "fusion": 353280,
+        "posterior": 150144,
+        "imagination": 125568,
+        "contact_head": 579,
+        "event_head": 28035,
+        "reward_head": 12609,
+        "uncertainty_head": 579,
+        "residual_head": 13257,
+        "orientation_head": 25030,
+        "visibility_head": 1026,
+        "node_roi_project": 4288,
+        "edge_roi_project": 2144,
+        "node_prior": 40512,
+        "edge_prior": 17184,
+        "measurement_visibility_head": 386,
+        "residual_load_adapter": 1993
+      },
+      "precision": "FP32",
+      "batch": 1
+    },
+    "geometry_valid": [
+      [
+        true,
+        true
+      ]
+    ],
+    "velocity_valid": [
+      [
+        true
+      ]
+    ],
+    "support_geometry": [
+      {
+        "orientation_independent_cube_lower_bound": true,
+        "known_support_footprint": [
+          true
+        ],
+        "raw_center_height_above_support_m": [
+          2.671955735422671e-05
+        ],
+        "raw_lower_bound_violation_m": [
+          0.0
+        ],
+        "current_RGB_correction_applied": [
+          false
+        ],
+        "accepted_vertical_correction_m": [
+          0.0
+        ],
+        "constrained_reprojection_error_px": [
+          [
+            0.15075650811195374,
+            0.04324054718017578
+          ]
+        ],
+        "maximum_reprojection_error_px": 3.0,
+        "contact_or_visibility_truth_used": false,
+        "geometry_valid_flags_promoted": false
+      }
+    ],
+    "checkpoint_lineage": {
+      "architecture_in_checkpoint": "qawm-contact-full-neural-visual-graph-state-v5",
+      "loaded_architecture": "qawm-contact-full-neural-visual-graph-state-v5",
+      "actual_registered_variant": {
+        "variant": "A2",
+        "model_class": "FullVisualQAWMContact",
+        "graph_class": "PooledRelationMLP",
+        "posterior_class": "GRUCell",
+        "neural_parameters": 988136,
+        "trained_active_parameters": 988136,
+        "actual_training_updates": {
+          "grounding": 5000,
+          "H1": 100,
+          "H5": 100,
+          "H10": 0
+        },
+        "variant_helper_sha256": "8f8b3f0aac880178d3e1d8387c9babb322502df051ea3725b2a7bc9a1975070f",
+        "checkpoint_not_relabelled": true,
+        "ablation_definition": {
+          "change": "pooled relation MLP replaces message passing",
+          "interpretation": "same visual/geometric inputs and node/edge output dimensions"
+        }
+      },
+      "explicit_observer_migration": {
+        "source_architecture": "qawm-contact-full-neural-visual-graph-state-v5",
+        "target_architecture": "qawm-contact-full-neural-visual-graph-state-v5",
+        "explicitly_authorized": true,
+        "neural_tensor_keys_and_shapes_unchanged": true,
+        "optimizer_updates_performed": 0,
+        "qualification_promoted": false
+      },
+      "actual_phase_counts": {
+        "grounding": 5000,
+        "H1": 100,
+        "H5": 100,
+        "H10": 0
+      },
+      "completed_training_budget": false,
+      "formal_complete_claimed": false,
+      "diagnostic_execution_receipt_sha256": "843d7b4e842401886ca7d807f9775424ff84f357c0eb05ddeba48bb648556ff7",
+      "formal_precision_target_met": false,
+      "known_development_accuracy": null
+    },
+    "mode": "hybrid",
+    "source_construction_is_not_task_evaluation": true
+  },
+  "A2_failed_fixed_TRAIN_calibration": {
+    "phase": "failed",
+    "pid": 10013,
+    "formal": false,
+    "optimizer_updates": 0,
+    "native_actions_executed": 0,
+    "simulator_pose_or_contact_labels_used": false,
+    "actual_registered_variant": "A2",
+    "neural_parameters": 988136,
+    "full_architecture": false,
+    "standalone_latency_claim": false,
+    "epoch": 1793576952.96608,
+    "error": "RuntimeError('Fixed public causal history is not ready; no truth substitution')",
+    "traceback": "Traceback (most recent call last):\n  File \"/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/A2-H5-native-development-v1/numerical/evaluate_predictor_substep_candidates.py\", line 84, in main\n    raise RuntimeError('Fixed public causal history is not ready; no truth substitution')\nRuntimeError: Fixed public causal history is not ready; no truth substitution\n"
+  },
+  "A2_original_fine_numerics": {
+    "phase": "original_A2_numerics_retained_after_RGB_calibration_failure",
+    "failure": {
+      "phase": "failed",
+      "pid": 10013,
+      "formal": false,
+      "optimizer_updates": 0,
+      "native_actions_executed": 0,
+      "simulator_pose_or_contact_labels_used": false,
+      "actual_registered_variant": "A2",
+      "neural_parameters": 988136,
+      "full_architecture": false,
+      "standalone_latency_claim": false,
+      "epoch": 1793576952.96608,
+      "error": "RuntimeError('Fixed public causal history is not ready; no truth substitution')",
+      "traceback": "Traceback (most recent call last):\n  File \"/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/A2-H5-native-development-v1/numerical/evaluate_predictor_substep_candidates.py\", line 84, in main\n    raise RuntimeError('Fixed public causal history is not ready; no truth substitution')\nRuntimeError: Fixed public causal history is not ready; no truth substitution\n"
+    },
+    "formal_SR": null,
+    "plan_sha256": "1b6b36cdae3d3f8988b3cc995ca2ccc68a7ad6a45c7d1c34b2211d287dcd8256"
+  },
+  "formal_QAT_updates": {
+    "ordinary": 0,
+    "contact": 0
+  },
+  "formal_Task2_SR": null,
+  "QAT_owner": {
+    "phase": "awaiting_matched_full_M0",
+    "formal_QAT_updates": 0,
+    "epoch": 1793577278.2143075
+  },
+  "full_teacher_native_watcher": {
+    "phase": "awaiting_complete_contact_rich_M0",
+    "formal_SR": null,
+    "epoch": 1793577261.4108746,
+    "pid": 49368,
+    "watcher_source_sha256": "2f44058870e495ab593d3a0618df25abbd8dc1b599711dd7d2803834c6e6eec6",
+    "base_watcher_sha256": "43f6ccb899927f94dbe8759e3108f2039d57ffb20498970cb8fbc27f8c0e0dc5"
+  },
+  "standalone_speed_or_success_claim": false,
+  "positive_contact_label_count_not_a_new_training_or_QAT_gate": true,
+  "next": [
+    "Continue full M0/A2 actual H10 updates with the frozen source and datasets",
+    "Let the actual separately trained A2 H5 native trial reach its endpoint or failure; retain its calibration failure and original fine solver",
+    "Read native32 terminal public RGB/proprioception to identify the all-candidate failure without interrupting native GPU work",
+    "Resume additional own seed grounding only when measured container CPU quota permits; do not bypass provider quotas",
+    "Actual full M0 completion starts matched ordinary/contact FP16/W8A8 QAT and full-teacher native calibration; A2 completion hands GPU1 to A1/A3"
+  ]
+}

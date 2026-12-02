@@ -1,0 +1,192 @@
+{
+  "epoch": 1793589260.1949933,
+  "owner_phase": "collecting_two_independent_full_task_streams",
+  "actual_successful_training_episodes": 0,
+  "active_teacher": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/full-task-RGB-servo-cohort-v3/releases/rgb_teacher_v5.py",
+    "sha256": "e285f1bce5acc9e4306169d5a3b898c40986beec7cdec18acd7093e78a62a721",
+    "controller_settings_overrides": {
+      "close_aperture_m": 4e-05,
+      "lift_m": 3e-05,
+      "retreat_m": 6e-05,
+      "contact_speed_m_s": 8e-05,
+      "approach_speed_m_s": 0.00018,
+      "maximum_retries": 1,
+      "open_aperture_m": 0.0001
+    },
+    "role": "Nonprivileged RGB visual-servo TRAIN-data teacher, not learned model result",
+    "native_force_physics_CAD_unchanged": true,
+    "each_jaw_must_show_loaded_robot_tracking_error": true,
+    "reason": "A48um target leaves little margin for RGB center error;40um command allows both force-limited jaws to contact. Real30nN force limit remains unchanged.",
+    "epoch": 1793589095.1548927,
+    "fixed_RGB_initial_support_plane_fallback_only_during_ungrasped_approach": true,
+    "opening_note": "100um open command leaves25um lateral clearance around50um cube; avoids needless opening to150um before each clamp. Post-hoc original clearance endpoint remains unchanged."
+  },
+  "pause": null,
+  "workers": [
+    {
+      "slot": 0,
+      "status": {
+        "phase": "collecting_actual_full_task",
+        "pid": 1341,
+        "collector_type": "RGB_visual_servo_teacher",
+        "learned_model_SR_claim": false,
+        "actual_successful_training_episodes": 0,
+        "actual_failed_training_attempts": 0,
+        "epoch": 1793589243.5670033,
+        "current_episode": 202611023001,
+        "current_split": "train",
+        "actual_controls": 10,
+        "teacher_stage": "close",
+        "last_physics_control_wall_s": 21.14124846699997
+      },
+      "last_trace": {
+        "wall_epoch": 1793589243.800755,
+        "actual_finger_positions_m": [
+          7.520869257859886e-05,
+          7.520869257859886e-05
+        ],
+        "actual_finger_velocities_m_s": [
+          -1.7259790183743462e-05,
+          -1.7259792002732866e-05
+        ],
+        "commanded_position_m": [
+          0.003826426574960351,
+          -1.0239285984425806e-05,
+          0.00038481171941384673
+        ],
+        "role": "RGB_visual_servo_training_collector",
+        "teacher_stage": "close",
+        "stage_control": 1,
+        "estimated_object_position_m": [
+          0.003826532669613603,
+          -1.0216355179717175e-05,
+          0.0003549284388068388
+        ],
+        "RGB_goal_position_m": [
+          0.003987641361589262,
+          6.857589485464218e-07,
+          0.0003552771074231714
+        ],
+        "measurement": {
+          "measured": true,
+          "box_RMS_px": 0.9438416406661825,
+          "triangulation": {
+            "ray_angle_deg": 54.06091114313632,
+            "ray_condition": 4.841734054921777
+          }
+        },
+        "source": "PublicObservation only; no environment/diagnostic/contact/truth input",
+        "action": [
+          -2.8675785870291293e-06,
+          6.47376374729447e-09,
+          -1.0622475201671477e-06,
+          0.0,
+          -1.0
+        ],
+        "retries": 0,
+        "learned_model_SR_claim": false
+      },
+      "stage_changes": [
+        {
+          "control": 0,
+          "stage": "approach_above",
+          "estimated_z_um": 354.6285611022071
+        },
+        {
+          "control": 5,
+          "stage": "descend",
+          "estimated_z_um": 354.8912565256517
+        },
+        {
+          "control": 10,
+          "stage": "close",
+          "estimated_z_um": 354.9284388068388
+        }
+      ],
+      "recent_results": []
+    },
+    {
+      "slot": 1,
+      "status": {
+        "phase": "collecting_actual_full_task",
+        "pid": 1342,
+        "collector_type": "RGB_visual_servo_teacher",
+        "learned_model_SR_claim": false,
+        "actual_successful_training_episodes": 0,
+        "actual_failed_training_attempts": 0,
+        "epoch": 1793589252.407088,
+        "current_episode": 202611023002,
+        "current_split": "train",
+        "actual_controls": 21,
+        "teacher_stage": "close",
+        "last_physics_control_wall_s": 21.195023287000367
+      },
+      "last_trace": {
+        "wall_epoch": 1793589252.4440339,
+        "actual_finger_positions_m": [
+          2.7558027795748785e-05,
+          2.7558036890695803e-05
+        ],
+        "actual_finger_velocities_m_s": [
+          2.0197079720674083e-05,
+          2.019707790168468e-05
+        ],
+        "commanded_position_m": [
+          0.0038251616060733795,
+          -1.1800482752732933e-05,
+          0.0003844535385724157
+        ],
+        "role": "RGB_visual_servo_training_collector",
+        "teacher_stage": "close",
+        "stage_control": 12,
+        "estimated_object_position_m": [
+          0.003826779113466508,
+          -1.1004884543005863e-05,
+          0.0003574552576730298
+        ],
+        "RGB_goal_position_m": [
+          0.003987534780555007,
+          1.7184849309716255e-07,
+          0.0003552771074231714
+        ],
+        "measurement": {
+          "measured": true,
+          "box_RMS_px": 4.152670918795955,
+          "triangulation": {
+            "ray_angle_deg": 54.11056842440839,
+            "ray_condition": 4.833520637702742
+          }
+        },
+        "source": "PublicObservation only; no environment/diagnostic/contact/truth input",
+        "action": [
+          -5.96272400343878e-07,
+          1.4012936588869707e-08,
+          3.931857861516619e-07,
+          0.0,
+          5.052424967288971e-08
+        ],
+        "retries": 0,
+        "learned_model_SR_claim": false
+      },
+      "stage_changes": [
+        {
+          "control": 0,
+          "stage": "approach_above",
+          "estimated_z_um": 353.9644615884725
+        },
+        {
+          "control": 5,
+          "stage": "descend",
+          "estimated_z_um": 354.5887269325351
+        },
+        {
+          "control": 10,
+          "stage": "close",
+          "estimated_z_um": 354.55372055127765
+        }
+      ],
+      "recent_results": []
+    }
+  ]
+}

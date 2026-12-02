@@ -1,0 +1,15 @@
+{
+  "control_hz": 10,
+  "decisions": 300,
+  "stable_steps": 10,
+  "xy_tolerance_m": 1e-05,
+  "max_window_drift_m": 2e-06,
+  "support_gap_tolerance_m": 5e-07,
+  "penetration_tolerance_m": 1e-07,
+  "speed_tolerance_m_s": 2e-06,
+  "angular_speed_tolerance_rad_s": 0.05,
+  "tool_clearance_m": 2e-05,
+  "lift_threshold_m": 2e-05,
+  "require_lift": true,
+  "metric_version": "cube-lift-place-v2"
+}

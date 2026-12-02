@@ -1,0 +1,52 @@
+{
+  "schema": "qawm-complete-physics-VJP-and-neural-gradient-admission-v108",
+  "full_neural_gradient_proof": {
+    "path": "/opt/qawm-contact/round11/full-training-gradient-qualification-v104/STATUS.json",
+    "sha256": "8c5b0eab63453c06ee909a5cc2887e930baf2fa5a8804aa104fc52f25ada4e5c"
+  },
+  "micro_recurrent_eager_oracle_proof": {
+    "path": "/opt/qawm-contact/round11/fused-training-vjp-v99/STATUS.json",
+    "sha256": "1185eb983a030776185eb73b3423fb7507b630ffc1510b4c7f8e7c56dd9eeef6"
+  },
+  "immutable_files": [
+    {
+      "path": "/opt/qawm-contact/round11/qualified-QAT-owner-v112/fused_training_executor_v101.py",
+      "sha256": "27356e21c392c520e2f838b07694a0a39a06fc4f2ca39e1e0bf2fde61154b3b4"
+    },
+    {
+      "path": "/opt/qawm-contact/round11/qualified-QAT-owner-v112/fused_tiny_qp_candidate_v76.py",
+      "sha256": "cc1764e1d657421d602d7c6a1407edde619868fcdd77ccb50d466d5b583ccf61"
+    },
+    {
+      "path": "/opt/qawm-contact/round11/qualified-QAT-owner-v112/qualified_qat_entry_v108.py",
+      "sha256": "c40ef7fdfd153e2c5274ab02e8eaa8a6797d94323d3938ac69c8540bf6963b7c"
+    },
+    {
+      "path": "/opt/qawm-contact/round11/qualified-QAT-owner-v112/launch_qualified_qat_v108.py",
+      "sha256": "3724bd8f538ef9a41ab0ad979b4a6f87d0196558c8b46653f0c3f074c5606a44"
+    },
+    {
+      "path": "/opt/qawm-contact/round11/qualified-QAT-owner-v112/await_qualified_training_handoff_v108.py",
+      "sha256": "02a3a0bdce6dc434bbdce123dc4c85bde07715c0506bd0c38adf4b501c528f45"
+    },
+    {
+      "path": "/opt/qawm-contact/round11/full-training-gradient-qualification-v104/qualify_full_training_gradients_v104.py",
+      "sha256": "947e8899f6eb0916598f736797bff64d1a7d0556a1ba6931b4e4f906bbb4872b"
+    },
+    {
+      "path": "/opt/qawm-contact/round11/full-training-gradient-qualification-v104/fused_training_executor_v101.py",
+      "sha256": "27356e21c392c520e2f838b07694a0a39a06fc4f2ca39e1e0bf2fde61154b3b4"
+    },
+    {
+      "path": "/opt/qawm-contact/round11/full-training-gradient-qualification-v104/fused_tiny_qp_candidate_v76.py",
+      "sha256": "cc1764e1d657421d602d7c6a1407edde619868fcdd77ccb50d466d5b583ccf61"
+    }
+  ],
+  "physical_VJPs_and_non_convolution_neural_gradients_bitwise_equal": true,
+  "allowed_neural_roundoff": "CNN reduction only, original canonical criterion and unscaled max difference<=1e-6",
+  "all_H1_H5_H10_recipes_profiles_full_task_and_contact_ranking_compared": true,
+  "teacher_student_source_objectives_data_optimizer_and_pending_state_unchanged": true,
+  "actual_optimizer_updates_created_by_qualification": 0,
+  "epoch": 1793667133.7039926,
+  "pid": 610240
+}

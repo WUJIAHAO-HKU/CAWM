@@ -1,0 +1,89 @@
+{
+  "schema": "qawm-contact-appearance-kernel5-release-v1",
+  "created_at": "2026-10-29T23:54:49.627095+08:00",
+  "source_snapshot": "source-v4-kernel5",
+  "source_snapshot_manifest_sha256": "04d27c930862ed2ba3d47913a73226f874794951131502cc0868b658c087bb78",
+  "canonical_runtime_source_sha256": {
+    "contracts.py": "9666bb5ff95543f51e42e23bbf4fa3c344ca48ab65a504bf3d7348069183fa9b",
+    "model.py": "9eef5d619e2b30f687978726d41f9709f3db395493c2dd39f2511cc45831d621",
+    "training.py": "5992408844cf8e8b7ae0ff06628f2122753e66fd6e76d14b0b21a3a124d46052"
+  },
+  "dataset_manifest_sha256": "cadf51c8907fdaabe070473a9e9c1a4199f37025e240ade434d5e27acd4c074b",
+  "dataset_name": "rgb-exploration8-labels-v3",
+  "train_episodes": 6,
+  "prediction_holdout_episodes": 2,
+  "supervision": "RGB-derived visible-region centroids; not physical object COM or pose truth",
+  "initialization": "from_scratch with original untrained1x1 center and zero outer5x5; shared v4 initial weights matched",
+  "coordinate_loss_weight": 1,
+  "gpu_training_hardware": "A100-SXM4-80GB; seed0 GPU0 and seed9 GPU1, independent jobs",
+  "stage": "perception",
+  "world_training_qualified": false,
+  "orientation_qualified": false,
+  "control_ready": false,
+  "control_blockers": [
+    "No trained world dynamics updates",
+    "No qualified visual orientation",
+    "Object geometry coverage insufficient on new prediction holdout"
+  ],
+  "artifacts": [
+    {
+      "file": "qawm_contact_appearance_kernel5_seed0_1000_20261029.pt",
+      "seed": 0,
+      "checkpoint_sha256": "4e8790d201ea5360cb84b637894b2910826d50729798012f0aae92f4b82e061a",
+      "resident_parameter_count": 888167,
+      "actually_updated_parameter_count": 61058,
+      "updated_parameter_names": [
+        "vision.features.0.weight",
+        "vision.features.0.bias",
+        "vision.features.2.weight",
+        "vision.features.2.bias",
+        "vision.features.4.weight",
+        "vision.features.4.bias",
+        "vision.keypoints.weight",
+        "vision.keypoints.bias"
+      ],
+      "total_optimizer_steps": 1000,
+      "perception_optimizer_steps": 1000,
+      "world_optimizer_steps": 0,
+      "keypoint_kernel_size": 5,
+      "qualification_flags": {
+        "scene_qualified": false,
+        "target_marker_qualified": false,
+        "orientation_qualified": false
+      },
+      "cpu_reload_verified": true,
+      "model_role": "appearance_only_warmup_not_a_control_model"
+    },
+    {
+      "file": "qawm_contact_appearance_kernel5_seed9_1000_20261029.pt",
+      "seed": 9,
+      "checkpoint_sha256": "62f6306c015fa29cbcb1443713a0c82b016326c68deb6fa3f8879b7d9e55b7eb",
+      "resident_parameter_count": 888167,
+      "actually_updated_parameter_count": 61058,
+      "updated_parameter_names": [
+        "vision.features.0.weight",
+        "vision.features.0.bias",
+        "vision.features.2.weight",
+        "vision.features.2.bias",
+        "vision.features.4.weight",
+        "vision.features.4.bias",
+        "vision.keypoints.weight",
+        "vision.keypoints.bias"
+      ],
+      "total_optimizer_steps": 1000,
+      "perception_optimizer_steps": 1000,
+      "world_optimizer_steps": 0,
+      "keypoint_kernel_size": 5,
+      "qualification_flags": {
+        "scene_qualified": false,
+        "target_marker_qualified": false,
+        "orientation_qualified": false
+      },
+      "cpu_reload_verified": true,
+      "model_role": "appearance_only_warmup_not_a_control_model"
+    }
+  ],
+  "protected_artifacts": "Existing initialization, 200-update checkpoints and prior manifests untouched; hashes in before-release-v5/protected-artifacts-sha256.json",
+  "deployment_backup": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v1/before-release-v5",
+  "validation": "Two CPU checkpoint reloads after canonical deployment; no GPU/Isaac/MPC called"
+}

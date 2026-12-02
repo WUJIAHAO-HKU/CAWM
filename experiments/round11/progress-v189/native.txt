@@ -1,0 +1,6 @@
+owner {'phase': 'learned_model_closed_loop_running', 'job': 'M0-rigid-position-v186-development-H1', 'worker_pid': 16276, 'current': {'scope': 'fixed10_paired_development', 'phase': 'full_learned_policy_running', 'PID': 16276, 'SDK_started': True, 'executed_controls': 10, 'formal_SR': None, 'formal_qualification': False, 'optimizer_updates': 0, 'plan_sha256': '11183ddb29358e057aa2412d9757ceeab037ededfc546bfa1df4eac10c71dd9f', 'episode_seed': 2026112101, 'updated_epoch': 1793739912.6543841, 'SDK_start_requested': True, 'started_policy_call': 10, 'policy_call_started_epoch': 1793739912.6543815, 'started_control': 10}}
+calls 10
+call 7 {}
+call 8 {}
+call 9 {}
+completion {'control': 10, 'valid': True, 'eligible': False, 'trigger': False, 'input': 'Same-frame dualRGB, optical calibration, declared support/CAD and robot telemetry only', 'private_diagnostics_or_policy_prediction_used': False, 'estimated_xy_error_m': 0.0001502483295782997, 'estimated_bottom_gap_m': -2.059142981941962e-06, 'conservative_tool_clearance_m': 9.896772013826893e-05, 'peak_observed_public_lift_m': 0.0, 'consecutive_public_confirmations': 0, 'monitor_ms': 88.10302100027911}

@@ -1,0 +1,98 @@
+{
+  "host": "a100",
+  "epoch": 1793600294.6075263,
+  "data": {
+    "phase": "dataset_ready",
+    "training_episode_count": 10,
+    "observations": 682,
+    "actions": 672,
+    "manifests": {
+      "dataset": {
+        "path": "/opt/qawm-contact/round11/full-task-fixed10-matched-v1/dataset/manifest.json",
+        "sha256": "709d58e5bc6ff041223facf1d8eeebd34ece815b47a8aa676f0f86044893e7e3"
+      },
+      "labels": {
+        "path": "/opt/qawm-contact/round11/full-task-fixed10-matched-v1/labels/manifest.json",
+        "sha256": "aede0f7f2876c3b4dc3cb0deeaacc4ed3a31745b9dd0f5f96dbc2f2b33f54582"
+      },
+      "quality": {
+        "path": "/opt/qawm-contact/round11/full-task-fixed10-matched-v1/dataset/transition-quality-mask.json",
+        "sha256": "01cfcbe5aa92261adc211cf8142b1142a793d91acab75fcd94c6fe01057510ee"
+      },
+      "events": {
+        "path": "/opt/qawm-contact/round11/full-task-fixed10-matched-v1/events/manifest.json",
+        "sha256": "b9e695bb0dc5e8b5b7552fd31178a89c544cb87649acc2743fbf59f1032a7e53"
+      }
+    },
+    "epoch": 1793597814.6471107
+  },
+  "owners": {
+    "OWNER_GPU0.json": {
+      "pid": 536892,
+      "gpu": 0,
+      "variants": [
+        "M0",
+        "A3"
+      ],
+      "phase": "full_joint_training",
+      "full_main_architecture": true,
+      "variant": "M0",
+      "H": 1,
+      "effective_batch": 4,
+      "epoch": 1793600294.143537,
+      "child_pid": 536895
+    },
+    "OWNER_GPU1.json": {
+      "pid": 536893,
+      "gpu": 1,
+      "variants": [
+        "A2",
+        "A1"
+      ],
+      "phase": "full_joint_training",
+      "full_main_architecture": true,
+      "variant": "A2",
+      "H": 1,
+      "effective_batch": 4,
+      "epoch": 1793600294.1434274,
+      "child_pid": 536894
+    }
+  },
+  "training": {
+    "runs/A2/H1/status.json": {
+      "phase": "backward",
+      "pid": 536894,
+      "actual_optimizer_updates_this_block": 42,
+      "complete": false,
+      "elapsed_s": 2253.1394239738584,
+      "phase_updates": {
+        "grounding": 0,
+        "H1": 42,
+        "H5": 0,
+        "H10": 0
+      }
+    },
+    "runs/M0/H1/status.json": {
+      "phase": "forward",
+      "pid": 536895,
+      "actual_optimizer_updates_this_block": 50,
+      "complete": false,
+      "elapsed_s": 2264.0189268663526,
+      "phase_updates": {
+        "grounding": 0,
+        "H1": 50,
+        "H5": 0,
+        "H10": 0
+      }
+    }
+  },
+  "logs": {
+    "runs/A2/H1/worker.log": "",
+    "runs/M0/H1/worker.log": ""
+  },
+  "exports": [
+    "exports/A2/H1-progress10/EXPORT.json",
+    "exports/M0/H1-progress10/EXPORT.json"
+  ],
+  "GPU": "NVIDIA A100-SXM4-80GB, 47 %, 5493 MiB\nNVIDIA A100-SXM4-80GB, 100 %, 4321 MiB\n"
+}

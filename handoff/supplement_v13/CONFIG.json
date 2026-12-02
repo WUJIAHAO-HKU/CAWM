@@ -1,0 +1,52 @@
+{
+  "origin": "RECONSTRUCTED_DESIGN_V13",
+  "task1": {
+    "shaft_length_um": 250,
+    "shaft_diameter_um": 23.149,
+    "bore_diameter_um": 24.602,
+    "radial_clearance_um": 0.727,
+    "seat_exterior_um": 240,
+    "control_hz": 10,
+    "physics_hz": 120,
+    "timeout_s": 10
+  },
+  "task2": {
+    "cube_side_um": 50,
+    "support_side_um": 350,
+    "density_kg_m3": 7800,
+    "relocation_um": 150,
+    "control_hz": 10,
+    "nominal_physics_hz": 600,
+    "timeout_s": 30,
+    "observation_s": 1
+  },
+  "proposed_recipe": {
+    "RGB": [
+      2,
+      3,
+      512,
+      512
+    ],
+    "cnn_channels": [
+      32,
+      64,
+      64
+    ],
+    "observation_dim": 256,
+    "history_dim": 128,
+    "node_dim": 64,
+    "edge_dim": 32,
+    "message_rounds": 2,
+    "curriculum": [
+      1,
+      5,
+      10
+    ],
+    "effective_batch": 8,
+    "adamw_lr": 0.0001,
+    "qat_lr": 1e-05,
+    "gradient_cap": 1,
+    "iterations": 1,
+    "status": "proposed_not_executed"
+  }
+}

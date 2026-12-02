@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "compared_to": "latest v12 source",
+  "csv_checks": [
+    {
+      "path": "data/two_task_comparison_design/episodes.csv",
+      "rows": 1792,
+      "unchanged": true
+    },
+    {
+      "path": "data/two_task_comparison_design/summary.csv",
+      "rows": 14,
+      "unchanged": true
+    },
+    {
+      "path": "qawm-source:SRC0055",
+      "rows": 1152,
+      "unchanged": true
+    },
+    {
+      "path": "qawm-source:SRC0056",
+      "rows": 9,
+      "unchanged": true
+    },
+    {
+      "path": "qawm-source:SRC0057",
+      "rows": 4608,
+      "unchanged": true
+    },
+    {
+      "path": "qawm-source:SRC0058",
+      "rows": 36,
+      "unchanged": true
+    },
+    {
+      "path": "qawm-source:SRC0059",
+      "rows": 40,
+      "unchanged": true
+    }
+  ],
+  "paired_counts_unchanged": true,
+  "figure8_asset_unchanged": true,
+  "source_catalog": "/root/qawm-source-labels-20261109/SOURCE_CATALOG.json",
+  "record_role": "historical_snapshot_with_normalized_labels"
+}

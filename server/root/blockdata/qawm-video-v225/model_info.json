@@ -1,0 +1,24 @@
+{
+  "checkpoint": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v213-final_test-H10/checkpoint.pt",
+  "sha256": "e7cf453c8c478422b209a03980f067874726da18105f4a13ad90217a110ec6f8",
+  "inventory": {
+    "variant": "M0",
+    "model_class": "FullVisualQAWMContact",
+    "graph_class": "VisualContactGraph",
+    "posterior_class": "GRUCell",
+    "neural_parameters": 1098888,
+    "trained_active_parameters": 1098888,
+    "actual_training_updates": {
+      "grounding": 0,
+      "H1": 200,
+      "H5": 200,
+      "H10": 120
+    },
+    "variant_helper_sha256": "8f8b3f0aac880178d3e1d8387c9babb322502df051ea3725b2a7bc9a1975070f",
+    "checkpoint_not_relabelled": true,
+    "ablation_definition": null
+  },
+  "visual_posterior_only": false,
+  "input": "Actual recorded JPEG RGB and calibrated camera poses. Robot telemetry original by the same Isaac kinematics. Action is bounded control-interval displacement / speed scale. Public observed history; no object truth or force input.",
+  "sample_Hz": 10
+}

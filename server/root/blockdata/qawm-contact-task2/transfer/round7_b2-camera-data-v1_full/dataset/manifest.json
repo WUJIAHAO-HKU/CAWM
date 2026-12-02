@@ -1,0 +1,222 @@
+{
+  "schema": "qawm-native-rgb-episodes-v1",
+  "information_condition": "public_rgb_robot_calibrated_geometry",
+  "episodes": [
+    {
+      "episode_id": "202610601",
+      "split": "train",
+      "reset_group": "train-centered-positive-clearance-v1-202610601",
+      "shard": "episode-202610601.pt",
+      "sha256": "552985dcea14914be139e789f6dba9498ec6e874b9880f3acd2bce337e501c20",
+      "frame_count": 33,
+      "original_raw_shard_sha256": "d009fda2545fe2c432d678b260f86884f08dda89e9a9d00a7e1c5576833f9862",
+      "raw_frame_count": 33,
+      "raw_action_count": 32,
+      "acquisition_target_frame_count": 33,
+      "first_disallowed_transition_zero_based": null,
+      "first_disallowed_QA_reason": null,
+      "retained_observation_slice": [
+        0,
+        33
+      ],
+      "retained_action_reward_slice": [
+        0,
+        32
+      ],
+      "source_raw_manifest_sha256": "d2970d3f60bbb63fe2880bae7fd55b9238ad0a601ece127ecea8852b492699e1",
+      "source_run": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v1/round6/formal-cohort601-v3/run",
+      "physical_source_shard_sha256": "d009fda2545fe2c432d678b260f86884f08dda89e9a9d00a7e1c5576833f9862",
+      "camera_condition_sha256": "7142e70e8bf69529ef11b7c708c4fe40c1115b7474b3f55a34b15708816502db",
+      "rendered_from_same_frame_index": true
+    },
+    {
+      "episode_id": "202610602",
+      "split": "train",
+      "reset_group": "train-centered-positive-clearance-v1-202610602",
+      "shard": "episode-202610602.pt",
+      "sha256": "36c9264c2fcc8edebd3742adbaca07d7f1f97e3035ea93f456cced9549880cec",
+      "frame_count": 20,
+      "original_raw_shard_sha256": "9d5e17efffe743e906b135fbf5f0f88ffc3c5ca4b1e5e40573e5ba9c38995815",
+      "raw_frame_count": 21,
+      "raw_action_count": 20,
+      "acquisition_target_frame_count": 33,
+      "first_disallowed_transition_zero_based": 19,
+      "first_disallowed_QA_reason": "ORIGINAL_INDEPENDENT_FULL_RATE_CAD_QA_FAILED",
+      "retained_observation_slice": [
+        0,
+        20
+      ],
+      "retained_action_reward_slice": [
+        0,
+        19
+      ],
+      "source_raw_manifest_sha256": "fc13137cf55aa4a78ef1e871667e69613fb328f3b419c5f538d78b8340dff6f2",
+      "source_run": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v1/round6/formal-resume602-604-v1/202610602/run",
+      "physical_source_shard_sha256": "3f84b69e92d3c9904fd2d3a6cf994dfac3403da5ae2e869a3524d06c79ef6677",
+      "camera_condition_sha256": "7142e70e8bf69529ef11b7c708c4fe40c1115b7474b3f55a34b15708816502db",
+      "rendered_from_same_frame_index": true
+    },
+    {
+      "episode_id": "202610603",
+      "split": "train",
+      "reset_group": "train-centered-positive-clearance-v1-202610603",
+      "shard": "episode-202610603.pt",
+      "sha256": "816fd43fb6bf1030eeeb2474fd3f7efe8b163fc551ce648833f23116addebbb5",
+      "frame_count": 33,
+      "original_raw_shard_sha256": "b070bdaa509b888daf355c2f061d3b26b2711d317cfe63958612dd667989df32",
+      "raw_frame_count": 33,
+      "raw_action_count": 32,
+      "acquisition_target_frame_count": 33,
+      "first_disallowed_transition_zero_based": null,
+      "first_disallowed_QA_reason": null,
+      "retained_observation_slice": [
+        0,
+        33
+      ],
+      "retained_action_reward_slice": [
+        0,
+        32
+      ],
+      "source_raw_manifest_sha256": "7fae397d96be4acb244c11761e4118a9709c2344107aac86a28e6a46f6088137",
+      "source_run": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v1/round6/formal-no-periodic-stack-v1/202610603/run",
+      "physical_source_shard_sha256": "b070bdaa509b888daf355c2f061d3b26b2711d317cfe63958612dd667989df32",
+      "camera_condition_sha256": "7142e70e8bf69529ef11b7c708c4fe40c1115b7474b3f55a34b15708816502db",
+      "rendered_from_same_frame_index": true
+    },
+    {
+      "episode_id": "202610604",
+      "split": "train",
+      "reset_group": "train-centered-positive-clearance-v1-202610604",
+      "shard": "episode-202610604.pt",
+      "sha256": "d2770280ed3d0b6b95254e105cfc1cf21f80ab51837bc90f4ee0718ce41ba66b",
+      "frame_count": 15,
+      "original_raw_shard_sha256": "ca67658424726f0d47726f9246815aae61b3f88600826899525fa30cb83737e2",
+      "raw_frame_count": 16,
+      "raw_action_count": 15,
+      "acquisition_target_frame_count": 33,
+      "first_disallowed_transition_zero_based": 14,
+      "first_disallowed_QA_reason": "ORIGINAL_INDEPENDENT_FULL_RATE_CAD_QA_FAILED",
+      "retained_observation_slice": [
+        0,
+        15
+      ],
+      "retained_action_reward_slice": [
+        0,
+        14
+      ],
+      "source_raw_manifest_sha256": "3793f9428565385635601e2af5f9303d65835cd346fa4e132506c64bc28d0e35",
+      "source_run": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v1/round6/formal-no-periodic-stack-v1/202610604/run",
+      "physical_source_shard_sha256": "be993661c6ed27cc2856b6af5eb2619fe10ff8b6ddc91d2b6484ccd1583a5d52",
+      "camera_condition_sha256": "7142e70e8bf69529ef11b7c708c4fe40c1115b7474b3f55a34b15708816502db",
+      "rendered_from_same_frame_index": true
+    }
+  ],
+  "preassigned_splits": [
+    {
+      "episode_id": "202610601",
+      "split": "train"
+    },
+    {
+      "episode_id": "202610602",
+      "split": "train"
+    },
+    {
+      "episode_id": "202610603",
+      "split": "train"
+    },
+    {
+      "episode_id": "202610604",
+      "split": "train"
+    }
+  ],
+  "acquisition_target_observations": 33,
+  "actual_lengths_from_tensors": true,
+  "data_admission_contract_sha256": "3f0cc9c6cf251715fa3b1080930a292e66b93c45ea3f32e313038a11cc4cbaf3",
+  "data_admission_contract": "qawm-formal-safety-censored-training-data-v1",
+  "full_native_condition_sha256": "a029561d56524fa8c1d85ba27eda13ffeec05dc4b650356f64674167d7148da8",
+  "native_geometry_condition_sha256": "fd0571e3ec54d0e134cb2aef4e8514a75dab731a1f35d922e3b74cca9ea759c0",
+  "native_proxy_definition_sha256": "0de7c377cb33dbaf5dacd30f58aff0613ba45002afec796a101e9af5eeb7189f",
+  "public_actuator_constraint": {
+    "grip_force_limit_n": 3e-08,
+    "shared_by_all_future_baselines": true
+  },
+  "physics_length_unit_m": 0.001,
+  "physics_hz": 4000,
+  "control_hz": 10,
+  "collection_policy": "seeded_correlated_random_with_static_public_command_projection",
+  "public_prior": "Known cube size/density and fixed support/camera calibration; robot telemetry",
+  "source_annotation": "B2 raw RGB rerender; new RGB-only annotations; original physical transitions/QA retained",
+  "prefix_for_label_precomputation_only": false,
+  "scene_physics_qualified": false,
+  "global_physics_qualified": false,
+  "orientation_qualified": false,
+  "nominal_Task2_evaluation": false,
+  "successful_demonstrations": false,
+  "truth_and_reset_pose_exported": false,
+  "upstream_control_QA_sha256": "91bb37ac72f9aaffc744ab00785fdcef1c4118a7e86b4630a8d4bd534f0f6cc4",
+  "upstream_initialization_QA_sha256": "402edfc782001f166426c8a4d3a42266922f6d4fbc53f69b43d7ec01fb13c350",
+  "upstream_runtime_audit_sha256": "f1e98ff9099d695087cc91695aa65f9a73ac188d32a0436dbd1dd77d445dead6",
+  "upstream_safe_views": [
+    {
+      "episode_id": "202610601",
+      "safe_prefix_manifest_sha256": "40f4dbcbf53eb2474356b5d67a91ec70e3483253cc8adbbb7258da9a3e67b0cc",
+      "raw_manifest_sha256": "d2970d3f60bbb63fe2880bae7fd55b9238ad0a601ece127ecea8852b492699e1",
+      "raw_shard_sha256": "d009fda2545fe2c432d678b260f86884f08dda89e9a9d00a7e1c5576833f9862",
+      "control_QA_sha256": "91bb37ac72f9aaffc744ab00785fdcef1c4118a7e86b4630a8d4bd534f0f6cc4",
+      "initialization_QA_sha256": "402edfc782001f166426c8a4d3a42266922f6d4fbc53f69b43d7ec01fb13c350",
+      "actual_runtime_audit_sha256": "f1e98ff9099d695087cc91695aa65f9a73ac188d32a0436dbd1dd77d445dead6"
+    },
+    {
+      "episode_id": "202610602",
+      "safe_prefix_manifest_sha256": "6de63896deedc914972cd44704cac3836a8d3e24e837a822500261ff65a23188",
+      "raw_manifest_sha256": "fc13137cf55aa4a78ef1e871667e69613fb328f3b419c5f538d78b8340dff6f2",
+      "raw_shard_sha256": "9d5e17efffe743e906b135fbf5f0f88ffc3c5ca4b1e5e40573e5ba9c38995815",
+      "control_QA_sha256": "b0321a9be957619925ee35fd6ebb58c98aecb28c37d3d1e6ac15876ae3c942cd",
+      "initialization_QA_sha256": "84b3b940e604f74cd1f5fc3b8b7498e3733483ff7ef589d7e331de2665bb710e",
+      "actual_runtime_audit_sha256": "9be8c44090e6bdb9311602949ade4ffbf910135ea4a6f1e93b9d54c4a124632b"
+    },
+    {
+      "episode_id": "202610603",
+      "safe_prefix_manifest_sha256": "82f91344c28d773602d3c58f3ba8797e02b9c8203fc221b7f97d9a2af0a2644e",
+      "raw_manifest_sha256": "7fae397d96be4acb244c11761e4118a9709c2344107aac86a28e6a46f6088137",
+      "raw_shard_sha256": "b070bdaa509b888daf355c2f061d3b26b2711d317cfe63958612dd667989df32",
+      "control_QA_sha256": "2ba2331081bcce350152709c012a8a7f1928286ef751549fcd4d9d192f8c08fe",
+      "initialization_QA_sha256": "2a9053731dab43cc6e233f982828c888c51a8c969148a4995f021097c3b3dd79",
+      "actual_runtime_audit_sha256": "f2feaa7a325a9004ec81087375acd63541b294070af3d1a54513407fb8d29a41"
+    },
+    {
+      "episode_id": "202610604",
+      "safe_prefix_manifest_sha256": "7ddfa2e586d75c51f1688ab63c2dedae5d47d6e28880f22cd5eb82d46ce42917",
+      "raw_manifest_sha256": "3793f9428565385635601e2af5f9303d65835cd346fa4e132506c64bc28d0e35",
+      "raw_shard_sha256": "ca67658424726f0d47726f9246815aae61b3f88600826899525fa30cb83737e2",
+      "control_QA_sha256": "80667907b616100e8ef16d615e64bd6a164f4cdb4b73e5c943f3d512d4adeb1d",
+      "initialization_QA_sha256": "53fbf700d7e5d9a83203e2cb3263791a1e66de6c73d8a0466f5231d4cd3e7dd4",
+      "actual_runtime_audit_sha256": "d7338ae56adff962bde9a2da05eca2e6555a9e00b0f9f0f55aa84bfc8d8ce577"
+    }
+  ],
+  "infrastructure_attempts": [
+    {
+      "episode_id": "202610602",
+      "attempt": "formal-cohort601-v3",
+      "outcome": "SIGSEGV",
+      "supervisor_returncode": -11,
+      "aligned_public_capture_available": false,
+      "training_selected": false
+    },
+    {
+      "episode_id": "202610603",
+      "attempt": "formal-resume602-604-v1/202610603",
+      "outcome": "SIGSEGV_during_periodic_stack_walk",
+      "supervisor_returncode": -11,
+      "aligned_public_capture_available": false,
+      "training_selected": false,
+      "cause_is_hypothesis": true
+    }
+  ],
+  "camera_condition_sha256": "7142e70e8bf69529ef11b7c708c4fe40c1115b7474b3f55a34b15708816502db",
+  "physical_parent_full_condition_sha256": "a029561d56524fa8c1d85ba27eda13ffeec05dc4b650356f64674167d7148da8",
+  "physical_source_dataset_manifest_sha256": "de0f2fc3805fee0038ff1ee40f322342103a2a407ba2a413fb8db022daff6e1e",
+  "camera_replaced_from_static_pose_replay": true,
+  "simulated_new_actions": 0,
+  "private_poses_for_rendering_only": true
+}

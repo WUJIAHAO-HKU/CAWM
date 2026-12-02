@@ -1,0 +1,50 @@
+{
+  "data_origin": "synthetic",
+  "protocol_status": "paper_design_not_completed_evaluation",
+  "task1": {
+    "shaft_length_um": 250,
+    "effective_shaft_diameter_um": 23.149,
+    "effective_hole_diameter_um": 24.602,
+    "diameter_clearance_um": 1.453,
+    "radial_clearance_um": 0.727,
+    "adhesion": "neighboring surface attraction",
+    "timeout_controls": 100,
+    "timeout_s": 10,
+    "success": "AutoMate event: 0 < root dz < 59.661 um and four-keypoint mean distance < 49.718 um"
+  },
+  "task2": {
+    "cube_edge_um": 50,
+    "support_edge_um": 350,
+    "source_target_displacement_um": 150,
+    "nominal_physics_Hz": 600,
+    "control_Hz": 10,
+    "timeout_controls": 300,
+    "stable_observation_s": 1,
+    "primary_target_tolerance_um": 10,
+    "secondary_tolerance_um": 5,
+    "nominal_adhesion": "finite-range attraction",
+    "persistent_adhesion": "v226 near-field gap-decaying vdW-inspired solver; effective parameters uncalibrated",
+    "success": "public dual-RGB/robot trigger then 1 s stable placement after withdrawal; independent scoring",
+    "criteria_status": "intended protocol; no aggregate raw episodes provided"
+  },
+  "comparison": {
+    "shared_within_condition": [
+      "observations",
+      "training/adaptation access",
+      "reset distribution",
+      "success rule",
+      "hardware"
+    ],
+    "status": "assumptions, not audited trial metadata"
+  },
+  "missing": {
+    "aggregate_sample_sizes": null,
+    "paired_test_parameter_intervals": null,
+    "qat_tie_mask_threshold": null,
+    "allocation_configuration_catalogue": null,
+    "ablation_search_budget": null,
+    "position_error_condition": null,
+    "measured_absolute_latency_ms": null,
+    "trained_checkpoints": null
+  }
+}

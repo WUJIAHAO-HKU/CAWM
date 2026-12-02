@@ -1,0 +1,188 @@
+{
+  "schema": "qawm-user-training-stop-frozen520-evaluation-v199",
+  "date": "2026-11-04T09:56:58.078800+08:00",
+  "user_request": "Stop training and run frozen current main-model independent evaluation",
+  "freeze": {
+    "pid": 695094,
+    "epoch": 1793756662.3352797,
+    "phase": "current_M0_frozen_training_stopped",
+    "export": {
+      "checkpoint": {
+        "path": "/opt/qawm-contact/round11/rigid-position600-v182/exports/M0/USER_FROZEN_V199/checkpoint.pt",
+        "sha256": "e7cf453c8c478422b209a03980f067874726da18105f4a13ad90217a110ec6f8"
+      },
+      "receipt": {
+        "path": "/opt/qawm-contact/round11/rigid-position600-v182/exports/M0/USER_FROZEN_V199/NATIVE_TRAINING_RECEIPT.json",
+        "sha256": "0a6dd93542cddad08565f8292b073309b71dfe0d557e37dfc8d4be28c84f21b6"
+      },
+      "actual_phase_updates": {
+        "grounding": 0,
+        "H1": 200,
+        "H5": 200,
+        "H10": 120
+      },
+      "actual_training_updates": 520,
+      "selected_by": "Latest committed checkpoint at user stop request; no test outcomes inspected",
+      "training_owner_terminated": true,
+      "training_worker_exited": true,
+      "epoch": 1793756662.334986
+    }
+  },
+  "training_process_check": {
+    "epoch": 1793756942.8792098,
+    "freeze": {
+      "pid": 695094,
+      "epoch": 1793756662.3352797,
+      "phase": "current_M0_frozen_training_stopped",
+      "export": {
+        "checkpoint": {
+          "path": "/opt/qawm-contact/round11/rigid-position600-v182/exports/M0/USER_FROZEN_V199/checkpoint.pt",
+          "sha256": "e7cf453c8c478422b209a03980f067874726da18105f4a13ad90217a110ec6f8"
+        },
+        "receipt": {
+          "path": "/opt/qawm-contact/round11/rigid-position600-v182/exports/M0/USER_FROZEN_V199/NATIVE_TRAINING_RECEIPT.json",
+          "sha256": "0a6dd93542cddad08565f8292b073309b71dfe0d557e37dfc8d4be28c84f21b6"
+        },
+        "actual_phase_updates": {
+          "grounding": 0,
+          "H1": 200,
+          "H5": 200,
+          "H10": 120
+        },
+        "actual_training_updates": 520,
+        "selected_by": "Latest committed checkpoint at user stop request; no test outcomes inspected",
+        "training_owner_terminated": true,
+        "training_worker_exited": true,
+        "epoch": 1793756662.334986
+      }
+    },
+    "training_processes": []
+  },
+  "checkpoint_target_is_520_not600": true,
+  "QAT_and_ablation_training_paused": true,
+  "formal_cohort": {
+    "episodes": 32,
+    "seeds": [
+      2026114601,
+      2026114602,
+      2026114603,
+      2026114604,
+      2026114605,
+      2026114606,
+      2026114607,
+      2026114608,
+      2026114609,
+      2026114610,
+      2026114611,
+      2026114612,
+      2026114613,
+      2026114614,
+      2026114615,
+      2026114616,
+      2026114617,
+      2026114618,
+      2026114619,
+      2026114620,
+      2026114621,
+      2026114622,
+      2026114623,
+      2026114624,
+      2026114625,
+      2026114626,
+      2026114627,
+      2026114628,
+      2026114629,
+      2026114630,
+      2026114631,
+      2026114632
+    ],
+    "endpoint": "Same10um XY,300control cap,public release/retreat trigger,fixed1s stability",
+    "publication_pending": false,
+    "started": true
+  },
+  "resume_rule": "Do not resume training/QAT/600 publication unless user resumes training",
+  "formal_SR": null,
+  "publication": {
+    "phase": "frozen520_formal_cohort_published",
+    "job": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v199-final_test-H10",
+    "plan_sha256": "eeb045fc6b88fb9a858e7e13fe7c361c3323544c37ec4272e50058bcd5004c4d",
+    "package": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-frozen-current-v199",
+      "sha256": "6e5787d847a08b7a3105c11c975bc4f744076e6b720dcd89ed4152f38a83d14e"
+    },
+    "actual_phase_updates": {
+      "grounding": 0,
+      "H1": 200,
+      "H5": 200,
+      "H10": 120
+    },
+    "assigned_episodes": 32,
+    "formal_SR": null,
+    "SDK_started_by_publisher": false,
+    "epoch": 1793757104.5181692
+  },
+  "behavior_preservation": {
+    "epoch": 1793757218.969696,
+    "existing_files": 77,
+    "behavior_source_files_unchanged": 75,
+    "changed_existing_files": [
+      "diagnostic_policy.py",
+      "run_diagnostic_native.py"
+    ],
+    "policy_class_AST_identical_except_scope_string": true,
+    "modified_neural_or_physical_equations": false,
+    "planning_or_task_cost_changed": false,
+    "added_admission_file_only": true
+  },
+  "current_independent_test": {
+    "epoch": 1793757404.3525262,
+    "assigned": 32,
+    "completed": 0,
+    "successes": 0,
+    "complete_cohort_SR": null,
+    "active": {
+      "phase": "learned_model_closed_loop_running",
+      "job": "M0-frozen-current-v199-final_test-H10",
+      "seed": 2026114601,
+      "worker_pid": 26225
+    },
+    "owner_process": {
+      "state": "S",
+      "command": "/opt/data/private/qawm_assembly/envs/isaac-glibc235/bin/python -u /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/fixed10_native_evaluation_owner_public_stop_v128.py "
+    },
+    "worker_process": {
+      "state": "R",
+      "command": "/opt/data/private/qawm_assembly/envs/isaac-glibc235/bin/python -u /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-frozen-current-v199/run_diagnostic_native.py --plan /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v199-final_test-H10/plan.json --output /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v199-final_test-H10/seed2026114601 --seed 2026114601 --execute "
+    },
+    "current": {
+      "scope": "fixed10_paired_final_test",
+      "phase": "full_learned_policy_running",
+      "PID": 26225,
+      "SDK_started": true,
+      "executed_controls": 2,
+      "formal_SR": null,
+      "formal_qualification": false,
+      "optimizer_updates": 0,
+      "plan_sha256": "eeb045fc6b88fb9a858e7e13fe7c361c3323544c37ec4272e50058bcd5004c4d",
+      "episode_seed": 2026114601,
+      "updated_epoch": 1793757387.6735423,
+      "SDK_start_requested": true,
+      "started_policy_call": 2,
+      "policy_call_started_epoch": 1793757387.6735365,
+      "started_control": 2
+    }
+  },
+  "development_interruption": {
+    "old_job": "M0-rigid-position-v186-development-H5",
+    "old_seed": 2026112101,
+    "old_control": 98,
+    "worker_exited": true,
+    "independent_test_episode_interrupted": false
+  },
+  "source_files": {
+    "freeze_current.py": "4392285f561cd86d5ec1b3241673b6a46b1d2298395e983039632dbf474ed5df",
+    "prepare_native.py": "b209455e615ea165ab4ea18c566ff2e44747088dcdbdff922c5aa63a86ac31bc",
+    "frozen_checkpoint_admission_v199.py": "8ca0e003610fae2ad0cfd171d301998a4575882b8c7d13de8153830a5f9ff4a2",
+    "read_live.py": "77a64c39a2c84e7e763ee0c34fa6c065fd4de2d12f2680500058c014b4e57784"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "record": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/grasp-root-cause-v1/GRASP_ROOT_FINDINGS_V6.json",
+  "current_native_owner": {
+    "pid": 2969,
+    "phase": "learned_model_closed_loop_running",
+    "SR": null,
+    "job": "M0-H10-contact-v6-U10",
+    "variant": "M0",
+    "split": "development",
+    "seed": 2026112102,
+    "worker_pid": 3640,
+    "current": {
+      "scope": "fixed10_paired_development",
+      "phase": "full_learned_policy_running",
+      "PID": 3640,
+      "SDK_started": true,
+      "executed_controls": 28,
+      "formal_SR": null,
+      "formal_qualification": false,
+      "optimizer_updates": 0,
+      "plan_sha256": "f06f9b14f27f159f98541972f910e73606c94c2f157e2b11d796737bd58a05fc",
+      "episode_seed": 2026112102,
+      "updated_epoch": 1793612628.5385845,
+      "SDK_start_requested": true,
+      "started_policy_call": 28,
+      "policy_call_started_epoch": 1793612628.5385804,
+      "started_control": 28
+    },
+    "epoch": 1793612657.4921424
+  },
+  "offline_native_progress": {
+    "scope": "Offline evaluation diagnostics only, never policy input",
+    "actual_controls": 28,
+    "peak_vertical_displacement_um": -0.09997165761888027,
+    "last_finger_contacts": [
+      0,
+      60
+    ],
+    "last_object_position_m": [
+      0.0038376611191779375,
+      -9.689002808954683e-07,
+      0.0003552738344296813
+    ]
+  },
+  "formal_SR": null
+}

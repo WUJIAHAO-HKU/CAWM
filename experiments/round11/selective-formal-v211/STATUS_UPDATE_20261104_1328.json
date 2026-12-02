@@ -1,0 +1,114 @@
+{
+  "date": "2026-11-04T13:29:51.661348+08:00",
+  "job": "M0-frozen-current-v211-final_test-H10",
+  "worker_pid": 29905,
+  "worker_live": true,
+  "assigned": 32,
+  "completed": 0,
+  "SR": null,
+  "executed_controls": 24,
+  "selective_counters": {
+    "schema": "qawm-selective-refinement-v211",
+    "controls": 240,
+    "retries": 5,
+    "accepted_coarse_rows": 2035,
+    "refined_rows": 5,
+    "coarse_row_microsteps": 102000,
+    "fine_row_microsteps": 1000,
+    "full_batch_fine_row_microsteps_avoided": 15000,
+    "mode_fallbacks": 0
+  },
+  "last_retry_examples": [
+    {
+      "coarse_feasible": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "coarse_microsteps": 50,
+      "retry": true,
+      "refined_indices": [
+        8
+      ],
+      "fine_batch_size": 1,
+      "fine_microsteps": 200,
+      "full_batch_mode_fallback": false
+    },
+    {
+      "coarse_feasible": [
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "coarse_microsteps": 50,
+      "retry": true,
+      "refined_indices": [
+        2
+      ],
+      "fine_batch_size": 1,
+      "fine_microsteps": 200,
+      "full_batch_mode_fallback": false
+    }
+  ],
+  "public_completion": {
+    "control": 24,
+    "valid": true,
+    "eligible": false,
+    "trigger": false,
+    "input": "Same-frame dualRGB, optical calibration, declared support/CAD and robot telemetry only",
+    "private_diagnostics_or_policy_prediction_used": false,
+    "estimated_object_position_m": [
+      0.0038747438114043633,
+      4.331966095747321e-06,
+      0.0003569949831506441
+    ],
+    "RGB_target_position_m": [
+      0.0039876201023916575,
+      -1.0991033692915861e-08,
+      0.0003552771074231714
+    ],
+    "estimated_xy_error_m": 0.00011295980853240001,
+    "estimated_bottom_gap_m": -7.147689618622743e-07,
+    "conservative_tool_clearance_m": -1.8214604378308673e-05,
+    "peak_observed_public_lift_m": 0.0,
+    "consecutive_public_confirmations": 0,
+    "RGB_fit": {
+      "measured": true,
+      "box_RMS_px": 0.8789528118240312,
+      "triangulation": {
+        "ray_angle_deg": 54.616796202499835,
+        "ray_condition": 4.7510699867130715
+      }
+    },
+    "monitor_ms": 53.65551699651405
+  },
+  "training_and_QAT_paused": true,
+  "new_error": null,
+  "wall_clock_speedup_not_established": true
+}

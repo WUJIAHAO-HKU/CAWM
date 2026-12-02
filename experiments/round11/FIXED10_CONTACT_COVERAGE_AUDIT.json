@@ -1,0 +1,56 @@
+{
+  "epoch": 1793601783.5375047,
+  "candidate_windows": 642,
+  "candidate_group_counts": {
+    "any_finger_RGB_attachment": 171,
+    "fixed_RGB_motion": 143,
+    "opening_action": 30
+  },
+  "training": {
+    "M0": {
+      "actual_accepted_windows": 332,
+      "accepted_group_counts": {
+        "any_finger_RGB_attachment": 71,
+        "fixed_RGB_motion": 51,
+        "opening_action": 16
+      },
+      "attempted_joint_windows": 588,
+      "attempted_group_counts": {
+        "any_finger_RGB_attachment": 132,
+        "fixed_RGB_motion": 112,
+        "opening_action": 34
+      },
+      "neural_screens": {
+        "accepted": 592,
+        "rejected": 93
+      },
+      "rejected_reasons": {
+        "requested_full_physical_horizon_failed": 47,
+        "not_all_effective_batch_rows_have_valid_motion_supervision": 16,
+        "neural_geometry_or_consecutive_velocity_not_ready": 1
+      }
+    },
+    "A2": {
+      "actual_accepted_windows": 276,
+      "accepted_group_counts": {
+        "any_finger_RGB_attachment": 51,
+        "fixed_RGB_motion": 36,
+        "opening_action": 18
+      },
+      "attempted_joint_windows": 592,
+      "attempted_group_counts": {
+        "any_finger_RGB_attachment": 116,
+        "fixed_RGB_motion": 96,
+        "opening_action": 60
+      },
+      "neural_screens": {
+        "accepted": 596,
+        "rejected": 2117
+      },
+      "rejected_reasons": {
+        "requested_full_physical_horizon_failed": 59,
+        "not_all_effective_batch_rows_have_valid_motion_supervision": 20
+      }
+    }
+  }
+}

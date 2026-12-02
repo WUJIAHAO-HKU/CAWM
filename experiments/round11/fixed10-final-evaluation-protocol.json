@@ -1,0 +1,50 @@
+{
+  "task": "Task2",
+  "control_hz": 10,
+  "physics_hz": 4000,
+  "checkpoint_seeds": [
+    0,
+    1,
+    2
+  ],
+  "closed_loop_episodes_per_checkpoint": 128,
+  "fixed_controls_per_episode": 300,
+  "stable_tail_controls": 10,
+  "lift_threshold_m": 2e-05,
+  "xy_tolerance_m": 5e-06,
+  "drift_tolerance_m": 2e-06,
+  "support_gap_tolerance_m": 5e-07,
+  "penetration_tolerance_m": 1e-07,
+  "speed_tolerance_m_s": 2e-06,
+  "angular_speed_tolerance_rad_s": 0.05,
+  "tool_clearance_m": 2e-05,
+  "event_metrics": "Only against visible, reliable label masks. Unknown is not negative.",
+  "prediction_H": [
+    1,
+    5,
+    10
+  ],
+  "invalid_attempts_remain_in_all_denominators": true,
+  "comparison_metrics": [
+    "SR with Wilson95CI",
+    "per-seed SR and dispersion",
+    "COM/corner prediction error with mask denominators",
+    "event precision/recall/calibration",
+    "candidate ranking reversal/selection regret",
+    "native/estimated physical violations",
+    "synced policy mean/p50/p95/p99/first/steady ms",
+    "observed deadline misses",
+    "logical/resident params and peak GPU memory"
+  ],
+  "no_truth_inputs": true,
+  "final_test_not_used_for_training_calibration_or_selection": true,
+  "fresh_model_call_and_cached_action_retrieval_times_separate": true,
+  "latency_one_model_package_exclusive_gpu": true,
+  "budgets": {
+    "deadline_ms": 100,
+    "target_gpu": "RTX4090_24GB",
+    "feasible_catalogue_requires_actual_measurements": true,
+    "no_feasible_configuration": "report budget miss; do not relax deadline to claim success"
+  },
+  "legacy_warmups_and_dev32_pilots_not_formal_SR": true
+}

@@ -1,0 +1,76 @@
+{
+  "schema": "qawm-native-real-actions-after-qualified-repairs-v1",
+  "recorded_at": "2026-11-02T03:23:44.388281+08:00",
+  "actual_native_status": {
+    "scope": "development_diagnostic_execution",
+    "phase": "full_learned_policy_running",
+    "PID": 1888,
+    "SDK_started": true,
+    "executed_controls": 3,
+    "formal_SR": null,
+    "formal_qualification": false,
+    "optimizer_updates": 0,
+    "plan_sha256": "d0c7e1048239e8f96c0d76fa340c73d5ed43988a45f88cd9a11932017ebf47c0",
+    "episode_seed": 202610901,
+    "updated_epoch": 1793560967.7604039,
+    "SDK_start_requested": true,
+    "started_policy_call": 3,
+    "policy_call_started_epoch": 1793560967.7604017,
+    "started_control": 3
+  },
+  "actual_native_owner": {
+    "phase": "intermediate_H5_native_closed_loop_running",
+    "pid": 1868,
+    "formal_SR": null,
+    "intermediate_checkpoint": true,
+    "worker_pid": 1888,
+    "output": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-H5-native-v23-r2-memory-safe/seed202610901",
+    "epoch": 1793560540.8396266
+  },
+  "actual_MPPI_agreement": {
+    "phase": "accepted",
+    "max_action_difference": 0.0,
+    "candidate_and_mean_feasibility_equal": true,
+    "reference_wall_s": 64.41883711300034,
+    "accelerated_wall_s": 45.904925794005976,
+    "reference_memory_before_release": {
+      "allocated": 59719168,
+      "reserved": 153092096
+    },
+    "memory_after_reference_release": {
+      "allocated": 59447808,
+      "reserved": 140509184
+    }
+  },
+  "memory_lifetime_admission": {
+    "phase": "qualified_native_reference_workspace_lifetime_management",
+    "source_sha256": "fc539e42c7da2e08a5ff01d2053dd49a37055d3d9e3e75245b20af510316613f",
+    "actual_native_full_MPPI_proof": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-H5-native-v23-r2-memory-safe/FIRST_EXECUTOR_AGREEMENT.json",
+      "sha256": "7855b1bdc303024554bb48bdf192cc332012963aee46254d629e0875651fd359"
+    },
+    "action_difference": 0.0,
+    "all_candidate_and_returned_mean_feasibility_equal": true,
+    "actual_complete_teacher_first_input_reference_check_still_required": true,
+    "neural_physical_math_and_iteration_changes": false,
+    "formal_training_or_QAT_backend_modified": false,
+    "formal_Task2_success_claimed": false
+  },
+  "actual_final_teacher_watcher": {
+    "phase": "actual_final_teacher_watcher_live_with_all_qualified_native_fixes",
+    "new_pid": 31440,
+    "retired_waiting_pid": 2116,
+    "old_source_and_status_archived": true,
+    "main_training_QAT_modified": false
+  },
+  "actual_checkpoint_curriculum": {
+    "grounding": 5000,
+    "H1": 100,
+    "H5": 48,
+    "H10": 0
+  },
+  "complete_neural_architecture": true,
+  "main_training_QAT_budgets_and_datasets_unchanged": true,
+  "formal_QAT_updates": 0,
+  "formal_Task2_success_rate": null
+}

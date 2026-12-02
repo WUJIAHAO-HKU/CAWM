@@ -1,0 +1,26 @@
+{
+  "seed2026112101": {
+    "episode_seed": 2026112101,
+    "success": false,
+    "outcome": "sensor_calibration_failure",
+    "executed_controls": 169,
+    "worker_exit_code": 0,
+    "error": null,
+    "failure_step": 168,
+    "endpoint": {
+      "success": false,
+      "complete": false,
+      "observed": 169,
+      "required": 300
+    }
+  },
+  "live": {
+    "pid": 11147,
+    "worker_pid": 41140,
+    "job": "M0-release-pruning-v42-development-H10",
+    "seed": 2026112101,
+    "phase": "learned_model_closed_loop_running",
+    "controls": 0,
+    "worker_live": true
+  }
+}

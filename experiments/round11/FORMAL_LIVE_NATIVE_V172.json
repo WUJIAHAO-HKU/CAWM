@@ -1,0 +1,102 @@
+{
+  "epoch": 1793711947.5515623,
+  "owner": {
+    "phase": "learned_model_closed_loop_running",
+    "job": "M0-resilient-transport-v147-H10",
+    "variant": "M0",
+    "seed": 2026112501,
+    "worker_pid": 58819,
+    "current": {
+      "scope": "fixed10_paired_final_test",
+      "phase": "full_learned_policy_running",
+      "PID": 58819,
+      "SDK_started": true,
+      "executed_controls": 265,
+      "formal_SR": null,
+      "formal_qualification": false,
+      "optimizer_updates": 0,
+      "plan_sha256": "4614061426b01b1af9b8805a61a95cb89d66a594cbba415f011bdc6c9dbae145",
+      "episode_seed": 2026112501,
+      "updated_epoch": 1793711916.5866165,
+      "SDK_start_requested": true,
+      "started_policy_call": 265,
+      "policy_call_started_epoch": 1793711916.586612,
+      "started_control": 265
+    },
+    "error": null
+  },
+  "formal": [
+    {
+      "variant": "M0",
+      "job": "M0-resilient-transport-v147-H10",
+      "planned": 32,
+      "attempt_records": [],
+      "statuses": [
+        {
+          "seed": 2026112501,
+          "phase": "full_learned_policy_running",
+          "executed_controls": 265,
+          "started_policy_call": 265,
+          "error": null
+        }
+      ],
+      "engineering_repair": null
+    },
+    {
+      "variant": "A1",
+      "job": "A1-resilient-transport-v147-H10",
+      "planned": 32,
+      "attempt_records": [],
+      "statuses": [],
+      "engineering_repair": null
+    },
+    {
+      "variant": "A2",
+      "job": "A2-resilient-transport-v147-H10",
+      "planned": 32,
+      "attempt_records": [],
+      "statuses": [],
+      "engineering_repair": null
+    },
+    {
+      "variant": "A3",
+      "job": "A3-resilient-transport-v147-H10",
+      "planned": 32,
+      "attempt_records": [],
+      "statuses": [],
+      "engineering_repair": null
+    }
+  ],
+  "public_completion_last": {
+    "control": 265,
+    "valid": true,
+    "eligible": false,
+    "trigger": false,
+    "input": "Same-frame dualRGB, optical calibration, declared support/CAD and robot telemetry only",
+    "private_diagnostics_or_policy_prediction_used": false,
+    "estimated_object_position_m": [
+      0.003996888427503244,
+      1.1125142732269867e-05,
+      0.0003537010625511707
+    ],
+    "RGB_target_position_m": [
+      0.003987633617799704,
+      7.471216449108638e-08,
+      0.0003552771074231714
+    ],
+    "estimated_xy_error_m": 1.4414004245248705e-05,
+    "estimated_bottom_gap_m": -2.1018423380408566e-06,
+    "conservative_tool_clearance_m": -3.576512799128296e-07,
+    "peak_observed_public_lift_m": 4.8210609476442176e-05,
+    "consecutive_public_confirmations": 0,
+    "RGB_fit": {
+      "measured": true,
+      "box_RMS_px": 0.9411654931073282,
+      "triangulation": {
+        "ray_angle_deg": 53.52788719170926,
+        "ray_condition": 4.931348970369299
+      }
+    },
+    "monitor_ms": 31.953172001522034
+  }
+}

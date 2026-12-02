@@ -1,0 +1,80 @@
+{
+  "epoch": 1793667037.312321,
+  "publisher": {
+    "schema": "qawm-task-precision-matched-publisher-v90",
+    "pid": 62534,
+    "epoch": 1793667023.7499352,
+    "development_complete": 1,
+    "development_required": 2,
+    "published": [],
+    "formal_SR": null,
+    "phase": "waiting_prespecified_full_development_trials"
+  },
+  "development": {
+    "seed2026112101": {
+      "attempt": {
+        "episode_seed": 2026112101,
+        "success": false,
+        "outcome": "planning_or_perception_failure",
+        "executed_controls": 55,
+        "actual_status": {
+          "scope": "fixed10_paired_development",
+          "phase": "complete_diagnostic_attempt",
+          "PID": 62554,
+          "SDK_started": true,
+          "executed_controls": 55,
+          "formal_SR": null,
+          "formal_qualification": false,
+          "optimizer_updates": 0,
+          "plan_sha256": "6467927bdeab3a1143c02294c8b752bc16f30750b13e6a31f0bf74980aa8cecc",
+          "episode_seed": 2026112101,
+          "updated_epoch": 1793661181.2853239,
+          "SDK_start_requested": true,
+          "started_policy_call": 55,
+          "policy_call_started_epoch": 1793661108.938115,
+          "started_control": 55,
+          "success": false,
+          "outcome": "planning_or_perception_failure"
+        },
+        "worker_pid": 62554,
+        "worker_exit_code": 0,
+        "started_epoch": 1793658085.4000459,
+        "ended_epoch": 1793661187.1951802,
+        "checkpoint_sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082",
+        "full_fixed_horizon_required": 300,
+        "hidden_truth_used_by_policy": false,
+        "teacher_actions_used": false
+      },
+      "status": null,
+      "controls": 56
+    },
+    "seed2026112102": {
+      "attempt": null,
+      "status": null,
+      "controls": 175
+    }
+  },
+  "ownerfiles": [
+    "ACTIVE_EVALUATION_FAMILY.json"
+  ],
+  "ACTIVE_EVALUATION_FAMILY.json": {
+    "schema": "qawm-active-immutable-evaluation-family-control-v93",
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/precision-executor-v90",
+    "package": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-precision-executor-v90",
+      "sha256": "ab87d541c3ba59a355153f698436a49c7e6a062d1c242672c608c6b92287091c"
+    },
+    "static_constraint": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/precision-executor-v90/CONSTRAINT_CONTRACT.json",
+      "sha256": "8b40625f447136f0c95bf1611a700d48a47475ace138adb32a1d69f52baa1327"
+    },
+    "development_job": "M0-precision-executor-v90-development-H10",
+    "formal_job_names": {
+      "M0": "M0-precision-executor-v90-H10",
+      "A1": "A1-precision-executor-v90-H10",
+      "A2": "A2-precision-executor-v90-H10",
+      "A3": "A3-precision-executor-v90-H10"
+    },
+    "epoch": 1793658073.4384837
+  }
+}

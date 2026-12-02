@@ -1,0 +1,175 @@
+{
+  "factory": "\"\"\"Restore the actual named architecture and its actual trained tensors.\"\"\"\nfrom pathlib import Path\nimport hashlib,importlib.util,sys\n\n\ndef restore(payload,*,runtime_path,runtime_sha256,variant_helper_path,variant_helper_sha256,\n            expected_variant,device='cpu',backend='tensor',allow_observer_migration=False):\n    from full_model import restore_full_model\n    protocol=payload['training_protocol'];actual=protocol.get('variant_id','M0')\n    if actual!=expected_variant:raise RuntimeError('Checkpoint is not the requested trained variant')\n    path=Path(variant_helper_path)\n    if hashlib.sha256(path.read_bytes()).hexdigest()!=variant_helper_sha256:raise RuntimeError('Variant constructor changed')\n    if actual!='M0' and protocol.get('variant_helper_sha256')!=variant_helper_sha256:\n        raise RuntimeError('Actual checkpoint used another variant constructor')\n    name='verified_qawm_variant_'+variant_helper_sha256[:16]\n    if name not in sys.modules:\n        spec=importlib.util.spec_from_file_location(name,path);helper=importlib.util.module_from_spec(spec)\n        sys.modules[name]=helper;spec.loader.exec_module(helper)\n    else:helper=sys.modules[name]\n    if Path(helper.__file__).resolve()!=path.resolve():raise RuntimeError('Stale variant-constructor import')\n    model=restore_full_model(payload,runtime_path=runtime_path,runtime_sha256=runtime_sha256,\n        device=device,backend=backend,variant_builder=helper.build_variant if actual!='M0' else None,\n        allow_observer_migration=allow_observer_migration).eval()\n    count=sum(p.numel() for p in model.parameters())\n    if count!=protocol['logical_parameters']:raise RuntimeError('Restored architecture differs from the actual trained inventory')\n    if actual=='A2' and type(model.graph).__name__!='PooledRelationMLP':raise RuntimeError('A2 message-passing replacement missing')\n    if actual=='A1' and type(model.posterior).__name__!='NoCarryGRU':raise RuntimeError('A1 history ablation missing')\n    if actual=='A3' and (hasattr(model,'residual_head') or hasattr(model,'residual_load_adapter')):\n        raise RuntimeError('A3 still contains the removed residual modules')\n    inventory=dict(variant=actual,model_class=type(model).__name__,graph_class=type(model.graph).__name__,\n        posterior_class=type(model.posterior).__name__,neural_parameters=count,\n        trained_active_parameters=protocol.get('active_parameters'),\n        actual_training_updates=payload['resume']['phase_updates'],\n        variant_helper_sha256=variant_helper_sha256,checkpoint_not_relabelled=True,\n        ablation_definition=getattr(model,'ablation_definition',None))\n    return model,inventory\n",
+  "live": {
+    "job": "M0-release-aligned-v39-development-H10",
+    "seed": 2026112101,
+    "phase": "learned_model_closed_loop_running",
+    "controls": 111
+  },
+  "public_plan": {
+    "step": 111,
+    "action": [
+      0.2413744032382965,
+      0.10210098326206207,
+      0.2048317790031433,
+      -0.08061642944812775,
+      -0.13158227503299713
+    ],
+    "returned_score": 3.4553229808807373,
+    "terminal": {
+      "goal": [
+        -0.6189426183700562
+      ],
+      "reach": [
+        -0.1554921269416809
+      ],
+      "lift": [
+        3.7534732655331027e-06
+      ],
+      "release": [
+        0.0
+      ],
+      "predicted_goal_distance_m": [
+        1.8135224308934994e-05
+      ],
+      "predicted_mean_finger_gap_m": [
+        8.420788617513608e-06
+      ],
+      "predicted_minimum_finger_gap_m": [
+        0.0
+      ],
+      "predicted_lift_height_m": [
+        1.4551915228366852e-10
+      ],
+      "predicted_goal_xy_m": [
+        1.8135224308934994e-05
+      ],
+      "predicted_support_membership": [
+        1.0
+      ],
+      "predicted_completed_region_membership": [
+        0.0010064110392704606
+      ]
+    },
+    "measurement": [
+      {
+        "raw_stereo_valid": true,
+        "views": [
+          {
+            "view": 0,
+            "accepted": false,
+            "features": 26,
+            "bidirectional_features": 25,
+            "inliers": 15,
+            "inlier_fraction": 0.6,
+            "affine_scale": 1.0000670027625156,
+            "neural_difference_px": 0.16286164597144734,
+            "reason": "motion_or_neural_ROI_check_failed"
+          },
+          {
+            "view": 1,
+            "accepted": false,
+            "features": 31,
+            "bidirectional_features": 29,
+            "inliers": 15,
+            "inlier_fraction": 0.5172413793103449,
+            "affine_scale": 1.0002651975781462,
+            "neural_difference_px": 0.6251732356600821,
+            "reason": "motion_or_neural_ROI_check_failed"
+          }
+        ],
+        "both_current_RGB_tracks_accepted": false,
+        "confidence_or_geometry_flags_overridden": false,
+        "current_RGB_tracks_accepted": 0,
+        "new_neural_stereo_anchor": true,
+        "tracked_stereo_valid": true
+      }
+    ],
+    "estimated_gaps": [
+      {
+        "rejected_current_RGB_pose": [
+          [
+            false
+          ]
+        ],
+        "estimated_CAD_gaps_m": [
+          [
+            1.2102029359084554e-05,
+            -1.1344127415213734e-06,
+            1.1970987543463707e-06
+          ]
+        ],
+        "previous_evidence_present": true,
+        "tracker_anchor_invalidated": false
+      }
+    ]
+  },
+  "offline_diagnostic_last": [
+    {
+      "step": 109,
+      "object_position_m": [
+        0.003972433507442474,
+        -3.4239658361912007e-06,
+        0.0003552771231625229
+      ],
+      "actual_pinch_position_m": [
+        0.003993941470980644,
+        -8.71364045451628e-06,
+        0.0004123141698073596
+      ],
+      "finger_contact_counts": [
+        0,
+        63
+      ],
+      "finger_adhesion_forces_n": [
+        0.0,
+        0.0
+      ],
+      "tool_minimum_surface_gap_m": 5.058802458220767e-07
+    },
+    {
+      "step": 110,
+      "object_position_m": [
+        0.003972471691668034,
+        -3.491199095151387e-06,
+        0.0003553069254849106
+      ],
+      "actual_pinch_position_m": [
+        0.003996290732175112,
+        -8.8323567979387e-06,
+        0.00041328216320835054
+      ],
+      "finger_contact_counts": [
+        0,
+        50
+      ],
+      "finger_adhesion_forces_n": [
+        0.0,
+        2.6966559421935723e-09
+      ],
+      "tool_minimum_surface_gap_m": -2.6065372904290483e-09
+    },
+    {
+      "step": 111,
+      "object_position_m": [
+        0.003973318263888359,
+        -3.926818862964865e-06,
+        0.0003552771231625229
+      ],
+      "actual_pinch_position_m": [
+        0.004001425579190254,
+        -6.803943506383803e-06,
+        0.00041755533311516047
+      ],
+      "finger_contact_counts": [
+        0,
+        29
+      ],
+      "finger_adhesion_forces_n": [
+        0.0,
+        1.683241983697537e-09
+      ],
+      "tool_minimum_surface_gap_m": 8.01690376656526e-08
+    }
+  ]
+}

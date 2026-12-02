@@ -1,0 +1,52 @@
+{
+  "epoch": 1793650179.9523423,
+  "package": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-static-clearance-v68",
+    "sha256": "0262e45a9c005aa093f340cb7cc2b412a4cb89cc4dd62817714e7f556c79afd2"
+  },
+  "protocol": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/static-clearance-v68/PROTOCOL.json",
+    "sha256": "134ea28bfeb4b381a80e9bb627a19b5982998d2888daf8ba6bcef29e4a2d1e65"
+  },
+  "development_job": "M0-static-clearance-v68-development-H10",
+  "preserved_live_evaluation": 41140,
+  "cancelled_owned_waiters": [
+    {
+      "pid": 37870,
+      "cmdline": "python3 -u /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/release_pruning_publisher_v43.py ",
+      "reason": "Superseded before any final tests; active episode preserved",
+      "epoch": 1793650179.5937145
+    },
+    {
+      "pid": 41074,
+      "cmdline": "python3 -u /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/native_qat_followup_v52.py ",
+      "reason": "Use the same static constraint for float and quantized deployments",
+      "epoch": 1793650179.5945268
+    },
+    {
+      "pid": 44038,
+      "cmdline": "/usr/bin/python3 /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/native-diagnostics-v55/native_servo_replay_owner_v55.py ",
+      "reason": "CAD proves tool/platform collision; fix candidate feasibility instead of altering servo",
+      "epoch": 1793650179.5949893
+    },
+    {
+      "pid": 47187,
+      "cmdline": "/usr/bin/python3 /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/deferred-sync-qualification-v62/deferred_qualification_owner_v57.py ",
+      "reason": "A100 equivalence passed but no stable speed gain; original executor retained",
+      "epoch": 1793650179.5983403
+    },
+    {
+      "pid": 47348,
+      "cmdline": "/opt/data/private/qawm_assembly/envs/isaac-glibc235/bin/python /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/deferred-sync-qualification-v62/qualify_deferred_residual_v57.py --root /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/deferred-sync-qualification-v62 --device cuda:0 ",
+      "reason": "Cancel unstarted redundant GPU qualification; preserve A100 proof",
+      "epoch": 1793650179.5984116
+    }
+  ],
+  "rebased_unassigned_precision_plans": [
+    "M0-PTQ-FP16-H10",
+    "M0-PTQ-W8A8-H10"
+  ],
+  "formal_SR": null,
+  "publisher_pid": 52868,
+  "precision_followup_pid": 52869
+}

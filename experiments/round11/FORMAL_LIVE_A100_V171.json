@@ -1,0 +1,27 @@
+{
+  "epoch": 1793710355.8373768,
+  "owner_phase": "QAT_full_task_fit_running",
+  "worker_pid": 667577,
+  "actual": {
+    "phase": "full_task_or_candidate_backward",
+    "actual_qat_optimizer_updates": {
+      "ordinary": 142,
+      "contact": 142
+    },
+    "profile_updates": {
+      "ordinary": {
+        "FP16": 142,
+        "W8A8": 142
+      },
+      "contact": {
+        "FP16": 142,
+        "W8A8": 142
+      }
+    },
+    "complete": false,
+    "error": null
+  },
+  "exports": [
+    "PTQ"
+  ]
+}

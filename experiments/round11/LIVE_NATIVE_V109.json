@@ -1,0 +1,282 @@
+{
+  "epoch": 1793667022.3551924,
+  "handoff": {
+    "pid": 58886,
+    "formal_SR": null,
+    "actual_optimizer_updates": 0,
+    "engineering_only": true,
+    "publication_latency_claimed": false,
+    "inference_admitted_for_native": false,
+    "all_physical_equations_and_checks_retained": true,
+    "phase": "complete",
+    "A100_speedup": 1.5406010330317381,
+    "epoch": 1793658075.4034925,
+    "toolchain": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/fused-tiny-QP-native-v94/SYSTEM_COMPILER.json",
+      "sha256": "b832ef5b44983476a05a0f29fc6b3c7a29406d7aa9be8e38eb720c014bbf96e5"
+    },
+    "GPU": "NVIDIA GeForce RTX 4090",
+    "other_GPU_work": "",
+    "CPU_quota_cores": 2,
+    "torch": "2.7.0+cu128",
+    "compile_options": {
+      "calls": 98,
+      "enable_fp_fusion": false
+    },
+    "actual_reference_executor": "CapturedContactKernel",
+    "NN_weights_sha256": "ac55def19595bc8aada4824a05e1c318d217bc2a1b75abb693d705526ce148c5",
+    "logical_parameters": 1098888,
+    "frame": 165,
+    "source_functions": {
+      "floor_normal_prepared": {
+        "name": "floor_normal_prepared",
+        "code_sha256": "5497648f36e2caec8f073ce28f312e617a1262178e3356a244ba35c817bead21"
+      },
+      "finger_normal_prepared": {
+        "name": "finger_normal_prepared",
+        "code_sha256": "03010871bed391f7d6212a046bedf3f8d51450c8b5909aa604c7cd5b234e7b49"
+      }
+    },
+    "batch": 16,
+    "horizon": 5,
+    "rows": [
+      {
+        "frame": 0,
+        "batch": 1,
+        "horizon": 1,
+        "all_forward_tensors_bitwise_equal": true,
+        "baseline_engineering_s": 4.8450178150087595,
+        "fused_engineering_s": 31.68318864700268
+      },
+      {
+        "frame": 0,
+        "batch": 16,
+        "horizon": 5,
+        "all_forward_tensors_bitwise_equal": true,
+        "baseline_engineering_s": 11.649048860999756,
+        "fused_engineering_s": 8.278090329986298
+      },
+      {
+        "frame": 45,
+        "batch": 1,
+        "horizon": 1,
+        "all_forward_tensors_bitwise_equal": true,
+        "baseline_engineering_s": 2.358143382007256,
+        "fused_engineering_s": 1.8060789059964009
+      },
+      {
+        "frame": 45,
+        "batch": 16,
+        "horizon": 5,
+        "all_forward_tensors_bitwise_equal": true,
+        "baseline_engineering_s": 85.96691278397338,
+        "fused_engineering_s": 56.6371310740069
+      },
+      {
+        "frame": 75,
+        "batch": 1,
+        "horizon": 1,
+        "all_forward_tensors_bitwise_equal": true,
+        "baseline_engineering_s": 2.349098716978915,
+        "fused_engineering_s": 1.6903675110079348
+      },
+      {
+        "frame": 75,
+        "batch": 16,
+        "horizon": 5,
+        "all_forward_tensors_bitwise_equal": true,
+        "baseline_engineering_s": 45.899323129997356,
+        "fused_engineering_s": 32.6504917400016
+      },
+      {
+        "frame": 120,
+        "batch": 1,
+        "horizon": 1,
+        "all_forward_tensors_bitwise_equal": true,
+        "baseline_engineering_s": 7.51676176401088,
+        "fused_engineering_s": 1.8317803330137394
+      },
+      {
+        "frame": 120,
+        "batch": 16,
+        "horizon": 5,
+        "all_forward_tensors_bitwise_equal": true,
+        "baseline_engineering_s": 13.113928798004054,
+        "fused_engineering_s": 9.381540105998283
+      },
+      {
+        "frame": 165,
+        "batch": 1,
+        "horizon": 1,
+        "all_forward_tensors_bitwise_equal": true,
+        "baseline_engineering_s": 2.677665889990749,
+        "fused_engineering_s": 2.0551366709987633
+      },
+      {
+        "frame": 165,
+        "batch": 16,
+        "horizon": 5,
+        "all_forward_tensors_bitwise_equal": true,
+        "baseline_engineering_s": 25.466281309025362,
+        "fused_engineering_s": 9.50859337602742
+      }
+    ],
+    "steady": [
+      {
+        "repeat": 0,
+        "executor": "reference",
+        "seconds": 12.836927852011286,
+        "batch": 16,
+        "horizon": 5
+      },
+      {
+        "repeat": 0,
+        "executor": "fused",
+        "seconds": 9.448932159983087,
+        "batch": 16,
+        "horizon": 5
+      },
+      {
+        "repeat": 1,
+        "executor": "reference",
+        "seconds": 13.87876899697585,
+        "batch": 16,
+        "horizon": 5
+      },
+      {
+        "repeat": 1,
+        "executor": "fused",
+        "seconds": 9.281003060983494,
+        "batch": 16,
+        "horizon": 5
+      },
+      {
+        "repeat": 2,
+        "executor": "reference",
+        "seconds": 13.311759544012602,
+        "batch": 16,
+        "horizon": 5
+      },
+      {
+        "repeat": 2,
+        "executor": "fused",
+        "seconds": 9.186982956016436,
+        "batch": 16,
+        "horizon": 5
+      }
+    ],
+    "NN_weights_unchanged": true,
+    "all_boolean_and_integer_predictions_bitwise_equal": true,
+    "all_complete_predictions_within_registered_roundoff_comparison": true,
+    "native_admission_requires_review": true,
+    "source_sha256": "cc1764e1d657421d602d7c6a1407edde619868fcdd77ccb50d466d5b583ccf61",
+    "pipeline_activation": {
+      "epoch": 1793658075.386888,
+      "publisher_pid": 62534,
+      "active_family": {
+        "schema": "qawm-active-immutable-evaluation-family-control-v93",
+        "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/precision-executor-v90",
+        "package": {
+          "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-precision-executor-v90",
+          "sha256": "ab87d541c3ba59a355153f698436a49c7e6a062d1c242672c608c6b92287091c"
+        },
+        "static_constraint": {
+          "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/precision-executor-v90/CONSTRAINT_CONTRACT.json",
+          "sha256": "8b40625f447136f0c95bf1611a700d48a47475ace138adb32a1d69f52baa1327"
+        },
+        "development_job": "M0-precision-executor-v90-development-H10",
+        "formal_job_names": {
+          "M0": "M0-precision-executor-v90-H10",
+          "A1": "A1-precision-executor-v90-H10",
+          "A2": "A2-precision-executor-v90-H10",
+          "A3": "A3-precision-executor-v90-H10"
+        },
+        "epoch": 1793658073.4384837
+      },
+      "selected_executor": {
+        "schema": "qawm-common-inference-execution-contract-v90",
+        "fused_original_tiny_QP_enabled": true,
+        "native_numerical_proof": {
+          "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/fused-tiny-QP-native-v94/NATIVE_NUMERICAL_PROOF.json",
+          "sha256": "bc34dcc43d6609bdf41639f6c86eab8f900bf6ac137f44c7e6a962530e4a1a86"
+        },
+        "native_engineering_speedup": 1.4338064158529373,
+        "selection": "Require10bitwise-equivalent complete predictions+scores, mean gain>=1.2 and each paired gain>=1.1; otherwise retain original complete executor",
+        "all_physical_constraints_limits_substeps_and_iteration_counts_retained": true,
+        "NN_modules_and_weights_unchanged": true,
+        "source_sha256": "cc1764e1d657421d602d7c6a1407edde619868fcdd77ccb50d466d5b583ccf61",
+        "publication_latency_claimed": false
+      },
+      "protocol": {
+        "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/precision-executor-v90/PROTOCOL.json",
+        "sha256": "a19e631e0e3f8be250f3c8ecde872c2ce007a6abda185a1f7ac0716b2dcdf386"
+      },
+      "completed_full_model_CPU_integration": {
+        "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/precision-executor-v90/FULL_MODEL_CPU_INTEGRATION.json",
+        "sha256": "4629957c2bb5b0c3f26fac34693ff4b3e9ca6e876f0e647e3c43e3d5f2099a74"
+      },
+      "migrated_unassigned_quantized_plans": [
+        "M0-PTQ-FP16-H10",
+        "M0-PTQ-W8A8-H10"
+      ],
+      "native_qualification_parent_proof_phase": "complete",
+      "native_qualification_lease_held_during_successful_proof_handoff": true,
+      "formal_SR": null
+    },
+    "native_numerical_proof_sha256": "bc34dcc43d6609bdf41639f6c86eab8f900bf6ac137f44c7e6a962530e4a1a86"
+  },
+  "F90start": {
+    "epoch": 1793658075.386888,
+    "publisher_pid": 62534,
+    "active_family": {
+      "schema": "qawm-active-immutable-evaluation-family-control-v93",
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/precision-executor-v90",
+      "package": {
+        "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-precision-executor-v90",
+        "sha256": "ab87d541c3ba59a355153f698436a49c7e6a062d1c242672c608c6b92287091c"
+      },
+      "static_constraint": {
+        "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/precision-executor-v90/CONSTRAINT_CONTRACT.json",
+        "sha256": "8b40625f447136f0c95bf1611a700d48a47475ace138adb32a1d69f52baa1327"
+      },
+      "development_job": "M0-precision-executor-v90-development-H10",
+      "formal_job_names": {
+        "M0": "M0-precision-executor-v90-H10",
+        "A1": "A1-precision-executor-v90-H10",
+        "A2": "A2-precision-executor-v90-H10",
+        "A3": "A3-precision-executor-v90-H10"
+      },
+      "epoch": 1793658073.4384837
+    },
+    "selected_executor": {
+      "schema": "qawm-common-inference-execution-contract-v90",
+      "fused_original_tiny_QP_enabled": true,
+      "native_numerical_proof": {
+        "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/fused-tiny-QP-native-v94/NATIVE_NUMERICAL_PROOF.json",
+        "sha256": "bc34dcc43d6609bdf41639f6c86eab8f900bf6ac137f44c7e6a962530e4a1a86"
+      },
+      "native_engineering_speedup": 1.4338064158529373,
+      "selection": "Require10bitwise-equivalent complete predictions+scores, mean gain>=1.2 and each paired gain>=1.1; otherwise retain original complete executor",
+      "all_physical_constraints_limits_substeps_and_iteration_counts_retained": true,
+      "NN_modules_and_weights_unchanged": true,
+      "source_sha256": "cc1764e1d657421d602d7c6a1407edde619868fcdd77ccb50d466d5b583ccf61",
+      "publication_latency_claimed": false
+    },
+    "protocol": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/precision-executor-v90/PROTOCOL.json",
+      "sha256": "a19e631e0e3f8be250f3c8ecde872c2ce007a6abda185a1f7ac0716b2dcdf386"
+    },
+    "completed_full_model_CPU_integration": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/precision-executor-v90/FULL_MODEL_CPU_INTEGRATION.json",
+      "sha256": "4629957c2bb5b0c3f26fac34693ff4b3e9ca6e876f0e647e3c43e3d5f2099a74"
+    },
+    "migrated_unassigned_quantized_plans": [
+      "M0-PTQ-FP16-H10",
+      "M0-PTQ-W8A8-H10"
+    ],
+    "native_qualification_parent_proof_phase": "complete",
+    "native_qualification_lease_held_during_successful_proof_handoff": true,
+    "formal_SR": null
+  },
+  "error": null
+}

@@ -1,0 +1,156 @@
+{
+  "schema": "qawm-native-task2-baseline-source-freeze-v1",
+  "date_local": "2026-10-29",
+  "files": [
+    {
+      "path": "__init__.py",
+      "bytes": 77,
+      "sha256": "0504cf02944f878370032a787e830e9ac46a00ceba217bc2c9213ebb65148f5a"
+    },
+    {
+      "path": "adapter.py",
+      "bytes": 2547,
+      "sha256": "740048058782e16a03bf54528faad0a3a97edd050207f82ec53bbf178eb33d85"
+    },
+    {
+      "path": "audit.json",
+      "bytes": 6517,
+      "sha256": "9e8becd38ff7321cd7fe704b586f2400d0721edd9b28d94d4a2ae3d364ee8969"
+    },
+    {
+      "path": "data.py",
+      "bytes": 6204,
+      "sha256": "ee3a35d9a2b354701c7f7c164ade5912e8540025ab837366b887adad4ffa062a"
+    },
+    {
+      "path": "native_policies.py",
+      "bytes": 4815,
+      "sha256": "b20381d49f5fa03e2c7a1488c683926c8ea6d404b18494e28e269e419ce75a30"
+    },
+    {
+      "path": "package_sources.py",
+      "bytes": 2908,
+      "sha256": "fd7302e630cedf7214b3629e79046b5a0f2c336dea7de8be6f015200a8f8350a"
+    },
+    {
+      "path": "pi05_inputs.py",
+      "bytes": 3258,
+      "sha256": "60c0c9e3c1ec700f1bedbaee5bca991cc5c685d092087c48cb9062311eba7052"
+    },
+    {
+      "path": "README.md",
+      "bytes": 8869,
+      "sha256": "cda839e641d72f6e3069fccf0a063e90f9d0d32c4e1ae4d4422993eb569322c0"
+    },
+    {
+      "path": "requirements-native.txt",
+      "bytes": 325,
+      "sha256": "a2fc0080e0d52170554c93035f2624b12286ed378d4455838d34c2282521c87e"
+    },
+    {
+      "path": "test_contract.py",
+      "bytes": 5370,
+      "sha256": "fa4d209313a57f20bb5cd754f002866802969d36751077b75e9686da29893ea7"
+    },
+    {
+      "path": "train.py",
+      "bytes": 9832,
+      "sha256": "51e43ece988dcaf06af4a72e4619dadf3936fd57fabbdf1b0021ec49ba31b772"
+    },
+    {
+      "path": "validate.py",
+      "bytes": 1194,
+      "sha256": "63330a0e98b7da6c3795e63fb88c297d1ac39f8c8d201fb343d55bc4a7e46f59"
+    }
+  ],
+  "audit_sources": [
+    {
+      "path": "audit_sources/act/act-environment.json",
+      "bytes": 2045,
+      "sha256": "d08f18cc22bf2fdc2573d65a83809ae6715f48bfed70bdbac184167bd7678f37"
+    },
+    {
+      "path": "audit_sources/act/adapters/act_task.py",
+      "bytes": 4633,
+      "sha256": "8bfa3be5ef0dbdaf8718e1f48b8db6d763c11f784994dbf30b34d74d261908af"
+    },
+    {
+      "path": "audit_sources/act/data-metadata/protocol.json",
+      "bytes": 4642389,
+      "sha256": "a6e5a57847edc12e7a397cb856c0dcd558133af45371db9505437907a4414787"
+    },
+    {
+      "path": "audit_sources/act/scripts/train_full.py",
+      "bytes": 8678,
+      "sha256": "db7aeb6e3a7d1c3ff8780f781b4268d97edc0ce72241274af230e1cad07811a6"
+    },
+    {
+      "path": "audit_sources/act/source/detr/models/detr_vae.py",
+      "bytes": 12128,
+      "sha256": "499d968a3704156e5e29425a29691c3fa93421481d3609ed6b600b21801270f1"
+    },
+    {
+      "path": "audit_sources/act/source/policy.py",
+      "bytes": 3277,
+      "sha256": "352efca415ee0e31073a27ca91560195702d1e9b545e573a3a668a53f06dd127"
+    },
+    {
+      "path": "audit_sources/dp/adapters/dp_adapter.py",
+      "bytes": 3939,
+      "sha256": "4058d225445b01613ee8ddb570b201faf9fe21a9e1b4d30b73972de50ac62a7a"
+    },
+    {
+      "path": "audit_sources/dp/adapters/local_task.py",
+      "bytes": 353,
+      "sha256": "4c4b898c14068879ede543a79f96ff51271c3f7656e8dd49ea8506a89ee6dbbf"
+    },
+    {
+      "path": "audit_sources/dp/config.yaml",
+      "bytes": 3314,
+      "sha256": "63985cfb8b18304d99f1bed8672614cb7677f0a1f9bc02690b3200282b18f1dd"
+    },
+    {
+      "path": "audit_sources/dp/scripts/train_local_dp.py",
+      "bytes": 18195,
+      "sha256": "18cffd4f1d22e2fa48d2adb312bde8faa0359a6c10d19520a99bd24deea2a98a"
+    },
+    {
+      "path": "audit_sources/dp/source/diffusion_policy/policy/diffusion_unet_hybrid_image_policy.py",
+      "bytes": 13173,
+      "sha256": "d8ead767ed3b1501c358aa3dd97ab479ebdf77a62ec9ab7081d6a2211c2d2e76"
+    },
+    {
+      "path": "audit_sources/mini_packaged_baseline_runtime_20261026.py",
+      "bytes": 23282,
+      "sha256": "faea2d57f120d567b6f3ffb2ca0d79776d435ffe0919c41d2cc95a124b638233"
+    },
+    {
+      "path": "audit_sources/mini_packaged_diffusion_runtime_20261027.py",
+      "bytes": 8921,
+      "sha256": "2a50cfead4151557e3d829c395b33038fd8a6e3a5a99a52bf2ac618ef586e39d"
+    },
+    {
+      "path": "audit_sources/pi05/adapters/pi_adapter.py",
+      "bytes": 4193,
+      "sha256": "c874c43e8045b2f7f8b51a92b307baa4ee05eb8e46ff6122a66d310ee29313d4"
+    },
+    {
+      "path": "audit_sources/pi05/metadata/lora_config.py",
+      "bytes": 1230,
+      "sha256": "ff1dc4dbd2cda0021f13311f8c0017cb0f96ea2c7e43b54ef1202715cfc3c160"
+    },
+    {
+      "path": "audit_sources/pi05/metadata/train_native.py",
+      "bytes": 5517,
+      "sha256": "786ebe2ac8b8b59be955eae904ebc995517538d73adef58c8338f6f6c944355c"
+    },
+    {
+      "path": "audit_sources/queue_mini_all_completed_baselines_20261026.py",
+      "bytes": 69470,
+      "sha256": "492758153eab29839c7ea7c6a39608306487b9e533d779fb3c0c9065d6e20172"
+    }
+  ],
+  "formal_training_started": false,
+  "task2_successful_BC_data_supplied": false,
+  "qualification": "8 CPU data contract tests; actual author ACT prediction/loss/backward and DP native loss finite; optimizer updates=0"
+}

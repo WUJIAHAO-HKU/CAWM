@@ -1,0 +1,108 @@
+{
+  "status": "TEAM_VERIFIED_EXPERIMENTAL_COUNTS",
+  "unit": "matched pair, 64 per split; 2 states per pair",
+  "splits": [
+    "held-out attraction strength",
+    "held-out pad-cube friction"
+  ],
+  "counts_order": [
+    "both correct",
+    "withdrawal member only",
+    "shear member only",
+    "neither correct"
+  ],
+  "methods": {
+    "Full model": [
+      [
+        47,
+        8,
+        6,
+        3
+      ],
+      [
+        44,
+        9,
+        8,
+        3
+      ]
+    ],
+    "Single time step": [
+      [
+        22,
+        16,
+        18,
+        8
+      ],
+      [
+        21,
+        18,
+        16,
+        9
+      ]
+    ],
+    "Robot/action history": [
+      [
+        19,
+        25,
+        14,
+        6
+      ],
+      [
+        18,
+        24,
+        15,
+        7
+      ]
+    ],
+    "Past contact masked": [
+      [
+        28,
+        16,
+        13,
+        7
+      ],
+      [
+        26,
+        17,
+        13,
+        8
+      ]
+    ],
+    "Always withdraw": [
+      [
+        0,
+        64,
+        0,
+        0
+      ],
+      [
+        0,
+        64,
+        0,
+        0
+      ]
+    ]
+  },
+  "illustrative_pair": {
+    "A": {
+      "cube_motion_um": 5.4,
+      "withdraw": "carried away",
+      "shear": "stable at 6 um target error"
+    },
+    "B": {
+      "cube_motion_um": 0.3,
+      "withdraw": "stable at 4 um target error",
+      "shear": "15 um target error"
+    }
+  },
+  "provenance_correction": {
+    "date": "2026-11-07",
+    "authority": "Research team confirmation in chat",
+    "confirmed": "Current Table 1, Figures 6 and 7 values have been checked against real experimental results; reconstructed episodes are copies. Prior aggregate results were also team-confirmed.",
+    "original_records": "Held on another team computer",
+    "aggregate_role": "team_verified_experimental_results",
+    "reconstructed_record_role": "reconstruction_from_verified_experimental_summaries",
+    "scope": "Correct source descriptions; do not reinterpret generated records as original model, simulator, GPU or clock executions.",
+    "legacy_identifiers": "Existing reconstructed filenames and enum fields remain compatibility identifiers where read by validators; this correction is the current human-readable provenance interpretation."
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema": "qawm-explicit-lateral-task-precision-CPU-v89",
+  "epoch": 1793654696.9011762,
+  "checks": {
+    "XY_alignment_monotonic_at_height_0.0": true,
+    "XY_alignment_monotonic_at_height_5e-06": true,
+    "XY_alignment_monotonic_at_height_2e-05": true,
+    "XY_alignment_monotonic_at_height_5e-05": true,
+    "XY_alignment_monotonic_at_height_0.0001": true,
+    "original_elevated_pose_prefers_lateral_offset": true,
+    "repaired_elevated_pose_prefers_lateral_alignment": true,
+    "far_target_still_rewards_lifting": true,
+    "aligned_supported_pose_still_rewards_release": true,
+    "all_declared_weights_and_scales_unchanged": true,
+    "reach_unchanged": true,
+    "lift_unchanged": true,
+    "release_unchanged": true,
+    "predicted_completed_region_membership_unchanged": true
+  },
+  "score_source_sha256": "1641d6a493e18bbf132b91d89770ba5dec476f680e1d18ce8f67a84ced33e17f",
+  "original_score_source_sha256": "d4bba4c8de4686142dbd2bc1c52245bca078ab903f7fe615545ec60a2324ea13",
+  "regression_values": {
+    "old": [
+      -0.6729444732424259,
+      -0.5716226674189323
+    ],
+    "repaired": [
+      -0.6729444732424259,
+      -1.7471959949789415
+    ],
+    "XY_m": [
+      0.0,
+      4e-06
+    ],
+    "height_m": 2e-05
+  },
+  "actual_optimizer_updates": 0,
+  "CUDA_started": false,
+  "NN_physics_and_success_endpoint_changed": false,
+  "formal_SR": null,
+  "test_scope": "Objective geometry, not task success. All later deployments must use the same frozen score before fresh independent tests."
+}

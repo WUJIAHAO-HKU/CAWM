@@ -1,0 +1,43 @@
+         21795373 function calls (21621650 primitive calls) in 172.064 seconds
+
+   Ordered by: cumulative time
+   List reduced from 399 to 35 due to restriction <35>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000  172.380  172.380 /root/blockdata/qawm-contact-task2/opt/qawm-contact/round11/geometry-deployment-v1/package/diagnostic_policy.py:127(act)
+        1    0.001    0.001  172.342  172.342 /root/blockdata/fruit-picking/runtime/conda_envs/isaacsim51/lib/python3.11/site-packages/torch/utils/_contextlib.py:113(decorate_context)
+        1    0.001    0.001  172.341  172.341 /root/blockdata/qawm-contact-task2/opt/qawm-contact/round11/complete-k16-package/formal_mppi.py:88(plan)
+        2    0.006    0.003  172.338   86.169 /root/blockdata/qawm-contact-task2/opt/qawm-contact/round8/full-joint-neural-release-v10-world-prior/full_model.py:371(imagine)
+       20    0.001    0.000  172.147    8.607 /root/blockdata/qawm-contact-task2/opt/qawm-contact/round5/integrated-release-v6/integrated_entry.py:29(step)
+       20    0.001    0.000  172.145    8.607 /root/blockdata/qawm-contact-task2/opt/qawm-contact/round5/integrated-release-v6/continuous_position.py:229(step)
+       20    0.001    0.000  172.144    8.607 /root/blockdata/qawm-contact-task2/opt/qawm-contact/round5/integrated-release-v6/load_aware_step.py:14(step)
+       20    0.001    0.000  172.142    8.607 /root/blockdata/qawm-contact-task2/opt/qawm-contact/round5/integrated-release-v6/fast_predictor.py:194(step)
+       20    0.006    0.000  172.140    8.607 /root/blockdata/qawm-contact-task2/opt/qawm-contact/round5/integrated-release-v6/cad_contact_physics.py:28(step)
+       20    2.012    0.101  172.119    8.606 /root/blockdata/qawm-contact-task2/opt/qawm-contact/source-v4-kernel5/Mini/contact_physics_v1/native_model/physics.py:331(step)
+     4000    3.730    0.001  102.301    0.026 /root/blockdata/qawm-contact-task2/opt/qawm-contact/round5/integrated-release-v6/load_aware_step.py:30(_velocity_solve)
+     8000    6.646    0.001   52.953    0.007 <qawm-exact-static-CAD-constants:_project_positions>:1(_project_positions)
+     4000    3.322    0.001   51.865    0.013 /root/blockdata/qawm-contact-task2/opt/qawm-contact/round5/integrated-release-v6/load_aware_residual.py:92(apply_load_aware_residual)
+     4000   28.170    0.007   40.935    0.010 /root/blockdata/qawm-contact-task2/opt/qawm-contact/round5/integrated-release-v6/fast_predictor.py:106(_velocity_solve)
+     4000    0.183    0.000   38.585    0.010 /root/blockdata/qawm-contact-task2/opt/qawm-contact/round5/integrated-release-v6/normal_feasibility.py:80(project)
+     4001    9.072    0.002   38.412    0.010 /root/blockdata/qawm-contact-task2/opt/qawm-contact/round5/integrated-release-v6/normal_feasibility.py:19(normal_project)
+    35182    0.170    0.000   20.835    0.001 /root/blockdata/qawm-contact-task2/opt/qawm-contact/round5/integrated-release-v6/fast_predictor.py:51(_vertices)
+    23202    1.193    0.000   20.454    0.001 /root/blockdata/qawm-contact-task2/opt/qawm-contact/source-v4-kernel5/Mini/contact_physics_v1/native_model/physics.py:126(_vertices)
+   178120    1.878    0.000   17.117    0.000 /root/blockdata/fruit-picking/runtime/conda_envs/isaacsim51/lib/python3.11/site-packages/torch/functional.py:225(einsum)
+     3238    4.970    0.002   12.811    0.004 /root/blockdata/qawm-contact-task2/opt/qawm-contact/round5/integrated-release-v6/small_position_qp.py:20(minimum_metric_projection)
+    23202    8.058    0.000   11.319    0.000 /root/blockdata/qawm-contact-task2/opt/qawm-contact/source-v4-kernel5/Mini/contact_physics_v1/native_model/physics.py:49(quaternion_matrix)
+     8084    0.281    0.000   10.339    0.001 /root/blockdata/qawm-contact-task2/opt/qawm-contact/round5/integrated-release-v6/cad_needle_physics.py:163(_gaps_complete)
+   178120    9.259    0.000    9.259    0.000 {built-in method torch.einsum}
+     4020    1.448    0.000    8.235    0.002 /root/blockdata/qawm-contact-task2/opt/qawm-contact/round5/integrated-release-v6/continuous_position.py:107(_actuator_step)
+     8000    2.742    0.000    7.356    0.001 /root/blockdata/qawm-contact-task2/opt/qawm-contact/round5/integrated-release-v6/cad_contact_physics.py:10(_contacts)
+    47251    7.151    0.000    7.151    0.000 {method 'new_tensor' of 'torch._C.TensorBase' objects}
+     4000    2.459    0.001    7.111    0.002 /root/blockdata/qawm-contact-task2/opt/qawm-contact/round5/integrated-release-v6/load_aware_residual.py:36(load_aware_proposal)
+    28007    2.746    0.000    6.756    0.000 /root/blockdata/qawm-contact-task2/opt/qawm-contact/round5/integrated-release-v6/normal_feasibility.py:31(residual_and_bound)
+    58380    0.611    0.000    6.227    0.000 /root/blockdata/qawm-contact-task2/opt/qawm-contact/round5/integrated-release-v6/cuda_graph_kernel.py:18(__call__)
+    24582    0.988    0.000    5.568    0.000 /root/blockdata/fruit-picking/runtime/conda_envs/isaacsim51/lib/python3.11/site-packages/opt_einsum/contract.py:170(contract_path)
+     4067    2.610    0.001    5.418    0.001 /root/blockdata/qawm-contact-task2/opt/qawm-contact/round5/integrated-release-v6/coupled_repair.py:12(audit_feasible)
+    36967    4.183    0.000    4.183    0.000 {built-in method torch._C._linalg.linalg_solve}
+   152097    0.217    0.000    3.774    0.000 /root/blockdata/fruit-picking/runtime/conda_envs/isaacsim51/lib/python3.11/site-packages/torch/_tensor.py:882(norm)
+   310202    3.751    0.000    3.751    0.000 {method 'all' of 'torch._C.TensorBase' objects}
+    95217    3.614    0.000    3.614    0.000 {built-in method torch.isfinite}
+
+

@@ -1,0 +1,17 @@
+{
+  "id": "syn6-episode-00701",
+  "study": "policy_comparison",
+  "method": "QAWM adaptive (hyp.)",
+  "condition": "task2_nominal",
+  "case_index": 0,
+  "model_id": "model-003",
+  "model_sha256": "f71430d547858367fe4abcbb0c60344cea7aaf756c48012aa270b44865d8adda",
+  "reset_id": "task2_nominal-000",
+  "seed": 2026110600,
+  "success": 1,
+  "outcome_json": "{\"success\": true, \"reason\": \"stable_release\", \"controls\": 44, \"max_controls\": 300, \"stable_start_step\": 31, \"stable_end_step\": 41, \"stable_duration_s\": 1.0, \"target_tolerance_um\": 10.0, \"final_error_um\": 5.834183258048337, \"peak_lift_um\": 75.0, \"final_adhesion_active\": false, \"withdrawn\": true}",
+  "initial_state_json": "[-150.95039454460627, -0.9113369139616758, 25.0, -150.0, 0.0, 80.0, 90.0, 0.0, 0.0, 1.0, 1.0, 0.0]",
+  "generation_json": "{\"data_origin\": \"synthetic_aggregate_conditioned_fixture\", \"expected_success\": true, \"outcome_conditioned\": true, \"case_success_schedule\": \"case index below authored numerator; no inference from these counts\", \"pair_member\": null, \"pair_action\": null, \"split\": null, \"reverse_slots\": [], \"physical_model\": \"quasistatic synthetic fixture; diagnostic forces do not integrate Newton dynamics\", \"evidence_class\": \"synthetic_execution\", \"native_run_id\": null}",
+  "trace_sha256": "7a27220028536e0055a40036dca954378a69fa509b6491b94e8a39bbcc6c8f33",
+  "plans_sha256": "a3dea6b4425c1024fb24c4deb3b87a0ea79863ef306727f5c9eabe79f8e9d96f"
+}

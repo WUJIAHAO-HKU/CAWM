@@ -1,0 +1,187 @@
+{
+  "schema": "qawm-training-format-compatibility-v4",
+  "data_origin": "synthetic",
+  "device": "cpu",
+  "tests": {
+    "native_float_trainer_source_hash": {
+      "passed": true,
+      "detail": null
+    },
+    "native_phase_recipe_source_hash": {
+      "passed": true,
+      "detail": null
+    },
+    "float_native_resume_keys": {
+      "passed": true,
+      "detail": null
+    },
+    "float_strict_model_load": {
+      "passed": true,
+      "detail": null
+    },
+    "float_native_sampler_cursor_counters": {
+      "passed": true,
+      "detail": null
+    },
+    "float_adam_moments_loaded": {
+      "passed": true,
+      "detail": null
+    },
+    "float_pending_gradients_loaded": {
+      "passed": true,
+      "detail": null
+    },
+    "float_next_update_exact": {
+      "passed": true,
+      "detail": null
+    },
+    "float_uninterrupted_vs_resume_exact": {
+      "passed": true,
+      "detail": null
+    },
+    "phase_lr_switch_preserves_adam": {
+      "passed": true,
+      "detail": {
+        "application": "after optional optimizer.load_state_dict",
+        "optimizer_was_restored": true,
+        "phase_key": "grounding",
+        "previous_groups": [
+          {
+            "role": "vision",
+            "learning_rate": 1e-05,
+            "weight_decay": 0.0001
+          },
+          {
+            "role": "other",
+            "learning_rate": 0.0001,
+            "weight_decay": 0.0001
+          }
+        ],
+        "effective_groups": [
+          {
+            "role": "vision",
+            "learning_rate": 0.0003,
+            "weight_decay": 0.0001
+          },
+          {
+            "role": "other",
+            "learning_rate": 0.0001,
+            "weight_decay": 0.0001
+          }
+        ]
+      }
+    },
+    "native_float_curve_parser": {
+      "passed": true,
+      "detail": null
+    },
+    "native_qat_curve_parser": {
+      "passed": true,
+      "detail": null
+    },
+    "qat_native_paired_resume_block": {
+      "passed": true,
+      "detail": null
+    },
+    "ordinary_qat_strict_load": {
+      "passed": true,
+      "detail": null
+    },
+    "ordinary_qat_next_update_exact": {
+      "passed": true,
+      "detail": null
+    },
+    "ordinary_uninterrupted_vs_resume_exact": {
+      "passed": true,
+      "detail": null
+    },
+    "ordinary_native_resume_matches": {
+      "passed": true,
+      "detail": null
+    },
+    "ordinary_native_qat_export_loader": {
+      "passed": true,
+      "detail": {
+        "operators": 35
+      }
+    },
+    "ordinary_FP16_all_operators_finite": {
+      "passed": true,
+      "detail": {
+        "backend": "CPU FP16"
+      }
+    },
+    "ordinary_W8A8_all_operators_finite": {
+      "passed": true,
+      "detail": {
+        "backend": "CPU fake quant; CUDA integer kernel not exercised"
+      }
+    },
+    "contact_qat_strict_load": {
+      "passed": true,
+      "detail": null
+    },
+    "contact_qat_next_update_exact": {
+      "passed": true,
+      "detail": null
+    },
+    "contact_uninterrupted_vs_resume_exact": {
+      "passed": true,
+      "detail": null
+    },
+    "contact_native_resume_matches": {
+      "passed": true,
+      "detail": null
+    },
+    "contact_native_qat_export_loader": {
+      "passed": true,
+      "detail": {
+        "operators": 35
+      }
+    },
+    "contact_FP16_all_operators_finite": {
+      "passed": true,
+      "detail": {
+        "backend": "CPU FP16"
+      }
+    },
+    "contact_W8A8_all_operators_finite": {
+      "passed": true,
+      "detail": {
+        "backend": "CPU fake quant; CUDA integer kernel not exercised"
+      }
+    }
+  },
+  "created_unix": 1793944983.6051493,
+  "passed": true,
+  "parameter_count": 1098888,
+  "native_loader_sources": {
+    "full_model": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-transfer-v18/source/full_model.py",
+      "sha256": "9ad1fd3f3a0c5820e02ff73b7e7316559f4869d32434804676798f80bfc66335"
+    },
+    "profiles": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/learned-budget-v215/profiles.py",
+      "sha256": "1ccc3c8acb19631d7bbd10df1829925786956ba6f0cdafb566573018305e58bf"
+    },
+    "qat_export": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/learned-budget-v215/qat_export.py",
+      "sha256": "78b946272cbb070534b7adf4de69d736e93d86cf9bedc834f62768c3259a3af9"
+    },
+    "training_recipe": {
+      "path": "/root/blockdata/qawm-paper-results/training-compat-v4-20261106/sources/training_recipe.py",
+      "sha256": "fd9dab2ef867c8cc16400e98471ab710bd1b756191b5a4868c0342d37556b15b"
+    }
+  },
+  "scope": {
+    "native_model_restore": true,
+    "native_qat_export_loader": true,
+    "native_curve_parser": true,
+    "optimizer_resume_operations": "Executed extracted native resume blocks; float trainer hash matches original checkpoint; QAT block from versioned source snapshot",
+    "full_training_cli": false,
+    "physical_task_loss": false,
+    "cuda_rng_branch": false,
+    "integer_cuda_execution": false,
+    "scheduler": "No standalone scheduler; native phase LR application tested"
+  }
+}

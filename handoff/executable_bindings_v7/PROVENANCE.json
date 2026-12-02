@@ -1,0 +1,16 @@
+{
+  "data_origin": "synthetic_component_execution",
+  "ablation": "real native variant constructors, numerical fixture updates, strict restoration and neural probes",
+  "qat": "real fake-quant backward and CUDA FP16/INT8 export; saved synthetic operator inputs and outputs",
+  "allocator": "native UtilityRegressor and selection; separately named synthetic-only loader; 384 executed probe trials",
+  "production_guard_modified": false,
+  "old_authored_metrics_rewritten": false,
+  "old_v6_execution_provenance_rewritten": false,
+  "component_link_role": "posthoc synthetic component diagnostics, not retrospective causal attribution",
+  "not_established": [
+    "Task2 success rate of these checkpoints",
+    "full native CNN/physics/MPC closed-loop execution in v7",
+    "formal model/ablation/QAT performance advantage",
+    "full-loop deadline and memory benefit"
+  ]
+}

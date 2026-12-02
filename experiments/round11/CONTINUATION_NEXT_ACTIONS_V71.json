@@ -1,0 +1,15 @@
+{
+  "goal_active": true,
+  "native_family": "static-clearance-v68",
+  "common_package": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-static-clearance-v68",
+    "sha256": "0262e45a9c005aa093f340cb7cc2b412a4cb89cc4dd62817714e7f556c79afd2"
+  },
+  "monitor": "paper_results_goal_monitor_v69.py",
+  "relay": "relay_qat_deployments_v69.py",
+  "immediate": "Inspect the live old-package episode outcome and verify the automatic next assignment uses the static-clearance package. Preserve all assigned trials. If new development fails, repair from development only; do not consume final seeds to tune.",
+  "QAT": "Keep existing full-model paired fit and exporter running. Both300 targets remain. Do not count FP16/W8A8 branches as separate shared-master commits.",
+  "profiling": "Read full-physics-profile-v70/OPERATOR_PROFILE.json on A100. It is engineering profiling, not SR or publication timing.",
+  "no_new_collection_or_simplification": true,
+  "epoch": 1793650648.0748513
+}

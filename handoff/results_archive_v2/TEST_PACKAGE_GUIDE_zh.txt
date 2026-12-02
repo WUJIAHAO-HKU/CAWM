@@ -1,0 +1,88 @@
+完整合成记录测试包 v2
+
+目的与来源
+本包补齐端到端的数据读取、数值检查和可视化测试样例。全部新记录明确标记
+data_origin=synthetic、execution_source=synthetic_generator、paper_metric_source=false。
+轨迹由解析函数规定，力为诊断代理量，候选由解析生成器产生，训练日志来自小型数值测试。
+它们不是实际 QAWM 推理、训练或 Isaac 实测数据；不用于计算论文正式成功率。
+
+服务器
+/root/blockdata/qawm-paper-results/synthetic-v2-20261106
+使用已有环境，无需安装或修改 Isaac/训练环境：
+PY=/root/blockdata/fruit-picking/runtime/conda_envs/isaacsim51/bin/python
+
+检查与复算
+cd /root/blockdata/qawm-paper-results/synthetic-v2-20261106
+python3 scripts/validate.py
+$PY scripts/validate_fixtures.py
+python3 scripts/recompute.py
+$PY scripts/reproduce_figures.py
+$PY scripts/preview_fixtures.py
+
+validate.py 核查来源、原汇总值、论文表格和包内文件哈希。
+validate_fixtures.py 核查轨迹速度、力的数值恒等式、候选得分、MPPI 权重、精度误差与训练更新。
+recompute.py 仍从原始 56 个模拟汇总和 10 行配对计数复算论文示例。
+reproduce_figures.py 生成原交接文档四张示例图和当前论文两张示例图。
+preview_fixtures.py 生成新样例的轨迹、力、候选和损失预览；不替换论文图。
+
+单回合读取
+$PY scripts/validate_episode.py synthetic/full_records/episodes/stable_release --allow-synthetic
+$PY scripts/read_fixture.py synthetic/full_records/episodes/stable_release --step 65
+不加 --allow-synthetic 时应拒绝合成回合。
+
+目录与数量
+synthetic/full_records/episodes/stable_release：稳定释放的预设示例。
+synthetic/full_records/episodes/retained_adhesion：黏附后被带走的预设示例。
+synthetic/full_records/episodes/off_target：释放后偏离目标的预设示例。
+每回合 101 个观测时刻（0 到 10 s，间隔 0.1 s），6001 个物理采样时刻。
+每个控制时刻保存一个 planning HDF5，共 303 份规划记录。
+H/K/I 随脚本日程变化，覆盖 H=5/10、K=8/16、I=1/2。
+动作、轨迹、接触力、GRU128、节点/边特征和终止判据字段均有数值。
+manifest 中的 checkpoint/dataset SHA 是明示的生成器占位哈希，不是实测权重哈希。
+每份 HDF5 有来源属性，JSONL 每行重复来源标记。
+
+RGB 与机器人状态
+RGB 为 512×512 双视角针孔投影示意图，内置 SYNTHETIC 水印。
+全局相机固定，腕部示意相机随工具移动。它们不是照片或 Isaac 渲染。
+关节状态是接口测试信号，未绑定实际机器人运动学；工具位姿由规定轨迹产生。
+保留正式记录规范的字段、维度、单位和同步关系，不声明实物运动学真实性。
+
+力与物理边界
+physics/contact_force_N 是黏附、摩擦与法向代理量之和。
+右指吸引随预设局部间隙增大而衰减。原始间隙、力和位置均逐采样保存。
+规定运动所需的额外力独立记为 unmodeled_balancing_force_N。
+检查满足 mass*acceleration = contact_sum + gravity + unmodeled_balancing_force。
+这是一条透明的数值一致性约定，不是完整的刚体接触求解或真实材料标定。
+物体位置不是由这些力积分得到，不能用于验证脱黏物理或模型性能。
+
+候选与预算
+每轮保存候选动作、H+1 状态、事件、GRU、奖励分项、可行性、权重、最佳样本与 MPPI 返回序列。
+实际示例轨迹按预设参考动作执行；记录的 MPPI 序列不驱动这条轨迹，二者已明示区分。
+预算 logits、softmax、配置选择和耗时为解析示例，不是学习分配器的输出或设备计时。
+FP16/W8A8 配置名只用于测试调度字段，不暗示规划在该硬件精度真实运行。
+
+精度探针
+precision/paired_outputs.h5 保存固定合成输入、128×128 权重、FP32、FP16 和 W8A8 输出。
+W8A8 使用对称 int8 量化、int32 累加、显式 scale，数值误差可从张量重新算出。
+这是 CPU 小型投影测试，不是 QAWM 的 QAT 权重或 CUDA 部署性能。
+误差只用于本测试包，不能替代论文中的假设排序反转率或 v225 实测探针。
+
+训练日志
+training 下提供 M0、A1、A2、A3、ordinary_QAT、contact_QAT 六个显示标签，每个 600 条更新。
+计算对象均为 32 维二次函数与动量 SGD；保存前后参数、梯度、动量、学习率和损失。
+每次更新与损失可精确复算，参数历史保存在 toy_parameter_history.h5。
+这些标签用于测试训练日志解析，不表示对应完整架构曾被训练。
+不生成可冒充 QAWM 的 .pt 权重，不声称发生了接触损失训练或 QAT 优化。
+
+与论文的关系
+原汇总与配对计数不改动。新增三个样例不扩充成功率分母，不补造测试种子或置信区间。
+论文图的复算入口是 synthetic/aggregates 和 synthetic/pairs；新轨迹入口是 full_records。
+specifications/figure_sources.json 保留论文映射。原始真实记录缺项仍见 missing_real_records.json。
+
+重建与版本
+$PY scripts/generate_fixtures.py
+$PY scripts/validate_fixtures.py
+python3 scripts/seal.py
+python3 scripts/validate.py
+重建会覆盖当前版本的合成样例；仅在自己的复制目录运行。修改生成器应新建版本。
+完整复制 source_snapshot 可离线复算原图。所有源码随包提供，无账号密码或私钥。

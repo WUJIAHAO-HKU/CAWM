@@ -1,0 +1,691 @@
+{
+  "protocol.py": "\"\"\"Immutable formal-teacher/data binding; no legacy/pilot promotion.\"\"\"\nimport hashlib,json,sys\nfrom pathlib import Path\n\ndef sha(path):\n    h=hashlib.sha256()\n    with Path(path).open('rb') as f:\n        for block in iter(lambda:f.read(1024*1024),b''):h.update(block)\n    return h.hexdigest()\n\ndef verified_source(path,expected):\n    root=Path(path).resolve();file=root/'source-manifest.json'\n    if sha(file)!=expected:raise ValueError('Explicit source-manifest SHA mismatch:'+str(root))\n    doc=json.loads(file.read_text());entries=doc.get('files',{})\n    if not entries:raise ValueError('Source manifest has no file table')\n    for name,digest in entries.items():\n        item=(root/name).resolve()\n        if not item.is_relative_to(root) or sha(item)!=digest:raise ValueError('Source file changed:'+name)\n    return doc\n\ndef validate_formal_teacher(payload,training_contract,*,architecture,bindings,seed):\n    if payload.get('architecture')!=architecture or payload.get('quantization_architecture'):\n        raise ValueError('A completed formal FP32 full-model teacher is required; no old/core/QAT checkpoint')\n    protocol=payload.get('training_protocol',{});counts=payload.get('resume',{}).get('phase_updates',{})\n    if protocol.get('formal') is not True or protocol.get('variant_id','M0')!='M0':raise ValueError('Teacher must be the formal complete M0 model')\n    if protocol.get('seed')!=seed:raise ValueError('Teacher/QAT seed binding differs')\n    expected={'grounding':training_contract['observation_grounding']['optimizer_updates'],\n              **{f\"H{row['H']}\":row['motion_bearing_optimizer_updates'] for row in training_contract['float_joint']['schedule']}}\n    repair_updates=training_contract.get('perception_repair',{}).get('updates',0)\n    if repair_updates:\n        expected['perception_repair']=repair_updates\n    if any(counts.get(k)!=v for k,v in expected.items()):raise ValueError('Formal FP32 teacher budget incomplete:'+str(counts))\n    if protocol.get('all_active_learned_modules_trainable') is not True:raise ValueError('Teacher was not the full trainable model')\n    for key,value in bindings.items():\n        if protocol.get(key)!=value:raise ValueError('Teacher binding mismatch:'+key)\n    actual_world=int(payload['state_dict']['world_optimizer_steps']);actual_ground=int(payload['state_dict']['perception_optimizer_steps'])\n    if actual_world!=sum(expected['H'+str(row['H'])] for row in training_contract['float_joint']['schedule']) or actual_ground!=expected['grounding']+repair_updates:\n        raise ValueError('Formal teacher counters disagree with completed phase budgets')\n    if repair_updates and int(payload['state_dict']['optimizer_steps'])!=actual_world+actual_ground:raise ValueError('Actual total optimizer count differs from fair stages')\n    return dict(float_phase_updates=counts,float_world_optimizer_steps=actual_world,float_grounding_optimizer_steps=actual_ground)\n\ndef validate_train_ids(dataset,contract):\n    found={str(e['entry']['episode_id']) for e in dataset.episodes if e['entry']['split']=='train'}\n    expected=set(contract['data']['training'])\n    if found!=expected:raise ValueError('QAT must use exactly the frozen formal training groups; no development/heldout migration')\n    if not dataset.readiness()['event_sidecar_supplied']:raise ValueError('Nine-event RGB-supervision sidecar required')\n\ndef atomic_json(path,value):\n    path=Path(path);temp=path.with_name(path.name+'.tmp');temp.write_text(json.dumps(value,indent=2));temp.replace(path)\n\ndef verify_imported_module(name,expected_file):\n    module=sys.modules.get(name)\n    if module is None or not getattr(module,'__file__',None) or sha(module.__file__)!=sha(expected_file):\n        raise ValueError('Stale/wrong imported source:'+name)\n    return dict(path=str(Path(module.__file__).resolve()),sha256=sha(module.__file__))\n\ndef sample_identifiers(dataset,selected):\n    return [{'episode_id':str(dataset.episodes[row]['entry']['episode_id']),'start':int(start),\n        'public_shard_sha256':dataset.episodes[row]['entry']['sha256']} for row,start in selected]\n",
+  "teacher_entry_binding.py": "\"\"\"Verify actual float-trainer provenance separately from neural definitions.\"\"\"\nfrom pathlib import Path\nimport hashlib,json\n\ndef verify_teacher_entry(payload,source_path,expected_digest):\n    root=Path(source_path).resolve()\n    protocol=payload['training_protocol']\n    files=protocol['full_source_files']\n    if not files or protocol['full_source_sha256']!=expected_digest:\n        raise ValueError('Actual float teacher entry digest differs from its phase binding')\n    if set(files)!={p.name for p in root.glob('*.py')}:\n        raise ValueError('Actual float entry file set differs from its checkpoint')\n    for name,digest in files.items():\n        item=(root/name).resolve()\n        if Path(name).name!=name or root not in item.parents:\n            raise ValueError('Float entry member escapes its declared source root')\n        actual=hashlib.sha256(item.read_bytes()).hexdigest()\n        if actual!=digest:raise ValueError('Actual float entry source changed:'+name)\n    computed=hashlib.sha256(json.dumps(files,sort_keys=True).encode()).hexdigest()\n    if computed!=expected_digest:raise ValueError('Float entry aggregate source digest changed')\n    return dict(path=str(root),sha256=computed,files=files,\n        scope='Actual checkpoint trainer provenance only; not completed-budget admission')\n",
+  "matched_contact_observer_install.py": "\"\"\"Use one causal RGB/CAD observation operator for float and QAT models.\"\"\"\nfrom batched_temporal_rgb_keypoint_candidate import install as tracking\nfrom pixel_likelihood_goal_plane_candidate import install as pixel_goal\nfrom support_consistent_rgb_geometry_v1 import install as support_RGB\nfrom contact_consistent_rgb_observer_v5 import install as contact_RGB\nfrom visual_task_potential_v1 import install as task_potential\n\ndef install(model):\n    tracker=tracking(model)\n    result=dict(tracker=tracker,pixel_goal=pixel_goal(model),support=support_RGB(model))\n    result['contact']=contact_RGB(model,tracker=tracker)\n    result['task_score']=task_potential(model)\n    model._matched_contact_observer=result\n    return result\n",
+  "training.py": "\"\"\"Formal paired task-QAT components, with complete physical imagined rollouts.\"\"\"\nfrom contextlib import contextmanager\nimport torch\nfrom profiles import set_precision_profile,clear_captured_rollout\nfrom objectives import observed_belief,trajectory_scores,contact_distillation,rank_pair_loss,subset,select_rows\n\nRECIPES={'ordinary':dict(consistency=False,ranking=False),'contact':dict(consistency=True,ranking=True),\n         'contact_no_rank':dict(consistency=True,ranking=False),'rank_only':dict(consistency=False,ranking=True)}\n\nclass CommonBatchRejected(RuntimeError):\n    def __init__(self,reason,details=None):super().__init__(reason);self.details=details or {}\n\nclass ScaledGradientOverflow(RuntimeError):pass\n\n@contextmanager\ndef chain_abort(model,enabled):\n    if not hasattr(model,'training_abort_on_invalid_chain'):raise RuntimeError('Formal source lacks the explicit training-chain abort contract')\n    old=model.training_abort_on_invalid_chain;model.training_abort_on_invalid_chain=enabled\n    try:yield\n    finally:model.training_abort_on_invalid_chain=old\n\ndef _chain_error(error):\n    return dict(actual_failed_step=int(error.step),actual_computed_validity=error.validity)\n\ndef ready(belief):return bool(belief.geometry_valid.all() and belief.velocity_valid.all())\n\ndef teacher_bundle(teacher,window,burn,horizon,device,InvalidChain):\n    with torch.no_grad():\n        b=observed_belief(teacher,window,burn,device)\n        if not ready(b):raise CommonBatchRejected('teacher_neural_geometry_or_velocity_invalid')\n        actions=window['raw']['actions'][burn:burn+horizon].transpose(0,1).to(device)\n        try:\n            with chain_abort(teacher,True):prediction=teacher.imagine(b,actions)\n        except InvalidChain as error:raise CommonBatchRejected('teacher_full_physical_chain_invalid',_chain_error(error)) from error\n        _,valid=trajectory_scores(prediction)\n        if not bool(valid.all()):raise CommonBatchRejected('teacher_full_physical_chain_invalid',dict(valid=valid.cpu().tolist()))\n    return dict(belief=b,prediction=prediction,actions=actions,rank_cache={})\n\ndef component_plan(recipes,profiles,batch,microbatch):\n    result=[]\n    for recipe in recipes:\n        for profile in profiles:\n            for start in range(0,batch,microbatch):result.append(dict(recipe=recipe,profile=profile,kind='task',start=start,end=start+microbatch))\n            if RECIPES[recipe]['ranking']:\n                for row in range(batch):result.append(dict(recipe=recipe,profile=profile,kind='ranking',start=row,end=row+1))\n    return result\n\ndef backward_task(model,recipe,profile,selected,teacher,teacher_prediction,burn,horizon,device,coeff,\n                  *,consistency_weight,InvalidChain,loss_scale=1.):\n    from joint_objective import batch_windows,full_joint_objective\n    set_precision_profile(model,profile);model.train();clear_captured_rollout(model)\n    window=batch_windows(selected,burn,horizon)\n    try:loss,motion,stats=full_joint_objective(model,window,0,burn,horizon,device)\n    except InvalidChain as error:raise CommonBatchRejected('student_full_physical_chain_invalid',dict(profile=profile,recipe=recipe,**_chain_error(error))) from error\n    if loss is None:raise CommonBatchRejected('student_task_window_rejected',dict(profile=profile,recipe=recipe,stats=stats))\n    prediction=model._qat_last_prediction\n    if prediction is None:raise RuntimeError('Full task objective did not execute imagined rollout')\n    _,valid=trajectory_scores(prediction)\n    if not bool(valid.all()):raise CommonBatchRejected('student_full_physical_chain_invalid',dict(profile=profile,recipe=recipe,valid=valid.cpu().tolist()))\n    extra={};support={}\n    if RECIPES[recipe]['consistency']:\n        masks=window['events']['event_mask'][burn:burn+horizon].transpose(0,1).to(device)\n        confidence=window['events']['event_confidence'][burn:burn+horizon].transpose(0,1).to(device)\n        consistency,parts,support=contact_distillation(prediction,teacher_prediction,teacher,masks,confidence)\n        loss=loss+consistency_weight*consistency;extra={k:float(v.detach()) for k,v in parts.items()}\n    if not bool(torch.isfinite(loss)):raise RuntimeError('Nonfinite whole-task QAT loss; no transaction committed')\n    (loss*coeff*loss_scale).backward()\n    masks=window['events']['event_mask'][burn:burn+horizon].bool()\n    confidence=window['events']['event_confidence'][burn:burn+horizon]\n    target=window['events']['event_target'][burn:burn+horizon]\n    known=masks&(confidence>0)\n    gaps=torch.stack([teacher.physics.gaps_and_normals(state)[0] for state in teacher_prediction.states],1).detach()\n    near=(gaps[...,:2].abs().amin(-1)<=teacher.cfg.contact_gate_m)\n    record=dict(kind='task',profile=profile,recipe=recipe,loss=float(loss.detach()),motion_loss=float(motion.detach()),\n        full_task=stats,teacher_consistency=extra,contact_support=support,loss_coefficient=coeff,shared_loss_scale=loss_scale,\n        physics_valid_windows=int(valid.sum()),physics_valid_controls=int(valid.sum())*horizon,\n        teacher_finger_near_offsets=int(near.sum()),\n        actual_event_positive=((target>=.5)&known).sum((0,1)).tolist(),actual_event_negative=((target<.5)&known).sum((0,1)).tolist(),\n        actual_event_unknown=(~known).sum((0,1)).tolist())\n    clear_captured_rollout(model)\n    return record\n\ndef backward_ranking(model,recipe,profile,selected_one,teacher,bundle,row,candidates,burn,horizon,device,coeff,policy,InvalidChain,loss_scale=1.):\n    from joint_objective import batch_windows\n    if not RECIPES[recipe]['ranking']:raise ValueError('Ranking disabled for this recipe')\n    set_precision_profile(model,profile);model.train()\n    actions=candidates[row].to(device)\n    if row not in bundle['rank_cache']:\n        with torch.no_grad(),chain_abort(teacher,False):\n            # This is an actual image-free complete physical rollout for each\n            # candidate, not a synthetic score or a learned-core substitution.\n            tp=teacher.imagine(subset(bundle['belief'],row).repeat_interleave(len(actions)),actions)\n            ts,tv=trajectory_scores(tp,policy.discount)\n        trajectory=dict(step_validity=tp.step_validity.cpu().tolist(),object_position_m=tp.object_position_m.cpu().tolist(),\n            object_velocity_m_s=tp.object_velocity_m_s.cpu().tolist(),object_quaternion_wxyz=tp.object_quaternion_wxyz.cpu().tolist())\n        bundle['rank_cache'][row]=(ts.detach(),tv.detach(),trajectory)\n    ts,tv,teacher_trajectory=bundle['rank_cache'][row]\n    window=batch_windows(selected_one,burn,horizon)\n    belief=observed_belief(model,window,burn,device)\n    if not ready(belief):raise CommonBatchRejected('student_ranking_current_geometry_invalid',dict(profile=profile,recipe=recipe))\n    with chain_abort(model,False):prediction=model.imagine(belief.repeat_interleave(len(actions)),actions)\n    ss,sv=trajectory_scores(prediction,policy.discount)\n    loss,stats=rank_pair_loss(ss[None],ts[None],sv[None],tv[None],policy)\n    if not bool(torch.isfinite(loss)):raise RuntimeError('Nonfinite real-trajectory ranking loss')\n    gradient_groups={}\n    if stats['trained_pairs']>0:\n        previous={n:None if p.grad is None else p.grad.detach().clone() for n,p in model.named_parameters()}\n        (loss*coeff*loss_scale).backward()\n        for name,param in model.named_parameters():\n            if param.grad is None:continue\n            delta=(param.grad if previous[name] is None else param.grad-previous[name])/loss_scale\n            value=float(delta.detach().abs().max())\n            if value>0:gradient_groups[name.split('.')[0]]=max(gradient_groups.get(name.split('.')[0],0.),value)\n    record=dict(kind='ranking',profile=profile,recipe=recipe,loss=float(loss.detach()),loss_coefficient=coeff,shared_loss_scale=loss_scale,\n        teacher_scores=ts.cpu().tolist(),student_scores=ss.detach().cpu().tolist(),teacher_valid=tv.cpu().tolist(),student_valid=sv.cpu().tolist(),\n        teacher_trajectory=teacher_trajectory,student_trajectory=dict(step_validity=prediction.step_validity.cpu().tolist(),\n            object_position_m=prediction.object_position_m.detach().cpu().tolist(),object_velocity_m_s=prediction.object_velocity_m_s.detach().cpu().tolist(),\n            object_quaternion_wxyz=prediction.object_quaternion_wxyz.detach().cpu().tolist()),\n        actual_teacher_and_student_imagine=True,horizon=horizon,candidates=len(actions),batch_global_abort_disabled_only_for_candidates=True,**stats)\n    record['ranking_numerical_gradient_nonzero_groups']=gradient_groups\n    record['ranking_backward_executed']=stats['trained_pairs']>0\n    clear_captured_rollout(model)\n    return record\n\ndef finite_gradient_evidence(model,*,scaled=False):\n    evidence={}\n    for name,param in model.named_parameters():\n        group=name.split('.')[0];entry=evidence.setdefault(group,dict(tensors=0,nonzero_tensors=0,max_abs=0.))\n        entry['tensors']+=1\n        if param.grad is not None:\n            if not bool(torch.isfinite(param.grad).all()):\n                if scaled:raise ScaledGradientOverflow('Nonfinite scaled QAT gradient:'+name)\n                raise RuntimeError('Nonfinite QAT gradient:'+name)\n            value=float(param.grad.detach().abs().max());entry['max_abs']=max(entry['max_abs'],value);entry['nonzero_tensors']+=int(value>0)\n    if not any(e['nonzero_tensors'] for e in evidence.values()):raise RuntimeError('Zero-gradient transaction cannot count as task QAT')\n    return evidence\n",
+  "objectives.py": "\"\"\"Whole-trajectory teacher consistency and real-candidate score ordering.\"\"\"\nfrom dataclasses import dataclass,fields,is_dataclass,replace\nimport hashlib,importlib.util,sys\nfrom pathlib import Path\nimport torch\nfrom torch.nn import functional as F\n\n@dataclass(frozen=True)\nclass RankingPolicy:\n    candidates:int=4\n    noise_std:float=.35\n    discount:float=.99\n    near_tie_abs:float=1e-4\n    near_tie_rel:float=1e-3\n    temperature:float=1.\n\n_score_backend=None\n\ndef bind_formal_score(path,expected_sha):\n    global _score_backend\n    path=Path(path).resolve()\n    if hashlib.sha256(path.read_bytes()).hexdigest()!=expected_sha:raise ValueError('Formal MPPI score source changed')\n    name='_qawm_formal_task_qat_mppi_score';spec=importlib.util.spec_from_file_location(name,path);module=importlib.util.module_from_spec(spec)\n    sys.modules[name]=module;spec.loader.exec_module(module)\n    if not callable(getattr(module,'trajectory_scores',None)):raise ValueError('Formal score API absent')\n    _score_backend=module\n\ndef trajectory_scores(prediction,discount=.99):\n    if _score_backend is None:raise RuntimeError('Bind the exact formal MPPI score before QAT; no surrogate score fallback')\n    budget=_score_backend.MPPIBudget(horizon=prediction.reward.shape[1],discount=discount)\n    return _score_backend.trajectory_scores(prediction,budget)\n\ndef rank_pair_loss(student,teacher,student_valid,teacher_valid,policy=RankingPolicy()):\n    if student.ndim!=2 or teacher.shape!=student.shape:raise ValueError('Scores[B,K] on identical candidates required')\n    common=student_valid&teacher_valid&torch.isfinite(student)&torch.isfinite(teacher)\n    s=torch.where(common,student.float(),torch.zeros_like(student,dtype=torch.float32))\n    t=torch.where(common,teacher.detach().float(),torch.zeros_like(teacher,dtype=torch.float32))\n    ds=s[:,:,None]-s[:,None,:];dt=t[:,:,None]-t[:,None,:]\n    upper=torch.triu(torch.ones_like(ds,dtype=torch.bool),diagonal=1)\n    pair=upper&common[:,:,None]&common[:,None,:]\n    threshold=policy.near_tie_abs+policy.near_tie_rel*torch.maximum(t.abs()[:,:,None],t.abs()[:,None,:])\n    known=pair&(dt.abs()>threshold)\n    term=F.softplus(-dt.sign()*ds/policy.temperature)\n    loss=torch.where(known,term,torch.zeros_like(term)).sum()/known.sum().clamp_min(1)\n    stats=dict(total_possible_pairs=int(upper.sum()),common_valid_pairs=int(pair.sum()),near_ties_masked=int((pair&~known).sum()),\n        trained_pairs=int(known.sum()),ordering_agreement_count=int(((ds.sign()==dt.sign())&known).sum()),\n        valid_teacher_candidates=int(teacher_valid.sum()),valid_student_candidates=int(student_valid.sum()))\n    return loss,stats\n\ndef candidate_actions(recorded_actions,generator,policy=RankingPolicy()):\n    if policy.candidates<2:raise ValueError('At least two real trajectories for ranking')\n    B,H,A=recorded_actions.shape\n    if A!=5:raise ValueError('Five-dimensional actions required')\n    noise=torch.randn(B,policy.candidates,H,5,generator=generator,device='cpu').to(recorded_actions)*policy.noise_std\n    actions=(recorded_actions[:,None]+noise).clamp(-1,1)\n    actions[:,0]=recorded_actions\n    return actions\n\ndef subset(value,index):\n    if torch.is_tensor(value):return value if value.ndim==0 else value[index:index+1]\n    if is_dataclass(value):return replace(value,**{f.name:subset(getattr(value,f.name),index) for f in fields(value)})\n    if value is None:return None\n    raise TypeError('Unexpected non-public belief component:'+str(type(value)))\n\ndef select_rows(value,index):\n    if torch.is_tensor(value):return value if value.ndim==0 else value[index]\n    if is_dataclass(value):return replace(value,**{f.name:select_rows(getattr(value,f.name),index) for f in fields(value)})\n    if isinstance(value,(list,tuple)):return type(value)(select_rows(v,index) for v in value)\n    if value is None:return None\n    raise TypeError('Unexpected predicted component:'+str(type(value)))\n\ndef observed_belief(model,window,burn_in,device):\n    from joint_objective import observation_at\n    belief=None\n    for frame in range(burn_in+1):belief=model.observe(observation_at(window,frame,device),belief,initial_velocity_is_known_zero=False)\n    return belief\n\ndef _weighted_mean(value,weight):return (value*weight).sum()/weight.sum().clamp_min(1)\n\ndef contact_distillation(student,teacher,teacher_model,event_mask,event_confidence):\n    \"\"\"Teacher quantities are learned public-RGB predictions, not simulation labels.\"\"\"\n    s,t=student,teacher;c=teacher_model.cfg\n    valid=s.step_validity.all(1)&t.step_validity.all(1)\n    B,H=s.object_position_m.shape[:2];mask=valid[:,None].expand(-1,H)\n    gaps=torch.stack([teacher_model.physics.gaps_and_normals(state)[0] for state in t.states],1).detach()\n    finger_gap=gaps[...,:2].abs().amin(-1);weight=(1+torch.exp(-finger_gap/c.contact_gate_m))*mask\n    position=((s.object_position_m-t.object_position_m.detach())/c.position_scale_m).square().mean(-1)\n    velocity=((s.object_velocity_m_s-t.object_velocity_m_s.detach())/c.velocity_scale_m_s).square().mean(-1)\n    from full_model import cube_symmetry_quaternions,_quaternion_multiply\n    sym=cube_symmetry_quaternions().to(s.object_quaternion_wxyz)\n    tq=_quaternion_multiply(t.object_quaternion_wxyz.detach()[:,:,None],sym[None,None])\n    orientation=1-(s.object_quaternion_wxyz[:,:,None]*tq).sum(-1).square().amax(-1).clamp(0,1)\n    nodes=torch.stack([b.graph_nodes for b in s.beliefs],1);tnodes=torch.stack([b.graph_nodes for b in t.beliefs],1).detach()\n    edges=torch.stack([b.graph_edges for b in s.beliefs],1);tedges=torch.stack([b.graph_edges for b in t.beliefs],1).detach()\n    hidden=torch.stack([b.hidden for b in s.beliefs],1);thidden=torch.stack([b.hidden for b in t.beliefs],1).detach()\n    graph=(nodes-tnodes).square().mean((-1,-2))+(edges-tedges).square().mean((-1,-2))+(hidden-thidden).square().mean(-1)\n    ev=F.binary_cross_entropy_with_logits(s.event_logits,t.event_logits.detach().sigmoid(),reduction='none')\n    emask=event_mask.to(ev)*event_confidence.to(ev)*weight[:,:,None,None]\n    terms=dict(teacher_geometry=_weighted_mean(position+velocity+orientation,weight),teacher_graph=_weighted_mean(graph,weight),\n        teacher_visible_events=_weighted_mean(ev,emask))\n    stats=dict(full_valid_rows=int(valid.sum()),total_rows=B,offsets=B*H,finger_near_offsets=int(((finger_gap<=c.contact_gate_m)&mask).sum()),\n        contact_weight_min=float(weight[mask].min()) if bool(mask.any()) else None,contact_weight_max=float(weight[mask].max()) if bool(mask.any()) else None,\n        contact_weight_mean=float(weight[mask].mean()) if bool(mask.any()) else None,known_event_slots=int((event_mask.bool()&mask[:,:,None,None]).sum()))\n    return sum(terms.values()),terms,stats\n",
+  "DATA_READY.json": {
+    "phase": "dataset_ready",
+    "episodes": [
+      {
+        "episode": "202611030002",
+        "actions": 67,
+        "frames": 68,
+        "RGB_fit_valid": 68,
+        "visible_corners": 688,
+        "resolved_events": 209,
+        "visible_separation_positives": 0,
+        "RGB_attachment_positive_windows": 17
+      },
+      {
+        "episode": "202611040002",
+        "actions": 68,
+        "frames": 69,
+        "RGB_fit_valid": 69,
+        "visible_corners": 737,
+        "resolved_events": 189,
+        "visible_separation_positives": 0,
+        "RGB_attachment_positive_windows": 18
+      },
+      {
+        "episode": "202611040001",
+        "actions": 68,
+        "frames": 69,
+        "RGB_fit_valid": 69,
+        "visible_corners": 678,
+        "resolved_events": 192,
+        "visible_separation_positives": 1,
+        "RGB_attachment_positive_windows": 18
+      },
+      {
+        "episode": "202611040003",
+        "actions": 67,
+        "frames": 68,
+        "RGB_fit_valid": 68,
+        "visible_corners": 679,
+        "resolved_events": 199,
+        "visible_separation_positives": 0,
+        "RGB_attachment_positive_windows": 17
+      },
+      {
+        "episode": "202611040006",
+        "actions": 67,
+        "frames": 68,
+        "RGB_fit_valid": 68,
+        "visible_corners": 670,
+        "resolved_events": 221,
+        "visible_separation_positives": 0,
+        "RGB_attachment_positive_windows": 17
+      },
+      {
+        "episode": "202611040005",
+        "actions": 67,
+        "frames": 68,
+        "RGB_fit_valid": 68,
+        "visible_corners": 684,
+        "resolved_events": 202,
+        "visible_separation_positives": 0,
+        "RGB_attachment_positive_windows": 17
+      },
+      {
+        "episode": "202611040010",
+        "actions": 67,
+        "frames": 68,
+        "RGB_fit_valid": 68,
+        "visible_corners": 681,
+        "resolved_events": 221,
+        "visible_separation_positives": 0,
+        "RGB_attachment_positive_windows": 17
+      },
+      {
+        "episode": "202611040012",
+        "actions": 66,
+        "frames": 67,
+        "RGB_fit_valid": 67,
+        "visible_corners": 670,
+        "resolved_events": 199,
+        "visible_separation_positives": 0,
+        "RGB_attachment_positive_windows": 16
+      },
+      {
+        "episode": "202611040016",
+        "actions": 67,
+        "frames": 68,
+        "RGB_fit_valid": 68,
+        "visible_corners": 693,
+        "resolved_events": 219,
+        "visible_separation_positives": 0,
+        "RGB_attachment_positive_windows": 16
+      },
+      {
+        "episode": "202611040020",
+        "actions": 68,
+        "frames": 69,
+        "RGB_fit_valid": 69,
+        "visible_corners": 717,
+        "resolved_events": 169,
+        "visible_separation_positives": 0,
+        "RGB_attachment_positive_windows": 18
+      }
+    ],
+    "training_episode_count": 10,
+    "observations": 682,
+    "actions": 672,
+    "manifests": {
+      "dataset": {
+        "path": "/opt/qawm-contact/round11/full-task-fixed10-matched-v1/dataset/manifest.json",
+        "sha256": "709d58e5bc6ff041223facf1d8eeebd34ece815b47a8aa676f0f86044893e7e3"
+      },
+      "labels": {
+        "path": "/opt/qawm-contact/round11/full-task-fixed10-matched-v1/labels/manifest.json",
+        "sha256": "aede0f7f2876c3b4dc3cb0deeaacc4ed3a31745b9dd0f5f96dbc2f2b33f54582"
+      },
+      "quality": {
+        "path": "/opt/qawm-contact/round11/full-task-fixed10-matched-v1/dataset/transition-quality-mask.json",
+        "sha256": "01cfcbe5aa92261adc211cf8142b1142a793d91acab75fcd94c6fe01057510ee"
+      },
+      "events": {
+        "path": "/opt/qawm-contact/round11/full-task-fixed10-matched-v1/events/manifest.json",
+        "sha256": "b9e695bb0dc5e8b5b7552fd31178a89c544cb87649acc2743fbf59f1032a7e53"
+      }
+    },
+    "epoch": 1793597814.6471107
+  },
+  "REPAIRED_TRAINING_PROTOCOL.json": {
+    "schema": "qawm-fixed10-corrected-physics-training-v2",
+    "data": {
+      "phase": "dataset_ready",
+      "episodes": [
+        {
+          "episode": "202611030002",
+          "actions": 67,
+          "frames": 68,
+          "RGB_fit_valid": 68,
+          "visible_corners": 688,
+          "resolved_events": 209,
+          "visible_separation_positives": 0,
+          "RGB_attachment_positive_windows": 17
+        },
+        {
+          "episode": "202611040002",
+          "actions": 68,
+          "frames": 69,
+          "RGB_fit_valid": 69,
+          "visible_corners": 737,
+          "resolved_events": 189,
+          "visible_separation_positives": 0,
+          "RGB_attachment_positive_windows": 18
+        },
+        {
+          "episode": "202611040001",
+          "actions": 68,
+          "frames": 69,
+          "RGB_fit_valid": 69,
+          "visible_corners": 678,
+          "resolved_events": 192,
+          "visible_separation_positives": 1,
+          "RGB_attachment_positive_windows": 18
+        },
+        {
+          "episode": "202611040003",
+          "actions": 67,
+          "frames": 68,
+          "RGB_fit_valid": 68,
+          "visible_corners": 679,
+          "resolved_events": 199,
+          "visible_separation_positives": 0,
+          "RGB_attachment_positive_windows": 17
+        },
+        {
+          "episode": "202611040006",
+          "actions": 67,
+          "frames": 68,
+          "RGB_fit_valid": 68,
+          "visible_corners": 670,
+          "resolved_events": 221,
+          "visible_separation_positives": 0,
+          "RGB_attachment_positive_windows": 17
+        },
+        {
+          "episode": "202611040005",
+          "actions": 67,
+          "frames": 68,
+          "RGB_fit_valid": 68,
+          "visible_corners": 684,
+          "resolved_events": 202,
+          "visible_separation_positives": 0,
+          "RGB_attachment_positive_windows": 17
+        },
+        {
+          "episode": "202611040010",
+          "actions": 67,
+          "frames": 68,
+          "RGB_fit_valid": 68,
+          "visible_corners": 681,
+          "resolved_events": 221,
+          "visible_separation_positives": 0,
+          "RGB_attachment_positive_windows": 17
+        },
+        {
+          "episode": "202611040012",
+          "actions": 66,
+          "frames": 67,
+          "RGB_fit_valid": 67,
+          "visible_corners": 670,
+          "resolved_events": 199,
+          "visible_separation_positives": 0,
+          "RGB_attachment_positive_windows": 16
+        },
+        {
+          "episode": "202611040016",
+          "actions": 67,
+          "frames": 68,
+          "RGB_fit_valid": 68,
+          "visible_corners": 693,
+          "resolved_events": 219,
+          "visible_separation_positives": 0,
+          "RGB_attachment_positive_windows": 16
+        },
+        {
+          "episode": "202611040020",
+          "actions": 68,
+          "frames": 69,
+          "RGB_fit_valid": 69,
+          "visible_corners": 717,
+          "resolved_events": 169,
+          "visible_separation_positives": 0,
+          "RGB_attachment_positive_windows": 18
+        }
+      ],
+      "training_episode_count": 10,
+      "observations": 682,
+      "actions": 672,
+      "manifests": {
+        "dataset": {
+          "path": "/opt/qawm-contact/round11/full-task-fixed10-matched-v1/dataset/manifest.json",
+          "sha256": "709d58e5bc6ff041223facf1d8eeebd34ece815b47a8aa676f0f86044893e7e3"
+        },
+        "labels": {
+          "path": "/opt/qawm-contact/round11/full-task-fixed10-matched-v1/labels/manifest.json",
+          "sha256": "aede0f7f2876c3b4dc3cb0deeaacc4ed3a31745b9dd0f5f96dbc2f2b33f54582"
+        },
+        "quality": {
+          "path": "/opt/qawm-contact/round11/full-task-fixed10-matched-v1/dataset/transition-quality-mask.json",
+          "sha256": "01cfcbe5aa92261adc211cf8142b1142a793d91acab75fcd94c6fe01057510ee"
+        },
+        "events": {
+          "path": "/opt/qawm-contact/round11/full-task-fixed10-matched-v1/events/manifest.json",
+          "sha256": "b9e695bb0dc5e8b5b7552fd31178a89c544cb87649acc2743fbf59f1032a7e53"
+        }
+      },
+      "epoch": 1793597814.6471107
+    },
+    "source_backend": {
+      "path": "/opt/qawm-contact/round11/canonical-runtime-v23-synchronous-grasp",
+      "sha256": "dcf12093517666e85bbc4b67d4bd2e8f892210c4b29799cb8e941cda7a3b389b"
+    },
+    "common_visual_auxiliary_updates": 48,
+    "common_auxiliary_source_episode": 202611030002,
+    "inherited_world_phase_counts": {
+      "grounding": 0,
+      "H1": 100,
+      "H5": 10,
+      "H10": 10
+    },
+    "new_corrected_backend_phase_counts_start_at_zero": true,
+    "final_new_joint_updates": {
+      "H1": 100,
+      "H5": 100,
+      "H10": 100
+    },
+    "early_development_curriculum": [
+      [
+        1,
+        10
+      ],
+      [
+        5,
+        10
+      ],
+      [
+        10,
+        10
+      ],
+      [
+        1,
+        100
+      ],
+      [
+        5,
+        100
+      ],
+      [
+        10,
+        100
+      ]
+    ],
+    "complete_effective_batch": 4,
+    "all_active_NN_modules_trainable": true,
+    "matched_variants": [
+      "M0",
+      "A2"
+    ],
+    "remaining_ablations": [
+      "A1",
+      "A3"
+    ],
+    "remaining_ablations_state": "Queued for matched corrected-backend initializers; prior runs preserved",
+    "protected_test_consumed": false,
+    "formal_result": false
+  },
+  "backend": "\"\"\"Run the unchanged scientific trainer with an immutable numerical backend.\"\"\"\nimport hashlib,json\nfrom pathlib import Path\nimport runpy,sys\n\nB=Path('/opt/qawm-contact');R=B/'round11/matched-contact-campaign-v3';release=Path(__file__).resolve().parent\nentry=Path(sys.argv[1]);args=sys.argv[2:]\nsys.path[:0]=[str(release),str(entry.parent),args[args.index('--model-source')+1],args[args.index('--runtime')+1],str(B/'source-v4-kernel5')]\nimport torch,integrated_entry\nfrom canonical_backend import CanonicalBackend\nfrom exact_repair_exit import install as install_repair\nfrom exact_geometry_execution import install as install_geometry_constants\nfrom exact_geometry_autograd import install as install_geometry_AD\ngeometry_handles=[];early_handles=[];contact_handles=[];normal_graph_handles=[]\nfrom coupled_friction_completion_candidate import install as install_joint_friction\nfrom normal_projection_history_candidate import install as install_normal_history\nfrom consistent_residual_certificate_candidate import install as install_cone_certificate\nfrom joint_contact_velocity_candidate import install as install_jaw_response\nfrom normal_projection_graph_candidate import install as install_normal_graph\nfrom stable_visual_attachment_loss import install as install_stable_RGB_likelihood\nRGB_loss_handles=[]\nfrom early_failed_training_windows import install as install_early\nfrom early_failed_training_windows import install_objective_metadata\noutput=Path(args[args.index('--output')+1]);original_prepare=integrated_entry.prepare_integrated_model\n# In-process stack sampling avoids ptrace, which these servers disallow.\nimport faulthandler,signal\noutput.mkdir(parents=True,exist_ok=True)\nstack_log=(output/'IN_PROCESS_STACKS.log').open('a')\nfaulthandler.enable(file=stack_log,all_threads=True)\nfaulthandler.register(signal.SIGUSR1,file=stack_log,all_threads=True)\n\noriginal_save=torch.save;handles=[]\nif entry.name=='train_full_joint.py':install_objective_metadata()\nfrom static_target_prune import install as install_static_prune\nprune=install_static_prune(output,int(args[args.index('--horizon')+1])) if '--horizon' in args else None\nfrom rejected_window_cache import install as install_failed_curation\nfailed_curation=install_failed_curation(output,int(args[args.index('--horizon')+1])) if '--horizon' in args else None\nmanifest_sha=hashlib.sha256((release/'source-manifest.json').read_bytes()).hexdigest()\nsha_normal_graph=hashlib.sha256((release/'normal_projection_graph_candidate.py').read_bytes()).hexdigest()\nnormal_graph_comparison_sha='a8cb76e91cc14c90531396880042c064f30a23f2e2efdbce8b09f3b993cbb2f1'\nfor name,digest in json.loads((release/'source-manifest.json').read_text())['files'].items():\n    if hashlib.sha256((release/name).read_bytes()).hexdigest()!=digest:\n        raise RuntimeError('Immutable numerical backend changed:'+name)\n\ndef prepare(model,*a,**kw):\n    result=original_prepare(model,*a,**kw)\n    from grasp_dynamics_repair_v22 import install_math\n    math_repair=install_math(model,Path(args[args.index('--runtime')+1])/'full-condition.json')\n    RGB_loss_handles.append(install_stable_RGB_likelihood())\n    before=[(n,id(p),tuple(p.shape)) for n,p in model.named_parameters()]\n    handle=CanonicalBackend(model.physics,output);model.physics._mathematical_core=lambda:handle\n    def receipt(record):\n        output.mkdir(parents=True,exist_ok=True)\n        (output/'REPAIR_AD_EQUIVALENCE.json').write_text(json.dumps(record,indent=2))\n    repair=install_repair(model.physics,enable_training=True,comparison_callback=receipt)\n    constants=install_geometry_constants(model,capture=False)\n    def geometry_event(record):\n        with (output/'EXACT_GEOMETRY_AD_CHECKS.jsonl').open('a') as stream:stream.write(json.dumps(record)+'\\n')\n    geometry=install_geometry_AD(model,event=geometry_event)\n    geometry_handles.append(dict(constants=constants,autograd=geometry))\n    contact_handles.append(dict(friction=install_joint_friction(model),history=install_normal_history(model),cone=install_cone_certificate(model),jaw=install_jaw_response(model)))\n    def normal_graph_event(record):\n        with (output/'EXACT_NORMAL_GRAPH_CHECKS.jsonl').open('a') as stream:stream.write(json.dumps(record)+'\\n')\n    normal_graph_handles.append(install_normal_graph(model,event=normal_graph_event))\n\n    from grasp_dynamics_repair_v22 import install_kinematics\n    kinematic_repair=install_kinematics(model)\n    from predictor_substep_candidate import install as numerical_resolution\n    resolution_receipt=numerical_resolution(model.physics,.002)\n    model.integrated_physics_provenance['grasp_dynamics_repair']=dict(math=math_repair,kinematics=kinematic_repair,resolution=resolution_receipt)\n    (output/'GRASP_DYNAMICS_REPAIR.json').write_text(json.dumps(model.integrated_physics_provenance['grasp_dynamics_repair'],indent=2))\n    if entry.name=='train_full_joint.py':early_handles.append(install_early(model,output))\n\n    if before!=[(n,id(p),tuple(p.shape)) for n,p in model.named_parameters()]:raise RuntimeError('Numerical backend changed NN parameters')\n    handles.append((handle,repair));return result\n\ndef save(payload,*a,**kw):\n    if isinstance(payload,dict) and 'state_dict' in payload and 'training_protocol' in payload:\n        payload=dict(payload,contact_recovery_provenance=dict(executors=contact_handles,source_files={name:json.loads((release/'source-manifest.json').read_text())['files'][name] for name in ['coupled_friction_completion_candidate.py', 'normal_projection_history_candidate.py', 'consistent_residual_certificate_candidate.py', 'joint_velocity_boundary_candidate.py', 'joint_contact_velocity_candidate.py']},numerical_admissibility_or_solution_may_change=True,shared_prismatic_velocity_response=True,neural_equations_changed=False,mechanical_limits_changed=False),early_rejection_provenance=dict(counters=early_handles,CPU_102_neural_gradients_bitwise_proof_sha256='d676320d1dccfbd1f9fc2fbe316d3e74fb9c0f3a435ada4c1c9041d9cbc62da0',accepted_windows_compute_original_full_H=True,partial_control_rows_never_accepted=True),geometry_execution_provenance=dict(verified_geometry=geometry_handles,NN_equations_changed=False),failed_window_curation_provenance=dict(counters=failed_curation,never_accept_unchecked=True,cache_lifetime=\"until next optimizer step\"),static_target_prune_provenance=dict(counts=prune,admission_changed=False,target_values_passed_to_model=False),training_backend_provenance=dict(backend='Canonical tensor CUDA graphs with recurrent input replay',\n            immutable_backend_manifest_sha256=manifest_sha,neural_architecture_changed=False,\n            snapshots=[dict(kernel=h.snapshot(),repair=r) for h,r in handles]))\n    if isinstance(payload,dict) and 'state_dict' in payload and 'training_protocol' in payload:\n        payload=dict(payload,normal_projection_graph_provenance=dict(\n            source_sha256=sha_normal_graph,\n            full_joint_comparison_sha256=normal_graph_comparison_sha,\n            all_physical_constraints_and_active_bases_retained=True,\n            neural_equations_changed=False,\n            snapshots=[dict(calls=h.calls,encountered_calls=h.encountered_calls,\n                enabled_calls=h.enabled_calls,receipts=h.receipts,routing=h.routing) for h in normal_graph_handles]))\n    if isinstance(payload,dict) and 'state_dict' in payload and 'training_protocol' in payload:\n        payload=dict(payload,RGB_attachment_likelihood_provenance=dict(\n            implementation=RGB_loss_handles,\n            intended_bernoulli_union_likelihood_unchanged=True,\n            probability_clamp_gradient_plateau_removed=True,\n            supervised_labels_and_neural_architecture_unchanged=True,\n            applies_at_matched_H10_phase_boundary=True))\n    return original_save(payload,*a,**kw)\n\nintegrated_entry.prepare_integrated_model=prepare;torch.save=save\nsys.argv=[str(entry),*args];runpy.run_path(str(entry),run_name='__main__')\n",
+  "campaign_training": {
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "from_scratch_native_initialization": true,
+    "legacy_Task1_privileged_weights": false,
+    "development_world20_to28_not_main_or_ablation": true,
+    "common_initialization": "Own fresh variant/seed initialization; continue own1000-update visual checkpoint after a documented RGB marker-reference correction; total5000 grounding then100H1/100H5/100H10",
+    "data": {
+      "development_only": [
+        "202610501",
+        "202610502",
+        "202610503",
+        "202610504",
+        "202610701",
+        "202610702",
+        "202610703",
+        "202610704"
+      ],
+      "training": [
+        "2026111401",
+        "2026111402",
+        "2026111403",
+        "2026111404",
+        "2026111405",
+        "2026111406",
+        "2026111407",
+        "2026111408",
+        "2026111411",
+        "2026111412",
+        "2026111413",
+        "2026111414"
+      ],
+      "validation_reserved": [
+        "2026111501",
+        "2026111502",
+        "2026111503",
+        "2026111504"
+      ],
+      "prediction_test_reserved": [
+        "2026111601",
+        "2026111602",
+        "2026111603",
+        "2026111604",
+        "2026111605",
+        "2026111606",
+        "2026111607",
+        "2026111608"
+      ],
+      "final_closed_loop_seeds": [
+        2026111701,
+        2026111702,
+        2026111703,
+        2026111704,
+        2026111705,
+        2026111706,
+        2026111707,
+        2026111708,
+        2026111709,
+        2026111710,
+        2026111711,
+        2026111712,
+        2026111713,
+        2026111714,
+        2026111715,
+        2026111716,
+        2026111717,
+        2026111718,
+        2026111719,
+        2026111720,
+        2026111721,
+        2026111722,
+        2026111723,
+        2026111724,
+        2026111725,
+        2026111726,
+        2026111727,
+        2026111728,
+        2026111729,
+        2026111730,
+        2026111731,
+        2026111732,
+        2026111733,
+        2026111734,
+        2026111735,
+        2026111736,
+        2026111737,
+        2026111738,
+        2026111739,
+        2026111740,
+        2026111741,
+        2026111742,
+        2026111743,
+        2026111744,
+        2026111745,
+        2026111746,
+        2026111747,
+        2026111748,
+        2026111749,
+        2026111750,
+        2026111751,
+        2026111752,
+        2026111753,
+        2026111754,
+        2026111755,
+        2026111756,
+        2026111757,
+        2026111758,
+        2026111759,
+        2026111760,
+        2026111761,
+        2026111762,
+        2026111763,
+        2026111764,
+        2026111765,
+        2026111766,
+        2026111767,
+        2026111768,
+        2026111769,
+        2026111770,
+        2026111771,
+        2026111772,
+        2026111773,
+        2026111774,
+        2026111775,
+        2026111776,
+        2026111777,
+        2026111778,
+        2026111779,
+        2026111780,
+        2026111781,
+        2026111782,
+        2026111783,
+        2026111784,
+        2026111785,
+        2026111786,
+        2026111787,
+        2026111788,
+        2026111789,
+        2026111790,
+        2026111791,
+        2026111792,
+        2026111793,
+        2026111794,
+        2026111795,
+        2026111796,
+        2026111797,
+        2026111798,
+        2026111799,
+        2026111800,
+        2026111801,
+        2026111802,
+        2026111803,
+        2026111804,
+        2026111805,
+        2026111806,
+        2026111807,
+        2026111808,
+        2026111809,
+        2026111810,
+        2026111811,
+        2026111812,
+        2026111813,
+        2026111814,
+        2026111815,
+        2026111816,
+        2026111817,
+        2026111818,
+        2026111819,
+        2026111820,
+        2026111821,
+        2026111822,
+        2026111823,
+        2026111824,
+        2026111825,
+        2026111826,
+        2026111827,
+        2026111828
+      ],
+      "split_by": "episode/reset group; no inspected development or holdout group moves into formal train",
+      "admission_contract": "data-admission-contract.json",
+      "actual_trajectory_lengths": "Safety-censored real prefixes, not padded or silently shortened model horizons",
+      "ready_bindings_path": "/opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference/READY.json",
+      "rerender_lineage_contract": "rerender-lineage-contract.json",
+      "same_camera_required_for_train_val_test": true,
+      "old_camera_data_or_development_weights_allowed": false,
+      "expected_ready_bindings_sha256": null,
+      "source_cohorts": [
+        "contact-margin2-train-v6",
+        "nominal-margin2-train-v1"
+      ],
+      "old_data_not_merged": true
+    },
+    "observation_grounding": {
+      "optimizer_updates": 5000,
+      "effective_batch": 16,
+      "train_only_RGB_COM_marker_corners": true,
+      "orientation_symmetry_aware": true,
+      "auxiliary_updates_count_separately": true,
+      "vision_learning_rate": 0.0003,
+      "other_learning_rate": 0.0001,
+      "known_CAD_geometry_weight": "0 for completed updates [0,500); linear ramp to 1 over [500,1000)",
+      "resume_counter": "actual committed grounding updates"
+    },
+    "float_joint": {
+      "effective_batch": 4,
+      "gradient_accumulation_allowed_to_preserve_batch": true,
+      "schedule": [
+        {
+          "H": 1,
+          "motion_bearing_optimizer_updates": 100
+        },
+        {
+          "H": 5,
+          "motion_bearing_optimizer_updates": 100
+        },
+        {
+          "H": 10,
+          "motion_bearing_optimizer_updates": 100
+        }
+      ],
+      "optimizer": "AdamW",
+      "learning_rate": 0.0001,
+      "vision_learning_rate": 1e-05,
+      "weight_decay": 0.0001,
+      "losses": [
+        "current_RGB_grounding",
+        "future_COM_and_symmetry_corners",
+        "public_robot_prediction",
+        "masked_visible_relation_events",
+        "environment_scalar_reward",
+        "stopgrad_future_belief_consistency",
+        "bounded_residual_regularization",
+        "proper_image_space_uncertainty_score",
+        "raw_neural_pose_known_CAD_nonpenetration"
+      ],
+      "trainable_modules": "all active learned observation,history,graph,prior,contact/event/reward/uncertainty/residual modules",
+      "auxiliary_only_updates_do_not_count_as_motion": true,
+      "per_module_gradient_and_actual_delta_recorded": true,
+      "per_job_wall_bound_s": 7200,
+      "resume_preserves_optimizer_sampler_and_RNG": true,
+      "no_private_reduction_of_H_batch_or_total_updates": true,
+      "whole_horizon_physical_validity_required": true,
+      "motion_counter": "A valid update contains a true effective B4 stack, every selected window has the complete declared H physical chain valid and image-supported motion supervision. RGB occlusion masks remain per offset. No truncated H1 prefix is counted as H5/H10.",
+      "known_CAD_nonpenetration": {
+        "formula": "mean_supported_samples(mean_3_relations[(relu(-gap_raw_neural)/2e-6)^2])",
+        "weight": 1.0,
+        "raw_pose": "COM from CNN heatmap triangulation and orientation from neural6D head; no fitted or simulator pose input",
+        "support_mask": "current image-space fit-valid supervision and finite raw pose with positive depths in both cameras",
+        "normalization_only": true,
+        "physical_threshold_changes": false
+      },
+      "reward_feedback": "required trusted environment scalar progress-lift-release reward-only sidecar, same for all models; raw recordings unchanged",
+      "phase_lr_reset": "Apply joint learning rates after optimizer state restoration"
+    },
+    "QAT": {
+      "shared_float_teacher": true,
+      "train_only_calibration": true,
+      "ordinary_and_contact_updates": 300,
+      "equal_initial_weights_data_order_and_optimizer_budget": true,
+      "profiles": [
+        "FP16",
+        "W8A8"
+      ],
+      "observation_precision": "FP32",
+      "physical_geometry_solver_score_precision": "FP32 physical interfaces/state/score; original internal FP64 small-system solves retained",
+      "complete_task_training_not_core_distillation": true,
+      "contact_objectives": [
+        "task_prediction",
+        "multistep_geometry_graph_event_distillation",
+        "shared_candidate_ranking_with_near_ties_masked"
+      ]
+    },
+    "allocator": {
+      "type": "configuration_utility_regressor",
+      "world_model_frozen": true,
+      "labels": "Actual scalar task returns over matched fixed execution windows; costs measured on target GPU under exclusive lease",
+      "utility_fit_updates": 1000,
+      "empty_feasible_catalogue": "budget_miss,no fabricated action/success"
+    },
+    "final_checkpoint_selection": "Fixed preregistered completed training budget. Validation monitors/qualifies; no test-set checkpoint/seed selection.",
+    "completion": "All stated budgets and modules must have actual evidence; an interrupted block resumes, it is not silently called complete.",
+    "schema": "qawm-matched-contact-training-v3",
+    "immutable_campaign_files": [
+      "training_protocol.json",
+      "architecture_contract.json",
+      "world_model_matrix.json",
+      "protocol-amendment-v2.json",
+      "reward_contract.json",
+      "protocol-amendment-v3.json",
+      "data-admission-contract.json",
+      "protocol-amendment-v4.json",
+      "sensor-contract.json",
+      "training-recipe-contract.json",
+      "rerender-lineage-contract.json",
+      "protocol-amendment-v5.json",
+      "evaluation_protocol.json",
+      "evaluation-factor-contract.json",
+      "quantization_matrix.json",
+      "allocation_matrix.json",
+      "visual-context-contract.json",
+      "motion-release-contract.json",
+      "protocol-amendment-v6.json",
+      "formal-perception-repair-recipe.json",
+      "measurement-unit-contract.json",
+      "source-and-repair-amendment-v7.json",
+      "contact-rich-margin2-amendment-v8.json",
+      "runtime-binding-v7.json",
+      "visual-reference-curriculum-amendment-v9.json"
+    ],
+    "reward_contract": "reward_contract.json",
+    "training_recipe_contract": "training-recipe-contract.json",
+    "sensor_contract": "sensor-contract.json",
+    "camera_condition_sha256": "7142e70e8bf69529ef11b7c708c4fe40c1115b7474b3f55a34b15708816502db",
+    "full_joint_source": {
+      "path": "/opt/qawm-contact/round7/full-joint-neural-release-v4",
+      "manifest_sha256": "3b597598c68e46ce8593b2be2cf6e3e17fb883ccd1f4a85e0c405eedb05d7f5b",
+      "base_full_network_preserved_from_manifest": "3f823ed7f1a5c31684f37e24bb0c93cda3b00d7dcdb0e471bd021f9a93a85d04",
+      "added_shared_spatial_context": "visual-context-contract.json"
+    },
+    "physical_runtime": {
+      "path": "/opt/qawm-contact/round11/integrated-release-v7-margin2",
+      "manifest_sha256": "794f46c9485326fcd61e96a3075dbafc6ddafd028435dbef9316431001393624",
+      "microsteps_per_control": 200,
+      "precision": "FP32 physical interfaces/state/score; original internal FP64 small-system solves retained"
+    },
+    "architecture_factor": "M0/A1/A2/A3: independently retrained seeds0/1/2, FP32 fixed MPPI H10/K128/I2; QAT and allocation are separate subsequent factors",
+    "motion_release_contract": "motion-release-contract.json",
+    "explicit_source_migration_contract": "source-and-repair-amendment-v7.json",
+    "actual_repair_and_world_model_source_sha256": "917a376a631cb4f365731f9703c5a59fab5a8c9166f262508a9296f7e028fb44",
+    "historical_pretraining_only_source_sha256": "3b597598c68e46ce8593b2be2cf6e3e17fb883ccd1f4a85e0c405eedb05d7f5b",
+    "contact_data_finalization_required": false,
+    "comparison_alignment": {
+      "variants": [
+        "M0",
+        "A2"
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "initialization": "fresh own-variant own-seed random initialization",
+      "observation_grounding_updates": 5000,
+      "grounding_effective_batch": 16,
+      "joint_effective_batch": 4,
+      "joint_motion_updates": {
+        "H1": 100,
+        "H5": 100,
+        "H10": 100
+      },
+      "QAT_updates_per_recipe": 300,
+      "legacy_500_repair_not_required_for_either_variant": true,
+      "planning": {
+        "horizon": 10,
+        "candidates": 16,
+        "iterations": 1,
+        "secondary_candidate_budget": 32
+      },
+      "neural_architecture": "Full M0; only the registered A2 message-passing replacement differs",
+      "old_running_campaign": "Preserved separate historical training; not silently pooled with fresh v3 comparisons"
+    },
+    "weak_visual_attachment_bag": {
+      "weight": 0.5,
+      "semantics": "causal visual any-finger attachment evidence; no per-finger contact truth label"
+    }
+  }
+}

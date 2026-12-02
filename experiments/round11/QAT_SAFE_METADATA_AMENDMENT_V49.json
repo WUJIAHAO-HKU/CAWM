@@ -1,0 +1,20 @@
+{
+  "schema": "qawm-QAT-safe-metadata-amendment-v49",
+  "pid": 578337,
+  "epoch": 1793640336.5001862,
+  "active_prepared": {
+    "path": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/PREPARED_SAFE_METADATA_V49.json",
+    "sha256": "dd5649dd30b773b4d701edf7d1129798f2388edd1c6f2446fe5493c7ecf9d22b"
+  },
+  "source": {
+    "path": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/source-safe-metadata-v49",
+    "sha256": "45bd3584856fe1ee9124fd3ca1e4c413344929ccddc482cfa4b0fe5b35e4e1c0"
+  },
+  "proof": {
+    "path": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/CPU_PREFLIGHT_SAFE_METADATA_V49.json",
+    "sha256": "e6016638f6b26e5225a2904708ec60bac7285a4f0b26dc20f119112d330d68f2"
+  },
+  "actual_QAT_optimizer_updates": 0,
+  "metadata_safe_load_roundtrip_passed": true,
+  "weights_or_training_unchanged": true
+}

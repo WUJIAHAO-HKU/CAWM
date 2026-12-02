@@ -1,0 +1,27 @@
+{
+  "schema": "qawm-known-tool-static-collision-contract-v65",
+  "robot_asset_sha256": "41a8724549d22967e69d29b0fa101254bb9e1f8dc67eda931a5ae2a3fc22434a",
+  "finger_joint_bounds_m": [
+    [
+      0.0,
+      0.0004999999701976776
+    ],
+    [
+      0.0,
+      0.0004999999701976776
+    ]
+  ],
+  "contact_offset_m": 2e-06,
+  "tracking_guard_m": 5e-07,
+  "roundoff_m": 2e-08,
+  "numerical_executor": "Original complete frozen executor; no deferred finite-check optimization",
+  "geometry_constraint_source_sha256": "eafc038400876f4320a8828d7e47efa6ff4acec40014177462cb4568f30f7710",
+  "hardware_command_height_minimum_unchanged_m": 0.0,
+  "full_prismatic_interval_swept_bounds": true,
+  "inputs": "Declared robot CAD, public robot state, known static support calibration",
+  "object_truth_used": false,
+  "task_action_templates": false,
+  "success_detector_used": false,
+  "QAT_training_objective_unchanged": true,
+  "QAT_scope": "Quantization preserves learned/physical prediction and return ranking; the same external known-obstacle feasibility mask is applied to every deployed method"
+}

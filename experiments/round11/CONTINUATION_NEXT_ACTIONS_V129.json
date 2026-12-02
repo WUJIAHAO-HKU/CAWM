@@ -1,0 +1,46 @@
+{
+  "schema": "qawm-public-stop-video-next-actions-v129",
+  "active_family": {
+    "schema": "qawm-active-immutable-evaluation-family-control-v93",
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/public-stop-recorded-v128",
+    "package": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-public-stop-recorded-v128",
+      "sha256": "66273566b23fe6e61511e224c026a1902f132d0cc3135fdeef7b6cc2d38a35ab"
+    },
+    "static_constraint": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/public-stop-v126/CONSTRAINT_CONTRACT.json",
+      "sha256": "8b40625f447136f0c95bf1611a700d48a47475ace138adb32a1d69f52baa1327"
+    },
+    "development_job": "M0-public-stop-recorded-v128-development-H10",
+    "formal_job_names": {
+      "M0": "M0-public-stop-xy10-v128-H10",
+      "A1": "A1-public-stop-xy10-v128-H10",
+      "A2": "A2-public-stop-xy10-v128-H10",
+      "A3": "A3-public-stop-xy10-v128-H10"
+    },
+    "endpoint_metric_contract": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/public-stop-recorded-v128/EVALUATION_ENDPOINT_CONTRACT.json",
+      "sha256": "2f5a09f980147638ae0d451aedefcb7063d9398f3c7a1129596701e29f498166"
+    },
+    "public_completion_contract": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/public-stop-recorded-v128/PUBLIC_COMPLETION_CONTRACT.json",
+      "sha256": "d1f734d1d1a5a23d48e8b8616b3e7330ba3bc6449c8f5b326b4943c25d0a9247"
+    },
+    "primary_xy_tolerance_m": 1e-05,
+    "secondary_xy_tolerance_m": 5e-06,
+    "epoch": 1793677707.3992722
+  },
+  "immediate": [
+    "Keep real M0recorded development worker running;300ismaximum, not requiredcontrols. Public completion starts10intervalobservation and ends once scored.",
+    "Actual success launches CPU renderer-v129; deliver only visualization-v129 videos with fixed_detail thenwrist labels. Preserve unreviewedv128render separately.",
+    "Publisher20217requiresboth prespecified development attempts/minimum1success before publishing M0/A1/A2/A3 original32fresh paired tests.",
+    "Keep QATowner610240/worker614625 and resumed pending gradients/sampler untouched; bothrecipes must reach300real paired commits.",
+    "Use common new termination/10umprimary+5umsecondary endpoint for float,ablations,PTQ,QAT. Formal timings must disable video capture and still need standalone no-Isaac measurements."
+  ],
+  "video_CPU_coordinator_pid": 21226,
+  "video_local_relay_pid": 46316,
+  "independent_SR_target": "M0>=26/32actual new independent trials; all32outcomes per eachmatched ablation; no result yet",
+  "training_architecture_complete": true,
+  "formal_results_complete": false,
+  "app_goal_last_reported_status": "blocked"
+}

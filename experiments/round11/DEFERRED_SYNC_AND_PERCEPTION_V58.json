@@ -1,0 +1,38 @@
+{
+  "OWNER_STATUS.json": {
+    "phase": "requires_repair",
+    "error": "RuntimeError('Numerical comparison failed; inspect CPU.log')",
+    "traceback": "Traceback (most recent call last):\n  File \"/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/deferred-sync-qualification-v58/deferred_qualification_owner_v57.py\", line 38, in <module>\n    if code:raise RuntimeError('Numerical comparison failed; inspect '+tag+'.log')\nRuntimeError: Numerical comparison failed; inspect CPU.log\n",
+    "pid": 45061,
+    "epoch": 1793643883.9557827,
+    "formal_SR": null
+  },
+  "CPU_RESULT.json": {
+    "pid": 45062,
+    "device": "cpu",
+    "engineering_only": true,
+    "formal_SR": null,
+    "actual_optimizer_updates": 0,
+    "standalone_publication_timing_claimed": false,
+    "CPU_reference_backend": "tensor; full model and physical equations retained",
+    "phase": "requires_repair",
+    "error": "RuntimeError('Engineering fixture did not produce a valid causal visual belief: 45')",
+    "traceback": "Traceback (most recent call last):\n  File \"/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/deferred-sync-qualification-v58/qualify_deferred_residual_v57.py\", line 83, in main\n    raise RuntimeError('Engineering fixture did not produce a valid causal visual belief: '+str(index))\nRuntimeError: Engineering fixture did not produce a valid causal visual belief: 45\n",
+    "epoch": 1793643881.291035
+  },
+  "CPU.log": [
+    "No CUDA runtime is found, using CUDA_HOME='/usr/local/cuda'\n",
+    "Traceback (most recent call last):\n",
+    "  File \"/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/deferred-sync-qualification-v58/qualify_deferred_residual_v57.py\", line 126, in <module>\n",
+    "    if __name__=='__main__':main()\n",
+    "                            ^^^^^^\n",
+    "  File \"/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/deferred-sync-qualification-v58/qualify_deferred_residual_v57.py\", line 83, in main\n",
+    "    raise RuntimeError('Engineering fixture did not produce a valid causal visual belief: '+str(index))\n",
+    "RuntimeError: Engineering fixture did not produce a valid causal visual belief: 45\n"
+  ],
+  "old_dev_record_keys": [
+    "timing",
+    "planner"
+  ],
+  "estimate_records": {}
+}

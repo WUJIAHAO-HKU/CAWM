@@ -1,0 +1,18 @@
+{
+  "training_authorized": true,
+  "status": "authorized_by_user_20261029_parallel_experiments",
+  "instruction_date": "2026-10-29",
+  "timezone": "Asia/Shanghai",
+  "user_instruction": "可以，开始速速推进实验，并行进展",
+  "scope": [
+    "world_model_training",
+    "selector_training"
+  ],
+  "environment_diagnostics_allowed": true,
+  "previous_instruction_preserved": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v1/before/configs/contact_physics_v1_training_permission.json",
+  "requirements": [
+    "physical and visual qualification before deployment",
+    "no privileged policy observations",
+    "bounded training, frozen data splits and recorded optimizer steps"
+  ]
+}

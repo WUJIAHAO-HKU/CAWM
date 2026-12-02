@@ -1,0 +1,15 @@
+{
+  "old_owner": 610240,
+  "old_worker": 671096,
+  "owner_identity": {
+    "cmd": "/opt/qawm-contact/envs/train/bin/python -u /opt/qawm-contact/round11/qualified-QAT-owner-v112/fixed10_qat_owner_qualified_v108.py ",
+    "state": "S",
+    "start": "5086443767"
+  },
+  "worker_identity": {
+    "cmd": "/opt/qawm-contact/envs/train/bin/python -u /opt/qawm-contact/round11/qualified-QAT-owner-v112/launch_qualified_qat_v108.py --model-source /opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference/source --model-source-sha 7bd396b268362556aa4ee292730128de95715b1e2e9a8f60cf77ca8e1cc56021 --framework-source /opt/qawm-contact/source-v4-kernel5 --runtime /opt/qawm-contact/round11/integrated-release-v7-margin2 --runtime-sha 794f46c9485326fcd61e96a3075dbafc6ddafd028435dbef9316431001393624 --teacher /opt/qawm-contact/round11/fixed10-grasp-repaired-v2/exports/M0/H10/checkpoint.pt --teacher-sha 5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082 --teacher-training-source /opt/qawm-contact/round11/fixed10-grasp-repaired-v2/entry --teacher-training-source-sha 30bbd2311f4bbc3504435ac7707f68c5198ee948de11b02460b90a22e6d2a6b7 --campaign /opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/campaign --score-source /opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/source-chain-contract-v56/planning_score.py --score-sha 7ca0756a0988d3c4cc121d81f03652bb2e48b87e3eed57404ca9aab50bdd2a46 --seed 0 --device cuda --gpu 1 --max-seconds 6900 --microbatch 4 --recipes ordinary,contact --calibration-windows-per-H 4 --dataset /opt/qawm-contact/round11/full-task-fixed10-matched-v1/dataset/manifest.json --dataset-sha 709d58e5bc6ff041223facf1d8eeebd34ece815b47a8aa676f0f86044893e7e3 --labels /opt/qawm-contact/round11/full-task-fixed10-matched-v1/labels/manifest.json --labels-sha aede0f7f2876c3b4dc3cb0deeaacc4ed3a31745b9dd0f5f96dbc2f2b33f54582 --quality /opt/qawm-contact/round11/full-task-fixed10-matched-v1/dataset/transition-quality-mask.json --quality-sha 01cfcbe5aa92261adc211cf8142b1142a793d91acab75fcd94c6fe01057510ee --events /opt/qawm-contact/round11/full-task-fixed10-matched-v1/events/manifest.json --events-sha b9e695bb0dc5e8b5b7552fd31178a89c544cb87649acc2743fbf59f1032a7e53 --stage fit --output /opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/fit --initialization /opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/calibration/calibrated-initialization.pt --resume /opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/fit/paired-resume.pt ",
+    "state": "S",
+    "start": "5091066499"
+  },
+  "epoch": 1793714890.6993916
+}

@@ -1,0 +1,100 @@
+{
+  "schema": "qawm-task2-nonrealtime-simulation-execution-protocol-v3",
+  "scope": "task2_nonrealtime_simulation_development_execution",
+  "registered_seed": 202610902,
+  "attempts_per_frozen_ready_package": 1,
+  "formal_final_128_not_executed": true,
+  "precision_2um_is_reporting_target_not_execution_gate": true,
+  "old_strict_precision_false_preserved": true,
+  "old_precision_readiness_artifacts_modified": false,
+  "not_formal_SR": true,
+  "physical_parent_full_condition_sha256": "a029561d56524fa8c1d85ba27eda13ffeec05dc4b650356f64674167d7148da8",
+  "camera_condition_sha256": "7142e70e8bf69529ef11b7c708c4fe40c1115b7474b3f55a34b15708816502db",
+  "reset_catalogue_sha256": "0ae0fff68188b6400db6a90bf71092a8f3d02b9959041a0ed3294ccc6a85399c",
+  "model_runtime_parent_sha256": "71e25cbb823d8b196dde180a526fb6015bc2881209ab0873716eaee79594fb38",
+  "budget": {
+    "horizon": 10,
+    "candidates": 128,
+    "iterations": 2,
+    "precision": "FP32",
+    "effective_batch_robots": 1,
+    "model_physics_microsteps_per_predicted_control": 200,
+    "native_physics_ticks_per_executed_control": 400,
+    "all_original_normal_friction_position_feasibility_guards": true
+  },
+  "decisions": 300,
+  "success": {
+    "prior_lift_m": 2e-05,
+    "last_stable_controls": 10,
+    "XY_error_max_m": 5e-06,
+    "stable_position_drift_max_m": 2e-06,
+    "support_gap_range_m": [
+      -1e-07,
+      5e-07
+    ],
+    "object_speed_max_m_s": 2e-06,
+    "angular_speed_max_rad_s": 0.05,
+    "tool_minimum_surface_clearance_m": 2e-05,
+    "finger_contacts": 0,
+    "finger_adhesion_magnitude_sum_max_n": 1e-14,
+    "requires_complete_300_controls": true,
+    "early_success_stop": false,
+    "private_endpoint_only": true
+  },
+  "before_first_action_requirements": [
+    "Immutable complete full-neural-source and actually trained checkpoint; all declared incremental training phases complete and receipt/counters bound",
+    "Actual reward head training/weight and optimizer lineage verified; no analytic task-reward substitution in planner",
+    "No source/weight/backend-identical replay of the timed-out precision901 package: new checkpoint or genuinely installed exact backend must differ and be signed",
+    "Native sensor/FK/calibration/positive-depth/initial CAD checks with original sharedlease and GPUidle",
+    "Record precision separately, including unmet2um; no comparison against2um for permission to act"
+  ],
+  "every_action_requirements": [
+    "Original learned geometry_valid and confidence>=0.5 / reprojection<=3px, with bounded legitimate causal history",
+    "Original causal velocity_valid; stationary prior only for the documented first fresh physical reset, never zero fill later missing velocity",
+    "Complete shared visual/history/contactgraph/physics/residual/reward/event/uncertainty model and full MPPI: unchanged proposal/update and final-action reevaluation",
+    "All200 model microsteps and whole-horizon feasibility per candidate plus all400 native ticks original QA; no weak endpoint-only substitute",
+    "No simulator object/contact/force input, coded grasp/lift/release/rescue or task-dependent action postprocessing"
+  ],
+  "clock": {
+    "mode": "manual_simulation_stop_and_plan",
+    "simulation_control_period_s": 0.1,
+    "physics_advances_only_inside_original_env_step": true,
+    "must_record_native_tick_or_engine_time_before_and_after_each_policy_call": true,
+    "unintended_physics_advancement_during_planning_is_failure": true,
+    "wall_clock_inference_does_not_masquerade_as_realtime_control": true,
+    "latency_deadline_ms": 100,
+    "deadline_misses_reported_but_not_an_offline_execution_block": true
+  },
+  "finite_bounds": {
+    "reference_completed_call_count": 2,
+    "reference_source": "Actual fullH10/K128/I2 precision901 completed calls",
+    "reference_metrics_sha256": "4d5259b257e2fd415d58494db406742aae1a9f0d77b67b1e3ff49688b7b0fb0f",
+    "maximum_observed_policy_s": 564.4437275219825,
+    "per_policy_call_hangguard_s": 900,
+    "hangguard_rule": "ceil_to60seconds(1.5 * maximum observed full-budget completed policy call)",
+    "per_native_control_IO_and_QA_allowance_s": 60,
+    "SDK_startup_and_finalization_allowance_s": 300,
+    "episode_wall_bound_s": 288300,
+    "episode_wall_bound_rule": "300*(policy_hangguard+60)+300",
+    "outer_cleanup_grace_s": 30,
+    "old_1800s_episode_cap_not_used": true
+  },
+  "failure_policy": [
+    "Any reset/perception/planning/physicalQA failure stops and is preserved with source/checkpoint/seed and last complete public frame",
+    "External owner monitors started_policy_call and policy_call_started_epoch; exceeding per-call guard terminates only its owned attempt process group, no fallback/reduced search",
+    "Timeout is partial/incomplete and never task success; unfinished call not latency zero-filled",
+    "Keep all completed action/observation/QA feedback, selected actions/candidate audit and raw first/steady timings, parameters, hardware",
+    "No reroll, no after-outcome threshold adjustment, no mixing oldCDF/precision901 or final128 with this development trial"
+  ],
+  "ready_binding_required": [
+    "checkpoint {path,sha256}",
+    "model_source {path,sha256}",
+    "actually_completed_training_recipe_receipt {path,sha256}",
+    "reward_head_training_receipt {path,sha256}",
+    "installed_inference_backend {path,sha256} with full-budget equivalence proof if changed",
+    "native_plan {path,sha256} preserving original scene/sensor/reset/QA",
+    "execution_authorization {path,sha256} scope matches this simulation-only protocol; no fake qualification flags"
+  ],
+  "actual_executed_attempts": 0,
+  "status": "protocol_frozen_waiting_new_model_or_installed_backend"
+}

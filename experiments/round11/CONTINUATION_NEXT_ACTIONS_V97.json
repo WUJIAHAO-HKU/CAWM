@@ -1,0 +1,61 @@
+{
+  "goal_status": "active",
+  "epoch": 1793656057.444515,
+  "native": {
+    "pid": 11147,
+    "phase": "learned_model_closed_loop_running",
+    "job": "M0-release-pruning-v42-development-H10",
+    "worker_pid": 41140,
+    "seed": 2026112101,
+    "error": null
+  },
+  "QAT": {
+    "phase": "full_task_or_candidate_backward",
+    "actual_qat_optimizer_updates": {
+      "ordinary": 20,
+      "contact": 20
+    },
+    "profile_updates": {
+      "ordinary": {
+        "FP16": 20,
+        "W8A8": 20
+      },
+      "contact": {
+        "FP16": 20,
+        "W8A8": 20
+      }
+    },
+    "rank_support": {
+      "ordinary": {
+        "optimizer_updates_with_rank_pairs": 0,
+        "trained_pairs_seen": 0,
+        "optimizer_updates_with_nonzero_rank_gradient": 0
+      },
+      "contact": {
+        "optimizer_updates_with_rank_pairs": 20,
+        "trained_pairs_seen": 774,
+        "optimizer_updates_with_nonzero_rank_gradient": 20
+      }
+    },
+    "complete": false,
+    "error": null
+  },
+  "immediate": "Inspect the native-v94 actual process and the current old-package trial. Do not rerun assigned episodes. When the lease becomes free, v94must compute its proof and automatically activate precision-executor-v90.",
+  "if_callback_fails": "Inspect native-v94/POST_PROOF_ACTIVATION_ERROR.json and precision-handoff.log. Preserve source/partial artifacts; repair/version the CPU finalizer. The superseded unassigned old pilot and publisher are deliberately held.",
+  "monitor": "paper_results_goal_monitor_dynamic_v96.py",
+  "relay": "relay_qat_deployments_dynamic_v93.py",
+  "source_notes": "Precision score addsXY term using existing5um scale; all NN weights/physics/endpoints unchanged. Do not deploy the slower uncaptured fixed-point candidate. Tiny-QP fusion has actual1.54x engineering gain and10bitwise equivalent A100cases, native proof pending.",
+  "queued_source_files": [
+    "finalize_precision_pipeline_v90.py",
+    "qualified_fused_executor_v90.py",
+    "fused_tiny_qp_candidate_v76.py"
+  ],
+  "optional_future_speed_work": "GPU0 is free after completed inference qualifications. Any further training execution optimization must validate real VJPs and resume only at a clean bounded-block boundary. Do not privately change substeps/forces/models.",
+  "unmet": [
+    "Full300step successful development under the new score",
+    "Frozen32full M0 independent results with at least26successes",
+    "Matched32each A1/A2/A3 independent results",
+    "Ordinary/contact QAT300real commits per recipe and matchedFP16/W8A8 deployment results",
+    "Independent contact/ranking metrics and standalone deployment timing/engine disclosure"
+  ]
+}

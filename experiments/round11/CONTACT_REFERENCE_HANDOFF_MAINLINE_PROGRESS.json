@@ -1,0 +1,198 @@
+{
+  "schema": "qawm-contact-reference-mainline-progress-v1",
+  "recorded_at": "2026-11-02T06:50:11.619991+08:00",
+  "actual_training": {
+    "M0": {
+      "grounding": 5000,
+      "H1": 100,
+      "H5": 100,
+      "H10": 21
+    },
+    "A2": {
+      "grounding": 5000,
+      "H1": 100,
+      "H5": 100,
+      "H10": 29
+    }
+  },
+  "actual_backend": "canonical-v18; neither rejected fused core nor unhelpful selected-adjoint candidate adopted",
+  "QAT_owner": {
+    "phase": "awaiting_matched_full_M0",
+    "formal_QAT_updates": 0,
+    "epoch": 1793573384.3424249
+  },
+  "formal_QAT_updates": {
+    "ordinary": 0,
+    "contact": 0
+  },
+  "actual_A1_A3_queue": {
+    "phase": "waiting_actual_A2_completion_and_GPU1_teardown",
+    "roles": [
+      "A1",
+      "A3"
+    ],
+    "actual_new_ablation_updates": 0,
+    "existing_M0_A2_QAT_interrupted": false,
+    "pid": 505242,
+    "epoch": 1793573405.2262452
+  },
+  "native30_owner": {
+    "phase": "intermediate_H5_native_closed_loop_running",
+    "pid": 56985,
+    "formal_SR": null,
+    "intermediate_checkpoint": true,
+    "worker_pid": 57005,
+    "output": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-H5-complete-native-v30-contact-reference-QA/seed202610902",
+    "epoch": 1793572708.0347722
+  },
+  "native30_status": {
+    "scope": "development_diagnostic_execution",
+    "phase": "full_learned_policy_running",
+    "PID": 57005,
+    "SDK_started": true,
+    "executed_controls": 23,
+    "formal_SR": null,
+    "formal_qualification": false,
+    "optimizer_updates": 0,
+    "plan_sha256": "b59a9295004abcefa5c8162859a07bb411f04eac0067f573e245cf264839273c",
+    "episode_seed": 202610902,
+    "updated_epoch": 1793573407.010759,
+    "SDK_start_requested": true,
+    "started_policy_call": 23,
+    "policy_call_started_epoch": 1793573407.010758,
+    "started_control": 23
+  },
+  "native30_full_rate_QA": {
+    "physics_hz": 4000,
+    "expected_physics_ticks_per_control": 400,
+    "controls": 23,
+    "actual_shadow_snapshots": 3,
+    "shadow_contact_cases": 0,
+    "passed_shadow_snapshots": 3,
+    "physical_simulation_or_action_changed": false,
+    "QA_subsampling": false,
+    "private_diagnostics_to_policy_or_training": false,
+    "authoritative_contact_reference_frames": 0,
+    "captured_contact_summaries_equal": 0,
+    "captured_contact_summary_differences_retained": 0,
+    "contact_frame_audit": "Original live reference snapshot for every contact-positive frame",
+    "source_sha256": "fab4b0a18c52d9b4173b87f9cd7d08e993e2c3cb30bafe754d2406fa4e407833",
+    "last_control": 23,
+    "last_simulation_and_capture_wall_s": 13.227167703997111,
+    "last_buffer_copy_and_contact_reconstruction_wall_s": 0.6423443480016431,
+    "last_batch_geometry_wall_s": 1.5626120929955505,
+    "actual_retained_physics_ticks_in_control": 400
+  },
+  "failed29_status": {
+    "scope": "development_diagnostic_execution",
+    "phase": "complete_diagnostic_attempt",
+    "PID": 52421,
+    "SDK_started": true,
+    "executed_controls": 6,
+    "formal_SR": null,
+    "formal_qualification": false,
+    "optimizer_updates": 0,
+    "plan_sha256": "c2ba0867478e3362ad83a7b128bea87df0fb5846eeeea86da768c161b37c372b",
+    "episode_seed": 202610902,
+    "updated_epoch": 1793572075.5905597,
+    "SDK_start_requested": true,
+    "started_policy_call": 6,
+    "policy_call_started_epoch": 1793572007.713852,
+    "started_control": 7,
+    "success": false,
+    "outcome": "native_QA_failure"
+  },
+  "failed29_raw_contact_capture_error_preserved": {
+    "actual_attempt": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-H5-complete-native-v29-buffered-QA",
+    "status": {
+      "scope": "development_diagnostic_execution",
+      "phase": "complete_diagnostic_attempt",
+      "PID": 52421,
+      "SDK_started": true,
+      "executed_controls": 6,
+      "formal_SR": null,
+      "formal_qualification": false,
+      "optimizer_updates": 0,
+      "plan_sha256": "c2ba0867478e3362ad83a7b128bea87df0fb5846eeeea86da768c161b37c372b",
+      "episode_seed": 202610902,
+      "updated_epoch": 1793572075.5905597,
+      "SDK_start_requested": true,
+      "started_policy_call": 6,
+      "policy_call_started_epoch": 1793572007.713852,
+      "started_control": 7,
+      "success": false,
+      "outcome": "native_QA_failure"
+    },
+    "error": {
+      "ticks": 0,
+      "minimum_outer_CAD_gap_m": Infinity,
+      "minimum_support_gap_m": Infinity,
+      "original_mesh_crossing_ticks": 0,
+      "passed": false,
+      "error": "RuntimeError('Buffered full-rate QA live reference mismatch:{\"physics_call\": 2537, \"maximum_gap_error_m\": 0.0, \"mesh_identical\": true, \"support_identical\": true, \"raw_state_identical\": true, \"native_contact_summary_identical\": false}')"
+    },
+    "action_or_physics_failure_not_inferred_from_capture_mismatch": true,
+    "original_failed_artifacts_retained": true
+  },
+  "completed_teacher_handoff": {
+    "phase": "actual_complete_teacher_original_contact_reference_watcher_active",
+    "pid": 32720,
+    "previous_watcher_pid": 45596,
+    "watcher_source_sha256": "aa2b459c69aa5ac60ada85c0d49a67b4e2548f00e22e32cb6cb7b2b2fb343eab",
+    "binder_source_sha256": "14561fa27ab02261e6b8da712821debf07605870eac816ed0835ccca0af7ba80",
+    "actual_complete_teacher_required": true,
+    "future_actual_teacher_numerical_calibration_required": true,
+    "backend": "v18",
+    "current_GPU_training_or_native_trial_interrupted": false,
+    "formal_SR": null,
+    "epoch": 1793573153.3286123
+  },
+  "completed_teacher_current_status": {
+    "phase": "awaiting_complete_contact_rich_M0",
+    "formal_SR": null,
+    "epoch": 1793573392.9945462,
+    "pid": 32720,
+    "watcher_source_sha256": "aa2b459c69aa5ac60ada85c0d49a67b4e2548f00e22e32cb6cb7b2b2fb343eab",
+    "base_watcher_sha256": "43f6ccb899927f94dbe8759e3108f2039d57ffb20498970cb8fbc27f8c0e0dc5"
+  },
+  "source_construction_only_not_full_teacher_execution": {
+    "phase": "source_constructed_with_actual_template_no_checkpoint_edits",
+    "real_H5_template_path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-H5-complete-native-v24-temporal-RGB/package",
+    "modified_checkpoint_counters": false,
+    "GPU_jobs_started": 0,
+    "optimizer_updates": 0,
+    "expanded_watcher_sha256": "718b65588feba2c5a96709b463155f49fa655c364acd4727a18116970292f3d1",
+    "patched_policy_sha256": "1f50c5ee2d1c624c711e9298dff3f5a5198dfd6f274a29f81de1ee1175b22691",
+    "patched_driver_sha256": "bd92ce041077448de1ee5589a0ff61e3849e31502350e298a5f6ea29296efc48"
+  },
+  "handoff_contact_evidence_at_freeze": {
+    "actual_reference_contact_frames": 0,
+    "actual_contact_execution_observed": false,
+    "captured_contact_equivalence_claimed": false
+  },
+  "architecture_parameters": 1098888,
+  "actual_development_checkpoint_updates": {
+    "grounding": 5000,
+    "H1": 100,
+    "H5": 100,
+    "H10": 0
+  },
+  "actual_complete_teacher_required": {
+    "grounding": 5000,
+    "H1": 100,
+    "H5": 100,
+    "H10": 100
+  },
+  "actual_complete_teacher_specific_train_only_numerical_calibration_required": true,
+  "physical_simulation_rate_Hz": 4000,
+  "all400_control_physics_ticks_retained": true,
+  "simulator_truth_inputs_or_training_labels_added": false,
+  "Task2_formal_SR": null,
+  "full_pick_place_release_success_not_yet_established": true,
+  "next": [
+    "Allow the existing full300-control native development attempt to reach its actual endpoint or terminal failure",
+    "Continue unchanged full M0/A2 training, actual-completion QAT and A1/A3 handoff",
+    "Run actual complete-teacher numerical calibration before its native development and independent matched evaluation",
+    "Do not promote partial-weight trials, operator checks, missing positives or source-construction checks to task results"
+  ]
+}

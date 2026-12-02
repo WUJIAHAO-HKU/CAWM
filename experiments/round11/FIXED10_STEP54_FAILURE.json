@@ -1,0 +1,31 @@
+{
+  "executed_controls": 54,
+  "outcome": "planning_or_perception_failure",
+  "error": "RuntimeError('Actual model geometry_valid is false')",
+  "failed_policy_timing": {
+    "policy_ms": 86.95362899743486,
+    "observe_ms": 86.78657800192013,
+    "planning_ms": 0.16705099551472813,
+    "first_in_episode": false,
+    "batch": 1,
+    "scope": "CUDA-synchronized permitted GPU-ready input to GPU-ready learned-MPPI action; excludes bridge/sim/storage/H2D",
+    "budget": {
+      "horizon": 5,
+      "candidates": 16,
+      "iterations": 1,
+      "noise_std": 0.35,
+      "temperature": 1.0,
+      "discount": 0.99,
+      "profile": "FP32"
+    },
+    "device": "cuda:0",
+    "deadline_ms": 100,
+    "deadline_missed": false,
+    "call_succeeded": false,
+    "development_only": true,
+    "first_only_declared_stationary_reset_prior": false,
+    "later_missing_velocity_zero_filled": false,
+    "executor_agreement_preflight_included": false
+  },
+  "failure_record": null
+}

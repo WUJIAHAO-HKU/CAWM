@@ -1,0 +1,732 @@
+{
+  "pid": 541503,
+  "gpu": 1,
+  "variants": [
+    "A2",
+    "A1"
+  ],
+  "phase": "full_joint_training",
+  "schedule": [
+    [
+      1,
+      100
+    ],
+    [
+      5,
+      10
+    ],
+    [
+      10,
+      10
+    ],
+    [
+      5,
+      100
+    ],
+    [
+      10,
+      100
+    ]
+  ],
+  "variant": "A2",
+  "H": 5,
+  "substage_target": 100,
+  "effective_batch": 4,
+  "actual_completed_updates": {
+    "grounding": 0,
+    "H1": 100,
+    "H5": 10,
+    "H10": 10
+  },
+  "command": [
+    "/opt/qawm-contact/envs/train/bin/python",
+    "-u",
+    "/opt/qawm-contact/round11/canonical-runtime-v18-stable-RGB-contact-likelihood/run_canonical_backend.py",
+    "/opt/qawm-contact/round11/full-task-fixed10-matched-v1/entry/train_full_joint.py",
+    "--model-source",
+    "/opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference/source",
+    "--model-source-sha",
+    "7bd396b268362556aa4ee292730128de95715b1e2e9a8f60cf77ca8e1cc56021",
+    "--runtime",
+    "/opt/qawm-contact/round11/integrated-release-v7-margin2",
+    "--runtime-sha",
+    "794f46c9485326fcd61e96a3075dbafc6ddafd028435dbef9316431001393624",
+    "--seed",
+    "0",
+    "--device",
+    "cuda",
+    "--gpu",
+    "1",
+    "--phase",
+    "joint",
+    "--horizon",
+    "5",
+    "--burn-in",
+    "3",
+    "--variant",
+    "A2",
+    "--output",
+    "/opt/qawm-contact/round11/full-task-fixed10-matched-v1/runs/A2/H5",
+    "--max-seconds",
+    "6900",
+    "--development-only",
+    "--development-updates",
+    "100",
+    "--development-batch",
+    "4",
+    "--variant-source",
+    "/opt/qawm-contact/round11/full-task-fixed10-matched-v1/ablation_variants.py",
+    "--variant-sha",
+    "8f8b3f0aac880178d3e1d8387c9babb322502df051ea3725b2a7bc9a1975070f",
+    "--dataset",
+    "/opt/qawm-contact/round11/full-task-fixed10-matched-v1/dataset/manifest.json",
+    "--dataset-sha",
+    "709d58e5bc6ff041223facf1d8eeebd34ece815b47a8aa676f0f86044893e7e3",
+    "--labels",
+    "/opt/qawm-contact/round11/full-task-fixed10-matched-v1/labels/manifest.json",
+    "--labels-sha",
+    "aede0f7f2876c3b4dc3cb0deeaacc4ed3a31745b9dd0f5f96dbc2f2b33f54582",
+    "--quality",
+    "/opt/qawm-contact/round11/full-task-fixed10-matched-v1/dataset/transition-quality-mask.json",
+    "--quality-sha",
+    "01cfcbe5aa92261adc211cf8142b1142a793d91acab75fcd94c6fe01057510ee",
+    "--events",
+    "/opt/qawm-contact/round11/full-task-fixed10-matched-v1/events/manifest.json",
+    "--events-sha",
+    "b9e695bb0dc5e8b5b7552fd31178a89c544cb87649acc2743fbf59f1032a7e53",
+    "--resume",
+    "/opt/qawm-contact/round11/full-task-fixed10-matched-v1/runs/A2/H10/checkpoint.pt"
+  ],
+  "epoch": 1793611824.859138,
+  "child_pid": 548811,
+  "actual_status": {
+    "phase": "optimizer_completed",
+    "pid": 548811,
+    "actual_optimizer_updates_this_block": 10,
+    "actual_motion_updates_this_block": 10,
+    "formal": false,
+    "complete": false,
+    "elapsed_s": 1897.9291250929236,
+    "GPU_preflight": "GPU-c790eb1c-3ed2-2bac-9c2d-08c039287c00, 1960485, 4874 MiB\n",
+    "current": {
+      "attempt": 10,
+      "epoch": 2,
+      "episode_id": [
+        "202611040003",
+        "202611030002",
+        "202611030002",
+        "202611040003"
+      ],
+      "sample_indices": [
+        194,
+        1,
+        5,
+        199
+      ],
+      "frame_or_start": [
+        12,
+        1,
+        5,
+        17
+      ],
+      "physical_microbatch": 4,
+      "phase_key": "H5",
+      "phase_updates": 19,
+      "effective_batch_pending": 0,
+      "geometry_weight": 1.0,
+      "phase_learning_rates": [
+        {
+          "role": "vision",
+          "lr": 1e-05
+        },
+        {
+          "role": "other",
+          "lr": 0.0001
+        }
+      ],
+      "stats": {
+        "frame": 3,
+        "H": 5,
+        "image_support": [
+          {
+            "COM_reference_visible": 8,
+            "corner_reference_visible": 40,
+            "uncertainty_calibration": {
+              "count": 8,
+              "ellipse_68_count": 2,
+              "ellipse_95_count": 3
+            },
+            "visibility_known": [
+              8,
+              8
+            ],
+            "object_visibility_unknown": 0,
+            "visible_colour_but_COM_reference_unknown": 0
+          },
+          {
+            "COM_reference_visible": 8,
+            "corner_reference_visible": 40,
+            "uncertainty_calibration": {
+              "count": 8,
+              "ellipse_68_count": 0,
+              "ellipse_95_count": 2
+            },
+            "visibility_known": [
+              8,
+              8
+            ],
+            "object_visibility_unknown": 0,
+            "visible_colour_but_COM_reference_unknown": 0
+          },
+          {
+            "COM_reference_visible": 8,
+            "corner_reference_visible": 38,
+            "uncertainty_calibration": {
+              "count": 8,
+              "ellipse_68_count": 1,
+              "ellipse_95_count": 3
+            },
+            "visibility_known": [
+              8,
+              8
+            ],
+            "object_visibility_unknown": 0,
+            "visible_colour_but_COM_reference_unknown": 0
+          },
+          {
+            "COM_reference_visible": 8,
+            "corner_reference_visible": 39,
+            "uncertainty_calibration": {
+              "count": 8,
+              "ellipse_68_count": 0,
+              "ellipse_95_count": 3
+            },
+            "visibility_known": [
+              8,
+              8
+            ],
+            "object_visibility_unknown": 0,
+            "visible_colour_but_COM_reference_unknown": 0
+          }
+        ],
+        "neural_geometry_valid": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "velocity_valid": [
+          [
+            true
+          ],
+          [
+            true
+          ],
+          [
+            true
+          ],
+          [
+            true
+          ]
+        ],
+        "offsets": [
+          {
+            "offset": 1,
+            "physics_and_QA_valid": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "COM_reference_views": 8,
+            "corner_reference_points": 37,
+            "event_support": {
+              "weighted_support": 3.425140857696533,
+              "known_slots": 12,
+              "positive": [
+                [
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "negative": [
+                [
+                  2,
+                  2,
+                  2
+                ],
+                [
+                  2,
+                  2,
+                  2
+                ],
+                [
+                  0,
+                  0,
+                  0
+                ]
+              ]
+            },
+            "uncertainty_calibration": {
+              "count": 8,
+              "ellipse_68_count": 4,
+              "ellipse_95_count": 4
+            },
+            "future_posterior_used_as_stopgradient_target": true
+          },
+          {
+            "offset": 2,
+            "physics_and_QA_valid": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "COM_reference_views": 8,
+            "corner_reference_points": 37,
+            "event_support": {
+              "weighted_support": 2.1127195358276367,
+              "known_slots": 6,
+              "positive": [
+                [
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "negative": [
+                [
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  0,
+                  0,
+                  0
+                ]
+              ]
+            },
+            "uncertainty_calibration": {
+              "count": 8,
+              "ellipse_68_count": 4,
+              "ellipse_95_count": 4
+            },
+            "future_posterior_used_as_stopgradient_target": true
+          },
+          {
+            "offset": 3,
+            "physics_and_QA_valid": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "COM_reference_views": 8,
+            "corner_reference_points": 36,
+            "event_support": {
+              "weighted_support": 1.8495429754257202,
+              "known_slots": 6,
+              "positive": [
+                [
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "negative": [
+                [
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  0,
+                  0,
+                  0
+                ]
+              ]
+            },
+            "uncertainty_calibration": {
+              "count": 8,
+              "ellipse_68_count": 4,
+              "ellipse_95_count": 4
+            },
+            "future_posterior_used_as_stopgradient_target": true
+          },
+          {
+            "offset": 4,
+            "physics_and_QA_valid": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "COM_reference_views": 8,
+            "corner_reference_points": 38,
+            "event_support": {
+              "weighted_support": 1.6313121318817139,
+              "known_slots": 6,
+              "positive": [
+                [
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "negative": [
+                [
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  0,
+                  0,
+                  0
+                ]
+              ]
+            },
+            "uncertainty_calibration": {
+              "count": 8,
+              "ellipse_68_count": 4,
+              "ellipse_95_count": 4
+            },
+            "future_posterior_used_as_stopgradient_target": true
+          },
+          {
+            "offset": 5,
+            "physics_and_QA_valid": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "COM_reference_views": 8,
+            "corner_reference_points": 32,
+            "event_support": {
+              "weighted_support": 1.2208346128463745,
+              "known_slots": 6,
+              "positive": [
+                [
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0
+                ]
+              ],
+              "negative": [
+                [
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1,
+                  1
+                ],
+                [
+                  0,
+                  0,
+                  0
+                ]
+              ]
+            },
+            "uncertainty_calibration": {
+              "count": 8,
+              "ellipse_68_count": 4,
+              "ellipse_95_count": 4
+            },
+            "future_posterior_used_as_stopgradient_target": true
+          }
+        ],
+        "motion_reference_views": 40,
+        "motion_row_support": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "terms": {
+          "heatmap": 2.9000792503356934,
+          "coordinate": 8.361398696899414,
+          "visibility": 0.009873012080788612,
+          "current_corners": 0.004615531302988529,
+          "current_uncertainty_nll": 7.75662088394165,
+          "raw_neural_CAD_nonpenetration": 0.17278872430324554,
+          "motion_COM": 2222454.0,
+          "motion_corners": 2.0783181190490723,
+          "public_robot": 4.92713706989889e-06,
+          "visible_events": 1.3883841037750244,
+          "reward": 0.07043803483247757,
+          "belief_consistency": 10.736832618713379,
+          "residual_regularization": 0.0266830176115036,
+          "future_uncertainty_nll": 722218.25,
+          "future_measurement_availability": 0.05493542551994324
+        },
+        "geometry_input": "learned dual RGB COM/orientation; offline fitter is target-only",
+        "future_input_boundary": "all image-free rollout steps computed before detached future posterior targets"
+      }
+    },
+    "phase_updates": {
+      "grounding": 0,
+      "H1": 100,
+      "H5": 20,
+      "H10": 10
+    },
+    "rejected_samples": 644,
+    "last_gradient_evidence": {
+      "vision": {
+        "tensors": 14,
+        "nonzero_gradient_tensors": 14,
+        "changed_tensors": 14,
+        "gradient_abs_max": 211996.453125
+      },
+      "graph": {
+        "tensors": 20,
+        "nonzero_gradient_tensors": 20,
+        "changed_tensors": 20,
+        "gradient_abs_max": 67268.828125
+      },
+      "fusion": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 133414.75
+      },
+      "posterior": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 126693.8828125
+      },
+      "imagination": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 19383.94921875
+      },
+      "contact_head": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 3.7744088172912598
+      },
+      "event_head": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 5.733121395111084
+      },
+      "reward_head": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 2.5600976943969727
+      },
+      "uncertainty_head": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 31659.794921875
+      },
+      "residual_head": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 1127.49609375
+      },
+      "orientation_head": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 45811844.0
+      },
+      "visibility_head": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 335.5216369628906
+      },
+      "node_roi_project": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 154219.8125
+      },
+      "edge_roi_project": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 0.01819201558828354
+      },
+      "node_prior": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 695.4442749023438
+      },
+      "edge_prior": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 0.001601795549504459
+      },
+      "measurement_visibility_head": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 0.36436474323272705
+      },
+      "residual_load_adapter": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 619.9091796875
+      }
+    }
+  },
+  "export": {
+    "schema": "qawm-fixed10-interleaved-trained-export-v1",
+    "variant_id": "A2",
+    "H": 10,
+    "checkpoint": {
+      "path": "/opt/qawm-contact/round11/full-task-fixed10-matched-v1/exports/A2/H10-progress10/checkpoint.pt",
+      "sha256": "ee9962cfd340adb754b7bd2ec8864ddae203a7f470ae3d57c07685f7e50be299"
+    },
+    "snapshot_sha256": "0f8d5cb542d58be49687c50bf6c221dd1dbfbb8f83a425efb6aad284ac112b17",
+    "dataset_manifest_sha256": "709d58e5bc6ff041223facf1d8eeebd34ece815b47a8aa676f0f86044893e7e3",
+    "training_episodes": 10,
+    "actual_new_data_phase_updates": {
+      "grounding": 0,
+      "H1": 100,
+      "H5": 10,
+      "H10": 10
+    },
+    "logical_parameters": 988136,
+    "pretraining_lineage": {
+      "initial_checkpoint": "/opt/qawm-contact/round11/full-task-fixed10-matched-v1/initializers/A2/checkpoint.pt",
+      "sha256": "df4dd34f9133afe926ff8c0597af9d226ee55ea80b09e1fe0dd7f86c49987ecd",
+      "source_checkpoint": "/opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference/runs/A2/seed0/H5/checkpoint.pt",
+      "source_sha256": "df4dd34f9133afe926ff8c0597af9d226ee55ea80b09e1fe0dd7f86c49987ecd",
+      "source_variant": "A2",
+      "target_variant": "A2",
+      "prior_phase_updates": {
+        "grounding": 5000,
+        "H1": 100,
+        "H5": 100,
+        "H10": 0
+      },
+      "explicit_ablation_intervention": null,
+      "new_fixed10_optimizer_updates": 0,
+      "optimizer_transferred": false
+    },
+    "all_active_learned_modules_trainable": true,
+    "full_native_condition_sha256": "247a648b91f4dc996fe5c2361917bfa59179070e3f69253f70b2c4ae16254116",
+    "interim_training_progress": true,
+    "minimum_stage_updates": 10,
+    "final_training_stage": false,
+    "heldout_success_rate": null,
+    "curriculum": [
+      [
+        1,
+        100
+      ],
+      [
+        5,
+        10
+      ],
+      [
+        10,
+        10
+      ],
+      [
+        5,
+        100
+      ],
+      [
+        10,
+        100
+      ]
+    ],
+    "epoch": 1793609914.3134136
+  }
+}

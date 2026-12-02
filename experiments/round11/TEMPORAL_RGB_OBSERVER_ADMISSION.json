@@ -1,0 +1,30 @@
+{
+  "schema": "qawm-measured-temporal-RGB-observer-implementation-v2",
+  "source_sha256": "76b81914115849cb4f6907842daf54630563a75d5f4644a7cfd4d9e2dfd2392d",
+  "measurement_tests": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/temporal-RGB-geometry-candidate-v2/MEASUREMENT_TESTS.json",
+    "sha256": "8414ccefb1b95fef9ce144ee4b430e1bb2e637050fcf5e61e0fafc5bf6e97acc"
+  },
+  "retained_development_replay": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/temporal-RGB-geometry-candidate-v2/RESULT.json",
+    "sha256": "7072ae2908395f8b307a972a3b2324f7eb9bf47b25a339be91e25e2ac911bbc5"
+  },
+  "native_prefix_integration": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/temporal-RGB-geometry-candidate-v2/NATIVE_PREFIX2_INTEGRATION.json",
+    "sha256": "4dac9ff84c7ca6d2d5fe928fd98d2859b589725adb7a09b2f51fa31327f52580"
+  },
+  "no_NN_module_removed": true,
+  "all_original_stereo_and_visibility_checks_retained": true,
+  "current_dual_RGB_only": true,
+  "simulator_truth_inputs_or_labels_added": false,
+  "completed_teacher_budget_required": {
+    "grounding": 5000,
+    "H1": 100,
+    "H5": 100,
+    "H10": 100
+  },
+  "completed_teacher_actual_first_input_comparison_still_required": true,
+  "integration_resolution_for_completed_teacher_s": 0.0005,
+  "comparison_requirement": "Use the same observation estimator for all compared variants before independent test",
+  "scope": "Completed teacher DEVELOPMENT observation implementation; no formal SR qualification"
+}

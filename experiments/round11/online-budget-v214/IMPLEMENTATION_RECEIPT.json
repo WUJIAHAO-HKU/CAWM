@@ -1,0 +1,72 @@
+{
+  "schema": "qawm-online-joint-budget-v214",
+  "date": "2026-11-04T17:57:22.870499+08:00",
+  "status": "implemented_and_development_replay_passed",
+  "implementation_package": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/online-budget-v214/package-ecdfca2126274a45",
+    "sha256": "3435d08379f51bb14ca14a1bb7ce0dd74932e6d797d9b59c5bc6f05cb46db684"
+  },
+  "source_sha256": "ecdfca2126274a45fe6132c81de62831f85c0089760e3e4837e20a0baa08f946",
+  "checkpoint": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v213-final_test-H10/checkpoint.pt",
+    "sha256": "e7cf453c8c478422b209a03980f067874726da18105f4a13ad90217a110ec6f8"
+  },
+  "current_formal_evaluation_package_switched": false,
+  "training_or_QAT_updates": 0,
+  "allocator": "deterministic public contact belief rule",
+  "deployment_modes": [
+    {
+      "horizon": 5,
+      "candidates": 16,
+      "iterations": 1,
+      "noise_std": 0.35,
+      "temperature": 1.0,
+      "discount": 0.99,
+      "profile": "FP16"
+    },
+    {
+      "horizon": 3,
+      "candidates": 8,
+      "iterations": 1,
+      "noise_std": 0.35,
+      "temperature": 1.0,
+      "discount": 0.99,
+      "profile": "W8A8"
+    },
+    {
+      "horizon": 5,
+      "candidates": 16,
+      "iterations": 1,
+      "noise_std": 0.35,
+      "temperature": 1.0,
+      "discount": 0.99,
+      "profile": "FP32"
+    }
+  ],
+  "quantized_layers": 21,
+  "precision_scope": "graph Linear layers and event/contact/reward/uncertainty/visibility heads",
+  "observation_recurrent_residual_and_physics_precision": "FP32",
+  "int8_scheme": "Dynamic per-row activation and per-output symmetric PTQ, int8 CUDA GEMM with int32 accumulators",
+  "QAT_checkpoint_tested": false,
+  "actual_development_replay": {
+    "host": "EBCloud RTX4090D",
+    "episode": 2026112101,
+    "all_three_plans_ready": true,
+    "inputs": "sequential recorded dual RGB and public robot states",
+    "physics_executor": "original complete tensor arithmetic; device-specific fused optimization disabled"
+  },
+  "matched_bank": {
+    "candidates": 8,
+    "horizon": 3,
+    "all_masks_equal": true,
+    "all_orders_equal": true,
+    "timings_seconds": {
+      "FP32": 70.47714221663773,
+      "FP16": 69.94215225800872,
+      "W8A8": 70.6924322489649
+    }
+  },
+  "regression_status": "passed",
+  "full_closed_loop_adaptive_SR": null,
+  "latency_improvement_established": false
+}

@@ -1,0 +1,84 @@
+{
+  "disclosure": "SCRIPTED PHYSICS + ILLUSTRATIVE OVERLAYS; NOT MODEL RESULTS",
+  "unique_RGB_samples": 3108,
+  "first_RGB_time_s": 0.008333333333333333,
+  "capture_Hz": 120,
+  "slow_motion_fps": 30,
+  "realtime_fps": 60,
+  "repeated_frames_added": false,
+  "optical_flow_used": false,
+  "result": {
+    "release_in_supported_shear": true,
+    "follow_after_open_um": 6.25167740508914,
+    "detached": true,
+    "goal_error_um": 1.2744212762115608,
+    "stable_drift_um": 2.6716406864579767e-06,
+    "support_gap_um": -8.596291650988445e-05,
+    "passed": true,
+    "scene": "flat platform without slots",
+    "scripted": true,
+    "physics_ticks": 31080,
+    "frames": 3108,
+    "simulated_seconds": 25.900000000000002
+  },
+  "files": [
+    {
+      "name": "00_physics_realtime.mp4",
+      "sha256": "0ae15a0d5e7a043895d8f672f22f0413fdb60311eb21e0dbb866579dd59da7f6",
+      "bytes": 2402499
+    },
+    {
+      "name": "01_dualRGB_history_contact.mp4",
+      "sha256": "206464eac690d000f61858fcb505ed0714401e007d9414a9ede34f7fd2ba2f6e",
+      "bytes": 16391274
+    },
+    {
+      "name": "02_candidate_futures.mp4",
+      "sha256": "a5a994a711cf9fe6f23a5aa0f143d165bd076f3d8e7530462e16a1ef39301731",
+      "bytes": 16552302
+    },
+    {
+      "name": "03_budget_allocation.mp4",
+      "sha256": "93ce666d1146179a97604361fe1514e000fd0f845f04f4b419b0b70b521ae94a",
+      "bytes": 16460513
+    }
+  ],
+  "stage_start_times_s": {
+    "INITIAL SETTLE": 0.008333333333333333,
+    "APPROACH": 0.30833333333333335,
+    "FINAL APPROACH": 6.008333333333334,
+    "GRASP": 6.708333333333334,
+    "LIFT": 10.908333333333333,
+    "TRANSPORT TO TARGET": 11.408333333333333,
+    "LOWER ON TARGET": 15.108333333333334,
+    "OPENING STILL ADHERES": 16.708333333333336,
+    "ADHESIVE FOLLOW PROBE": 18.708333333333336,
+    "SUPPORTED RELEASE": 20.208333333333336,
+    "WITHDRAW": 23.208333333333336,
+    "STABLE OBSERVATION": 24.908333333333335
+  },
+  "rendering_sources_sha256": {
+    "render_substeps.py": "1563d38e4cf5a138116287c7c37474939b2eebf4733764eeadcb3529e1b7f1d5",
+    "viz_layout.py": "cb9800d84d533f9b8af5b65e310e542a2e0f53aab6f83f2207c08868c87c2cfa"
+  },
+  "records": [
+    {
+      "name": "physics_ticks.jsonl.gz",
+      "bytes": 18667062,
+      "sha256": "4b07e1aef73bfa78b0f9172d87c02e16828bdc67cd120cfabcb92d1ef1ebfbd7"
+    },
+    {
+      "name": "timeline.jsonl.gz",
+      "bytes": 455229,
+      "sha256": "bfe252cf7423e8474077f207b16fa0238b0ce9db03255eb4a27eef33868d64a2"
+    },
+    {
+      "name": "control_segments.jsonl.gz",
+      "bytes": 4126,
+      "sha256": "b2b0ab73a82ab3f080c3108b0178250e89d1b8697daca1d4c91d2163724f4f83"
+    }
+  ],
+  "original_RGB_directory": "/root/blockdata/qawm-video-v218/flat-symmetric-full-r8/frames",
+  "scene": "Original flat receiving platform; no slots or auxiliary fixture",
+  "evidence": "Scripted physics; illustrative history, contact probabilities, candidate hypotheses and precision budgets; not measured model outputs"
+}

@@ -1,0 +1,36 @@
+{
+  "scope": "Additional diagnostics, not a relaxed admission gate",
+  "original_strict_gate_passed": false,
+  "all_five_state_field_comparisons_passed": true,
+  "all_feasibility_flags_identical": true,
+  "impulse_discrepancy": {
+    "case": "2026112101-30-imagined2",
+    "different_impulse_rows": [
+      2
+    ],
+    "maximum_difference_Ns": 9.830706737480772e-17,
+    "row_validity": [
+      false
+    ],
+    "coarse_retry_mask": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  "formal_enabled": false,
+  "wall_clock_speedup_demonstrated": false
+}

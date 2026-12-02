@@ -1,0 +1,22 @@
+status {
+  "scope": "fixed10_paired_development",
+  "phase": "full_learned_policy_running",
+  "PID": 16276,
+  "SDK_started": true,
+  "executed_controls": 19,
+  "formal_SR": null,
+  "formal_qualification": false,
+  "optimizer_updates": 0,
+  "plan_sha256": "11183ddb29358e057aa2412d9757ceeab037ededfc546bfa1df4eac10c71dd9f",
+  "episode_seed": 2026112101,
+  "updated_epoch": 1793740203.88428,
+  "SDK_start_requested": true,
+  "started_policy_call": 19,
+  "policy_call_started_epoch": 1793740203.884278,
+  "started_control": 19
+}
+
+last_policy_record_keys ['timing', 'planner']
+timing {'policy_ms': 64385.18508701236, 'observe_ms': 141.19626401225105, 'planning_ms': 64243.98882300011, 'first_in_episode': False, 'batch': 1, 'scope': 'CUDA-synchronized permitted GPU-ready input to GPU-ready learned-MPPI action; excludes bridge/sim/storage/H2D', 'device': 'cuda:0', 'deadline_ms': 100, 'deadline_missed': True, 'call_succeeded': True, 'development_only': True, 'first_only_declared_stationary_reset_prior': False, 'later_missing_velocity_zero_filled': False, 'executor_agreement_preflight_included': False}
+planner {'optimizer': 'MPPI', 'mode': 'hybrid', 'analytic_task_controller': False, 'best_sample_substitution': False, 'importance_correction': 'matching stationary AR1 Gaussian reference likelihood ratio', 'bounded_sampling': 'projected Gaussian perturbations', 'returned_score': -5.237761497497559, 'returned_feasible': True, 'returned_mean_re_evaluated': True, 'horizon': 5, 'candidates': 16, 'iterations_count': 1, 'outcome': 'plan_ready', 'authorization_scope': 'development_diagnostic_execution'}
+visualization_files [('model-011.pt', 172299), ('model-015.pt', 178059), ('capture-overhead.jsonl', 2705), ('model-003.pt', 162827), ('model-013.pt', 174667), ('model-009.pt', 169867)]

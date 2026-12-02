@@ -1,0 +1,25 @@
+{
+  "status": {
+    "pid": 589925,
+    "formal_SR": null,
+    "actual_optimizer_updates": 0,
+    "engineering_only": true,
+    "publication_latency_claimed": false,
+    "inference_admitted_for_native": false,
+    "all_physical_equations_and_checks_retained": true,
+    "phase": "requires_repair",
+    "toolchain": {
+      "path": "/opt/qawm-contact/tools/private-native-compiler-v75/READY.json",
+      "sha256": "6e074a6792b6b9cb339e7b7dcef796e6e2b350ceb010ee2c46bf1d5b0bf742df"
+    },
+    "GPU": "NVIDIA A100-SXM4-80GB",
+    "other_GPU_work": "GPU-bd40624f-4248-fb1b-e9b1-000ca511251b, 3719636\n",
+    "CPU_quota_cores": 2,
+    "torch": "2.7.1+cu128",
+    "epoch": 1793651589.3828192,
+    "error": "AssertionError()",
+    "traceback": "Traceback (most recent call last):\n  File \"/opt/qawm-contact/round11/fused-tiny-QP-qualification-v79/qualify_fused_tiny_qp_v79.py\", line 35, in main\n    assert compile_receipt['calls']>0\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "live_cmdline": null,
+  "log_tail": "Traceback (most recent call last):\n  File \"/opt/qawm-contact/round11/fused-tiny-QP-qualification-v79/qualify_fused_tiny_qp_v79.py\", line 124, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"/opt/qawm-contact/round11/fused-tiny-QP-qualification-v79/qualify_fused_tiny_qp_v79.py\", line 35, in main\n    assert compile_receipt['calls']>0\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

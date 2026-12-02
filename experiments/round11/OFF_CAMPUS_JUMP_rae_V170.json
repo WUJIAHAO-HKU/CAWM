@@ -1,0 +1,30 @@
+{
+  "jump": "100.103.192.125",
+  "user": "rae",
+  "targets": [
+    {
+      "host": "10.103.9.37",
+      "port": 50791,
+      "authenticated": true,
+      "identity": "{\"hostname\": \"dev-machinelearning-soa1-sxr7-pod-0\", \"native_project\": true, \"training_project\": true}",
+      "stderr": "",
+      "fingerprint": "SHA256:8xK/7vn8/IpjzqIWefwpSeAyg2D3bdm7bqlAYaABW4U"
+    },
+    {
+      "host": "219.223.181.7",
+      "port": 25118,
+      "authenticated": true,
+      "identity": "{\"hostname\": \"interactive89897\", \"native_project\": true, \"training_project\": true}",
+      "stderr": "",
+      "fingerprint": "SHA256:3/CR4xJ8qjX+ZO9soxbspZPr0MTlDj9LlSyMZyJZ30Q"
+    },
+    {
+      "host": "219.223.181.7",
+      "port": 25821,
+      "error": "ChannelException: ChannelException(2, 'Connect failed')"
+    }
+  ],
+  "time": "2026-11-03 20:27:32",
+  "hostname": "rae",
+  "fingerprint": "SHA256:IiQzJL/Zsqz8E+GC9kW0/o0R3DLCM1J3qw06JjmQJtY"
+}

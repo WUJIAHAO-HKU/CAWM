@@ -1,0 +1,37 @@
+{
+  "schema": "qawm-second-native-host-read-only-preflight-v187",
+  "host": "ssh-cn-huabei1.ebcloud.com",
+  "port": 32914,
+  "SSH_key_authentication": true,
+  "GPU": "RTX4090D24GB",
+  "GPU_memory_used_MiB": 13400,
+  "other_GPU_processes": [
+    {
+      "pid": 19052,
+      "work": "fruit-picking-benchmarks/unified_nesy",
+      "memory_MiB": 8564
+    },
+    {
+      "pid": 20208,
+      "work": "fruit-picking-benchmarks/robotwin",
+      "memory_MiB": 4766
+    }
+  ],
+  "existing_QAWM_root": "/opt/data/private/qawm_assembly",
+  "resolved_root": "/root/blockdata/qawm-contact-task2",
+  "available_project_volume_GiB": 17,
+  "existing_interpreter": "/root/miniconda3/envs/isaac-glibc235/bin/python",
+  "python": "3.11.15",
+  "torch": "2.7.0+cu128",
+  "isaacsim": "5.1.0.0",
+  "native_primary_torch": "2.7.0+cu128",
+  "CPU_quota_cores": 10,
+  "replica_missing": [
+    "frozen round11 native scene and model/runtime packages",
+    "current bound checkpoints and evaluation contracts",
+    "matching project launcher and scripts"
+  ],
+  "no_GPU_jobs_started_or_stopped": true,
+  "no_replica_results": true,
+  "next": "Prepare manifest-selected source/assets replica and reserve disk before enqueueing an isolated development check when enough GPU memory is available; future final seed-to-host assignment must be common across methods."
+}

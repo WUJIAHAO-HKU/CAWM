@@ -1,0 +1,12 @@
+{
+  "data_origin": "synthetic",
+  "loss_weights": {
+    "quadratic": 1.0,
+    "raw_neural_CAD_nonpenetration": 0.0
+  },
+  "architecture": "toy_quadratic_32D",
+  "record_kind": "native-shaped generic optimizer log",
+  "zero_geometry_slot": "required by native scalar curve reader; not a physical loss measurement",
+  "real_full_model_fixture": "/root/blockdata/qawm-paper-results/training-compat-v4-20261106",
+  "native_qat_transaction": false
+}

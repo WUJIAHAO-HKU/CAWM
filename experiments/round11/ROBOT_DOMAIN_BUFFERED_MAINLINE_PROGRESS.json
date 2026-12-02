@@ -1,0 +1,545 @@
+{
+  "schema": "qawm-known-command-domain-and-full-rate-buffering-progress-v1",
+  "recorded_at": "2026-11-02T06:26:25.946064+08:00",
+  "formal_training_counts": {
+    "M0": {
+      "grounding": 5000,
+      "H1": 100,
+      "H5": 100,
+      "H10": 18
+    },
+    "A2": {
+      "grounding": 5000,
+      "H1": 100,
+      "H5": 100,
+      "H10": 26
+    }
+  },
+  "formal_QAT_updates": {
+    "ordinary": 0,
+    "contact": 0
+  },
+  "full_B4_H10_adjoint_numerical_check": {
+    "phase": "qualified_for_adoption_review",
+    "full_effective_batch": 4,
+    "full_horizon": 10,
+    "loss_forward_bitwise_equal": true,
+    "gradient_presence_equal": true,
+    "gradient_groups": {
+      "vision": {
+        "reference_squared_norm": 67232.22480559506,
+        "difference_squared_norm": 1.291886927358273e-09,
+        "maximum_absolute_difference": 7.62939453125e-06,
+        "elementwise_close": true,
+        "relative_L2_gradient_error": 1.3861923902018432e-07,
+        "accepted": true
+      },
+      "graph": {
+        "reference_squared_norm": 17873.72222560725,
+        "difference_squared_norm": 4.626002721473997e-11,
+        "maximum_absolute_difference": 1.430511474609375e-06,
+        "elementwise_close": true,
+        "relative_L2_gradient_error": 5.0873947773850845e-08,
+        "accepted": true
+      },
+      "fusion": {
+        "reference_squared_norm": 0.0166361301729432,
+        "difference_squared_norm": 5.576247555587721e-12,
+        "maximum_absolute_difference": 1.6263220459222794e-07,
+        "elementwise_close": true,
+        "relative_L2_gradient_error": 1.830816711503371e-05,
+        "accepted": true
+      },
+      "posterior": {
+        "reference_squared_norm": 0.01998854980884554,
+        "difference_squared_norm": 1.143197874345848e-15,
+        "maximum_absolute_difference": 5.587935447692871e-09,
+        "elementwise_close": true,
+        "relative_L2_gradient_error": 2.391498213435129e-07,
+        "accepted": true
+      },
+      "imagination": {
+        "reference_squared_norm": 660.27878308041,
+        "difference_squared_norm": 1.2430062763166644e-12,
+        "maximum_absolute_difference": 4.76837158203125e-07,
+        "elementwise_close": true,
+        "relative_L2_gradient_error": 4.3388335499262245e-08,
+        "accepted": true
+      },
+      "contact_head": {
+        "reference_squared_norm": 4.979474403907829,
+        "difference_squared_norm": 1.3068254220049973e-15,
+        "maximum_absolute_difference": 2.9802322387695312e-08,
+        "elementwise_close": true,
+        "relative_L2_gradient_error": 1.6200075367510778e-08,
+        "accepted": true
+      },
+      "event_head": {
+        "reference_squared_norm": 160.85161495558037,
+        "difference_squared_norm": 6.769651523364786e-14,
+        "maximum_absolute_difference": 1.1920928955078125e-07,
+        "elementwise_close": true,
+        "relative_L2_gradient_error": 2.0514949106090115e-08,
+        "accepted": true
+      },
+      "reward_head": {
+        "reference_squared_norm": 266.1648721975213,
+        "difference_squared_norm": 0.0,
+        "maximum_absolute_difference": 0.0,
+        "elementwise_close": true,
+        "relative_L2_gradient_error": 0.0,
+        "accepted": true
+      },
+      "uncertainty_head": {
+        "reference_squared_norm": 2.684721850354232e-09,
+        "difference_squared_norm": 0.0,
+        "maximum_absolute_difference": 0.0,
+        "elementwise_close": true,
+        "relative_L2_gradient_error": 0.0,
+        "accepted": true
+      },
+      "residual_head": {
+        "reference_squared_norm": 0.7367866659773774,
+        "difference_squared_norm": 2.511059102281477e-11,
+        "maximum_absolute_difference": 1.9669532775878906e-06,
+        "elementwise_close": true,
+        "relative_L2_gradient_error": 5.837912596422514e-06,
+        "accepted": true
+      },
+      "orientation_head": {
+        "reference_squared_norm": 3904.2861008091595,
+        "difference_squared_norm": 1.611942027750995e-07,
+        "maximum_absolute_difference": 0.0003986358642578125,
+        "elementwise_close": true,
+        "relative_L2_gradient_error": 6.4254550829487456e-06,
+        "accepted": true
+      },
+      "visibility_head": {
+        "reference_squared_norm": 0.4692493457054603,
+        "difference_squared_norm": 3.1431328029798153e-17,
+        "maximum_absolute_difference": 9.313225746154785e-10,
+        "elementwise_close": true,
+        "relative_L2_gradient_error": 8.184262072443199e-09,
+        "accepted": true
+      },
+      "node_roi_project": {
+        "reference_squared_norm": 289.1936995513479,
+        "difference_squared_norm": 6.84004003634944e-13,
+        "maximum_absolute_difference": 2.384185791015625e-07,
+        "elementwise_close": true,
+        "relative_L2_gradient_error": 4.863343088874115e-08,
+        "accepted": true
+      },
+      "edge_roi_project": {
+        "reference_squared_norm": 20.533406395483176,
+        "difference_squared_norm": 3.490638522884258e-14,
+        "maximum_absolute_difference": 1.1920928955078125e-07,
+        "elementwise_close": true,
+        "relative_L2_gradient_error": 4.12308166873525e-08,
+        "accepted": true
+      },
+      "node_prior": {
+        "reference_squared_norm": 134.25074594955709,
+        "difference_squared_norm": 1.2144629308007613e-13,
+        "maximum_absolute_difference": 5.960464477539063e-08,
+        "elementwise_close": true,
+        "relative_L2_gradient_error": 3.007694889695685e-08,
+        "accepted": true
+      },
+      "edge_prior": {
+        "reference_squared_norm": 12.380524649187263,
+        "difference_squared_norm": 8.67007309825591e-15,
+        "maximum_absolute_difference": 1.4901161193847656e-08,
+        "elementwise_close": true,
+        "relative_L2_gradient_error": 2.6463169282913806e-08,
+        "accepted": true
+      },
+      "measurement_visibility_head": {
+        "reference_squared_norm": 133.02612194462546,
+        "difference_squared_norm": 0.0,
+        "maximum_absolute_difference": 0.0,
+        "elementwise_close": true,
+        "relative_L2_gradient_error": 0.0,
+        "accepted": true
+      },
+      "residual_load_adapter": {
+        "reference_squared_norm": 5.525941240723055,
+        "difference_squared_norm": 7.757930826953211e-10,
+        "maximum_absolute_difference": 1.0251998901367188e-05,
+        "elementwise_close": true,
+        "relative_L2_gradient_error": 1.184867589719792e-05,
+        "accepted": true
+      }
+    },
+    "all18_groups_accepted": true,
+    "isolated_post_step_parameters_close": true,
+    "selected_adjoint_backward_exercised": true,
+    "actual_isolated_optimizer_updates": {
+      "reference": 1,
+      "candidate": 1
+    },
+    "actual_formal_training_updates_in_this_check": 0,
+    "live_training_backend_modified": false,
+    "reference_status_sha256": "533708431b4e9197463718a670e92230f73c9b60938e416d6439993ac0d6a213",
+    "candidate_status_sha256": "d7cba4b721c335f57bc95a6ce6ec435f71a25854ea98f806aa9868b2ab3549ce",
+    "reference_evidence_sha256": "6a8a27459144f9494e580b59baf5d04b3f1a8e07e7807b8b1874606f6f2e6ba8",
+    "candidate_evidence_sha256": "b94619b901529e9e51add5b0341e3464c085d03dfe937a38ae05b7af6fa3b427",
+    "source_sha256": "505664e00137d6c199fdb61bc45ac496249a45fa5bf395716ceee1d422e2139c",
+    "timing_scope": "Untimed scientific execution qualification; recorded costs include first-signature validation and setup",
+    "reference_training_call_timing": {
+      "forward_s": 179.4641476124525,
+      "backward_s": 178.23148930072784,
+      "scope": "Full B4/H10 QA; includes first signature checks"
+    },
+    "candidate_training_call_timing": {
+      "forward_s": 181.2581411227584,
+      "backward_s": 186.61718376725912,
+      "scope": "Full B4/H10 QA; includes first signature checks"
+    },
+    "actual_parent_phase_updates": {
+      "grounding": 5000,
+      "H1": 100,
+      "H5": 100,
+      "H10": 17
+    },
+    "selected_fixture_keys": [
+      [
+        "2026111414",
+        3
+      ],
+      [
+        "2026111404",
+        0
+      ],
+      [
+        "2026111903",
+        5
+      ],
+      [
+        "2026111904",
+        0
+      ]
+    ],
+    "failed_reference_fixtures": [],
+    "fixture_binding_sha256": "df236e34d32e8dbe6638322f8103afc601dffcca19921a93f276ff98ae2ab90d",
+    "fixture_selection_split": "train_only"
+  },
+  "selected_adjoint_not_adopted_performance": {
+    "phase": "not_adopted_for_training_performance",
+    "numerical_qualification_passed": true,
+    "reference": {
+      "forward_s": 179.4641476124525,
+      "backward_s": 178.23148930072784,
+      "scope": "Full B4/H10 QA; includes first signature checks"
+    },
+    "candidate": {
+      "forward_s": 181.2581411227584,
+      "backward_s": 186.61718376725912,
+      "scope": "Full B4/H10 QA; includes first signature checks"
+    },
+    "canonical_backend_unchanged": "v18",
+    "formal_updates_unchanged": true
+  },
+  "actual_training_backend": "canonical-v18; no selected-adjoint or rejected fused core deployed",
+  "native_failure27": {
+    "scope": "development_diagnostic_execution",
+    "phase": "complete_diagnostic_attempt",
+    "PID": 41701,
+    "SDK_started": true,
+    "executed_controls": 21,
+    "formal_SR": null,
+    "formal_qualification": false,
+    "optimizer_updates": 0,
+    "plan_sha256": "216ddfd08be0ac6ceb2db2a1c8051bea715addd97b9d37e9ae95163a51ecaf70",
+    "episode_seed": 202610902,
+    "updated_epoch": 1793570295.1236086,
+    "SDK_start_requested": true,
+    "started_policy_call": 20,
+    "policy_call_started_epoch": 1793570258.0133553,
+    "started_control": 21,
+    "success": false,
+    "outcome": "sensor_calibration_failure"
+  },
+  "known_domain_regression": {
+    "phase": "existing_robot_domain_violation_reproduced",
+    "static_bounds_source": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-native-v18/native-scene/source/contact_physics_v1/operating_envelope.py",
+      "sha256": "afbdbe6af94d357db31500046a0dc5aa375f2fbad68928fbf2b0bd4ab7bc2484"
+    },
+    "limits": {
+      "aperture_min_m": 5.0508729e-05,
+      "aperture_max_m": 0.00095,
+      "command_height_above_support_min_m": 5.0500051999999997e-05,
+      "float32_command_guard_m": 2e-08
+    },
+    "control20_within_declared_domain": true,
+    "control21_outside_declared_domain": true,
+    "before_tracking_error_m": 7.119778935072708e-08,
+    "after_tracking_error_m": 0.0045023806537094644,
+    "native_physics_robot_telemetry_only_for_isolated_regression": true,
+    "model_observation_contract_changed": false
+  },
+  "native28": {
+    "scope": "development_diagnostic_execution",
+    "phase": "executing_actual_model_action",
+    "PID": 47454,
+    "SDK_started": true,
+    "executed_controls": 27,
+    "formal_SR": null,
+    "formal_qualification": false,
+    "optimizer_updates": 0,
+    "plan_sha256": "623a54c87fed56210ac93ab5c18df1b44ef26df535b3d0504ab3407b9a166bcc",
+    "episode_seed": 202610902,
+    "updated_epoch": 1793571606.2338667,
+    "SDK_start_requested": true,
+    "started_policy_call": 27,
+    "policy_call_started_epoch": 1793571600.759711,
+    "started_control": 28
+  },
+  "native29_owner": {
+    "phase": "intermediate_H5_native_closed_loop_running",
+    "pid": 52383,
+    "formal_SR": null,
+    "intermediate_checkpoint": true,
+    "epoch": 1793571626.7591527,
+    "worker_pid": 52421,
+    "output": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-H5-complete-native-v29-buffered-QA/seed202610902"
+  },
+  "native29": {
+    "scope": "development_diagnostic_execution",
+    "phase": "full_learned_policy_running",
+    "PID": 52421,
+    "SDK_started": true,
+    "executed_controls": 5,
+    "formal_SR": null,
+    "formal_qualification": false,
+    "optimizer_updates": 0,
+    "plan_sha256": "c2ba0867478e3362ad83a7b128bea87df0fb5846eeeea86da768c161b37c372b",
+    "episode_seed": 202610902,
+    "updated_epoch": 1793571920.5561557,
+    "SDK_start_requested": true,
+    "started_policy_call": 5,
+    "policy_call_started_epoch": 1793571920.556153,
+    "started_control": 5
+  },
+  "native29_advance": {
+    "pid": 52369,
+    "phase": "buffered_full_rate_native_owner_started",
+    "formal_SR": null,
+    "epoch": 1793571622.4160154,
+    "previous_worker_pid": 47454,
+    "actual_prior_confirmed_controls": 27,
+    "native_owner_pid": 52383,
+    "full300_control_protocol": true
+  },
+  "actual_buffered_native_shadow": {
+    "physics_hz": 4000,
+    "expected_physics_ticks_per_control": 400,
+    "controls": 5,
+    "actual_shadow_snapshots": 3,
+    "shadow_contact_cases": 0,
+    "passed_shadow_snapshots": 3,
+    "physical_simulation_or_action_changed": false,
+    "QA_subsampling": false,
+    "private_diagnostics_to_policy_or_training": false,
+    "source_sha256": "26c25ad282df6dfdb04438875fc3d70b5233a8362726cab9f9fcdb4e523b0dc9",
+    "last_control": 5,
+    "last_simulation_and_capture_wall_s": 13.523217431997182,
+    "last_buffer_copy_and_contact_reconstruction_wall_s": 0.25059271800273564,
+    "last_batch_geometry_wall_s": 1.5515306669985875,
+    "actual_retained_physics_ticks_in_control": 400
+  },
+  "all800_geometry_qualification": {
+    "phase": "qualified_all800_original_geometry_audits",
+    "results": [
+      {
+        "control": 20,
+        "all_physics_ticks": 400,
+        "maximum_gap_error_m": 4.0657581468206416e-19,
+        "all_original_mesh_audits_identical": true,
+        "support_decision_flags_identical": true,
+        "support_gap_maximum_numerical_difference_m": 2.392021043046144e-18,
+        "support_gap_absolute_tolerance_m": 1e-10,
+        "batch_geometry_wall_s": 2.66650695799035,
+        "contains_unstable_robot_state": false
+      },
+      {
+        "control": 21,
+        "all_physics_ticks": 400,
+        "maximum_gap_error_m": 1.734723475976807e-18,
+        "all_original_mesh_audits_identical": true,
+        "support_decision_flags_identical": true,
+        "support_gap_maximum_numerical_difference_m": 2.3649159887340065e-18,
+        "support_gap_absolute_tolerance_m": 1e-10,
+        "batch_geometry_wall_s": 1.8358599039929686,
+        "contains_unstable_robot_state": true
+      }
+    ],
+    "batched_audit_source_sha256": "4b4476049edd66542dccd10d20dfa97f1d60d135eec314b41b4f222b91a51368",
+    "native_physics_or_sampling_changed": false,
+    "original_meshes_constraints_and_thresholds_retained": true,
+    "numerical_comparison": "Both CAD and support gaps use the existing1e-10m numerical execution tolerance; all original safety classifications match",
+    "simulator_truth_to_policy_or_learning": false,
+    "actual_whole_control_speedup_measured": false,
+    "next_requirement": "Verify live full-rate raw-state capture and contact reconstruction before using buffered native auditing"
+  },
+  "actual_A2_native_factory": {
+    "phase": "actual_A2_observation_complete",
+    "formal": false,
+    "optimizer_updates": 0,
+    "executed_actions": 0,
+    "inventory": {
+      "variant": "A2",
+      "neural_parameters": 988136,
+      "graph_class": "PooledRelationMLP",
+      "model_class": "FullVisualQAWMContact",
+      "physical_runtime": {
+        "release_manifest_sha256": "794f46c9485326fcd61e96a3075dbafc6ddafd028435dbef9316431001393624",
+        "full_condition_sha256": "7ec8f4cefdb991423d0cd9cb6c3955edf2f9df72ff353f73d54e891c5abe67d0",
+        "components": {
+          "pressure": {
+            "receipt": "component-pressure-v7-manifest.json",
+            "sha256": "b379fc549bcb1009a934ce6a1ac5491c4b58b9bae1c012bc0b408d77e5c70322"
+          },
+          "position": {
+            "receipt": "component-position-manifest.json",
+            "sha256": "9976b8b05a6e14eaf983e21733e56a5d88a244dbf0e24589dd8e63d191a8fffe"
+          },
+          "residual": {
+            "receipt": "component-residual-manifest.json",
+            "sha256": "eee0020c5fd0cf51e2a7c5be0e34bff06ad3575404ab41b485d427d1f10f98c9"
+          },
+          "force_profile": {
+            "receipt": "component-force_profile-v7-manifest.json",
+            "sha256": "50cb3a1b0004c1d689d90ad9559b312ce394f840dbfe8825e08c8476dda54dbd"
+          },
+          "CAD_base": {
+            "receipt": "component-CAD_base-manifest.json",
+            "sha256": "b37dc9d673685ca8fbe82c23b012c3b97a7d17b8a86417d449af750509258c02"
+          },
+          "residual_callback": {
+            "receipt": "component-residual-hook-manifest.json",
+            "sha256": "c1fc17db6b85ec1f0b7657e79df225bc58ffc0e940b1299850f52c015d855713"
+          }
+        },
+        "residual_control_period_s": 0.1,
+        "backend": "tensor",
+        "compile_geometry": false,
+        "strict": false,
+        "observer_source": null,
+        "observer_manifest_sha256": null,
+        "optimizer_updates_added": 0,
+        "qualification_promoted": false,
+        "valid_flag_contract": "Clone baseline+position+residual+last_physics_feasible after EACHcontrol and AND across horizon; re-evaluate weighted MPPI mean separately"
+      },
+      "actual_training_updates": {
+        "grounding": 5000,
+        "H1": 100,
+        "H5": 100,
+        "H10": 0
+      },
+      "variant_helper_sha256": "8f8b3f0aac880178d3e1d8387c9babb322502df051ea3725b2a7bc9a1975070f",
+      "checkpoint_not_relabelled": true
+    },
+    "geometry_valid": [
+      [
+        true,
+        true
+      ]
+    ],
+    "velocity_valid": [
+      [
+        true
+      ]
+    ],
+    "checkpoint_sha256": "df4dd34f9133afe926ff8c0597af9d226ee55ea80b09e1fe0dd7f86c49987ecd",
+    "development_RGB_never_training_authorized": true,
+    "prediction_holdout_accuracy_or_SR_claimed": false
+  },
+  "physics_baseline_separation": {
+    "phase": "qualified_physics_only_predictor_separation",
+    "formal": false,
+    "optimizer_updates": 0,
+    "robot_actions_executed": 0,
+    "epoch": 1793569937.3805773,
+    "physical_fields_bitwise_equal": {
+      "object_position_m": true,
+      "object_velocity_m_s": true,
+      "object_quaternion_wxyz": true,
+      "object_angular_velocity_rad_s": true,
+      "contact_probability": true,
+      "step_validity": true
+    },
+    "changed_event_output_exercised": true,
+    "residual_callback_calls": 0,
+    "actual_control_step_validity": [
+      [
+        true,
+        true
+      ]
+    ],
+    "checkpoint_sha256": "58056e61b327ba4cab3ccd857dbd6d50a4ccfe1a296ada07d3ea717c163ec2a8",
+    "scope": "B1 uses shared learned perception and reward representation, with geometric contact gates and no learned residual dynamics",
+    "main_model_weights_changed": false,
+    "task_success_or_formal_baseline_SR_claimed": false
+  },
+  "fused_core_not_adopted": {
+    "phase": "not_qualified",
+    "rows": [
+      {
+        "call": 0,
+        "position_error_m": 1.6172743926290423e-05,
+        "tip_error_m": 0.0,
+        "orientation_surface_error_m": 5.192349737989888e-06,
+        "event_error": 0.008113563060760498,
+        "physical_flags_identical": true,
+        "accepted": false
+      },
+      {
+        "call": 1,
+        "position_error_m": 3.0126466299407184e-07,
+        "tip_error_m": 1.6626474916847656e-06,
+        "orientation_surface_error_m": 2.3543363125801114e-10,
+        "event_error": 3.7670135498046875e-05,
+        "physical_flags_identical": true,
+        "accepted": false
+      }
+    ],
+    "returned_command_tip_motion_difference_bound_m": 6.312928705523491e-07,
+    "candidate_and_returned_flags_identical": true,
+    "returned_score_error": 0.0003622770309448242,
+    "bank_return_std": 0.01330093014985323,
+    "score_accepted": false,
+    "fused_core_exercised": true,
+    "first_and_repeat_timings": {
+      "reference_cold_s": 11.23968691600021,
+      "reference_warm_s": 5.585516881998046,
+      "candidate_cold_s": 573.057155395989,
+      "candidate_warm_s": 4.291412835009396
+    },
+    "primary_paper_latency": false,
+    "actual_robot_actions": 0,
+    "task_success_claimed": false,
+    "criteria_sha256": "0c3afb0cf72006d9746f8f5d4bf0cfc8d18a07c03c6c5c119e12653539ef115b",
+    "reference_evidence_sha256": "a4472f4ad8e80396cc3cd71735f6ab49242b1637f9561f17449ca218f9c225a0",
+    "candidate_evidence_sha256": "b75dd63bddf240963d7d887d0999d54af09a46aef20647d8e1a0532ed95fdf29"
+  },
+  "Task2_formal_success_rate": null,
+  "Task2_full_grasp_place_release_success_not_yet_observed": true,
+  "native_development_checkpoint_updates": {
+    "grounding": 5000,
+    "H1": 100,
+    "H5": 100,
+    "H10": 0
+  },
+  "actual_neural_architecture_parameters": 1098888,
+  "simulator_truth_inputs_or_training_labels_added": false,
+  "new_private_full_rate_buffers_never_training_authorized": true,
+  "next": [
+    "Finish the active full300-control native development protocol or preserve its actual terminal failure",
+    "Continue true M0/A2 training and completion-bound QAT on the unchanged v18 backend",
+    "Carry the measured known robot domain/current-RGB observer into the actual complete-teacher development handoff before independent testing",
+    "Qualify native capture/contact reconstruction when real finger contacts first occur; all400 ticks remain retained",
+    "Complete named variant native planning and independent matched evaluations; restoration alone is not a baseline result"
+  ]
+}

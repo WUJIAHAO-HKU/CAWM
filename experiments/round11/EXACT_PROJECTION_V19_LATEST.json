@@ -1,0 +1,38 @@
+{
+  "epoch": 1793543073.501697,
+  "native_status": {
+    "scope": "development_diagnostic_execution",
+    "phase": "full_learned_policy_running",
+    "PID": 46275,
+    "SDK_started": true,
+    "executed_controls": 3,
+    "formal_SR": null,
+    "formal_qualification": false,
+    "optimizer_updates": 0,
+    "plan_sha256": "224a78bc51812ed62cb7c0142d32f06dc0a1aa2745d7956ffe82c37424bace99",
+    "episode_seed": 202610901,
+    "updated_epoch": 1793543008.3017483,
+    "SDK_start_requested": true,
+    "started_policy_call": 3,
+    "policy_call_started_epoch": 1793543008.3017457,
+    "started_control": 3
+  },
+  "full_MPPI_agreement": {
+    "accepted": true,
+    "max_action_difference": 0.0,
+    "candidate_and_mean_feasibility_equal": true,
+    "reference_wall_s": 221.78381992199866,
+    "accelerated_wall_s": 173.1467400620022
+  },
+  "completed_teacher_native_watcher": {
+    "phase": "awaiting_complete_contact_rich_M0",
+    "formal_SR": null,
+    "epoch": 1793543056.2039895,
+    "pid": 45068,
+    "watcher_source_sha256": "7b32a595e2814d6ea8b7181d8a91c9796c3babfbbe5105ee2a81d91cf75071e6",
+    "base_watcher_sha256": "43f6ccb899927f94dbe8759e3108f2039d57ffb20498970cb8fbc27f8c0e0dc5",
+    "file": "transfer_completed_native_v7.py"
+  },
+  "formal_SR": null,
+  "goal_active": true
+}

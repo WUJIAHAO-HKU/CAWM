@@ -1,0 +1,44 @@
+{
+  "schema": "qawm-native-complete-MPPI-qualification-queue-v193",
+  "date": "2026-11-04T05:53:13.722993+08:00",
+  "goal_status": "active",
+  "local_bridge_pid": 23316,
+  "source_files": {
+    "native_replay_v193.py": "bd0c4b2ad975f780e9ceaaa01f08b003270f892eb1b655f4740df155dae26108",
+    "native_qualification_owner_v193.py": "1d3dc3b954bdf8d7cec5d03dcfdd9393f417a2e507cdd1fdbba3f64420ab67f0",
+    "queue_native_replay_v193.py": "fb96d925ea1a899ad61d7ec8c77a3d4c769b8dd1a3f3b908de6d908766a8a376"
+  },
+  "bridge_status": {
+    "phase": "waiting_bound_full_H10_GPU_proof",
+    "qualifier": {
+      "phase": "waiting_owned_training_transaction",
+      "training_worker": 685408,
+      "pid": 685515,
+      "epoch": 1793742751.2656515
+    },
+    "epoch": 1793742763.9675102,
+    "pid": 23316
+  },
+  "scope": "Full learned observation and MPPI replay on recorded development visual histories, no executed actions or simulator",
+  "frames": [
+    0,
+    30,
+    62
+  ],
+  "same_checkpoint": "a36d890acbca91f2aff195046cf5457ecffdd4376a9019c70b5362d306f589c1",
+  "native_directory": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/position-graph-qualification-v193",
+  "candidate_neural_or_physical_model_change": false,
+  "capture_cache_capacity": 32,
+  "formal_latency_claim": false,
+  "formal_SR": null,
+  "native_current_episode_modified": false,
+  "comparison_requirements": [
+    "Same recorded permitted observations and all bound weights",
+    "Same reset sampler seed per tested frame and same proposal bank",
+    "All candidate and returned feasibility flags match",
+    "Candidate scores within1e-4absolute/1e-5relative; same best sampled index",
+    "Returned actions and sequences within5e-6absolute",
+    "No model-state tensor changes",
+    "Fresh sequential exclusive GPU processes with actual timing scope recorded"
+  ]
+}

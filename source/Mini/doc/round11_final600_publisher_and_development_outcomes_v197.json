@@ -1,0 +1,166 @@
+{
+  "schema": "qawm-final600-publisher-and-two-development-successes-v197",
+  "date": "2026-11-04T09:01:39.397396+08:00",
+  "goal_status": "active",
+  "turn_classification": "progress",
+  "training_snapshot_epoch": 1793753941.6530569,
+  "actual_training_counts": {
+    "A1": {
+      "grounding": 0,
+      "H1": 200,
+      "H5": 184,
+      "H10": 100
+    },
+    "A2": {
+      "grounding": 0,
+      "H1": 200,
+      "H5": 186,
+      "H10": 100
+    },
+    "A3": {
+      "grounding": 0,
+      "H1": 200,
+      "H5": 174,
+      "H10": 100
+    },
+    "M0": {
+      "grounding": 0,
+      "H1": 200,
+      "H5": 200,
+      "H10": 100
+    }
+  },
+  "development": {
+    "checkpoint_sha256": "a36d890acbca91f2aff195046cf5457ecffdd4376a9019c70b5362d306f589c1",
+    "actual_training_updates": 400,
+    "completed_episodes": 2,
+    "successes": 2,
+    "outcomes": [
+      {
+        "job": "M0-rigid-position-v186-development-H1",
+        "seed": 2026112101,
+        "success": true,
+        "controls": 77,
+        "outcome": "success",
+        "task_controls": 67,
+        "observation_controls": 10
+      },
+      {
+        "job": "M0-rigid-position-v186-development-H1",
+        "seed": 2026112102,
+        "success": true,
+        "controls": 136,
+        "outcome": "success",
+        "task_controls": 126,
+        "observation_controls": 10
+      }
+    ],
+    "final_test_evidence": false,
+    "second_episode_wall_seconds": 4951.688328506978,
+    "release_error_interpretation": "The second episode recovered after the recorded release-stage error and ultimately succeeded at126 task controls plus10 stable controls; the observed prediction mismatch remains a development finding."
+  },
+  "current_native": {
+    "active": {
+      "phase": "learned_model_closed_loop_running",
+      "pid": 48517,
+      "worker_pid": 24017,
+      "job": "M0-rigid-position-v186-development-H5",
+      "variant": "M0",
+      "split": "development",
+      "seed": 2026112101,
+      "error": null
+    },
+    "current": {
+      "scope": "fixed10_paired_development",
+      "phase": "full_learned_policy_running",
+      "PID": 24017,
+      "SDK_started": true,
+      "executed_controls": 27,
+      "formal_SR": null,
+      "formal_qualification": false,
+      "optimizer_updates": 0,
+      "plan_sha256": "ed8fe728ffcda1122a4034c97a9dff9123b801dd7769ce769b725794328c639c",
+      "episode_seed": 2026112101,
+      "updated_epoch": 1793753939.9180148,
+      "SDK_start_requested": true,
+      "started_policy_call": 27,
+      "policy_call_started_epoch": 1793753939.9180107,
+      "started_control": 27
+    },
+    "epoch": 1793753941.8800433,
+    "episode_directory": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-rigid-position-v186-development-H5/seed2026112101"
+  },
+  "full_MPPI_equivalence": {
+    "passed": true,
+    "tested_histories": 3,
+    "actual_actions_executed": 0,
+    "comparisons": [
+      {
+        "frame": 0,
+        "passed": true,
+        "action_max_difference": 0.0,
+        "reference_policy_seconds": 66.87747109303018,
+        "candidate_policy_seconds": 65.95073643903015
+      },
+      {
+        "frame": 30,
+        "passed": true,
+        "action_max_difference": 0.0,
+        "reference_policy_seconds": 11.44314436800778,
+        "candidate_policy_seconds": 11.006098889978603
+      },
+      {
+        "frame": 62,
+        "passed": true,
+        "action_max_difference": 0.0,
+        "reference_policy_seconds": 39.61878208298003,
+        "candidate_policy_seconds": 35.745323961018585
+      }
+    ],
+    "native_deployed": false,
+    "scope": "Three prerecorded development histories, reset sampler; first call includes reference calibration. No formal latency or closed-loop SR claim",
+    "formal_latency_claim": false
+  },
+  "final_publisher": {
+    "status": {
+      "pid": 25018,
+      "epoch": 1793754037.2124135,
+      "formal_SR": null,
+      "phase": "waiting_all_four_actual600_native_exports",
+      "waiting_variants": [
+        "M0",
+        "A1",
+        "A2",
+        "A3"
+      ],
+      "found_final600_variants": []
+    },
+    "process_state": "S",
+    "process_command": "/opt/data/private/qawm_assembly/envs/isaac-glibc235/bin/python -u /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/final-evaluation-publisher-v197/publisher.py --serve ",
+    "source": {
+      "publisher.py": "5516d0bafc7ed93aa7d664efea06436b3cbf0f9673accf586a35a3650bf5083a"
+    },
+    "effect": "Wait for all four actual600 exports, verify every common plan field except seven variant-specific bindings, freeze all checkpoint/source hashes before outcomes, and atomically publish prepared final32 plans to the existing lease-aware evaluation owner.",
+    "outputs_published": false,
+    "GPU_work_started": false,
+    "uses_test_outcomes_for_selection": false
+  },
+  "QAT": {
+    "new600_teacher_actual_updates": 0,
+    "owner_live": true,
+    "phase": "waiting_repaired_M0_all600",
+    "previous_teacher_updates": {
+      "ordinary": 178,
+      "contact": 178
+    },
+    "profile_preflight_v195_passed": true
+  },
+  "final_SR": null,
+  "final32_started": false,
+  "next_actions": [
+    "Continue matched600 float training and evaluate the immutable500 M0 on development only.",
+    "New600 M0 automatically triggers fresh train-only calibration and paired600 QAT.",
+    "All600 exports trigger publisher25018 and the matched final32 cohort.",
+    "Preserve release-stage prediction metrics, failures and all raw timing; do not claim real-time performance."
+  ]
+}

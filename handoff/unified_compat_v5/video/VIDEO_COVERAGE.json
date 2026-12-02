@@ -1,0 +1,50 @@
+{
+  "videos": [
+    {
+      "path": "/root/blockdata/qawm-video-v225/01_contact_graph.mp4",
+      "sha256": "e85e6bda0952d36d69445177fad39d677f2df98bae8d50273df0930eb0604815",
+      "frames": 2331,
+      "fps": 30.0,
+      "source": "v225 native diagnostics and original RGB",
+      "index": "frame_data_index.jsonl"
+    },
+    {
+      "path": "/root/blockdata/qawm-video-v225/02_candidate_futures.mp4",
+      "sha256": "dc490ef753f39d6e215417b4ecbf3f1d623b33da723f691039fb7a56a90e6634",
+      "frames": 2331,
+      "fps": 30.0,
+      "source": "v225 native diagnostics and original RGB",
+      "index": "frame_data_index.jsonl"
+    },
+    {
+      "path": "/root/blockdata/qawm-video-v225/03_QAT_precision_atlas.mp4",
+      "sha256": "5cbcf207fe918569b7ebe0b5f83ed611e0279ca0d5280f65c6ae8564c3495125",
+      "frames": 2331,
+      "fps": 30.0,
+      "source": "v225 native diagnostics and original RGB",
+      "index": "frame_data_index.jsonl"
+    },
+    {
+      "path": "/root/blockdata/qawm-video-v225/native-r1/full_dual_rgb.mp4",
+      "sha256": "a141b763ba154d4f09da9b2273e2e5bc9eef22c68a23a1711e3a9bbf5e7de57b",
+      "frames": 2331,
+      "fps": 60.0,
+      "source": "v225 native diagnostics and original RGB",
+      "index": "frame_data_index.jsonl"
+    },
+    {
+      "path": "/root/blockdata/qawm-video-v225/native-r1/release_dual_rgb_4x.mp4",
+      "sha256": "6ab4daeb7454e14dcf0b06fd84fd0a11e132fc4ee7825530bc539e64dacdcb42",
+      "frames": 1711,
+      "fps": 30.0,
+      "source": "v225 native diagnostics and original RGB",
+      "index": "native-r1/trace.jsonl; release crop starts at t>=24.6"
+    }
+  ],
+  "trace_rows": 4662,
+  "belief_rows": 388,
+  "search_rows": 69,
+  "probe_rows": 80,
+  "neural_anchors": 6,
+  "render_frame_rows": 2331
+}

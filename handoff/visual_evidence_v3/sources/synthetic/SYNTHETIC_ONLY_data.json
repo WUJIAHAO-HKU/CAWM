@@ -1,0 +1,138 @@
+{
+  "status": "SYNTHETIC_ONLY_NOT_EXPERIMENTAL_RESULTS",
+  "purpose": "Hypothetical evidence patterns and figure design; not a forecast or CVPR acceptance threshold",
+  "source": "Manually authored illustrative assumptions; no empirical result files read",
+  "uncertainty": "No samples, seeds, confidence intervals or significance tests are fabricated",
+  "fairness_assumptions": "Within each task/condition all methods share observations, training/adaptation access, reset distribution, endpoint and hardware",
+  "main": {
+    "conditions": [
+      "Task 1\nInsertion",
+      "Task 2\nNominal adhesion",
+      "Task 2\nPersistent adhesion"
+    ],
+    "methods": {
+      "Strong RGB policy (hyp.)": [
+        90,
+        88,
+        60
+      ],
+      "Visual world model (hyp.)": [
+        86,
+        83,
+        68
+      ],
+      "QAWM adaptive (hyp.)": [
+        90,
+        87,
+        81
+      ]
+    },
+    "unit": "percent"
+  },
+  "ablation": {
+    "methods": [
+      "M0 full\nFP32 fixed",
+      "A1\nNo history",
+      "A2\nPooled relations",
+      "A3\nResidual off"
+    ],
+    "nominal_success": [
+      88,
+      79,
+      80,
+      76
+    ],
+    "persistent_success": [
+      82,
+      65,
+      67,
+      60
+    ],
+    "H10_position_error_um": [
+      3.1,
+      5.9,
+      5.4,
+      6.8
+    ],
+    "protocol": "Same training recipe and fixed planning budget; all values hypothetical"
+  },
+  "qat": {
+    "methods": [
+      "FP32\nReference",
+      "FP16\nShared\nQAT",
+      "INT8\nPTQ",
+      "INT8\nOrdinary\nQAT",
+      "INT8\nContact\nQAT"
+    ],
+    "success": [
+      88,
+      87,
+      73,
+      83,
+      87
+    ],
+    "ranking_reversals_percent": [
+      0,
+      1.6,
+      20,
+      9,
+      3
+    ],
+    "relative_latency": [
+      1,
+      0.91,
+      0.87,
+      0.87,
+      0.87
+    ],
+    "protocol": "Task2 nominal; same teacher, data, H=5, K=16, I=1; imagined ranking comparison masks near ties; timings assumed"
+  },
+  "allocation": {
+    "methods": [
+      "Fixed low",
+      "Fixed medium",
+      "Fixed high",
+      "Rule allocator",
+      "Learned allocator"
+    ],
+    "relative_total_latency": [
+      0.42,
+      0.68,
+      1.0,
+      0.56,
+      0.54
+    ],
+    "success": [
+      76,
+      84,
+      88,
+      83,
+      87
+    ],
+    "protocol": "Task2 nominal; same QAT export and measured-in-practice configuration catalogue would be required; all costs here assumed",
+    "breakdown": {
+      "components": [
+        "Observation",
+        "Physics",
+        "Neural rollout",
+        "Allocator",
+        "Other"
+      ],
+      "Fixed high": [
+        0.07,
+        0.7,
+        0.18,
+        0.0,
+        0.05
+      ],
+      "Learned allocator": [
+        0.07,
+        0.35,
+        0.075,
+        0.005,
+        0.04
+      ]
+    }
+  },
+  "caveat": "Current real deployment remains far slower; relative timing assumptions do not imply real-time control."
+}

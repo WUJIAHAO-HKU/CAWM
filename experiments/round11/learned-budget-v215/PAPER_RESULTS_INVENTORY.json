@@ -1,0 +1,109 @@
+{
+  "schema": "qawm-paper-results-plan-v215",
+  "status_rule": "Planned figures are not measured results. Historical QAWM numbers remain red placeholders.",
+  "main_tables": [
+    {
+      "id": "T1",
+      "title": "Task1 and Task2 matched-condition baseline comparison",
+      "question": "Does the full policy complete the task?",
+      "metrics": [
+        "success k/n and Wilson 95% interval",
+        "placement error",
+        "task completion time",
+        "end-to-end action latency p50/p95"
+      ],
+      "status": "Task1 baseline measurements available; full QAWM matched Task2 results pending"
+    },
+    {
+      "id": "T2",
+      "title": "Visual history, contact graph and physical residual ablation",
+      "question": "Which learned representation and dynamics components improve decisions?",
+      "rows": [
+        "M0 full",
+        "A1 history ablation",
+        "A2 pooled-relation ablation",
+        "A3 residual-off"
+      ],
+      "metrics": [
+        "success",
+        "multi-step observed trajectory error",
+        "reliably labelled event F1",
+        "release-stage failure rate"
+      ],
+      "status": "Use only measured ablation checkpoints; additional physics-only/solver experiments require separate implementation"
+    },
+    {
+      "id": "T3",
+      "title": "Matched precision, horizon and candidate-budget QAT comparison",
+      "question": "Does contact-aware QAT preserve useful predictions?",
+      "rows": [
+        "FP32 reference",
+        "PTQ W8A8",
+        "ordinary QAT FP16/W8A8",
+        "contact QAT FP16/W8A8"
+      ],
+      "metrics": [
+        "success",
+        "rollout error",
+        "pairwise candidate ranking reversals",
+        "top-action agreement",
+        "latency"
+      ],
+      "status": "QAT178 export verified; formal matched-teacher comparisons pending"
+    }
+  ],
+  "main_figures": [
+    {
+      "id": "F1",
+      "title": "Task motivation and microadhesion teaser",
+      "evidence": "Clearly label conceptual renderings"
+    },
+    {
+      "id": "F2",
+      "title": "Complete visual contact-graph world model, QAT and learned allocation",
+      "evidence": "QAT weights -> utility-selected precision/H/K -> common MPPI -> first action -> dual RGB"
+    },
+    {
+      "id": "F3/F4",
+      "title": "Task1/Task2 global and wrist RGB with adhesion schematic",
+      "evidence": "Two task-specific single-column two-row panels already requested"
+    },
+    {
+      "id": "F5",
+      "title": "Quality versus resource budget",
+      "panels": [
+        "success vs measured total latency Pareto",
+        "same-budget fixed/rule/learned comparison",
+        "FP16/W8A8/H/K allocation over task time"
+      ],
+      "evidence": "One measured configuration catalogue shared by all allocation strategies"
+    },
+    {
+      "id": "F6",
+      "title": "What the model predicts during contact and release",
+      "panels": [
+        "dual RGB and visually grounded contact belief",
+        "common candidate actions with predicted and observed outcomes",
+        "quantization-induced ranking changes"
+      ],
+      "evidence": "Use recorded observations and actual network outputs; do not generate scientific trajectories with imagegen"
+    }
+  ],
+  "supplement": [
+    "Full H/K/precision grid with measured p95 latency and resident memory",
+    "Ordinary/contact QAT curves and full per-seed logs",
+    "Contact-graph predictions, RGB event annotation coverage and calibration",
+    "Breakdown of physics, neural rollout, observation, allocation and transfer costs",
+    "Error taxonomy: approach/grasp/transport/place/withdraw/stability",
+    "Matched adhesion-strength, geometry and occlusion stress tests after implementation",
+    "Precision-only/search-only/joint and resource-feature ablations",
+    "Sampling uncertainty, failure accounting and configuration/weight hashes"
+  ],
+  "comparison_requirements": [
+    "Same task condition and success endpoint for direct baseline comparisons",
+    "Separate nominal and persistent-adhesion stress panels; do not compare different conditions as an advantage",
+    "QAT recipes use the same teacher, data, update budget and H/K",
+    "Allocator fit uses actual matched executed trial returns, never handcrafted phase-rule labels",
+    "Keep Task1 development-baseline measurements labelled as development until an independent test is available"
+  ]
+}

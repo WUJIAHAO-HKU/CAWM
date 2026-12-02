@@ -1,0 +1,11 @@
+Make an extremely localized line-style correction to this figure. Image 1 is the edit target: KEEP its natural, realistic RGB photographs exactly unchanged. KEEP all bold text, colors, module positions, arrows' routes and directions, and every object unchanged. Image 2 is only a reference for which wires are dashed.
+
+The ORANGE CONFIGURATION / TRAINING WIRES must use clear orange DASHES (about 7-pixel dash, 4-pixel gap) exactly as in Image 2:
+1. Top "Distillation" path from FP32 teacher to QAT loss: dashed.
+2. Top "Update student" return path from QAT loss to student: dashed.
+3. Bottom "Horizon H + candidates K" control from Budget allocator to MPPI: dashed.
+4. Bottom precision-control path from Budget allocator around the outside left of the blue rollout and along its bottom, including the three branches entering Quantized residual / Quantized prior update / Quantized reward-event heads: dashed.
+
+The short ORANGE RESIDUAL-CORRECTION arrow from Quantized residual straight UP into the PLUS CIRCLE stays SOLID orange, because it is data. All black data arrows stay solid black. The long green execution-feedback line stays solid green. Arrowheads stay solid filled. The legend continues to read "Orange dashed: configuration".
+
+Change only the above orange wires from solid to dashed. Do not change their paths or intersections. Do not alter photos, photographic borders, text, module outlines, frame geometry, fills, or icons. Do not add anything.

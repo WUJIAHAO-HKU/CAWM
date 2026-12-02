@@ -1,0 +1,283 @@
+{
+  "scope": "Fields needed to replace synthetic fixtures with native experiment evidence",
+  "entries": [
+    {
+      "model_id": "model-001",
+      "method": "Strong RGB policy (hyp.)",
+      "native_checkpoint_sha256": null,
+      "native_training_run_id": null,
+      "missing": [
+        "model-specific checkpoint and training manifest",
+        "native evaluation episode IDs with raw observation/action traces"
+      ],
+      "extra_missing": []
+    },
+    {
+      "model_id": "model-002",
+      "method": "Visual world model (hyp.)",
+      "native_checkpoint_sha256": null,
+      "native_training_run_id": null,
+      "missing": [
+        "model-specific checkpoint and training manifest",
+        "native evaluation episode IDs with raw observation/action traces"
+      ],
+      "extra_missing": []
+    },
+    {
+      "model_id": "model-003",
+      "method": "QAWM adaptive (hyp.)",
+      "native_checkpoint_sha256": null,
+      "native_training_run_id": null,
+      "missing": [
+        "model-specific checkpoint and training manifest",
+        "native evaluation episode IDs with raw observation/action traces"
+      ],
+      "extra_missing": []
+    },
+    {
+      "model_id": "model-004",
+      "method": "M0 full\nFP32 fixed",
+      "native_checkpoint_sha256": null,
+      "native_training_run_id": null,
+      "missing": [
+        "model-specific checkpoint and training manifest",
+        "native evaluation episode IDs with raw observation/action traces"
+      ],
+      "extra_missing": []
+    },
+    {
+      "model_id": "model-005",
+      "method": "A1\nNo history",
+      "native_checkpoint_sha256": null,
+      "native_training_run_id": null,
+      "missing": [
+        "model-specific checkpoint and training manifest",
+        "native evaluation episode IDs with raw observation/action traces"
+      ],
+      "extra_missing": []
+    },
+    {
+      "model_id": "model-006",
+      "method": "A2\nPooled relations",
+      "native_checkpoint_sha256": null,
+      "native_training_run_id": null,
+      "missing": [
+        "model-specific checkpoint and training manifest",
+        "native evaluation episode IDs with raw observation/action traces"
+      ],
+      "extra_missing": []
+    },
+    {
+      "model_id": "model-007",
+      "method": "A3\nResidual off",
+      "native_checkpoint_sha256": null,
+      "native_training_run_id": null,
+      "missing": [
+        "model-specific checkpoint and training manifest",
+        "native evaluation episode IDs with raw observation/action traces"
+      ],
+      "extra_missing": []
+    },
+    {
+      "model_id": "model-008",
+      "method": "FP32\nReference",
+      "native_checkpoint_sha256": null,
+      "native_training_run_id": null,
+      "missing": [
+        "model-specific checkpoint and training manifest",
+        "native evaluation episode IDs with raw observation/action traces"
+      ],
+      "extra_missing": [
+        "actual precision kernel/export binding and measured timings",
+        "learned allocator checkpoint and selected/executed configuration log"
+      ]
+    },
+    {
+      "model_id": "model-009",
+      "method": "FP16\nShared\nQAT",
+      "native_checkpoint_sha256": null,
+      "native_training_run_id": null,
+      "missing": [
+        "model-specific checkpoint and training manifest",
+        "native evaluation episode IDs with raw observation/action traces"
+      ],
+      "extra_missing": [
+        "actual precision kernel/export binding and measured timings",
+        "learned allocator checkpoint and selected/executed configuration log"
+      ]
+    },
+    {
+      "model_id": "model-010",
+      "method": "INT8\nPTQ",
+      "native_checkpoint_sha256": null,
+      "native_training_run_id": null,
+      "missing": [
+        "model-specific checkpoint and training manifest",
+        "native evaluation episode IDs with raw observation/action traces"
+      ],
+      "extra_missing": [
+        "actual precision kernel/export binding and measured timings",
+        "learned allocator checkpoint and selected/executed configuration log"
+      ]
+    },
+    {
+      "model_id": "model-011",
+      "method": "INT8\nOrdinary\nQAT",
+      "native_checkpoint_sha256": null,
+      "native_training_run_id": null,
+      "missing": [
+        "model-specific checkpoint and training manifest",
+        "native evaluation episode IDs with raw observation/action traces"
+      ],
+      "extra_missing": [
+        "actual precision kernel/export binding and measured timings",
+        "learned allocator checkpoint and selected/executed configuration log"
+      ]
+    },
+    {
+      "model_id": "model-012",
+      "method": "INT8\nContact\nQAT",
+      "native_checkpoint_sha256": null,
+      "native_training_run_id": null,
+      "missing": [
+        "model-specific checkpoint and training manifest",
+        "native evaluation episode IDs with raw observation/action traces"
+      ],
+      "extra_missing": [
+        "actual precision kernel/export binding and measured timings",
+        "learned allocator checkpoint and selected/executed configuration log"
+      ]
+    },
+    {
+      "model_id": "model-013",
+      "method": "Fixed low",
+      "native_checkpoint_sha256": null,
+      "native_training_run_id": null,
+      "missing": [
+        "model-specific checkpoint and training manifest",
+        "native evaluation episode IDs with raw observation/action traces"
+      ],
+      "extra_missing": [
+        "actual precision kernel/export binding and measured timings",
+        "learned allocator checkpoint and selected/executed configuration log"
+      ]
+    },
+    {
+      "model_id": "model-014",
+      "method": "Fixed medium",
+      "native_checkpoint_sha256": null,
+      "native_training_run_id": null,
+      "missing": [
+        "model-specific checkpoint and training manifest",
+        "native evaluation episode IDs with raw observation/action traces"
+      ],
+      "extra_missing": [
+        "actual precision kernel/export binding and measured timings",
+        "learned allocator checkpoint and selected/executed configuration log"
+      ]
+    },
+    {
+      "model_id": "model-015",
+      "method": "Fixed high",
+      "native_checkpoint_sha256": null,
+      "native_training_run_id": null,
+      "missing": [
+        "model-specific checkpoint and training manifest",
+        "native evaluation episode IDs with raw observation/action traces"
+      ],
+      "extra_missing": [
+        "actual precision kernel/export binding and measured timings",
+        "learned allocator checkpoint and selected/executed configuration log"
+      ]
+    },
+    {
+      "model_id": "model-016",
+      "method": "Rule allocator",
+      "native_checkpoint_sha256": null,
+      "native_training_run_id": null,
+      "missing": [
+        "model-specific checkpoint and training manifest",
+        "native evaluation episode IDs with raw observation/action traces"
+      ],
+      "extra_missing": [
+        "actual precision kernel/export binding and measured timings",
+        "learned allocator checkpoint and selected/executed configuration log"
+      ]
+    },
+    {
+      "model_id": "model-017",
+      "method": "Learned allocator",
+      "native_checkpoint_sha256": null,
+      "native_training_run_id": null,
+      "missing": [
+        "model-specific checkpoint and training manifest",
+        "native evaluation episode IDs with raw observation/action traces"
+      ],
+      "extra_missing": [
+        "actual precision kernel/export binding and measured timings",
+        "learned allocator checkpoint and selected/executed configuration log"
+      ]
+    },
+    {
+      "model_id": "model-018",
+      "method": "Full model",
+      "native_checkpoint_sha256": null,
+      "native_training_run_id": null,
+      "missing": [
+        "model-specific checkpoint and training manifest",
+        "native evaluation episode IDs with raw observation/action traces"
+      ],
+      "extra_missing": []
+    },
+    {
+      "model_id": "model-019",
+      "method": "Single time step",
+      "native_checkpoint_sha256": null,
+      "native_training_run_id": null,
+      "missing": [
+        "model-specific checkpoint and training manifest",
+        "native evaluation episode IDs with raw observation/action traces"
+      ],
+      "extra_missing": []
+    },
+    {
+      "model_id": "model-020",
+      "method": "Robot/action history",
+      "native_checkpoint_sha256": null,
+      "native_training_run_id": null,
+      "missing": [
+        "model-specific checkpoint and training manifest",
+        "native evaluation episode IDs with raw observation/action traces"
+      ],
+      "extra_missing": []
+    },
+    {
+      "model_id": "model-021",
+      "method": "Past contact masked",
+      "native_checkpoint_sha256": null,
+      "native_training_run_id": null,
+      "missing": [
+        "model-specific checkpoint and training manifest",
+        "native evaluation episode IDs with raw observation/action traces"
+      ],
+      "extra_missing": []
+    },
+    {
+      "model_id": "model-022",
+      "method": "Always withdraw",
+      "native_checkpoint_sha256": null,
+      "native_training_run_id": null,
+      "missing": [
+        "model-specific checkpoint and training manifest",
+        "native evaluation episode IDs with raw observation/action traces"
+      ],
+      "extra_missing": []
+    }
+  ],
+  "resolution": "Do not assign later component-probe checkpoint hashes as the historical generator of these episodes",
+  "available_component_fixtures": {
+    "local_manifest": "../executable_bindings_v7/V6_COMPONENT_LINKS.json",
+    "remote_manifest": "/root/blockdata/qawm-paper-results/executable-bindings-v7-20261106/V6_COMPONENT_LINKS.json",
+    "role": "later executable synthetic component probes; original episode generator unchanged"
+  }
+}

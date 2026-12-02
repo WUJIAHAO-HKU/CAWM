@@ -1,0 +1,422 @@
+{
+  "status": "PASS_STATE_RESTORE",
+  "data_origin": "synthetic_native_isaac_recovery",
+  "formal": false,
+  "baseline_frames": 4662,
+  "fresh_process_restarts": 3,
+  "continued_frames": 1709,
+  "all_native_and_solver_states_exact": true,
+  "renderer_tolerance": "Predeclared MAE <= 2 / 255; not met by all images; original threshold retained",
+  "rgb_check_passed": false,
+  "max_rgb_mae_255": 2.8393033345540366,
+  "render_cache_serialized": false,
+  "reports": [
+    {
+      "snapshot_frame": 1200,
+      "continued_frames": 24,
+      "continues_to_task_end": false,
+      "state_comparisons": {
+        "robot_root": {
+          "max_absolute_difference": 0.0,
+          "exact": true,
+          "shape": [
+            24,
+            1,
+            13
+          ]
+        },
+        "joint_pos": {
+          "max_absolute_difference": 0.0,
+          "exact": true,
+          "shape": [
+            24,
+            1,
+            9
+          ]
+        },
+        "joint_vel": {
+          "max_absolute_difference": 0.0,
+          "exact": true,
+          "shape": [
+            24,
+            1,
+            9
+          ]
+        },
+        "body_state": {
+          "max_absolute_difference": 0.0,
+          "exact": true,
+          "shape": [
+            24,
+            1,
+            13,
+            13
+          ]
+        },
+        "cube_root": {
+          "max_absolute_difference": 0.0,
+          "exact": true,
+          "shape": [
+            24,
+            1,
+            13
+          ]
+        },
+        "frame": {
+          "max_absolute_difference": 0.0,
+          "exact": true,
+          "shape": [
+            24
+          ]
+        },
+        "backend_state": {
+          "max_absolute_difference": 0.0,
+          "exact": true,
+          "shape": [
+            24,
+            75
+          ]
+        },
+        "backend_output": {
+          "max_absolute_difference": 0.0,
+          "exact": true,
+          "shape": [
+            24,
+            30
+          ]
+        },
+        "mount_um": {
+          "max_absolute_difference": 0.0,
+          "exact": true,
+          "shape": [
+            24,
+            2,
+            3
+          ]
+        }
+      },
+      "rgb_comparisons": [
+        {
+          "frame": 1200,
+          "view": "fixed_detail",
+          "mae_255": 1.1764144897460938,
+          "psnr_db": 40.84424369456144,
+          "pixel_exact": false,
+          "predeclared_mae_limit": 2.0,
+          "within_predeclared_limit": true
+        },
+        {
+          "frame": 1200,
+          "view": "wrist",
+          "mae_255": 2.2236900329589844,
+          "psnr_db": 37.45311442345522,
+          "pixel_exact": false,
+          "predeclared_mae_limit": 2.0,
+          "within_predeclared_limit": false
+        }
+      ],
+      "camera_comparisons": [],
+      "immediate_native_state_exact": true
+    },
+    {
+      "snapshot_frame": 3000,
+      "continued_frames": 1661,
+      "continues_to_task_end": true,
+      "state_comparisons": {
+        "robot_root": {
+          "max_absolute_difference": 0.0,
+          "exact": true,
+          "shape": [
+            1661,
+            1,
+            13
+          ]
+        },
+        "joint_pos": {
+          "max_absolute_difference": 0.0,
+          "exact": true,
+          "shape": [
+            1661,
+            1,
+            9
+          ]
+        },
+        "joint_vel": {
+          "max_absolute_difference": 0.0,
+          "exact": true,
+          "shape": [
+            1661,
+            1,
+            9
+          ]
+        },
+        "body_state": {
+          "max_absolute_difference": 0.0,
+          "exact": true,
+          "shape": [
+            1661,
+            1,
+            13,
+            13
+          ]
+        },
+        "cube_root": {
+          "max_absolute_difference": 0.0,
+          "exact": true,
+          "shape": [
+            1661,
+            1,
+            13
+          ]
+        },
+        "frame": {
+          "max_absolute_difference": 0.0,
+          "exact": true,
+          "shape": [
+            1661
+          ]
+        },
+        "backend_state": {
+          "max_absolute_difference": 0.0,
+          "exact": true,
+          "shape": [
+            1661,
+            75
+          ]
+        },
+        "backend_output": {
+          "max_absolute_difference": 0.0,
+          "exact": true,
+          "shape": [
+            1661,
+            30
+          ]
+        },
+        "mount_um": {
+          "max_absolute_difference": 0.0,
+          "exact": true,
+          "shape": [
+            1661,
+            2,
+            3
+          ]
+        }
+      },
+      "rgb_comparisons": [
+        {
+          "frame": 3000,
+          "view": "fixed_detail",
+          "mae_255": 1.7058474222819011,
+          "psnr_db": 38.67358851097887,
+          "pixel_exact": false,
+          "predeclared_mae_limit": 2.0,
+          "within_predeclared_limit": true
+        },
+        {
+          "frame": 3000,
+          "view": "wrist",
+          "mae_255": 2.811560312906901,
+          "psnr_db": 35.35733366376972,
+          "pixel_exact": false,
+          "predeclared_mae_limit": 2.0,
+          "within_predeclared_limit": false
+        },
+        {
+          "frame": 3480,
+          "view": "fixed_detail",
+          "mae_255": 1.5752003987630208,
+          "psnr_db": 39.57771169560098,
+          "pixel_exact": false,
+          "predeclared_mae_limit": 2.0,
+          "within_predeclared_limit": true
+        },
+        {
+          "frame": 3480,
+          "view": "wrist",
+          "mae_255": 2.2348810831705728,
+          "psnr_db": 37.58526959470383,
+          "pixel_exact": false,
+          "predeclared_mae_limit": 2.0,
+          "within_predeclared_limit": false
+        },
+        {
+          "frame": 4661,
+          "view": "fixed_detail",
+          "mae_255": 1.4599939982096355,
+          "psnr_db": 40.338530361927724,
+          "pixel_exact": false,
+          "predeclared_mae_limit": 2.0,
+          "within_predeclared_limit": true
+        },
+        {
+          "frame": 4661,
+          "view": "wrist",
+          "mae_255": 2.0893821716308594,
+          "psnr_db": 38.04323934999155,
+          "pixel_exact": false,
+          "predeclared_mae_limit": 2.0,
+          "within_predeclared_limit": false
+        }
+      ],
+      "camera_comparisons": [
+        {
+          "frame": 3480,
+          "view": "fixed_detail",
+          "field": "K",
+          "max_absolute_difference": 0.0
+        },
+        {
+          "frame": 3480,
+          "view": "fixed_detail",
+          "field": "T",
+          "max_absolute_difference": 0.0
+        },
+        {
+          "frame": 3480,
+          "view": "wrist",
+          "field": "K",
+          "max_absolute_difference": 0.0
+        },
+        {
+          "frame": 3480,
+          "view": "wrist",
+          "field": "T",
+          "max_absolute_difference": 0.0
+        },
+        {
+          "frame": 4661,
+          "view": "fixed_detail",
+          "field": "K",
+          "max_absolute_difference": 0.0
+        },
+        {
+          "frame": 4661,
+          "view": "fixed_detail",
+          "field": "T",
+          "max_absolute_difference": 0.0
+        },
+        {
+          "frame": 4661,
+          "view": "wrist",
+          "field": "K",
+          "max_absolute_difference": 0.0
+        },
+        {
+          "frame": 4661,
+          "view": "wrist",
+          "field": "T",
+          "max_absolute_difference": 0.0
+        }
+      ],
+      "immediate_native_state_exact": true
+    },
+    {
+      "snapshot_frame": 3480,
+      "continued_frames": 24,
+      "continues_to_task_end": false,
+      "state_comparisons": {
+        "robot_root": {
+          "max_absolute_difference": 0.0,
+          "exact": true,
+          "shape": [
+            24,
+            1,
+            13
+          ]
+        },
+        "joint_pos": {
+          "max_absolute_difference": 0.0,
+          "exact": true,
+          "shape": [
+            24,
+            1,
+            9
+          ]
+        },
+        "joint_vel": {
+          "max_absolute_difference": 0.0,
+          "exact": true,
+          "shape": [
+            24,
+            1,
+            9
+          ]
+        },
+        "body_state": {
+          "max_absolute_difference": 0.0,
+          "exact": true,
+          "shape": [
+            24,
+            1,
+            13,
+            13
+          ]
+        },
+        "cube_root": {
+          "max_absolute_difference": 0.0,
+          "exact": true,
+          "shape": [
+            24,
+            1,
+            13
+          ]
+        },
+        "frame": {
+          "max_absolute_difference": 0.0,
+          "exact": true,
+          "shape": [
+            24
+          ]
+        },
+        "backend_state": {
+          "max_absolute_difference": 0.0,
+          "exact": true,
+          "shape": [
+            24,
+            75
+          ]
+        },
+        "backend_output": {
+          "max_absolute_difference": 0.0,
+          "exact": true,
+          "shape": [
+            24,
+            30
+          ]
+        },
+        "mount_um": {
+          "max_absolute_difference": 0.0,
+          "exact": true,
+          "shape": [
+            24,
+            2,
+            3
+          ]
+        }
+      },
+      "rgb_comparisons": [
+        {
+          "frame": 3480,
+          "view": "fixed_detail",
+          "mae_255": 1.9639002482096355,
+          "psnr_db": 38.12669251633804,
+          "pixel_exact": false,
+          "predeclared_mae_limit": 2.0,
+          "within_predeclared_limit": true
+        },
+        {
+          "frame": 3480,
+          "view": "wrist",
+          "mae_255": 2.8393033345540366,
+          "psnr_db": 35.75475202541813,
+          "pixel_exact": false,
+          "predeclared_mae_limit": 2.0,
+          "within_predeclared_limit": false
+        }
+      ],
+      "camera_comparisons": [],
+      "immediate_native_state_exact": true
+    }
+  ],
+  "scope": "v225 native Isaac hybrid scene: prescribed robot kinematics + complete external adhesion/contact integrator; not arbitrary PhysX warm-start restoration"
+}

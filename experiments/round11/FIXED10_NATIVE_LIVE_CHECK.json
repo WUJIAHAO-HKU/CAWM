@@ -1,0 +1,181 @@
+{
+  "pid": 55568,
+  "phase": "learned_model_closed_loop_running",
+  "SR": null,
+  "job": "M0-H5-U10",
+  "variant": "M0",
+  "split": "development",
+  "seed": 2026112101,
+  "worker_pid": 55584,
+  "epoch": 1793603949.0781498,
+  "current": {
+    "scope": "fixed10_paired_development",
+    "phase": "initializing_native_scene",
+    "PID": 55584,
+    "SDK_started": false,
+    "executed_controls": 0,
+    "formal_SR": null,
+    "formal_qualification": false,
+    "optimizer_updates": 0,
+    "plan_sha256": "1ded8cbcc76807ebde21c5cf91c4e077cfb072cf60046adc3aeb219af77f02b9",
+    "episode_seed": 2026112101,
+    "updated_epoch": 1793603833.9310167,
+    "SDK_start_requested": true
+  },
+  "live_epoch": 1793603951.0032966,
+  "native_log_tail": "026-11-02T07:17:20Z [5,846ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)\n2026-11-02T07:17:20Z [5,856ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.\n2026-11-02T07:17:20Z [5,856ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)\n2026-11-02T07:17:20Z [5,860ms] [Warning] [carb.windowing-glfw.plugin] GLFW initialization failed.\n2026-11-02T07:17:20Z [5,860ms] [Warning] [carb] Failed to startup plugin carb.windowing-glfw.plugin (interfaces: [carb::windowing::IGLContext v1.0],[carb::windowing::IWindowing v1.5]) (impl: carb.windowing-glfw.plugin)\n2026-11-02T07:17:20Z [6,288ms] [Warning] [omni.log] Source: omni.hydra was already registered.\n2026-11-02T07:17:21Z [7,227ms] [Warning] [carb] Acquiring non optional plugin interface which is not listed as dependency: [omni::physx::IPhysxBenchmarks v1.0] (plugin: <default plugin>), by client: omni.physics.physx.plugin. Add it to CARB_PLUGIN_IMPL_DEPS() macro of a client.\n2026-11-02T07:17:21Z [7,266ms] [Warning] [omni.isaac.dynamic_control] omni.isaac.dynamic_control is deprecated as of Isaac Sim 4.5. No action is needed from end-users.\n2026-11-02T07:17:23Z [9,229ms] [Warning] [pxr.Semantics] pxr.Semantics is deprecated - please use Semantics instead\n2026-11-02T07:17:23Z [9,610ms] [Warning] [omni.graph.core.plugin] Found duplicate of category 'Replicator' - was 'Annotators', adding 'Fabric Reader'\n2026-11-02T07:17:23Z [9,610ms] [Warning] [omni.graph.core.plugin] Category 'Replicator' not accepted on node type 'omni.replicator.core.FabricReader' in extension 'omni.replicator.core'\n2026-11-02T07:17:23Z [9,612ms] [Warning] [omni.replicator.core.scripts.extension] No material configuration file, adding configuration to material settings directly.\n2026-11-02T07:18:13Z [59,288ms] [Warning] [omni.fabric.plugin] Warning: attribute viewportHandle not found for bucket id 7\n\n2026-11-02T07:19:06Z [112,489ms] [Warning] [isaaclab.actuators.actuator_pd] The <ImplicitActuatorCfg> object has a value for 'velocity_limit'. Previously, although this value was specified, it was not getting used by implicit actuators. Since this parameter affects the simulation behavior, we continue to not use it. This parameter will be removed in the future. To set the velocity limit, please use 'velocity_limit_sim' instead.\n2026-11-02T07:19:06Z [112,583ms] [Warning] [isaaclab.actuators.actuator_pd] The <ImplicitActuatorCfg> object has a value for 'velocity_limit'. Previously, although this value was specified, it was not getting used by implicit actuators. Since this parameter affects the simulation behavior, we continue to not use it. This parameter will be removed in the future. To set the velocity limit, please use 'velocity_limit_sim' instead.\n",
+  "blocked_jobs": {},
+  "results": {
+    "schema": "qawm-fixed10-actual-paired-results-v1",
+    "rows": [
+      {
+        "variant": "M0",
+        "stage": 1,
+        "split": "development",
+        "interim_training_progress": true,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 69,
+          "H5": 0,
+          "H10": 0
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 0,
+        "successes": 0,
+        "completed_attempt_SR": null,
+        "Wilson95CI": null,
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "b2c44f6cbe04919d99af7237e6aa70473ec0c2ed8d572cebd419ed9c381a2999",
+        "attempts": []
+      },
+      {
+        "variant": "A2",
+        "stage": 1,
+        "split": "development",
+        "interim_training_progress": true,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 10,
+          "H5": 0,
+          "H10": 0
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 0,
+        "successes": 0,
+        "completed_attempt_SR": null,
+        "Wilson95CI": null,
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "b11cde5697bcdbb3ba3717bc4ee24a6a4425bf7d7092a5d1036bec750d313922",
+        "attempts": []
+      },
+      {
+        "variant": "A2",
+        "stage": 1,
+        "split": "development",
+        "interim_training_progress": false,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 0,
+          "H10": 0
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 0,
+        "successes": 0,
+        "completed_attempt_SR": null,
+        "Wilson95CI": null,
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "f162df3c27ac9ba191c5d4e3d0d704bef0be3a88c489883baaa8f4d22390cd8d",
+        "attempts": []
+      },
+      {
+        "variant": "M0",
+        "stage": 1,
+        "split": "development",
+        "interim_training_progress": false,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 0,
+          "H10": 0
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 0,
+        "successes": 0,
+        "completed_attempt_SR": null,
+        "Wilson95CI": null,
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "61f74e5b0903f3421acba0b678d9a5cecb045fe6de4e008dab1a47050e29256d",
+        "attempts": []
+      },
+      {
+        "variant": "M0",
+        "stage": 1,
+        "split": "development",
+        "interim_training_progress": true,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 10,
+          "H5": 0,
+          "H10": 0
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 0,
+        "successes": 0,
+        "completed_attempt_SR": null,
+        "Wilson95CI": null,
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "7538995613d1da8f8fc28111b5ad62b95631f0a7e848bd1c4898601a09bb0325",
+        "attempts": []
+      },
+      {
+        "variant": "A2",
+        "stage": 1,
+        "split": "development",
+        "interim_training_progress": true,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 59,
+          "H5": 0,
+          "H10": 0
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 0,
+        "successes": 0,
+        "completed_attempt_SR": null,
+        "Wilson95CI": null,
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "e789853e0c0da6073f049ba2dc4b6b108da3f111516cd3adc3d988c2aa0e9771",
+        "attempts": []
+      },
+      {
+        "variant": "M0",
+        "stage": 5,
+        "split": "development",
+        "interim_training_progress": true,
+        "actual_new_data_updates": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 10,
+          "H10": 0
+        },
+        "assigned_episodes": 2,
+        "completed_attempts": 0,
+        "successes": 0,
+        "completed_attempt_SR": null,
+        "Wilson95CI": null,
+        "all_assigned_complete": false,
+        "final_paired_SR": null,
+        "checkpoint_sha256": "c4170e2619d5b01afb5ecf461f0f766538d458fe81d0c72fc9432f6611ae7917",
+        "attempts": []
+      }
+    ],
+    "epoch": 1793603828.9873717
+  }
+}

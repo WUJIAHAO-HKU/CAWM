@@ -1,0 +1,48 @@
+{
+  "scene": "task2-persistent-right-pad-v1.2",
+  "scene_manifest_sha256": "b0240e89e8d375c24626dfa84988521a0a2f01c6927254e487e4b31c3613c36c",
+  "host": "EBCloud RTX 4090D",
+  "scope": "single development seed, mechanical probe, no learned policy SR",
+  "probe": {
+    "scope": "mechanical_development_diagnostic",
+    "seed": 2026112101,
+    "follow_after_open": true,
+    "follow_lift_um": 17.259095329791307,
+    "detachment_observed": true,
+    "retained_on_support_1s": true,
+    "last_second_drift_um": 0.0009313225746154785,
+    "passed": true
+  },
+  "total_controls": 83,
+  "raw_trajectory_sha256": "d6571131fc56a3577d68c2555b70a67db9b38bcb6c195ba0ef93ca969ab77f1a",
+  "control_42": {
+    "right_bond": {
+      "active": true,
+      "formed": 1,
+      "broken": 0
+    },
+    "support_gap_um": 11.434819347212805,
+    "real_tip_spacing_um": 69.33202614564597,
+    "object_height_um": 383.25999048538506
+  },
+  "control_44": {
+    "right_bond": {
+      "active": true,
+      "formed": 1,
+      "broken": 0
+    },
+    "support_gap_um": 27.761442956660577,
+    "real_tip_spacing_um": 69.49445717899209,
+    "object_height_um": 400.51908581517637
+  },
+  "control_64": {
+    "right_bond": {
+      "active": false,
+      "formed": 1,
+      "broken": 1
+    },
+    "support_gap_um": -0.00010586656869549026,
+    "real_tip_spacing_um": 82.07948428256314,
+    "object_height_um": 355.2771231625229
+  }
+}

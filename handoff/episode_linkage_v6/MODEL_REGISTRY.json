@@ -1,0 +1,508 @@
+[
+  {
+    "id": "model-001",
+    "sha256": "8065814c8ae06ef5a528b66eb16b25efa63154b3558f2b986fbd9efaf230717f",
+    "definition": {
+      "data_origin": "synthetic_aggregate_conditioned_fixture",
+      "study": "policy_comparison",
+      "label": "Strong RGB policy (hyp.)",
+      "profile": "FP32",
+      "budget_kind": "fixed",
+      "declared_architecture": {
+        "history": true,
+        "contact_graph": true,
+        "residual": true
+      },
+      "executable": "engine.py synthetic reference controller",
+      "module_execution": "Architecture flags are identities for fixtures, not native ablation implementation",
+      "precision_execution": "FP64 synthetic state arithmetic; profile labels and controlled score perturbations only",
+      "allocator_execution": "phase-conditioned synthetic schedule; not learned allocator inference",
+      "native_checkpoint_sha256": null,
+      "native_training_run_id": null,
+      "source_sha256": "7f305d3531c104b22e6ce699954a42b93f22d99f82b011f90ccfec7dea56440c"
+    }
+  },
+  {
+    "id": "model-002",
+    "sha256": "7e8cbd4543863b6243e5f8b0978cafe020e4f8e6e19f34d9c0a697ee81bf0080",
+    "definition": {
+      "data_origin": "synthetic_aggregate_conditioned_fixture",
+      "study": "policy_comparison",
+      "label": "Visual world model (hyp.)",
+      "profile": "FP32",
+      "budget_kind": "fixed",
+      "declared_architecture": {
+        "history": true,
+        "contact_graph": true,
+        "residual": true
+      },
+      "executable": "engine.py synthetic reference controller",
+      "module_execution": "Architecture flags are identities for fixtures, not native ablation implementation",
+      "precision_execution": "FP64 synthetic state arithmetic; profile labels and controlled score perturbations only",
+      "allocator_execution": "phase-conditioned synthetic schedule; not learned allocator inference",
+      "native_checkpoint_sha256": null,
+      "native_training_run_id": null,
+      "source_sha256": "7f305d3531c104b22e6ce699954a42b93f22d99f82b011f90ccfec7dea56440c"
+    }
+  },
+  {
+    "id": "model-003",
+    "sha256": "f71430d547858367fe4abcbb0c60344cea7aaf756c48012aa270b44865d8adda",
+    "definition": {
+      "data_origin": "synthetic_aggregate_conditioned_fixture",
+      "study": "policy_comparison",
+      "label": "QAWM adaptive (hyp.)",
+      "profile": "FP32",
+      "budget_kind": "adaptive",
+      "declared_architecture": {
+        "history": true,
+        "contact_graph": true,
+        "residual": true
+      },
+      "executable": "engine.py synthetic reference controller",
+      "module_execution": "Architecture flags are identities for fixtures, not native ablation implementation",
+      "precision_execution": "FP64 synthetic state arithmetic; profile labels and controlled score perturbations only",
+      "allocator_execution": "phase-conditioned synthetic schedule; not learned allocator inference",
+      "native_checkpoint_sha256": null,
+      "native_training_run_id": null,
+      "source_sha256": "7f305d3531c104b22e6ce699954a42b93f22d99f82b011f90ccfec7dea56440c"
+    }
+  },
+  {
+    "id": "model-004",
+    "sha256": "5fb8eff7996bd3f772c3c8a9743f5b04108142047a46f447fd5fc7f85bb73a8e",
+    "definition": {
+      "data_origin": "synthetic_aggregate_conditioned_fixture",
+      "study": "ablation",
+      "label": "M0 full\nFP32 fixed",
+      "profile": "FP32",
+      "budget_kind": "fixed",
+      "declared_architecture": {
+        "history": true,
+        "contact_graph": true,
+        "residual": true
+      },
+      "executable": "engine.py synthetic reference controller",
+      "module_execution": "Architecture flags are identities for fixtures, not native ablation implementation",
+      "precision_execution": "FP64 synthetic state arithmetic; profile labels and controlled score perturbations only",
+      "allocator_execution": "phase-conditioned synthetic schedule; not learned allocator inference",
+      "native_checkpoint_sha256": null,
+      "native_training_run_id": null,
+      "source_sha256": "7f305d3531c104b22e6ce699954a42b93f22d99f82b011f90ccfec7dea56440c"
+    }
+  },
+  {
+    "id": "model-005",
+    "sha256": "eaee95d73aa9d6868c9fbfcbd5f065edac36c2faefb90f3d74fe853e8776fc4e",
+    "definition": {
+      "data_origin": "synthetic_aggregate_conditioned_fixture",
+      "study": "ablation",
+      "label": "A1\nNo history",
+      "profile": "FP32",
+      "budget_kind": "fixed",
+      "declared_architecture": {
+        "history": false,
+        "contact_graph": true,
+        "residual": true
+      },
+      "executable": "engine.py synthetic reference controller",
+      "module_execution": "Architecture flags are identities for fixtures, not native ablation implementation",
+      "precision_execution": "FP64 synthetic state arithmetic; profile labels and controlled score perturbations only",
+      "allocator_execution": "phase-conditioned synthetic schedule; not learned allocator inference",
+      "native_checkpoint_sha256": null,
+      "native_training_run_id": null,
+      "source_sha256": "7f305d3531c104b22e6ce699954a42b93f22d99f82b011f90ccfec7dea56440c"
+    }
+  },
+  {
+    "id": "model-006",
+    "sha256": "1bc95bef4fbab24bf70ecf92503f20a0863e941748a0d0f263c54c2a23af88e7",
+    "definition": {
+      "data_origin": "synthetic_aggregate_conditioned_fixture",
+      "study": "ablation",
+      "label": "A2\nPooled relations",
+      "profile": "FP32",
+      "budget_kind": "fixed",
+      "declared_architecture": {
+        "history": true,
+        "contact_graph": false,
+        "residual": true
+      },
+      "executable": "engine.py synthetic reference controller",
+      "module_execution": "Architecture flags are identities for fixtures, not native ablation implementation",
+      "precision_execution": "FP64 synthetic state arithmetic; profile labels and controlled score perturbations only",
+      "allocator_execution": "phase-conditioned synthetic schedule; not learned allocator inference",
+      "native_checkpoint_sha256": null,
+      "native_training_run_id": null,
+      "source_sha256": "7f305d3531c104b22e6ce699954a42b93f22d99f82b011f90ccfec7dea56440c"
+    }
+  },
+  {
+    "id": "model-007",
+    "sha256": "efef617852033670a074072e351be82086b2f97fbc1c37a385727086b093d564",
+    "definition": {
+      "data_origin": "synthetic_aggregate_conditioned_fixture",
+      "study": "ablation",
+      "label": "A3\nResidual off",
+      "profile": "FP32",
+      "budget_kind": "fixed",
+      "declared_architecture": {
+        "history": true,
+        "contact_graph": true,
+        "residual": false
+      },
+      "executable": "engine.py synthetic reference controller",
+      "module_execution": "Architecture flags are identities for fixtures, not native ablation implementation",
+      "precision_execution": "FP64 synthetic state arithmetic; profile labels and controlled score perturbations only",
+      "allocator_execution": "phase-conditioned synthetic schedule; not learned allocator inference",
+      "native_checkpoint_sha256": null,
+      "native_training_run_id": null,
+      "source_sha256": "7f305d3531c104b22e6ce699954a42b93f22d99f82b011f90ccfec7dea56440c"
+    }
+  },
+  {
+    "id": "model-008",
+    "sha256": "68ec3799767c8c1c47f20812a44d9ce1008dfab3394330280025f5180717800b",
+    "definition": {
+      "data_origin": "synthetic_aggregate_conditioned_fixture",
+      "study": "qat",
+      "label": "FP32\nReference",
+      "profile": "FP32",
+      "budget_kind": "fixed",
+      "declared_architecture": {
+        "history": true,
+        "contact_graph": true,
+        "residual": true
+      },
+      "executable": "engine.py synthetic reference controller",
+      "module_execution": "Architecture flags are identities for fixtures, not native ablation implementation",
+      "precision_execution": "FP64 synthetic state arithmetic; profile labels and controlled score perturbations only",
+      "allocator_execution": "phase-conditioned synthetic schedule; not learned allocator inference",
+      "native_checkpoint_sha256": null,
+      "native_training_run_id": null,
+      "source_sha256": "7f305d3531c104b22e6ce699954a42b93f22d99f82b011f90ccfec7dea56440c"
+    }
+  },
+  {
+    "id": "model-009",
+    "sha256": "4f02ddbf57bf819e99eb10a5f6a0c32378f5acecfa202ffb6cd18ac242ce92ee",
+    "definition": {
+      "data_origin": "synthetic_aggregate_conditioned_fixture",
+      "study": "qat",
+      "label": "FP16\nShared\nQAT",
+      "profile": "FP16",
+      "budget_kind": "fixed",
+      "declared_architecture": {
+        "history": true,
+        "contact_graph": true,
+        "residual": true
+      },
+      "executable": "engine.py synthetic reference controller",
+      "module_execution": "Architecture flags are identities for fixtures, not native ablation implementation",
+      "precision_execution": "FP64 synthetic state arithmetic; profile labels and controlled score perturbations only",
+      "allocator_execution": "phase-conditioned synthetic schedule; not learned allocator inference",
+      "native_checkpoint_sha256": null,
+      "native_training_run_id": null,
+      "source_sha256": "7f305d3531c104b22e6ce699954a42b93f22d99f82b011f90ccfec7dea56440c"
+    }
+  },
+  {
+    "id": "model-010",
+    "sha256": "9a1a8cf883fc0d995ef509de633aa946017194b4a0b801ac50b91e1071db75fb",
+    "definition": {
+      "data_origin": "synthetic_aggregate_conditioned_fixture",
+      "study": "qat",
+      "label": "INT8\nPTQ",
+      "profile": "W8A8",
+      "budget_kind": "fixed",
+      "declared_architecture": {
+        "history": true,
+        "contact_graph": true,
+        "residual": true
+      },
+      "executable": "engine.py synthetic reference controller",
+      "module_execution": "Architecture flags are identities for fixtures, not native ablation implementation",
+      "precision_execution": "FP64 synthetic state arithmetic; profile labels and controlled score perturbations only",
+      "allocator_execution": "phase-conditioned synthetic schedule; not learned allocator inference",
+      "native_checkpoint_sha256": null,
+      "native_training_run_id": null,
+      "source_sha256": "7f305d3531c104b22e6ce699954a42b93f22d99f82b011f90ccfec7dea56440c"
+    }
+  },
+  {
+    "id": "model-011",
+    "sha256": "955e7845a5ac8e00f342383f3c209c14249df13b247b9d1be6646e23b0f92e7a",
+    "definition": {
+      "data_origin": "synthetic_aggregate_conditioned_fixture",
+      "study": "qat",
+      "label": "INT8\nOrdinary\nQAT",
+      "profile": "W8A8",
+      "budget_kind": "fixed",
+      "declared_architecture": {
+        "history": true,
+        "contact_graph": true,
+        "residual": true
+      },
+      "executable": "engine.py synthetic reference controller",
+      "module_execution": "Architecture flags are identities for fixtures, not native ablation implementation",
+      "precision_execution": "FP64 synthetic state arithmetic; profile labels and controlled score perturbations only",
+      "allocator_execution": "phase-conditioned synthetic schedule; not learned allocator inference",
+      "native_checkpoint_sha256": null,
+      "native_training_run_id": null,
+      "source_sha256": "7f305d3531c104b22e6ce699954a42b93f22d99f82b011f90ccfec7dea56440c"
+    }
+  },
+  {
+    "id": "model-012",
+    "sha256": "07b66d2d8f9fc73822d272cbc5b5f3828642c09fee17d275f2aa8fcc1e28bf49",
+    "definition": {
+      "data_origin": "synthetic_aggregate_conditioned_fixture",
+      "study": "qat",
+      "label": "INT8\nContact\nQAT",
+      "profile": "W8A8",
+      "budget_kind": "fixed",
+      "declared_architecture": {
+        "history": true,
+        "contact_graph": true,
+        "residual": true
+      },
+      "executable": "engine.py synthetic reference controller",
+      "module_execution": "Architecture flags are identities for fixtures, not native ablation implementation",
+      "precision_execution": "FP64 synthetic state arithmetic; profile labels and controlled score perturbations only",
+      "allocator_execution": "phase-conditioned synthetic schedule; not learned allocator inference",
+      "native_checkpoint_sha256": null,
+      "native_training_run_id": null,
+      "source_sha256": "7f305d3531c104b22e6ce699954a42b93f22d99f82b011f90ccfec7dea56440c"
+    }
+  },
+  {
+    "id": "model-013",
+    "sha256": "ef4c93ad5b8c865f7ee386b828f9eedf66eeeed25ac7d2e92b0a161ff517aabe",
+    "definition": {
+      "data_origin": "synthetic_aggregate_conditioned_fixture",
+      "study": "allocation",
+      "label": "Fixed low",
+      "profile": "FP32",
+      "budget_kind": "low",
+      "declared_architecture": {
+        "history": true,
+        "contact_graph": true,
+        "residual": true
+      },
+      "executable": "engine.py synthetic reference controller",
+      "module_execution": "Architecture flags are identities for fixtures, not native ablation implementation",
+      "precision_execution": "FP64 synthetic state arithmetic; profile labels and controlled score perturbations only",
+      "allocator_execution": "phase-conditioned synthetic schedule; not learned allocator inference",
+      "native_checkpoint_sha256": null,
+      "native_training_run_id": null,
+      "source_sha256": "7f305d3531c104b22e6ce699954a42b93f22d99f82b011f90ccfec7dea56440c"
+    }
+  },
+  {
+    "id": "model-014",
+    "sha256": "468d5283e35e9bcbc5842ba92fbdb41be1c9ae912357b1542e42bc5133d7a3f9",
+    "definition": {
+      "data_origin": "synthetic_aggregate_conditioned_fixture",
+      "study": "allocation",
+      "label": "Fixed medium",
+      "profile": "FP32",
+      "budget_kind": "medium",
+      "declared_architecture": {
+        "history": true,
+        "contact_graph": true,
+        "residual": true
+      },
+      "executable": "engine.py synthetic reference controller",
+      "module_execution": "Architecture flags are identities for fixtures, not native ablation implementation",
+      "precision_execution": "FP64 synthetic state arithmetic; profile labels and controlled score perturbations only",
+      "allocator_execution": "phase-conditioned synthetic schedule; not learned allocator inference",
+      "native_checkpoint_sha256": null,
+      "native_training_run_id": null,
+      "source_sha256": "7f305d3531c104b22e6ce699954a42b93f22d99f82b011f90ccfec7dea56440c"
+    }
+  },
+  {
+    "id": "model-015",
+    "sha256": "c47bc074648da49a000bc2f1cdfc8d3557deb3ac90c5eda8d0fdf2298dac1ce5",
+    "definition": {
+      "data_origin": "synthetic_aggregate_conditioned_fixture",
+      "study": "allocation",
+      "label": "Fixed high",
+      "profile": "FP32",
+      "budget_kind": "high",
+      "declared_architecture": {
+        "history": true,
+        "contact_graph": true,
+        "residual": true
+      },
+      "executable": "engine.py synthetic reference controller",
+      "module_execution": "Architecture flags are identities for fixtures, not native ablation implementation",
+      "precision_execution": "FP64 synthetic state arithmetic; profile labels and controlled score perturbations only",
+      "allocator_execution": "phase-conditioned synthetic schedule; not learned allocator inference",
+      "native_checkpoint_sha256": null,
+      "native_training_run_id": null,
+      "source_sha256": "7f305d3531c104b22e6ce699954a42b93f22d99f82b011f90ccfec7dea56440c"
+    }
+  },
+  {
+    "id": "model-016",
+    "sha256": "8a126d84d4110f44cbbd9e0edab74890eb70d45571089e62477dae947a9bbfd7",
+    "definition": {
+      "data_origin": "synthetic_aggregate_conditioned_fixture",
+      "study": "allocation",
+      "label": "Rule allocator",
+      "profile": "FP32",
+      "budget_kind": "rule",
+      "declared_architecture": {
+        "history": true,
+        "contact_graph": true,
+        "residual": true
+      },
+      "executable": "engine.py synthetic reference controller",
+      "module_execution": "Architecture flags are identities for fixtures, not native ablation implementation",
+      "precision_execution": "FP64 synthetic state arithmetic; profile labels and controlled score perturbations only",
+      "allocator_execution": "phase-conditioned synthetic schedule; not learned allocator inference",
+      "native_checkpoint_sha256": null,
+      "native_training_run_id": null,
+      "source_sha256": "7f305d3531c104b22e6ce699954a42b93f22d99f82b011f90ccfec7dea56440c"
+    }
+  },
+  {
+    "id": "model-017",
+    "sha256": "7b94eca09f9bef17c0be395029f41c48d390438373dcf0eec674dc90c0c71a2f",
+    "definition": {
+      "data_origin": "synthetic_aggregate_conditioned_fixture",
+      "study": "allocation",
+      "label": "Learned allocator",
+      "profile": "FP32",
+      "budget_kind": "adaptive",
+      "declared_architecture": {
+        "history": true,
+        "contact_graph": true,
+        "residual": true
+      },
+      "executable": "engine.py synthetic reference controller",
+      "module_execution": "Architecture flags are identities for fixtures, not native ablation implementation",
+      "precision_execution": "FP64 synthetic state arithmetic; profile labels and controlled score perturbations only",
+      "allocator_execution": "phase-conditioned synthetic schedule; not learned allocator inference",
+      "native_checkpoint_sha256": null,
+      "native_training_run_id": null,
+      "source_sha256": "7f305d3531c104b22e6ce699954a42b93f22d99f82b011f90ccfec7dea56440c"
+    }
+  },
+  {
+    "id": "model-018",
+    "sha256": "287835e9497dd4b0613e07af07a616acf866b682beda8c44dbfa1b50842a673b",
+    "definition": {
+      "data_origin": "synthetic_aggregate_conditioned_fixture",
+      "study": "paired_release",
+      "label": "Full model",
+      "profile": "FP32",
+      "budget_kind": "fixed",
+      "declared_architecture": {
+        "history": true,
+        "contact_graph": true,
+        "residual": true
+      },
+      "executable": "engine.py synthetic reference controller",
+      "module_execution": "Architecture flags are identities for fixtures, not native ablation implementation",
+      "precision_execution": "FP64 synthetic state arithmetic; profile labels and controlled score perturbations only",
+      "allocator_execution": "phase-conditioned synthetic schedule; not learned allocator inference",
+      "native_checkpoint_sha256": null,
+      "native_training_run_id": null,
+      "source_sha256": "7f305d3531c104b22e6ce699954a42b93f22d99f82b011f90ccfec7dea56440c"
+    }
+  },
+  {
+    "id": "model-019",
+    "sha256": "da4f84e4dd68e8987aa2f9a233993a4012b02171e21f7d25353be68e45080601",
+    "definition": {
+      "data_origin": "synthetic_aggregate_conditioned_fixture",
+      "study": "paired_release",
+      "label": "Single time step",
+      "profile": "FP32",
+      "budget_kind": "fixed",
+      "declared_architecture": {
+        "history": true,
+        "contact_graph": true,
+        "residual": true
+      },
+      "executable": "engine.py synthetic reference controller",
+      "module_execution": "Architecture flags are identities for fixtures, not native ablation implementation",
+      "precision_execution": "FP64 synthetic state arithmetic; profile labels and controlled score perturbations only",
+      "allocator_execution": "phase-conditioned synthetic schedule; not learned allocator inference",
+      "native_checkpoint_sha256": null,
+      "native_training_run_id": null,
+      "source_sha256": "7f305d3531c104b22e6ce699954a42b93f22d99f82b011f90ccfec7dea56440c"
+    }
+  },
+  {
+    "id": "model-020",
+    "sha256": "ef5979e9e8b4191f3c636409899286e2be1c4e3854f1b9224b4dc0b98dfdd515",
+    "definition": {
+      "data_origin": "synthetic_aggregate_conditioned_fixture",
+      "study": "paired_release",
+      "label": "Robot/action history",
+      "profile": "FP32",
+      "budget_kind": "fixed",
+      "declared_architecture": {
+        "history": true,
+        "contact_graph": true,
+        "residual": true
+      },
+      "executable": "engine.py synthetic reference controller",
+      "module_execution": "Architecture flags are identities for fixtures, not native ablation implementation",
+      "precision_execution": "FP64 synthetic state arithmetic; profile labels and controlled score perturbations only",
+      "allocator_execution": "phase-conditioned synthetic schedule; not learned allocator inference",
+      "native_checkpoint_sha256": null,
+      "native_training_run_id": null,
+      "source_sha256": "7f305d3531c104b22e6ce699954a42b93f22d99f82b011f90ccfec7dea56440c"
+    }
+  },
+  {
+    "id": "model-021",
+    "sha256": "549068075a14895cf60c9c5d70744c267bde344c55cab94052db7f23327c7beb",
+    "definition": {
+      "data_origin": "synthetic_aggregate_conditioned_fixture",
+      "study": "paired_release",
+      "label": "Past contact masked",
+      "profile": "FP32",
+      "budget_kind": "fixed",
+      "declared_architecture": {
+        "history": true,
+        "contact_graph": true,
+        "residual": true
+      },
+      "executable": "engine.py synthetic reference controller",
+      "module_execution": "Architecture flags are identities for fixtures, not native ablation implementation",
+      "precision_execution": "FP64 synthetic state arithmetic; profile labels and controlled score perturbations only",
+      "allocator_execution": "phase-conditioned synthetic schedule; not learned allocator inference",
+      "native_checkpoint_sha256": null,
+      "native_training_run_id": null,
+      "source_sha256": "7f305d3531c104b22e6ce699954a42b93f22d99f82b011f90ccfec7dea56440c"
+    }
+  },
+  {
+    "id": "model-022",
+    "sha256": "8c5b6e01a9eda352de66bcef11bf80946375515410b91c0c73de3f96932c7615",
+    "definition": {
+      "data_origin": "synthetic_aggregate_conditioned_fixture",
+      "study": "paired_release",
+      "label": "Always withdraw",
+      "profile": "FP32",
+      "budget_kind": "fixed",
+      "declared_architecture": {
+        "history": true,
+        "contact_graph": true,
+        "residual": true
+      },
+      "executable": "engine.py synthetic reference controller",
+      "module_execution": "Architecture flags are identities for fixtures, not native ablation implementation",
+      "precision_execution": "FP64 synthetic state arithmetic; profile labels and controlled score perturbations only",
+      "allocator_execution": "phase-conditioned synthetic schedule; not learned allocator inference",
+      "native_checkpoint_sha256": null,
+      "native_training_run_id": null,
+      "source_sha256": "7f305d3531c104b22e6ce699954a42b93f22d99f82b011f90ccfec7dea56440c"
+    }
+  }
+]

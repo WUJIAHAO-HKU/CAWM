@@ -1,0 +1,61 @@
+{
+  "phase": "source_workers_terminal",
+  "actual_complete_successes": 16,
+  "archived_successes": 16,
+  "owner": {
+    "phase": "failed",
+    "pid": 30613,
+    "actual_successful_training_episodes": 4,
+    "epoch": 1793597624.5443125,
+    "previous_episode_success": null,
+    "workers": {
+      "0": {
+        "worker_pid": 30629,
+        "returncode": null,
+        "status": {
+          "phase": "collecting_actual_full_task",
+          "pid": 30629,
+          "collector_type": "RGB_visual_servo_teacher",
+          "learned_model_SR_claim": false,
+          "actual_successful_training_episodes": 3,
+          "actual_failed_training_attempts": 1,
+          "epoch": 1793597622.2000527,
+          "current_episode": 202611040023,
+          "current_split": "train",
+          "actual_controls": 40,
+          "teacher_stage": "release",
+          "last_physics_control_wall_s": 3.7271375420095865,
+          "actual_completed_episodes": 5,
+          "development_success": false
+        }
+      },
+      "1": {
+        "worker_pid": 30630,
+        "returncode": null,
+        "status": {
+          "phase": "collecting_actual_full_task",
+          "pid": 30630,
+          "collector_type": "RGB_visual_servo_teacher",
+          "learned_model_SR_claim": false,
+          "actual_successful_training_episodes": 1,
+          "actual_failed_training_attempts": 4,
+          "epoch": 1793597621.2061467,
+          "current_episode": 202611040030,
+          "current_split": "train",
+          "actual_controls": 33,
+          "teacher_stage": "lower",
+          "last_physics_control_wall_s": 3.31690287499805,
+          "actual_completed_episodes": 6,
+          "development_success": false
+        }
+      }
+    },
+    "shared_GPU_lease_owned": true,
+    "deployed_model_latency_claimed": false,
+    "actual_failed_training_attempts": 5,
+    "actual_recorded_training_attempts": 9,
+    "error": "KeyboardInterrupt('Parallel full-task collection owner interrupted')",
+    "traceback": "Traceback (most recent call last):\n  File \"/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/full-task-60substep-cohort-v3-io-recovery/parallel_full_task_collection_owner.py\", line 57, in <module>\n    time.sleep(10)\n  File \"/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/full-task-60substep-cohort-v3-io-recovery/parallel_full_task_collection_owner.py\", line 11, in interrupted\n    def interrupted(*_):raise KeyboardInterrupt('Parallel full-task collection owner interrupted')\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nKeyboardInterrupt: Parallel full-task collection owner interrupted\n"
+  },
+  "epoch": 1793597651.2815921
+}

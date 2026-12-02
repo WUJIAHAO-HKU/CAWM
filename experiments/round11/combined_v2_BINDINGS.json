@@ -1,0 +1,42 @@
+{
+  "inputs": {
+    "plan": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-native-v19-exact-projection/plan.json",
+      "sha256": "224a78bc51812ed62cb7c0142d32f06dc0a1aa2745d7956ffe82c37424bace99"
+    },
+    "observation": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/combined-native-core-rank-v2/public-observation-000.pt",
+      "sha256": "fb13fef0ae76aa9fba43c645c65f4f3c4078a524623966b408a75493b47c5ef2"
+    },
+    "own_source_manifest": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/combined-native-core-rank-v2/SOURCE_MANIFEST.json",
+      "sha256": "70ae7d0e1c6aaf298f837793ab7b663efcbd1ca90642bf60b47d52bb3f0ce6e4"
+    },
+    "model_source": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-transfer-v18/source/source-manifest.json",
+      "sha256": "7bd396b268362556aa4ee292730128de95715b1e2e9a8f60cf77ca8e1cc56021"
+    },
+    "runtime": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-transfer-v18/runtime/source-manifest.json",
+      "sha256": "794f46c9485326fcd61e96a3075dbafc6ddafd028435dbef9316431001393624"
+    },
+    "framework": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/runtime/source-v4-kernel5/source-manifest.json",
+      "sha256": "04d27c930862ed2ba3d47913a73226f874794951131502cc0868b658c087bb78"
+    },
+    "checkpoint": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-transfer-v18/checkpoint.pt",
+      "sha256": "a33600858276a8115fa02cf41f4d34c1e952d9ac60df3934a123874d5335872a"
+    },
+    "planner": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/runtime/round11/complete-k16-package/formal_mppi.py",
+      "sha256": "0f00c0b028f300269385655a24db5ce0516df28f1ffe99ad03fe027a28afc683"
+    },
+    "normal_graph_source": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/normal-projection-graph-candidate-v6-import-context/source/SOURCE_MANIFEST.json",
+      "sha256": "7fb3d179a0834d7a7837950377868c0dbf6c2a4b569e568824b8f6c14ba050f5"
+    }
+  },
+  "normal_graph_source": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/normal-projection-graph-candidate-v6-import-context/source",
+  "scope": "Numerical full-MPPI check using deployment CUDA graphs and full original core fusion; no SDK/actions"
+}

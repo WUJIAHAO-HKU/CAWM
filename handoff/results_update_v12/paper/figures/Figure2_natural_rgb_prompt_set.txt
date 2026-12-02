@@ -1,0 +1,38 @@
+Figure2_architecture_quant_budget_v6_natural_rgb.prompt.txt
+
+Make a narrowly localized correction to Figure 2.
+
+REFERENCE 1 is the EDIT TARGET: the strong/bold QAWM-Contact architecture.
+REFERENCE 2 is only the SOURCE FOR THE NATURAL RGB PHOTO LOOK and original camera content.
+
+Keep reference 1's entire architecture EXACTLY as it is: all bold text, heavy module borders, stronger feature-map slab outlines, graph-node contours, colored diagram fills, black data arrows, orange configuration/training wires, green execution-feedback wire, every connection, label, number and mathematical symbol. Preserve the 1860:845 aspect ratio, two-panel layout, and module positions. This is NOT a full-image contrast adjustment and NOT an architecture redraw.
+
+CHANGE ONLY THE RGB PHOTO INSERTS:
+- The top-left wrist/local and fixed/global video-frame sequences.
+- The small teacher and student prediction photo inserts.
+- The photo in the top-right offline configuration profiling area.
+- The two lower-left wrist/fixed observation photos.
+- Photographic backgrounds inside the geometry/tracking examples.
+- The small execution photo at the lower right.
+
+Within these photo rectangles, restore the natural photorealistic render appearance of the matching photos in reference 2: realistic metal, smooth physically plausible lighting, natural tonal range, restrained saturation, subtle soft shadows, and clean surface texture. Remove the artificial black contour strokes around fingers/particles/objects, comic-like edge enhancement, excessive sharpening, crushed blacks, or exaggerated highlights introduced by the bold pass. The RGB camera pictures must look like realistic microscopy/simulation RGB images, not outlined illustrations. Use the matching photo contents and viewpoints from reference 2; do not invent a different scene or replace objects. Wrist remains a close local view, and fixed remains a global workspace view.
+
+Photo borders should be thin, quiet and neutral (about one pixel at this resolution), not heavy black picture frames. The surrounding architecture/group frames, module typography and arrow lines must remain bold exactly as in reference 1. In geometry/tracking photo examples, keep the intended colored tracking annotations in place as clean fine overlays; the underlying image must remain naturally shaded and unoutlined.
+
+Make the correction by treating these RGB inserts as separate photographic layers. Do not lighten, soften, blur or reduce contrast of any diagram text, module boundary, arrow, graph icon, colored slab or plotted MPPI trajectory. Do not alter any wiring or mathematical meaning. No new text, new icons, new objects, or new claims. The result should retain the bold diagram's strong visual hierarchy while the embedded RGB pictures remain realistic and visually natural.
+
+
+Figure2_architecture_quant_budget_v7_natural_rgb.prompt.txt
+
+Make an extremely localized line-style correction to this figure. Image 1 is the edit target: KEEP its natural, realistic RGB photographs exactly unchanged. KEEP all bold text, colors, module positions, arrows' routes and directions, and every object unchanged. Image 2 is only a reference for which wires are dashed.
+
+The ORANGE CONFIGURATION / TRAINING WIRES must use clear orange DASHES (about 7-pixel dash, 4-pixel gap) exactly as in Image 2:
+1. Top "Distillation" path from FP32 teacher to QAT loss: dashed.
+2. Top "Update student" return path from QAT loss to student: dashed.
+3. Bottom "Horizon H + candidates K" control from Budget allocator to MPPI: dashed.
+4. Bottom precision-control path from Budget allocator around the outside left of the blue rollout and along its bottom, including the three branches entering Quantized residual / Quantized prior update / Quantized reward-event heads: dashed.
+
+The short ORANGE RESIDUAL-CORRECTION arrow from Quantized residual straight UP into the PLUS CIRCLE stays SOLID orange, because it is data. All black data arrows stay solid black. The long green execution-feedback line stays solid green. Arrowheads stay solid filled. The legend continues to read "Orange dashed: configuration".
+
+Change only the above orange wires from solid to dashed. Do not change their paths or intersections. Do not alter photos, photographic borders, text, module outlines, frame geometry, fills, or icons. Do not add anything.
+

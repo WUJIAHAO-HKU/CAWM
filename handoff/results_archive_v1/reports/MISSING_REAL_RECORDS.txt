@@ -1,0 +1,56 @@
+Missing for the synthetic claims, not a claim of global nonexistence.
+
+policy_comparison: frozen checkpoint and code hashes
+policy_comparison: independent test split and reset seeds
+policy_comparison: dual RGB and synchronized calibration/robot telemetry
+policy_comparison: commanded and executed actions
+policy_comparison: GRU states and contact beliefs
+policy_comparison: candidate actions, predicted states, scores and MPPI weights
+policy_comparison: per-physics-step poses, velocities, angular velocities and contact forces
+policy_comparison: per-episode termination and 1-second stability trace
+policy_comparison: episode sample count and success numerator
+ablation: frozen checkpoint and code hashes
+ablation: independent test split and reset seeds
+ablation: dual RGB and synchronized calibration/robot telemetry
+ablation: commanded and executed actions
+ablation: GRU states and contact beliefs
+ablation: candidate actions, predicted states, scores and MPPI weights
+ablation: per-physics-step poses, velocities, angular velocities and contact forces
+ablation: per-episode termination and 1-second stability trace
+ablation: episode sample count and success numerator
+qat: frozen checkpoint and code hashes
+qat: independent test split and reset seeds
+qat: dual RGB and synchronized calibration/robot telemetry
+qat: commanded and executed actions
+qat: GRU states and contact beliefs
+qat: candidate actions, predicted states, scores and MPPI weights
+qat: per-physics-step poses, velocities, angular velocities and contact forces
+qat: per-episode termination and 1-second stability trace
+qat: episode sample count and success numerator
+qat: training updates and optimizer states
+qat: quantizer calibration and exported backend
+qat: same-input FP32/FP16/INT8 outputs and rank masks
+allocation: frozen checkpoint and code hashes
+allocation: independent test split and reset seeds
+allocation: dual RGB and synchronized calibration/robot telemetry
+allocation: commanded and executed actions
+allocation: GRU states and contact beliefs
+allocation: candidate actions, predicted states, scores and MPPI weights
+allocation: per-physics-step poses, velocities, angular velocities and contact forces
+allocation: per-episode termination and 1-second stability trace
+allocation: episode sample count and success numerator
+allocation: learned allocator checkpoint and logits
+allocation: actual precision/H/K/I choices
+allocation: per-module device timings and peak memory
+paired_release: frozen checkpoint and code hashes
+paired_release: independent test split and reset seeds
+paired_release: dual RGB and synchronized calibration/robot telemetry
+paired_release: commanded and executed actions
+paired_release: GRU states and contact beliefs
+paired_release: candidate actions, predicted states, scores and MPPI weights
+paired_release: per-physics-step poses, velocities, angular velocities and contact forces
+paired_release: per-episode termination and 1-second stability trace
+paired_release: actual pair identities and matching residuals
+paired_release: complete simulator contact-memory snapshots
+paired_release: four executed action forks per pair
+paired_release: screening yields and held-out parameter ranges

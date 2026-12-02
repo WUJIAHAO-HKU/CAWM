@@ -1,0 +1,27 @@
+{
+  "phase": "complete",
+  "scope": "Actual frozen full-model CPU restores with all five helper SHAs; three model instances and reference-physics deepcopy; no task/optimizer result",
+  "models": [
+    {
+      "role": "teacher",
+      "parameters": 1098888,
+      "deepcopy_before_capture": true,
+      "shared_joint_response_enabled": true
+    },
+    {
+      "role": "student_ordinary",
+      "parameters": 1098888,
+      "deepcopy_before_capture": true,
+      "shared_joint_response_enabled": true
+    },
+    {
+      "role": "student_contact",
+      "parameters": 1098888,
+      "deepcopy_before_capture": true,
+      "shared_joint_response_enabled": true
+    }
+  ],
+  "formal_QAT_updates": 0,
+  "native_SR": null,
+  "epoch": 1793538102.8423328
+}

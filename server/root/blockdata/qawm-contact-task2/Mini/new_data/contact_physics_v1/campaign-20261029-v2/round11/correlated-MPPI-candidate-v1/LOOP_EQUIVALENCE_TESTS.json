@@ -1,0 +1,38 @@
+{
+  "phase": "passed_original_full_loop_rho_zero_and_warm_start_equivalence",
+  "results": [
+    {
+      "horizon": 1,
+      "iterations": 2,
+      "candidates": 16,
+      "warm_start_calls": 2,
+      "actual_returned_action_bitwise_equal": true,
+      "all_scores_weights_proposals_equal": true,
+      "each_returned_mean_re_evaluated": true,
+      "total_prediction_calls": 6
+    },
+    {
+      "horizon": 5,
+      "iterations": 2,
+      "candidates": 16,
+      "warm_start_calls": 2,
+      "actual_returned_action_bitwise_equal": true,
+      "all_scores_weights_proposals_equal": true,
+      "each_returned_mean_re_evaluated": true,
+      "total_prediction_calls": 6
+    },
+    {
+      "horizon": 10,
+      "iterations": 2,
+      "candidates": 16,
+      "warm_start_calls": 2,
+      "actual_returned_action_bitwise_equal": true,
+      "all_scores_weights_proposals_equal": true,
+      "each_returned_mean_re_evaluated": true,
+      "total_prediction_calls": 6
+    }
+  ],
+  "predictor": "Explicit real test predictor, never used in native control or training",
+  "actual_model_actions_executed": 0,
+  "formal_result": true
+}

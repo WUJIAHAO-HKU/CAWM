@@ -1,0 +1,236 @@
+{
+  "schema": "qawm-contact-gated-transport-repair-actual-v142",
+  "updated_at": "2026-11-03T15:16:40.166530+08:00",
+  "active_family": {
+    "schema": "qawm-active-immutable-evaluation-family-control-v93",
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/transport-contactgate-v142",
+    "package": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-transport-contactgate-v142",
+      "sha256": "a24dfdf36ef040b7123b70bb0afbf805c15ed4567336cf1e3c19514caf5ba6fd"
+    },
+    "static_constraint": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/public-stop-v126/CONSTRAINT_CONTRACT.json",
+      "sha256": "8b40625f447136f0c95bf1611a700d48a47475ace138adb32a1d69f52baa1327"
+    },
+    "development_job": "M0-transport-contactgate-v142-development-H10",
+    "formal_job_names": {
+      "M0": "M0-transport-contactgate-v142-H10",
+      "A1": "A1-transport-contactgate-v142-H10",
+      "A2": "A2-transport-contactgate-v142-H10",
+      "A3": "A3-transport-contactgate-v142-H10"
+    },
+    "endpoint_metric_contract": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/transport-contactgate-v142/EVALUATION_ENDPOINT_CONTRACT.json",
+      "sha256": "2f5a09f980147638ae0d451aedefcb7063d9398f3c7a1129596701e29f498166"
+    },
+    "public_completion_contract": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/transport-contactgate-v142/PUBLIC_COMPLETION_CONTRACT.json",
+      "sha256": "d1f734d1d1a5a23d48e8b8616b3e7330ba3bc6449c8f5b326b4943c25d0a9247"
+    },
+    "primary_xy_tolerance_m": 1e-05,
+    "secondary_xy_tolerance_m": 5e-06,
+    "epoch": 1793688669.8470201
+  },
+  "checkpoint": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-transport-contactgate-v142-development-H10/checkpoint.pt",
+    "sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082"
+  },
+  "logical_parameters": 1098888,
+  "native_owner_pid": 41003,
+  "native_worker_pid": 41060,
+  "native_telemetry_pid": 41637,
+  "full_world_model_and_physical_constraints_retained": true,
+  "NN_weights_changed": false,
+  "training_data_episode_count": 10,
+  "current": "Actual native episode has lifted and is continuously transporting; full placement/withdrawal/stability still pending",
+  "cost_repair": {
+    "weight": 10.0,
+    "minimum_lift_um": 5.0,
+    "near_both_fingers_envelope_um": 5.0,
+    "height_scale_um": 5.0,
+    "target_distance_scale_um": 25.0,
+    "purpose": "Reduce premature opening only when predicted state is near both fingers, elevated beyond geometry noise,and away from target",
+    "approach_and_regrasp_unpenalized": true,
+    "action_overrides": false,
+    "reason": "Same-bank CPU score intervention showed ungated opening cost biased approach and early closure"
+  },
+  "budget": {
+    "default_H": 5,
+    "held_transport_H": 3,
+    "K": 16,
+    "I": 1,
+    "learned_PPO_allocator": false,
+    "held_criterion": "Estimated lift>=5um,both finger gaps<=2um,and visually estimated XYtargetdistance>25um",
+    "common_all_float_ablation_precision_profiles": true
+  },
+  "checks": {
+    "contact_gated_cost": 10,
+    "horizon_allocation": 9,
+    "actual_full_model_CPU_physical_transition": "passed",
+    "retained_NN_weights_digest": "ac55def19595bc8aada4824a05e1c318d217bc2a1b75abb693d705526ce148c5",
+    "new_native_first_planner_agreement": "accepted,exactsameactionandfeasibilityflags"
+  },
+  "earlier_speed_evidence": {
+    "H3_first5_steady_mean_s": 11.926256231789012,
+    "H5_previous_first5_mean_s": 24.641582968400325,
+    "scope": "Earlier different development executions; not standalone paper latency and not v142 measured speedup",
+    "near_contact_H5_recent_s": [
+      40,
+      65
+    ],
+    "remaining_bottleneck": "Fine contact solving, not loss of the existing fused executor"
+  },
+  "preserved_previous_development": {
+    "v128_controls": 87,
+    "v139_controls": 36,
+    "v140_controls": 43,
+    "raw_data_and_interrupted_outcomes_retained": true,
+    "formal_test_attempts_not_consumed": true
+  },
+  "endpoint": "Maximum300totalcontrols; public dualRGB+robot completion followed by exactly10observation controls; finalXY10um primary,5um secondary",
+  "QAT": {
+    "last_verified_ordinary": 86,
+    "last_verified_contact": 86,
+    "each_profile_each_recipe": 86,
+    "target_each": 300,
+    "training_unchanged": true,
+    "W8A8_engine": "Floating fake-quant execution, not integer engine",
+    "ranking_objective": "Frozen base score; report base and deployed-cost ranking separately"
+  },
+  "result": {
+    "full_Task2_success": null,
+    "formal_M0_SR": null,
+    "formal_ablation_SR": null,
+    "formal_QAT_SR": null,
+    "observed_public_lift_peak_um": 28.18297153621057,
+    "latest_public_xy_error_um": 81.77688229951109,
+    "latest_committed_steady_planning_s": 32.26535076700384
+  },
+  "automatic_continuation": {
+    "two_prespecified_development_seeds": [
+      2026112101,
+      2026112102
+    ],
+    "development_acceptance_minimum_successes": 1,
+    "fresh_tests_per_model": 32,
+    "models": [
+      "M0",
+      "A1",
+      "A2",
+      "A3"
+    ],
+    "M0_target_successes_at_least": 26,
+    "publisher_pid": 40999,
+    "precision_followup_pid": 41000,
+    "success_video_coordinator_pid": 41005,
+    "local_video_relay_pid": 32900
+  },
+  "next": "Continue actual episode without further offline-tuning interruption; verify sustained grip/transport,place/withdrawal and fixed1sstability; automatically continue matched cohorts",
+  "actual_latest_episode": {
+    "seed": 2026112101,
+    "status": {
+      "scope": "fixed10_paired_development",
+      "phase": "full_learned_policy_running",
+      "PID": 41060,
+      "SDK_started": true,
+      "executed_controls": 38,
+      "formal_SR": null,
+      "formal_qualification": false,
+      "optimizer_updates": 0,
+      "plan_sha256": "b4d8ff762fc3edc6c9aef502485f8b59ec909b3a31f5533d9507b30820ac7ef6",
+      "episode_seed": 2026112101,
+      "updated_epoch": 1793690149.7151349,
+      "SDK_start_requested": true,
+      "started_policy_call": 38,
+      "policy_call_started_epoch": 1793690149.7151327,
+      "started_control": 38
+    },
+    "actual_committed_policy_calls": 38,
+    "steady_planning_s": [
+      23.446589212981053,
+      36.35777764199884,
+      43.163700184988556,
+      11.767399387987098,
+      22.119805563997943,
+      28.8885584519885,
+      11.748115768976277,
+      11.805818366992753,
+      12.136816386017017,
+      32.26535076700384
+    ],
+    "mean_steady_planning_s": 28.93327442734861,
+    "latest_public_completion": {
+      "control": 38,
+      "valid": true,
+      "eligible": false,
+      "trigger": false,
+      "input": "Same-frame dualRGB, optical calibration, declared support/CAD and robot telemetry only",
+      "private_diagnostics_or_policy_prediction_used": false,
+      "estimated_object_position_m": [
+        0.003909634932092513,
+        2.4866529003246365e-05,
+        0.00035524035374255114
+      ],
+      "RGB_target_position_m": [
+        0.003987485656488673,
+        -1.6791106680903698e-07,
+        0.0003552771074231714
+      ],
+      "estimated_xy_error_m": 8.177688229951109e-05,
+      "estimated_bottom_gap_m": -7.203357291907857e-07,
+      "conservative_tool_clearance_m": 6.991383677019532e-06,
+      "peak_observed_public_lift_m": 2.818297153621057e-05,
+      "consecutive_public_confirmations": 0,
+      "RGB_fit": {
+        "measured": true,
+        "box_RMS_px": 0.7110947725554666,
+        "triangulation": {
+          "ray_angle_deg": 54.366255050331695,
+          "ray_condition": 4.791586970471258
+        }
+      },
+      "monitor_ms": 52.235679992008954
+    },
+    "latest_public_prediction_check": {
+      "control": 36,
+      "action": [
+        0.39166951179504395,
+        -0.11415141075849533,
+        0.16946181654930115,
+        -0.11739405989646912,
+        -0.08438841253519058
+      ],
+      "predicted_delta_um": [
+        7.8589653968811035,
+        -2.2478489875793457,
+        3.4334661960601807
+      ],
+      "observed_delta_um": [
+        -16.62504005432129,
+        -1.0864696502685547,
+        -17.896818161010742
+      ],
+      "prediction_error_um": 32.493019104003906,
+      "suspected_loss": true,
+      "contact_belief": [
+        0.05275377258658409,
+        0.5105879902839661,
+        5.252049959381111e-07
+      ],
+      "next_contact_belief": [
+        0.001137595740146935,
+        0.008815253153443336,
+        0.003976990934461355
+      ],
+      "hidden_simulator_state_used": false,
+      "diagnostic_only": true
+    }
+  },
+  "independent_operator_profile": {
+    "pid": 43460,
+    "phase": "queued_after_current_episode_under_shared_GPU_lease",
+    "native_episode_interrupted": false,
+    "external_pyspy_attempt": "OSpermissiondenied; policyunaffected",
+    "timing_is_not_paper_latency": true
+  }
+}

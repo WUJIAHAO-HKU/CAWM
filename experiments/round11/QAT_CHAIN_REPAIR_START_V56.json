@@ -1,0 +1,55 @@
+{
+  "amendment": {
+    "schema": "qawm-QAT-strict-chain-runtime-amendment-v56",
+    "epoch": 1793643337.8871386,
+    "active_prepared": {
+      "path": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/PREPARED_CHAIN_CONTRACT_V56.json",
+      "sha256": "0287f9d3bb43e801e1597118e76c1a4c92acb514d69c2889056e3c61be9b1ed8"
+    },
+    "source": {
+      "path": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/source-chain-contract-v56",
+      "sha256": "89c1dbea917929d72b1199c021e0d24ddec79390dbd2d87a7f0faa245ace08eb"
+    },
+    "proof": {
+      "path": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/CPU_PREFLIGHT_CHAIN_CONTRACT_V56.json",
+      "sha256": "2b7eca6a3e62fbbeca03a3930046fe0dc0bd206850870a8117722054063d041d"
+    },
+    "actual_QAT_optimizer_updates": 0,
+    "old_failed_attempt_preserved": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/calibration-failed-missing-chain-flag-v49",
+    "strict_chain_checks_retained": true,
+    "weights_or_training_budgets_unchanged": true,
+    "pid": 581269
+  },
+  "proof": {
+    "schema": "qawm-strict-chain-contract-CPU-v56",
+    "epoch": 1793643337.53825,
+    "teacher_and_data_bindings_valid": true,
+    "multi_model_install_regression_passed": true,
+    "models": [
+      {
+        "role": "teacher",
+        "logical_parameters": 1098888,
+        "strict_flag": true,
+        "context_restoration_verified": true,
+        "all_state_tensors_unchanged": true
+      },
+      {
+        "role": "student",
+        "logical_parameters": 1098888,
+        "strict_flag": true,
+        "context_restoration_verified": true,
+        "all_state_tensors_unchanged": true
+      }
+    ],
+    "CUDA_started": false,
+    "actual_QAT_updates": 0,
+    "QAT_source_manifest_sha256": "89c1dbea917929d72b1199c021e0d24ddec79390dbd2d87a7f0faa245ace08eb",
+    "previous_calibration_accepted": {
+      "1": 0,
+      "5": 0,
+      "10": 0
+    },
+    "previous_calibration_updates": 0,
+    "physical_rollout_or_success_not_claimed": true
+  }
+}

@@ -1,0 +1,281 @@
+[
+  {
+    "input_sha256": "2dc83b25d6cb61772c0adbee348808d1df11b465ce8eab65f9c8cda0054f13f5",
+    "accepted": true,
+    "frame_index": 0,
+    "reason": "accepted RGB silhouette weak fit",
+    "quaternion_wxyz": [
+      0.999994274889805,
+      4.0222420878511644e-05,
+      -0.003383547823027112,
+      -1.318708739986658e-05
+    ],
+    "com_projection_px": [
+      [
+        222.5134181632286,
+        191.84756844249245
+      ],
+      [
+        129.88943070771154,
+        255.9912846954093
+      ]
+    ],
+    "boundary_rms_px": 0.5428440958162201
+  },
+  {
+    "input_sha256": "4bc526b8631f8737865f9ddb7bc8ad86bcf95fa2419be4080488efad038f268a",
+    "accepted": false,
+    "frame_index": 1,
+    "reason": "too few directly supported silhouette corners",
+    "quaternion_wxyz": null
+  },
+  {
+    "input_sha256": "167f74d05b5c874d04e826de0ac869d41e988cc3663f1fcb7fa9210c51de708f",
+    "accepted": false,
+    "frame_index": 2,
+    "reason": "internal RGB crease evidence insufficient to disambiguate rotation",
+    "quaternion_wxyz": null
+  },
+  {
+    "input_sha256": "a49846b53ff629b56e869675a1541dbf0b1eee73366c9192a23010b11072a530",
+    "accepted": false,
+    "frame_index": 3,
+    "reason": "too few directly supported silhouette corners",
+    "quaternion_wxyz": null
+  },
+  {
+    "input_sha256": "8d75bdf21810072e574a95aa74e189bc02f91ff7e6f579db330c3edbdeeb1e23",
+    "accepted": false,
+    "frame_index": 4,
+    "reason": "dual-view silhouette reprojection mismatch or occlusion",
+    "quaternion_wxyz": null
+  },
+  {
+    "input_sha256": "fc75a07c8af7fcd1ac1c17aca0cc846539b83ddba5333486a41ee7c6e4f4285b",
+    "accepted": false,
+    "frame_index": 5,
+    "reason": "internal RGB crease evidence insufficient to disambiguate rotation",
+    "quaternion_wxyz": null
+  },
+  {
+    "input_sha256": "cb3b4f031edacb9cec468d7e82b5a885755378a0a3b135853f2bccb68508ba24",
+    "accepted": false,
+    "frame_index": 6,
+    "reason": "dual-view silhouette reprojection mismatch or occlusion",
+    "quaternion_wxyz": null
+  },
+  {
+    "input_sha256": "50898e245e9b4622339298f86c6dfa498d3a5cabf2133c85649c8ed6c4df9e99",
+    "accepted": true,
+    "frame_index": 7,
+    "reason": "accepted RGB silhouette weak fit",
+    "quaternion_wxyz": [
+      0.9999410852129839,
+      4.872935180477868e-05,
+      -0.009598041834764322,
+      0.0050696470753509165
+    ],
+    "com_projection_px": [
+      [
+        221.4917777001273,
+        192.6619578192688
+      ],
+      [
+        128.6496002704258,
+        256.211452477095
+      ]
+    ],
+    "boundary_rms_px": 0.6018956686988071
+  },
+  {
+    "input_sha256": "dc543f9cef35a501d3d1e69f644e1bbfe286d716db1bc09f202cb5b97d11141c",
+    "accepted": true,
+    "frame_index": 8,
+    "reason": "accepted RGB silhouette weak fit",
+    "quaternion_wxyz": [
+      0.9999512348770915,
+      0.00016130480478955482,
+      -0.007965109495882871,
+      0.005835998565658175
+    ],
+    "com_projection_px": [
+      [
+        220.94971409181906,
+        193.0870968899874
+      ],
+      [
+        128.56467841745646,
+        256.3628983079655
+      ]
+    ],
+    "boundary_rms_px": 0.45943457204317645
+  },
+  {
+    "input_sha256": "1685e4808ddfa619ee7af70ec69d370a5cc80c112c31619297d071104e1ae843",
+    "accepted": true,
+    "frame_index": 9,
+    "reason": "accepted RGB silhouette weak fit",
+    "quaternion_wxyz": [
+      0.9999865758062586,
+      0.002166224167093876,
+      -0.004516798680313227,
+      0.0013244658596163893
+    ],
+    "com_projection_px": [
+      [
+        219.87225609785338,
+        193.32212903329108
+      ],
+      [
+        129.3728394205845,
+        255.88659966714138
+      ]
+    ],
+    "boundary_rms_px": 0.4445809204898526
+  },
+  {
+    "input_sha256": "0ad38d1d9d12bb3322265e9ca5783e36e19cf115bbcad5607f074970c07e3f8b",
+    "accepted": true,
+    "frame_index": 10,
+    "reason": "accepted RGB silhouette weak fit",
+    "quaternion_wxyz": [
+      0.9998426509908723,
+      0.0006040177666254986,
+      -0.014567725150961155,
+      0.010103950020084965
+    ],
+    "com_projection_px": [
+      [
+        218.7324386456781,
+        193.49833994934264
+      ],
+      [
+        130.3742986572224,
+        256.394853887542
+      ]
+    ],
+    "boundary_rms_px": 0.6169417950607123
+  },
+  {
+    "input_sha256": "aa533f8ba6aa21fd1904b68f0cde28914d3ff958ec05fe7b3f0128f4302bd18f",
+    "accepted": true,
+    "frame_index": 11,
+    "reason": "accepted RGB silhouette weak fit",
+    "quaternion_wxyz": [
+      0.999912672548681,
+      8.57510743813163e-05,
+      -0.008416443872593658,
+      0.01018839515561921
+    ],
+    "com_projection_px": [
+      [
+        217.40002674426037,
+        193.8856538201102
+      ],
+      [
+        130.6781699897793,
+        256.5098076609322
+      ]
+    ],
+    "boundary_rms_px": 0.5999515424384749
+  },
+  {
+    "input_sha256": "0a844f1824d62648a4ee0b1915bf401abfa3fc3ebdde3683c91d8bf4d688a53f",
+    "accepted": true,
+    "frame_index": 12,
+    "reason": "accepted RGB silhouette weak fit",
+    "quaternion_wxyz": [
+      0.9999100535693091,
+      8.961318871190053e-05,
+      -0.009068383875092687,
+      0.009881353874434546
+    ],
+    "com_projection_px": [
+      [
+        216.14565908171667,
+        194.07376133001927
+      ],
+      [
+        130.88649580694897,
+        256.2781422559021
+      ]
+    ],
+    "boundary_rms_px": 0.6100403621494183
+  },
+  {
+    "input_sha256": "de19a67b673f678168b3fecf67aeafec06ab59554868afe263959fba56719f81",
+    "accepted": true,
+    "frame_index": 13,
+    "reason": "accepted RGB silhouette weak fit",
+    "quaternion_wxyz": [
+      0.9999442171400136,
+      5.192061444062321e-05,
+      -0.00872338540140893,
+      0.005955036493058208
+    ],
+    "com_projection_px": [
+      [
+        215.5683513814284,
+        193.8603680600377
+      ],
+      [
+        131.6156930387643,
+        256.09264297860074
+      ]
+    ],
+    "boundary_rms_px": 0.7434780538169162
+  },
+  {
+    "input_sha256": "231c3cb780154797b9697099d240fbc172818d5cd6de021f35eb777eea66d4d8",
+    "accepted": true,
+    "frame_index": 14,
+    "reason": "accepted RGB silhouette weak fit",
+    "quaternion_wxyz": [
+      0.9999694109946395,
+      1.9948164218529365e-05,
+      -0.0027213030567393593,
+      0.00733288393321352
+    ],
+    "com_projection_px": [
+      [
+        214.66302033835865,
+        193.7214155866193
+      ],
+      [
+        131.29413529671368,
+        256.18423380722516
+      ]
+    ],
+    "boundary_rms_px": 0.8437735462650217
+  },
+  {
+    "input_sha256": "2aa9f335bea41870a2a783e9507ad91d088f65f2102b070c99f0f64c620de47d",
+    "accepted": false,
+    "frame_index": 15,
+    "reason": "dual-view silhouette reprojection mismatch or occlusion",
+    "quaternion_wxyz": null
+  },
+  {
+    "input_sha256": "dc2cddc0cc68640682650059feee1431ef460e821af3ad6cce63bc13a83dec8e",
+    "accepted": true,
+    "frame_index": 16,
+    "reason": "accepted RGB silhouette weak fit",
+    "quaternion_wxyz": [
+      0.9999727260480064,
+      6.209979409805998e-06,
+      -0.004930603828379902,
+      0.00549875144396691
+    ],
+    "com_projection_px": [
+      [
+        213.18959190927885,
+        193.16438779729452
+      ],
+      [
+        131.50078092642664,
+        256.0743376652764
+      ]
+    ],
+    "boundary_rms_px": 0.877473047187179
+  }
+]

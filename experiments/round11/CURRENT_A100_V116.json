@@ -1,0 +1,47 @@
+{
+  "epoch": 1793667519.892892,
+  "owner": {
+    "pid": 610240,
+    "phase": "QAT_original_bounded_worker_adopted_running",
+    "worker_pid": 607793,
+    "gpu": 1,
+    "stage": "fit",
+    "error": null
+  },
+  "QAT": {
+    "phase": "full_task_or_candidate_backward",
+    "actual_qat_optimizer_updates": {
+      "ordinary": 40,
+      "contact": 40
+    },
+    "profile_updates": {
+      "ordinary": {
+        "FP16": 40,
+        "W8A8": 40
+      },
+      "contact": {
+        "FP16": 40,
+        "W8A8": 40
+      }
+    },
+    "rank_support": {
+      "ordinary": {
+        "optimizer_updates_with_rank_pairs": 0,
+        "trained_pairs_seen": 0,
+        "optimizer_updates_with_nonzero_rank_gradient": 0
+      },
+      "contact": {
+        "optimizer_updates_with_rank_pairs": 40,
+        "trained_pairs_seen": 1540,
+        "optimizer_updates_with_nonzero_rank_gradient": 40
+      }
+    },
+    "complete": false,
+    "error": null
+  },
+  "handoff": {
+    "phase": "adopting_owned_supervisor_running_GPU_worker_retained",
+    "error": null,
+    "GPU_worker_interrupted": false
+  }
+}

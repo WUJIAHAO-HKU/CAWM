@@ -1,0 +1,35 @@
+{
+  "last_monitor": {
+    "control": 72,
+    "valid": true,
+    "eligible": false,
+    "trigger": false,
+    "input": "Same-frame dualRGB, optical calibration, declared support/CAD and robot telemetry only",
+    "private_diagnostics_or_policy_prediction_used": false,
+    "estimated_object_position_m": [
+      0.0039687393266335845,
+      -9.649427067905512e-06,
+      0.0003563554774007961
+    ],
+    "RGB_target_position_m": [
+      0.003987877932821864,
+      1.2693424677965606e-07,
+      0.0003552771074231714
+    ],
+    "estimated_xy_error_m": 2.1491009454777115e-05,
+    "estimated_bottom_gap_m": -1.9335778192570073e-06,
+    "conservative_tool_clearance_m": 1.6180652254887692e-05,
+    "peak_observed_public_lift_m": 4.792167888148146e-05,
+    "consecutive_public_confirmations": 0,
+    "RGB_fit": {
+      "measured": true,
+      "box_RMS_px": 0.6555007829351994,
+      "triangulation": {
+        "ray_angle_deg": 53.889280914744305,
+        "ray_condition": 4.8702979801657165
+      }
+    },
+    "monitor_ms": 29.99369101598859
+  },
+  "records": 73
+}

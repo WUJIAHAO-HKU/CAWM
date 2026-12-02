@@ -1,0 +1,67 @@
+{
+  "epoch": 1793670315.8766422,
+  "active_family": {
+    "schema": "qawm-active-immutable-evaluation-family-control-v93",
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/memory-safe-executor-v114",
+    "package": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-memory-safe-executor-v114",
+      "sha256": "8d49bff948b4df032c73479802b43265be6cafa6b3e3aeef212714656d875561"
+    },
+    "static_constraint": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/memory-safe-executor-v114/CONSTRAINT_CONTRACT.json",
+      "sha256": "8b40625f447136f0c95bf1611a700d48a47475ace138adb32a1d69f52baa1327"
+    },
+    "development_job": "M0-memory-safe-executor-v114-development-H10",
+    "formal_job_names": {
+      "M0": "M0-memory-safe-executor-v114-H10",
+      "A1": "A1-memory-safe-executor-v114-H10",
+      "A2": "A2-memory-safe-executor-v114-H10",
+      "A3": "A3-memory-safe-executor-v114-H10"
+    },
+    "epoch": 1793667423.7208464
+  },
+  "publisher": {
+    "schema": "qawm-task-precision-matched-publisher-v90",
+    "pid": 8533,
+    "epoch": 1793670298.3414216,
+    "development_complete": 0,
+    "development_required": 2,
+    "published": [],
+    "formal_SR": null,
+    "phase": "waiting_prespecified_full_development_trials"
+  },
+  "development": {},
+  "formal": {
+    "M0": {
+      "tag": "M0-memory-safe-executor-v114-H10",
+      "assigned": 0,
+      "results": {},
+      "job_files": []
+    },
+    "A1": {
+      "tag": "A1-memory-safe-executor-v114-H10",
+      "assigned": 0,
+      "results": {},
+      "job_files": []
+    },
+    "A2": {
+      "tag": "A2-memory-safe-executor-v114-H10",
+      "assigned": 0,
+      "results": {},
+      "job_files": []
+    },
+    "A3": {
+      "tag": "A3-memory-safe-executor-v114-H10",
+      "assigned": 0,
+      "results": {},
+      "job_files": []
+    }
+  },
+  "GPU": "15759, 20238 MiB\n",
+  "live": {
+    "11147": "/opt/data/private/qawm_assembly/envs/isaac-glibc235/bin/python -u /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/fixed10_native_evaluation_owner_repaired_v5.py ",
+    "1491": "/opt/data/private/qawm_assembly/envs/isaac-glibc235/bin/python -u /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-precision-executor-v90/run_diagnostic_native.py --plan /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-precision-executor-v90-development-H10/plan.json --output /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-precision-executor-v90-development-H10/seed2026112102 --seed 2026112102 --execute ",
+    "8533": "python3 -u /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/memory_safe_evaluation_publisher_v114.py ",
+    "58332": "python3 -u /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/native_qat_followup_dynamic_v93.py "
+  }
+}

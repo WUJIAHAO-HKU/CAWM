@@ -1,0 +1,39 @@
+{
+  "success": true,
+  "complete": true,
+  "protocol": {
+    "control_hz": 10,
+    "decisions": 300,
+    "stable_steps": 10,
+    "xy_tolerance_m": 1e-05,
+    "max_window_drift_m": 2e-06,
+    "support_gap_tolerance_m": 5e-07,
+    "penetration_tolerance_m": 1e-07,
+    "speed_tolerance_m_s": 2e-06,
+    "angular_speed_tolerance_rad_s": 0.05,
+    "tool_clearance_m": 2e-05,
+    "lift_threshold_m": 2e-05,
+    "require_lift": true,
+    "metric_version": "cube-lift-place-v2"
+  },
+  "scope": "Independent diagnostic scoring after public completion and exactly1s natural-physics observation",
+  "metric_version": "cube-lift-place-v2",
+  "peak_lift_m": 4.000000000000001e-05,
+  "stages": {
+    "lifted": true,
+    "reached_target": true,
+    "tool_withdrawn": true,
+    "stable_placement": true
+  },
+  "final_xy_error_m": 1.054277120269011e-06,
+  "final_support_gap_m": 0.0,
+  "last_window_drift_m": 0.0,
+  "stable_window_seconds": 1.0,
+  "cube_half_side_m": 2.5e-05,
+  "actual_controls": 90,
+  "task_controls": 80,
+  "observation_controls": 10,
+  "termination_protocol": "public-completion-fixed1s-v126",
+  "data_origin": "synthetic_endpoint_conditioned_fixture",
+  "formal_result": false
+}

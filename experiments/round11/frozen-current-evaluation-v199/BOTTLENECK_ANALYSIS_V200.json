@@ -1,0 +1,28 @@
+{
+  "schema": "qawm-current520-evaluation-bottleneck-v200",
+  "snapshot_epoch": 1793763210.0787394,
+  "completed_policy_calls": 112,
+  "mean_observe_s": 0.0967731435063927,
+  "mean_planning_s": 50.0305436241111,
+  "mean_sim_bridge_s": 2.1572478000416595,
+  "mean_completion_monitor_s": 0.044269827292898294,
+  "accounted_mean_control_s": 52.328834394952054,
+  "planning_share_of_accounted_time": 0.9560798401605012,
+  "adaptive_source_verification": {
+    "file": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-frozen-current-v199/independent_adaptive_inference_v2.py",
+    "sha256": "5ab7452759140f5d6b0e3a3052b2583ad558105a361998bee169d8eda40142b6",
+    "source_manifest_verified": true,
+    "entire_batch_fine_retry": true,
+    "fine_rows_selected_after_whole_batch_calculation": true
+  },
+  "batch_transition_calls": 1116,
+  "fine_retry_calls": 271,
+  "fine_retry_fraction": 0.24283154121863798,
+  "coarse_microsteps": 55800,
+  "fine_retry_microsteps": 54200,
+  "all_microsteps": 110000,
+  "fine_retry_share_of_microstep_count": 0.49272727272727274,
+  "counts_are_batched_microsteps_not_serial_per_candidate_loops": true,
+  "physical_submodule_wall_time_percentages_not_measured": true,
+  "current_formal_runtime_or_checkpoint_changed": false
+}

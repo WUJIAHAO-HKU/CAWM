@@ -1,0 +1,43 @@
+{
+  "schema": "qawm-private-mirrored-toolchain-v78",
+  "epoch": 1793651460.3038068,
+  "root": "/opt/qawm-contact/tools/private-native-compiler-v75/root",
+  "CC": "/opt/qawm-contact/tools/private-native-compiler-v75/bin/gcc",
+  "CXX": "/opt/qawm-contact/tools/private-native-compiler-v75/bin/g++",
+  "source_archive_sha256": "2e741bf7d4e0b99f3baf5d0ecba4c7a5f1a686742342a74552481a41d43cd9d7",
+  "source_packages": {
+    "gcc-9": "9.4.0-1ubuntu1~20.04.1",
+    "g++-9": "9.4.0-1ubuntu1~20.04.1",
+    "cpp-9": "9.4.0-1ubuntu1~20.04.1",
+    "libgcc-9-dev": "9.4.0-1ubuntu1~20.04.1",
+    "libstdc++-9-dev": "9.4.0-1ubuntu1~20.04.1",
+    "libc6-dev": "2.31-0ubuntu9.9",
+    "linux-libc-dev": "5.4.0-135.152",
+    "binutils": "2.34-6ubuntu1.4",
+    "binutils-x86-64-linux-gnu": "2.34-6ubuntu1.4",
+    "binutils-common": "2.34-6ubuntu1.4"
+  },
+  "additional_linker_dependencies": [
+    {
+      "source": "/lib/x86_64-linux-gnu/libgcc_s.so.1",
+      "target": "/opt/qawm-contact/tools/private-native-compiler-v75/root/lib/x86_64-linux-gnu/libgcc_s.so.1",
+      "sha256": "63eb91b5d726e401c5affb2a035e175c374cae75cdf25a1f9b007c3e79328100"
+    },
+    {
+      "source": "/usr/lib/x86_64-linux-gnu/libstdc++.so.6",
+      "target": "/opt/qawm-contact/tools/private-native-compiler-v75/root/usr/lib/x86_64-linux-gnu/libstdc++.so.6",
+      "sha256": "cb7d29f577abac68043c7ca7b8130e442bf1694c7722263b6cf48700a15dac23"
+    },
+    {
+      "source": "/lib/x86_64-linux-gnu/libmvec.so.1",
+      "target": "/opt/qawm-contact/tools/private-native-compiler-v75/root/lib/x86_64-linux-gnu/libmvec.so.1",
+      "sha256": "87589e115a6465217f3682c4fb06d39c723803d83ead02f4e471d7a85d9bd1ed"
+    }
+  ],
+  "all_mirrored_file_hashes_match": true,
+  "C_shared_library_smoke": true,
+  "CPP17_shared_library_smoke": true,
+  "system_packages_installed": false,
+  "existing_runtime_libraries_changed": false,
+  "CUDA_not_started": true
+}

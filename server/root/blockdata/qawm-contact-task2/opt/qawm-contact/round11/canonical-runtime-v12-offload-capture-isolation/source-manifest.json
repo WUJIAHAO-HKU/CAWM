@@ -1,0 +1,22 @@
+{
+  "schema": "qawm-contact-numerical-recovery-candidate-v1",
+  "parent_backend_sha256": "71d1578098e5b9cf82eecf444d1aee5a4912531caaf5b052e37a8f423cd46d89",
+  "files": {
+    "canonical_backend.py": "1e6e729a772879af211ee7f6131303db9d4ac9b9a7ab1d4d0c25424a10d03933",
+    "coupled_friction_completion_candidate.py": "b6363ee74e147c3dd42c56fd684a1f3809d05d3cb1dd5e0084573774e18f253b",
+    "cuda_capture_saved_tensor_isolation.py": "b5f5f11366d63532f4948f4a02559936e5d25f22e1a219a9feb30367ddaca8ff",
+    "early_failed_training_windows.py": "6abc73c3a59c09859901a6b37b43d75e0365ffba65bc57481dbf2f387dacba33",
+    "exact_geometry_autograd.py": "70d6e80ad3f2ea526d869b4b45a90ca665f44b813e2f05c310b69e8a5e7f3b45",
+    "exact_geometry_execution.py": "a034a1431b0d1edd012c3850b07e4cd242777b09c39f19bd86a428aae26a6e20",
+    "exact_repair_exit.py": "68c5c5fa9f73cb7d963ecab6b0be8b29d447e0ae87dea5ef31b40f09d611542b",
+    "normal_projection_history_candidate.py": "0a8be60cacdd68c70e205b5be8ebb37a6eac0d9e684516f9030c4c51ea7978e3",
+    "raw_graph_ad.py": "96207f84e93386eaeeff525fb5b1ea4b0039fd227df826ab45fcd3dc594b4773",
+    "rejected_window_cache.py": "dff52d2f071ff8bf33d36d406a6fa4faf637f60f7917e67fbde3a45e74351679",
+    "run_canonical_backend.py": "54fdcda85378ff0854534f0b0a945a21187a56d65759c4254d8b3642c40da6aa",
+    "static_target_prune.py": "74238bd729ce78730d1b6953edfd4df3018367a0b9cb6f29e6f8fab1148de265"
+  },
+  "scope": "CompleteB4/H10 development; fix CUDAgraph capture under saved-tensor CPU hooks without numerical/precision changes",
+  "neural_architecture_changed": false,
+  "numerical_admissibility_or_solution_may_change": true,
+  "mechanical_guard_or_contact_geometry_limits_changed": false
+}

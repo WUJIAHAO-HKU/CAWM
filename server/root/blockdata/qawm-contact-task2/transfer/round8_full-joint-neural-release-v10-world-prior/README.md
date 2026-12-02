@@ -1,0 +1,3 @@
+Full learned architecture with a versioned causal world-model observation prior.
+
+This inference/continuation overlay retains all learned modules and loss-unit corrections of source b6ee3504. The fixed500 perception checkpoint was trained under b6ee3504; it is not relabelled as training under this overlay. Full.observe calls the operator for both directly constructed and restored models. No-history perception repair never invokes the physical-prior branch. Missing current measurements remain non-fresh and retain real-only measurement clocks. Physical-prior failure preserves refusal. Extra H1 inference cost is explicitly reported. No first-action prediction cache is implemented in this version.

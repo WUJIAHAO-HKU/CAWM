@@ -1,0 +1,248 @@
+{
+  "GRASP_REPAIR_V17": {
+    "phase": "complete",
+    "pid": 9224,
+    "epoch": 1793614325.675175,
+    "tests": [
+      {
+        "label": "neural",
+        "mode": "hybrid",
+        "substep_s": 0.002,
+        "validity": [
+          [
+            true
+          ]
+        ],
+        "displacement_um": [
+          [
+            -5.443347454071045,
+            -3.6742823123931885,
+            -16.38906478881836
+          ]
+        ],
+        "final_gaps_m": [
+          [
+            8.012102625798434e-08,
+            5.004159902455285e-06,
+            0.0
+          ]
+        ],
+        "maximum_position_correction_um": [
+          0.35759079546982403
+        ],
+        "maximum_rotation_correction_rad": null,
+        "final_aperture_m": [
+          4.1079292714130133e-05
+        ],
+        "audits": {
+          "feasible": [
+            true
+          ],
+          "baseline": [
+            true
+          ],
+          "position": [
+            true
+          ],
+          "residual": [
+            true
+          ]
+        },
+        "wall_s": 9.836261680000462
+      },
+      {
+        "label": "RGB_fit_diagnostic",
+        "mode": "physics_only",
+        "substep_s": 0.002,
+        "validity": [
+          [
+            false
+          ]
+        ],
+        "displacement_um": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "final_gaps_m": [
+          [
+            1.1368683772161603e-12,
+            -1.8189894035458565e-12,
+            1.7160113202407956e-05
+          ]
+        ],
+        "maximum_position_correction_um": [
+          1765.4453366150515
+        ],
+        "maximum_rotation_correction_rad": null,
+        "final_aperture_m": [
+          5.0320195441599935e-05
+        ],
+        "audits": {
+          "feasible": [
+            false
+          ],
+          "baseline": [
+            false
+          ],
+          "position": [
+            false
+          ],
+          "residual": [
+            false
+          ]
+        },
+        "wall_s": 10.807507293997332
+      },
+      {
+        "label": "neural_mixed_bank",
+        "validity": [
+          [
+            true
+          ],
+          [
+            true
+          ],
+          [
+            true
+          ]
+        ],
+        "displacement_um": [
+          [
+            -5.443347454071045,
+            -3.6742823123931885,
+            -16.38906478881836
+          ],
+          [
+            -6.427988529205322,
+            -3.669888973236084,
+            -16.38906478881836
+          ],
+          [
+            -5.939276695251465,
+            -6.0821003913879395,
+            -16.38935661315918
+          ]
+        ],
+        "audits": {
+          "feasible": [
+            true,
+            true,
+            true
+          ],
+          "baseline": [
+            true,
+            true,
+            true
+          ],
+          "position": [
+            true,
+            true,
+            true
+          ],
+          "residual": [
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    ]
+  },
+  "GRASP_REPAIR_V18": {
+    "phase": "restore_complete_model_and_actual_public_belief",
+    "pid": 9513,
+    "epoch": 1793614440.1430006,
+    "tests": []
+  },
+  "visual_aux": {
+    "phase": "auxiliary_candidate_exported",
+    "pid": 9419,
+    "epoch": 1793614436.6725287,
+    "actual_visual_optimizer_updates": 48,
+    "last_updates": [
+      {
+        "step": 47,
+        "frame": 24,
+        "loss": 4.142930507659912,
+        "gradient_norm_before_clip": 110.8211441040039,
+        "current_terms": {
+          "heatmap": 2.861194610595703,
+          "coordinate": 0.7428097724914551,
+          "visibility": 0.0018895388348028064,
+          "current_corners": 0.00013808197400067002,
+          "current_uncertainty_nll": 1.859900951385498,
+          "raw_neural_CAD_nonpenetration": 0.30862846970558167
+        },
+        "world_optimizer_steps_unchanged": 320
+      },
+      {
+        "step": 48,
+        "frame": 10,
+        "loss": 4.312145233154297,
+        "gradient_norm_before_clip": 139.22384643554688,
+        "current_terms": {
+          "heatmap": 2.858922004699707,
+          "coordinate": 0.2537245452404022,
+          "visibility": 0.001367042539641261,
+          "current_corners": 0.00016337877605110407,
+          "current_uncertainty_nll": 1.9894390106201172,
+          "raw_neural_CAD_nonpenetration": 0.0
+        },
+        "world_optimizer_steps_unchanged": 320
+      }
+    ],
+    "checkpoint": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/grasp-root-cause-v1/visual-pose-repair-v1/checkpoint.pt",
+      "sha256": "4e0ff7eafae368bf56dd713f1e3e867dd2268d7cd73ca641e3f8c4fe63dc27a2"
+    }
+  },
+  "native_owner": {
+    "pid": 2969,
+    "phase": "waiting_actual_fixed10_trained_exports",
+    "SR": null,
+    "job": "A2-H10-contact-v6-U10",
+    "variant": "A2",
+    "split": "development",
+    "seed": 2026112102,
+    "worker_pid": 6852,
+    "current": {
+      "scope": "fixed10_paired_development",
+      "phase": "full_learned_policy_running",
+      "PID": 6852,
+      "SDK_started": true,
+      "executed_controls": 0,
+      "formal_SR": null,
+      "formal_qualification": false,
+      "optimizer_updates": 0,
+      "plan_sha256": "71f2ddfb2387d9cbe2e64c7fc42730602c368552ee8dc1a30bb0fec6462c3713",
+      "episode_seed": 2026112102,
+      "updated_epoch": 1793613543.9433928,
+      "SDK_start_requested": true,
+      "started_policy_call": 0,
+      "policy_call_started_epoch": 1793613543.9433906
+    },
+    "epoch": 1793614463.129406
+  },
+  "parallel_training": {
+    "M0": {
+      "phase": "backward",
+      "phase_updates": null,
+      "actual_optimizer_updates_this_block": 0,
+      "error": null
+    },
+    "A2": {
+      "phase": "backward",
+      "phase_updates": {
+        "grounding": 0,
+        "H1": 100,
+        "H5": 32,
+        "H10": 10
+      },
+      "actual_optimizer_updates_this_block": 22,
+      "error": null
+    }
+  }
+}

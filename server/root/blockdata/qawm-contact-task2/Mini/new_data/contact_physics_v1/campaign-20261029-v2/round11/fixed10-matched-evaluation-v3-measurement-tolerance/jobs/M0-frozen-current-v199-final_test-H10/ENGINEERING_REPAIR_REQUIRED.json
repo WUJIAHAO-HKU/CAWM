@@ -1,0 +1,26 @@
+{
+  "episode_seed": 2026114601,
+  "worker_pid": 26225,
+  "worker_exit_code": 0,
+  "actual_status": {
+    "scope": "fixed10_paired_final_test",
+    "phase": "diagnostic_failure",
+    "PID": 26225,
+    "SDK_started": true,
+    "executed_controls": 161,
+    "formal_SR": null,
+    "formal_qualification": false,
+    "optimizer_updates": 0,
+    "plan_sha256": "eeb045fc6b88fb9a858e7e13fe7c361c3323544c37ec4272e50058bcd5004c4d",
+    "episode_seed": 2026114601,
+    "updated_epoch": 1793766405.541979,
+    "SDK_start_requested": true,
+    "started_policy_call": 161,
+    "policy_call_started_epoch": 1793766385.718326,
+    "started_control": 161,
+    "error": "OSError(5, 'Input/output error')",
+    "traceback": "Traceback (most recent call last):\n  File \"/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-frozen-current-v199/native_output_io.py\", line 32, in replace\n    try:return _ORIGINAL_REPLACE(source,destination)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nOSError: [Errno 5] Input/output error: '/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v199-final_test-H10/seed2026114601/status.pending' -> '/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v199-final_test-H10/seed2026114601/status.json'\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-frozen-current-v199/run_diagnostic_native.py\", line 142, in main\n    record=run_episode(bridge,package,evaluator,seed=a.seed,decisions=300,completion_monitor=monitor,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-frozen-current-v199/episode_runner_public_stop_v126.py\", line 36, in run_episode\n    try:action,call=policy.act(observation)\n                    ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-frozen-current-v199/run_diagnostic_native.py\", line 65, in recorded_act\n    save('full_learned_policy_running',started_policy_call=index,policy_call_started_epoch=time.time())\n  File \"/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-frozen-current-v199/run_diagnostic_native.py\", line 27, in save\n    def save(phase,**kw):status.update(phase=phase,updated_epoch=time.time(),**kw);atomic(out/'status.json',status)\n                                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-frozen-current-v199/run_diagnostic_native.py\", line 9, in atomic\n    path=Path(path);tmp=path.with_suffix('.pending');tmp.write_text(json.dumps(doc,indent=2)+'\\n');tmp.replace(path)\n                                                                                                   ^^^^^^^^^^^^^^^^^\n  File \"/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-frozen-current-v199/native_output_io.py\", line 53, in path_replace\n    replace(self,target)\n  File \"/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-frozen-current-v199/native_output_io.py\", line 35, in replace\n    if not Path(source).exists():\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/data/private/qawm_assembly/envs/glibc235/python/lib/python3.11/pathlib.py\", line 1235, in exists\n    self.stat()\n  File \"/opt/data/private/qawm_assembly/envs/glibc235/python/lib/python3.11/pathlib.py\", line 1013, in stat\n    return os.stat(self, follow_symlinks=follow_symlinks)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nOSError: [Errno 5] Input/output error: '/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v199-final_test-H10/seed2026114601/status.pending'\n"
+  },
+  "reason": "Infrastructure/runner exception; no task-SR result committed",
+  "epoch": 1793766487.9493537
+}

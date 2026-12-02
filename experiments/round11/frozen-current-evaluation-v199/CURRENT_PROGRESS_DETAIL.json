@@ -1,0 +1,103 @@
+{
+  "epoch": 1793762835.3943856,
+  "latest_public_monitor": {
+    "control": 106,
+    "valid": true,
+    "eligible": false,
+    "trigger": false,
+    "input": "Same-frame dualRGB, optical calibration, declared support/CAD and robot telemetry only",
+    "private_diagnostics_or_policy_prediction_used": false,
+    "estimated_object_position_m": [
+      0.0038962414198066026,
+      -1.9514685826328647e-05,
+      0.0003542837291966224
+    ],
+    "RGB_target_position_m": [
+      0.003987628328293824,
+      -3.04069715731141e-08,
+      0.0003552771074231714
+    ],
+    "estimated_xy_error_m": 9.344091269535914e-05,
+    "estimated_bottom_gap_m": -4.545244360073881e-06,
+    "conservative_tool_clearance_m": 3.1745475696810585e-06,
+    "peak_observed_public_lift_m": 0.0,
+    "consecutive_public_confirmations": 0,
+    "RGB_fit": {
+      "measured": true,
+      "box_RMS_px": 0.47280451077027275,
+      "triangulation": {
+        "ray_angle_deg": 54.15668961391594,
+        "ray_condition": 4.825912425386688
+      }
+    },
+    "monitor_ms": 59.18446299619973
+  },
+  "public_monitor_last5": [
+    {
+      "control": 102,
+      "valid": true,
+      "trigger": false,
+      "estimated_xy_error_m": 9.3795483277216e-05,
+      "estimated_bottom_gap_m": -3.7782803107123554e-06,
+      "conservative_tool_clearance_m": 7.411899322872012e-06,
+      "peak_observed_public_lift_m": 0.0
+    },
+    {
+      "control": 103,
+      "valid": true,
+      "trigger": false,
+      "estimated_xy_error_m": 9.3675975776488e-05,
+      "estimated_bottom_gap_m": -4.7506836486036025e-06,
+      "conservative_tool_clearance_m": 4.520605154342358e-06,
+      "peak_observed_public_lift_m": 0.0
+    },
+    {
+      "control": 104,
+      "valid": true,
+      "trigger": false,
+      "estimated_xy_error_m": 9.316058928736541e-05,
+      "estimated_bottom_gap_m": -1.419526346436533e-06,
+      "conservative_tool_clearance_m": 5.238810647619432e-06,
+      "peak_observed_public_lift_m": 0.0
+    },
+    {
+      "control": 105,
+      "valid": true,
+      "trigger": false,
+      "estimated_xy_error_m": 9.368044040665023e-05,
+      "estimated_bottom_gap_m": -3.3405109929577746e-06,
+      "conservative_tool_clearance_m": 5.207574124092146e-06,
+      "peak_observed_public_lift_m": 0.0
+    },
+    {
+      "control": 106,
+      "valid": true,
+      "trigger": false,
+      "estimated_xy_error_m": 9.344091269535914e-05,
+      "estimated_bottom_gap_m": -4.545244360073881e-06,
+      "conservative_tool_clearance_m": 3.1745475696810585e-06,
+      "peak_observed_public_lift_m": 0.0
+    }
+  ],
+  "completed_policy_calls": 106,
+  "planning_seconds": {
+    "mean": 49.082769628370926,
+    "median": 49.48393350551487,
+    "max": 126.16974260797724,
+    "last": 92.12531301204581
+  },
+  "policy_seconds": {
+    "mean": 49.179526221255315
+  },
+  "bridge_seconds": {
+    "mean": 2.118296155543506,
+    "max": 4.891743257001508
+  },
+  "elapsed_minutes": 94.59575287501018,
+  "budget_counts": {
+    "3": 7,
+    "5": 99
+  },
+  "all_public_completion_triggers": 0,
+  "first_trigger": null
+}

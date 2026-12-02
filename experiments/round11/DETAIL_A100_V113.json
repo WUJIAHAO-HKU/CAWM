@@ -1,0 +1,282 @@
+{
+  "phase": "adopting_owned_supervisor_running_GPU_worker_retained",
+  "old_owner": {
+    "phase": "QAT_full_task_fit_running",
+    "stage": "fit",
+    "block": 4,
+    "gpu": 1,
+    "worker_pid": 607793,
+    "teacher": {
+      "path": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/exports/M0/H10/checkpoint.pt",
+      "sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082"
+    },
+    "actual_status": {
+      "phase": "common_batch_rejected",
+      "pid": 607793,
+      "formal": false,
+      "registered_fixed10_study": true,
+      "qualification_promoted": false,
+      "actual_qat_optimizer_updates": {
+        "ordinary": 39,
+        "contact": 39
+      },
+      "complete": false,
+      "elapsed_s": 2458.8734757974744,
+      "GPU_preflight": "",
+      "H": 10,
+      "current_component": {
+        "recipe": "contact",
+        "profile": "W8A8",
+        "kind": "ranking",
+        "start": 3,
+        "end": 4
+      },
+      "current_samples": [
+        {
+          "episode_id": "202611040003",
+          "start": 14,
+          "public_shard_sha256": "551393cfbfb58453fbcbb9bea3ca5f1891b3eee8b3f68823126a80be7cd60a13"
+        },
+        {
+          "episode_id": "202611040001",
+          "start": 18,
+          "public_shard_sha256": "ac27a51a337be9fb6dc62c85e4cb9272f2c78a6929a426f8d13ad8379162254e"
+        },
+        {
+          "episode_id": "202611030002",
+          "start": 49,
+          "public_shard_sha256": "19fb5e1a253c5acc434c38f41125053ae636b42e7f5fa1764738a8abd6c3a206"
+        },
+        {
+          "episode_id": "202611040006",
+          "start": 42,
+          "public_shard_sha256": "6bea02a00c73cc493d1c67b1c14c17ce13df7385aa60f4a65b758611dfefd4a9"
+        }
+      ],
+      "pending_component_cursor": 11,
+      "attempts": 235,
+      "profile_updates": {
+        "ordinary": {
+          "FP16": 39,
+          "W8A8": 39
+        },
+        "contact": {
+          "FP16": 39,
+          "W8A8": 39
+        }
+      },
+      "rank_support": {
+        "ordinary": {
+          "optimizer_updates_with_rank_pairs": 0,
+          "trained_pairs_seen": 0,
+          "optimizer_updates_with_nonzero_rank_gradient": 0
+        },
+        "contact": {
+          "optimizer_updates_with_rank_pairs": 39,
+          "trained_pairs_seen": 1498,
+          "optimizer_updates_with_nonzero_rank_gradient": 39
+        }
+      },
+      "last_rejection": {
+        "attempt": 237,
+        "H": 1,
+        "samples": [
+          {
+            "episode_id": "202611040005",
+            "start": 45,
+            "public_shard_sha256": "2c9df34690088e9e3fa60ba5b3b06d6c3bd7d444d4152b9763c4ca8b60b9ec79"
+          },
+          {
+            "episode_id": "202611040005",
+            "start": 28,
+            "public_shard_sha256": "2c9df34690088e9e3fa60ba5b3b06d6c3bd7d444d4152b9763c4ca8b60b9ec79"
+          },
+          {
+            "episode_id": "202611040001",
+            "start": 52,
+            "public_shard_sha256": "ac27a51a337be9fb6dc62c85e4cb9272f2c78a6929a426f8d13ad8379162254e"
+          },
+          {
+            "episode_id": "202611040016",
+            "start": 18,
+            "public_shard_sha256": "2082af04773d3ae8a2195b7dba2b2d21ae23e6cf5aa462d1fc47c85f33efa984"
+          }
+        ],
+        "rejected_for_every_recipe": "teacher_neural_geometry_or_velocity_invalid",
+        "details": {},
+        "candidate_actions_sha256": "793f9053a5e444a4ecd879f1dbfdb44c30b9db53a4e6173ed2417ced111498ce",
+        "candidate_actions": [
+          [
+            [
+              [
+                0.0,
+                0.0,
+                8.880160748958588e-07,
+                0.0,
+                -2.3748725652694702e-07
+              ]
+            ],
+            [
+              [
+                0.40992313623428345,
+                -0.38924914598464966,
+                0.20270493626594543,
+                0.6358824968338013,
+                -0.3987525999546051
+              ]
+            ],
+            [
+              [
+                -0.5894851088523865,
+                -0.061877526342868805,
+                0.3867601156234741,
+                -0.554955780506134,
+                0.5816953778266907
+              ]
+            ],
+            [
+              [
+                0.13691017031669617,
+                -0.5967515707015991,
+                -0.05640300363302231,
+                -0.3329842686653137,
+                0.2962934970855713
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                0.6745994091033936,
+                0.012063517235219479,
+                -1.2861366940342123e-06,
+                0.0,
+                5.052424967288971e-08
+              ]
+            ],
+            [
+              [
+                0.9477947354316711,
+                -0.1475808024406433,
+                0.06840679049491882,
+                0.304036021232605,
+                -0.13141298294067383
+              ]
+            ],
+            [
+              [
+                1.0,
+                -0.054707929491996765,
+                0.1406918168067932,
+                -0.37741342186927795,
+                -0.21819624304771423
+              ]
+            ],
+            [
+              [
+                1.0,
+                -0.5551835894584656,
+                0.2306264489889145,
+                -0.014956447295844555,
+                -0.23658376932144165
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                0.0,
+                0.0,
+                -1.2759119272232056e-07,
+                0.0,
+                1.2631062418222427e-07
+              ]
+            ],
+            [
+              [
+                -0.6657832860946655,
+                -0.05139203369617462,
+                0.9729170203208923,
+                -0.06088005006313324,
+                -0.13900072872638702
+              ]
+            ],
+            [
+              [
+                -0.4717501103878021,
+                0.23800569772720337,
+                0.4808395206928253,
+                -0.29736247658729553,
+                -0.32233577966690063
+              ]
+            ],
+            [
+              [
+                -0.31233516335487366,
+                0.32351788878440857,
+                0.009063477627933025,
+                -0.4619465172290802,
+                0.06719538569450378
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                -6.61582362226909e-06,
+                -1.5893105720365952e-09,
+                0.20000000298023224,
+                0.0,
+                5.052424967288971e-08
+              ]
+            ],
+            [
+              [
+                0.462747722864151,
+                -0.1417727917432785,
+                0.9717656373977661,
+                0.4321289658546448,
+                -0.3438447117805481
+              ]
+            ],
+            [
+              [
+                0.02134859189391136,
+                0.4187781512737274,
+                0.6390137672424316,
+                0.01679730787873268,
+                -0.6169390678405762
+              ]
+            ],
+            [
+              [
+                -0.8104126453399658,
+                0.2599668800830841,
+                0.4951627254486084,
+                0.1359727382659912,
+                0.1687408983707428
+              ]
+            ]
+          ]
+        ],
+        "already_computed_components": 0,
+        "actual_paired_optimizer_updates": 39
+      }
+    },
+    "pid": 581269,
+    "epoch": 1793667131.6790981
+  },
+  "old_owner_process": {
+    "cmdline": "/opt/qawm-contact/envs/train/bin/python\u0000/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/fixed10_qat_owner_v56.py\u0000",
+    "state": "S",
+    "start_ticks": "5084064189"
+  },
+  "GPU_worker": {
+    "cmdline": "/opt/qawm-contact/envs/train/bin/python\u0000-u\u0000/opt/qawm-contact/round11/canonical-runtime-v44-multi-model/run_canonical_backend.py\u0000/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/source-chain-contract-v56/train_task_qat.py\u0000--model-source\u0000/opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference/source\u0000--model-source-sha\u00007bd396b268362556aa4ee292730128de95715b1e2e9a8f60cf77ca8e1cc56021\u0000--framework-source\u0000/opt/qawm-contact/source-v4-kernel5\u0000--runtime\u0000/opt/qawm-contact/round11/integrated-release-v7-margin2\u0000--runtime-sha\u0000794f46c9485326fcd61e96a3075dbafc6ddafd028435dbef9316431001393624\u0000--teacher\u0000/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/exports/M0/H10/checkpoint.pt\u0000--teacher-sha\u00005333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082\u0000--teacher-training-source\u0000/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/entry\u0000--teacher-training-source-sha\u000030bbd2311f4bbc3504435ac7707f68c5198ee948de11b02460b90a22e6d2a6b7\u0000--campaign\u0000/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/campaign\u0000--score-source\u0000/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/source-chain-contract-v56/planning_score.py\u0000--score-sha\u00007ca0756a0988d3c4cc121d81f03652bb2e48b87e3eed57404ca9aab50bdd2a46\u0000--seed\u00000\u0000--device\u0000cuda\u0000--gpu\u00001\u0000--max-seconds\u00006900\u0000--microbatch\u00004\u0000--recipes\u0000ordinary,contact\u0000--calibration-windows-per-H\u00004\u0000--dataset\u0000/opt/qawm-contact/round11/full-task-fixed10-matched-v1/dataset/manifest.json\u0000--dataset-sha\u0000709d58e5bc6ff041223facf1d8eeebd34ece815b47a8aa676f0f86044893e7e3\u0000--labels\u0000/opt/qawm-contact/round11/full-task-fixed10-matched-v1/labels/manifest.json\u0000--labels-sha\u0000aede0f7f2876c3b4dc3cb0deeaacc4ed3a31745b9dd0f5f96dbc2f2b33f54582\u0000--quality\u0000/opt/qawm-contact/round11/full-task-fixed10-matched-v1/dataset/transition-quality-mask.json\u0000--quality-sha\u000001cfcbe5aa92261adc211cf8142b1142a793d91acab75fcd94c6fe01057510ee\u0000--events\u0000/opt/qawm-contact/round11/full-task-fixed10-matched-v1/events/manifest.json\u0000--events-sha\u0000b9e695bb0dc5e8b5b7552fd31178a89c544cb87649acc2743fbf59f1032a7e53\u0000--stage\u0000fit\u0000--output\u0000/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/fit\u0000--initialization\u0000/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/calibration/calibrated-initialization.pt\u0000--resume\u0000/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/fit/paired-resume.pt\u0000",
+    "state": "R",
+    "start_ticks": "5086197534"
+  },
+  "GPU_worker_interrupted": false,
+  "pid": 610240,
+  "epoch": 1793667133.7041514
+}

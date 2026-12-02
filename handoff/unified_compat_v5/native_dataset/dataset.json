@@ -1,0 +1,39 @@
+{
+  "schema": "qawm-native-rgb-episodes-v1",
+  "data_origin": "synthetic",
+  "information_condition": "public_rgb_robot_calibrated_geometry",
+  "truth_and_reset_pose_exported": false,
+  "full_native_condition_sha256": "be41e55b4c72d0f7e8024146c0dafca7464fa30b5c445e92d49ee317986ebe3f",
+  "episodes": [
+    {
+      "episode_id": "SYNTHETIC_stable_release",
+      "reset_group": "SYNTHETIC_stable_release",
+      "split": "train",
+      "shard": "shards/stable_release.pt",
+      "sha256": "235239b34d36be30907c00c1fcef03ab0ab7f7b089bccbdd32aa48a9789b232a",
+      "collection_policy": "synthetic_generator",
+      "annotation_source": "none",
+      "data_origin": "synthetic"
+    },
+    {
+      "episode_id": "SYNTHETIC_retained_adhesion",
+      "reset_group": "SYNTHETIC_retained_adhesion",
+      "split": "train",
+      "shard": "shards/retained_adhesion.pt",
+      "sha256": "ada053711b0bc6835ab6b3b3cdd70635b8546f4c963c5ff3251e2494358bfecb",
+      "collection_policy": "synthetic_generator",
+      "annotation_source": "none",
+      "data_origin": "synthetic"
+    },
+    {
+      "episode_id": "SYNTHETIC_off_target",
+      "reset_group": "SYNTHETIC_off_target",
+      "split": "train",
+      "shard": "shards/off_target.pt",
+      "sha256": "9978ea7b0346385262f4132249530e2ee0a80d5ede7510739b0eff8a6ed5f6cc",
+      "collection_policy": "synthetic_generator",
+      "annotation_source": "none",
+      "data_origin": "synthetic"
+    }
+  ]
+}

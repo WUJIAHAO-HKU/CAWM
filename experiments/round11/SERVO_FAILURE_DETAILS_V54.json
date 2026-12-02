@@ -1,0 +1,151 @@
+{
+  "rows": [
+    {
+      "step": 167,
+      "commanded_position_m": [
+        0.003939533845241285,
+        -1.1558007123274964e-05,
+        0.00038554896661979624
+      ],
+      "actual_pinch_position_m": [
+        0.003939489834010601,
+        -1.152989443653496e-05,
+        0.000385487568564713
+      ],
+      "commanded_aperture_m": 9.286409882054459e-05,
+      "finger_joint_positions_m": [
+        4.613425335264765e-05,
+        4.6134256990626454e-05
+      ],
+      "finger_joint_velocities_m_s": [
+        1.3096409020363353e-05,
+        1.309664366999641e-05
+      ],
+      "arm_joint_positions_rad": [
+        0.3713633120059967,
+        -0.5468718409538269,
+        -0.45228147506713867,
+        -2.94624662399292,
+        -0.34893524646759033,
+        2.414517879486084,
+        1.0003483295440674
+      ],
+      "arm_reference_velocity_rad_s": [
+        -0.022552425050914593,
+        -0.027060559901204147,
+        -0.00046545710246093103,
+        -0.01734539801470092,
+        -0.01222303095181898,
+        -0.010508133834807865,
+        0.004556046514458956
+      ],
+      "arm_tracking_error_m": 8.06041732795619e-08,
+      "arm_servo_model": "ideal-reference",
+      "post_reset_arm_state_write": true
+    },
+    {
+      "step": 168,
+      "commanded_position_m": [
+        0.0039390729754968865,
+        -1.2650055559678224e-05,
+        0.0003820840881202873
+      ],
+      "actual_pinch_position_m": [
+        0.003939034417271614,
+        -1.2680037798418198e-05,
+        0.0003820886486209929
+      ],
+      "commanded_aperture_m": 0.0001000968458984865,
+      "finger_joint_positions_m": [
+        4.924051609123126e-05,
+        4.924052700516768e-05
+      ],
+      "finger_joint_velocities_m_s": [
+        3.5523815313354135e-05,
+        3.5524026316124946e-05
+      ],
+      "arm_joint_positions_rad": [
+        0.3713483512401581,
+        -0.5461700558662415,
+        -0.45280730724334717,
+        -2.946570634841919,
+        -0.3493356704711914,
+        2.415538787841797,
+        0.9994761943817139
+      ],
+      "arm_reference_velocity_rad_s": [
+        -0.0001755459374197521,
+        0.007023409275963565,
+        -0.005225144868481468,
+        -0.003461244674340946,
+        -0.004038017612384426,
+        0.010564671527735214,
+        -0.008830774675505637
+      ],
+      "arm_tracking_error_m": 4.9055779911259576e-08,
+      "arm_servo_model": "ideal-reference",
+      "post_reset_arm_state_write": true
+    },
+    {
+      "step": 169,
+      "commanded_position_m": [
+        0.0039363189202352815,
+        -1.0933921309514238e-05,
+        0.0003792014415000143
+      ],
+      "actual_pinch_position_m": [
+        0.0012914997059851885,
+        -0.010969680733978748,
+        0.006035865284502506
+      ],
+      "commanded_aperture_m": 9.872863930807221e-05,
+      "finger_joint_positions_m": [
+        5.096192398923449e-05,
+        0.0004999999655410647
+      ],
+      "finger_joint_velocities_m_s": [
+        -6.0398564528441057e-05,
+        -0.3117038607597351
+      ],
+      "arm_joint_positions_rad": [
+        -4.738358497619629,
+        -0.5281640291213989,
+        -2.624427080154419,
+        -1.7871261835098267,
+        -2.475520610809326,
+        1.6541565656661987,
+        -5.042365074157715
+      ],
+      "arm_reference_velocity_rad_s": [
+        -0.00027218589545574545,
+        -0.0008050435722717353,
+        0.0017631140804663656,
+        -0.008526234411299072,
+        -0.002078547650030682,
+        0.007095636823706285,
+        0.0031853554383509675
+      ],
+      "arm_tracking_error_m": 0.012612971347505166,
+      "arm_servo_model": "ideal-reference",
+      "post_reset_arm_state_write": true
+    }
+  ],
+  "files": [
+    "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-release-pruning-v42-development-H10/FIRST_EXECUTOR_AGREEMENT.json",
+    "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-release-pruning-v42-development-H10/ASSIGNED-2026112101.json",
+    "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-release-pruning-v42-development-H10/seed2026112101",
+    "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-release-pruning-v42-development-H10/training-receipt.json",
+    "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-release-pruning-v42-development-H10/native-2026112101.log",
+    "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-release-pruning-v42-development-H10/checkpoint.pt",
+    "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-release-pruning-v42-development-H10/export-source.json",
+    "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-release-pruning-v42-development-H10/plan.json"
+  ],
+  "QAT_followup": {
+    "phase": "waiting_registered_float_and_ablation_comparison",
+    "completed_float_jobs": [],
+    "main_success_rate_requirement_not_waived": true,
+    "formal_QAT_SR": null,
+    "pid": 41074,
+    "epoch": 1793642031.904027
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "qawm-task2-development-execution-authorization-v1",
+  "scope": "task2_nonrealtime_simulation_development_execution",
+  "decision": "allow_attempt",
+  "formal_qualification": false,
+  "precision_2um_required_for_execution": false,
+  "checkpoint_sha256": "40b0d1d61a09269d9e4c56bea1cf6e97d47b2151fb57adb48bcd0959fdeeb239",
+  "protocol_sha256": "c319cc662b513dc7c7476e4ba85315d3ec6a398c16e0e9262e0354090e6ab9c6",
+  "training_receipt_sha256": "8e8a5801909c8df5864050fdf89b92d52472bbc203f59cc25125eaea6c78b119",
+  "full_budget": {
+    "horizon": 10,
+    "candidates": 128,
+    "iterations": 2,
+    "decisions": 300,
+    "stable_tail_controls": 10
+  }
+}

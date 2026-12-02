@@ -1,0 +1,29 @@
+{
+  "schema": "qawm-rgb-cuboid-fit-v1",
+  "source_dataset_manifest_sha256": "7437686ee9e578427917dcf42974ddb8b6a447f30281a4c754476e4d2bd723e2",
+  "fitter_sha256": "840bacad43fabd1f5cd76c6f5dbd3df0ecffc802e946fdca0b5ff55a456d81f9",
+  "robot_cad_sha256": "a499c5d85762693bcf77d85e0d2e649eab7194e63b84bd7997f89e73885d7624",
+  "robot_kinematics_sha256": "5a9cb15095e624685ce3982f4c953943225162066dce1c94010ea6784f104a97",
+  "known_edge_m": 5e-05,
+  "ground_truth_used": false,
+  "future_frames_used": false,
+  "position_semantics": "rgb_fitted_physical_center",
+  "measurement_semantics": "current-frame algorithmic RGB/CAD sensor; COM original from projected centre; q is estimate, not supervision",
+  "online_full_loop_latency_validated": false,
+  "orientation_qualified": false,
+  "episodes": [
+    {
+      "episode_id": "202610602",
+      "split": "train",
+      "shard": "episode-202610602-labels.pt",
+      "sha256": "f5e0da4b596d760c5e517bbf849b8276008b9b05b3a7f286d23e7a0ce97123b5",
+      "source_shard_sha256": "36c9264c2fcc8edebd3742adbaca07d7f1f97e3035ea93f456cced9549880cec",
+      "measurement_cache": "episode-202610602-sensor.json",
+      "measurement_cache_sha256": "ba69fd4ab4b0f943d17e59fadfba638da38373acfdc30cfed73b48a15da82472",
+      "report": "episode-202610602-fit-report.json",
+      "report_sha256": "c6c8baf1901cc7cf1839fa2675ad2f735522d2c247fa41ae2417910db87dc343",
+      "accepted": 0,
+      "frames": 20
+    }
+  ]
+}

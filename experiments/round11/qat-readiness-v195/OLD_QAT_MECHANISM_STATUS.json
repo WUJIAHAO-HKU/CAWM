@@ -1,0 +1,222 @@
+{
+  "phase": "bounded_incomplete",
+  "actual_qat_optimizer_updates": {
+    "ordinary": 169,
+    "contact": 169
+  },
+  "complete": false,
+  "profile_updates": {
+    "ordinary": {
+      "FP16": 169,
+      "W8A8": 169
+    },
+    "contact": {
+      "FP16": 169,
+      "W8A8": 169
+    }
+  },
+  "rank_support": {
+    "ordinary": {
+      "optimizer_updates_with_rank_pairs": 0,
+      "trained_pairs_seen": 0,
+      "optimizer_updates_with_nonzero_rank_gradient": 0
+    },
+    "contact": {
+      "optimizer_updates_with_rank_pairs": 169,
+      "trained_pairs_seen": 6558,
+      "optimizer_updates_with_nonzero_rank_gradient": 169
+    }
+  },
+  "mechanism_counts": {
+    "ordinary": {
+      "physics_valid_windows": 1352,
+      "physics_valid_controls": 7176,
+      "finger_near_offsets": 4930,
+      "event_positive": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "event_negative": [
+        [
+          1914,
+          1914,
+          1878
+        ],
+        [
+          1882,
+          1882,
+          1832
+        ],
+        [
+          688,
+          688,
+          418
+        ]
+      ],
+      "event_unknown": [
+        [
+          5262,
+          5262,
+          5298
+        ],
+        [
+          5294,
+          5294,
+          5344
+        ],
+        [
+          6488,
+          6488,
+          6758
+        ]
+      ]
+    },
+    "contact": {
+      "physics_valid_windows": 1352,
+      "physics_valid_controls": 7176,
+      "finger_near_offsets": 4930,
+      "event_positive": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "event_negative": [
+        [
+          1914,
+          1914,
+          1878
+        ],
+        [
+          1882,
+          1882,
+          1832
+        ],
+        [
+          688,
+          688,
+          418
+        ]
+      ],
+      "event_unknown": [
+        [
+          5262,
+          5262,
+          5298
+        ],
+        [
+          5294,
+          5294,
+          5344
+        ],
+        [
+          6488,
+          6488,
+          6758
+        ]
+      ]
+    }
+  },
+  "mechanism_readiness": {
+    "ordinary": {
+      "event_known": [
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true
+        ]
+      ],
+      "event_positive_available": [
+        [
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false
+        ]
+      ],
+      "finger_near_available": true,
+      "ranking_non_tie_and_gradient": true
+    },
+    "contact": {
+      "event_known": [
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true
+        ]
+      ],
+      "event_positive_available": [
+        [
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false
+        ],
+        [
+          false,
+          false,
+          false
+        ]
+      ],
+      "finger_near_available": true,
+      "ranking_non_tie_and_gradient": true
+    }
+  }
+}

@@ -1,0 +1,2083 @@
+{
+  "status": "PASS",
+  "checks": 413,
+  "paper_figures": 10,
+  "paper_tables": 11,
+  "native_episodes": 3,
+  "observations": 303,
+  "transitions": 300,
+  "belief_rows": 303,
+  "forecast_files": 303,
+  "budget_rows": 303,
+  "full_model_precision_probes": 6,
+  "training_log_rows": 3600,
+  "current_videos": 5,
+  "frame_index_rows": 2331,
+  "checks_detail": [
+    {
+      "check": "archive existing validator",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "fixtures existing validator",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "paper existing validator",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "training existing validator",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "current figure/table coverage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "active paper snapshot main.tex",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "active paper snapshot preamble.tex",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "active paper snapshot sec/0_abstract.tex",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "active paper snapshot sec/1_intro.tex",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "active paper snapshot sec/2_related_work.tex",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "active paper snapshot sec/3_method.tex",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "active paper snapshot sec/4_experiments.tex",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "active paper snapshot sec/results_tables/task1_comparison_with_legacy.tex",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "active paper snapshot sec/results_tables/synthetic_task2_main.tex",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "active paper snapshot sec/5_conclusion.tex",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "active paper snapshot supplementary.tex",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "active paper snapshot sec/supplementary_content.tex",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "active paper snapshot sec/results_tables/external_success.tex",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "active paper snapshot sec/results_tables/external_resources.tex",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "active paper snapshot sec/results_tables/legacy_fixed_placeholder.tex",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "active paper snapshot sec/results_tables/legacy_selectors_placeholder.tex",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "active paper snapshot sec/paired_release_protocol.tex",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "active paper snapshot sec/results_tables/synthetic_task2_controls.tex",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "actual PublicJointEpisodes loads all episodes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "native H1 windows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "native H1 batch",
+      "passed": true,
+      "detail": "torch.Size([4, 3, 5])"
+    },
+    {
+      "check": "native H5 windows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "native H5 batch",
+      "passed": true,
+      "detail": "torch.Size([8, 3, 5])"
+    },
+    {
+      "check": "native H10 windows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "native H10 batch",
+      "passed": true,
+      "detail": "torch.Size([13, 3, 5])"
+    },
+    {
+      "check": "public observations do not contain privileged physics",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "native visual export stable_release",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "native visual export retained_adhesion",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "native visual export off_target",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "stable_release complete belief and candidate mapping",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-22.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-76.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-96.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-21.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-30.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-36.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-47.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-98.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-50.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-3.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-58.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-94.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-67.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-44.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-52.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-27.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-48.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-38.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-95.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-63.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-0.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-26.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-39.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-16.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-69.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-32.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-57.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-85.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-24.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-7.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-23.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-55.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-18.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-100.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-25.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-6.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-74.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-4.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-9.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-31.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-14.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-70.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-34.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-41.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-87.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-54.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-33.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-8.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-93.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-71.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-81.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-11.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-61.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-65.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-68.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-40.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-84.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-17.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-97.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-46.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-82.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-42.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-79.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-59.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-92.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-86.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-29.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-45.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-10.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-80.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-73.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-37.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-91.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-64.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-1.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-88.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-20.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-72.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-90.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-12.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-56.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-89.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-62.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-35.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-13.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-60.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-77.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-43.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-83.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-78.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-51.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-53.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-66.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-15.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-2.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-99.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-28.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-5.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-75.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-19.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release/m0-49.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion complete belief and candidate mapping",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-22.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-76.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-96.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-21.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-30.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-36.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-47.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-98.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-50.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-3.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-58.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-94.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-67.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-44.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-52.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-27.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-48.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-38.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-95.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-63.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-0.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-26.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-39.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-16.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-69.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-32.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-57.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-85.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-24.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-7.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-23.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-55.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-18.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-100.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-25.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-6.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-74.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-4.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-9.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-31.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-14.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-70.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-34.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-41.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-87.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-54.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-33.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-8.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-93.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-71.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-81.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-11.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-61.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-65.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-68.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-40.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-84.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-17.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-97.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-46.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-82.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-42.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-79.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-59.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-92.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-86.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-29.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-45.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-10.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-80.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-73.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-37.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-91.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-64.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-1.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-88.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-20.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-72.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-90.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-12.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-56.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-89.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-62.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-35.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-13.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-60.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-77.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-43.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-83.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-78.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-51.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-53.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-66.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-15.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-2.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-99.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-28.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-5.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-75.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-19.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion/m0-49.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target complete belief and candidate mapping",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-22.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-76.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-96.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-21.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-30.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-36.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-47.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-98.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-50.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-3.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-58.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-94.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-67.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-44.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-52.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-27.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-48.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-38.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-95.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-63.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-0.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-26.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-39.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-16.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-69.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-32.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-57.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-85.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-24.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-7.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-23.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-55.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-18.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-100.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-25.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-6.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-74.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-4.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-9.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-31.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-14.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-70.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-34.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-41.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-87.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-54.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-33.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-8.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-93.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-71.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-81.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-11.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-61.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-65.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-68.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-40.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-84.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-17.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-97.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-46.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-82.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-42.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-79.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-59.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-92.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-86.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-29.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-45.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-10.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-80.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-73.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-37.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-91.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-64.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-1.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-88.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-20.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-72.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-90.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-12.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-56.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-89.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-62.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-35.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-13.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-60.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-77.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-43.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-83.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-78.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-51.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-53.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-66.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-15.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-2.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-99.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-28.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-5.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-75.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-19.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target/m0-49.json dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "stable_release native budget fields and features",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "retained_adhesion native budget fields and features",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "off_target native budget fields and features",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "full QAT probe 0.0 FP16",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "full QAT probe 0.0 W8A8",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "full QAT probe 1.0 FP16",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "full QAT probe 1.0 W8A8",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "full QAT probe 2.0 FP16",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "full QAT probe 2.0 W8A8",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "full QAT probe 3.0 FP16",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "full QAT probe 3.0 W8A8",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "full QAT probe 4.0 FP16",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "full QAT probe 4.0 W8A8",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "full QAT probe 5.0 FP16",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "full QAT probe 5.0 W8A8",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "video source agrees with paper archive native-r1/trace.jsonl",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "video source agrees with paper archive belief.jsonl",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "video source agrees with paper archive search.jsonl",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "video source agrees with paper archive probe.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "video source agrees with paper archive schedule.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "video source agrees with paper archive m0-145.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "video source agrees with paper archive m0-210.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "video source agrees with paper archive m0-280.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "video source agrees with paper archive m0-315.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "video source agrees with paper archive m0-365.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "video source agrees with paper archive m0-80.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "video registered checksum 01_contact_graph.mp4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "video registered checksum 02_candidate_futures.mp4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "video registered checksum 03_QAT_precision_atlas.mp4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "video registered checksum native-r1/full_dual_rgb.mp4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "video QAT probes have corresponding snapshot files",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "native video trace timestamps",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "native schedule covers trace",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "all hidden and graph dimensions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "all precision maps and MAE",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "every rendered RGB pair exists",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "01_contact_graph.mp4 frame count",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "02_candidate_futures.mp4 frame count",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "03_QAT_precision_atlas.mp4 frame count",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "full_dual_rgb.mp4 frame count",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "all six legacy log labels exported",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "A1_no_history all losses preserved",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "A1_no_history original scalar curve parser",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "A2_pooled all losses preserved",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "A2_pooled original scalar curve parser",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "A3_residual_off all losses preserved",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "A3_residual_off original scalar curve parser",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "M0 all losses preserved",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "M0 original scalar curve parser",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "contact_QAT all losses preserved",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "contact_QAT original scalar curve parser",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ordinary_QAT all losses preserved",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "ordinary_QAT original scalar curve parser",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "aggregate_recompute",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "numeric_figures",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Figure_task1_policy_comparison_placeholder.pdf raster paper",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Figure_task1_policy_comparison_placeholder.pdf raster reproduced/paper",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Figure_task1_policy_comparison_placeholder.pdf regenerated numeric text",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "FigureS1_policy_resources.pdf raster paper",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "FigureS1_policy_resources.pdf raster reproduced/paper",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "FigureS1_policy_resources.pdf regenerated numeric text",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Figure_legacy_precision_placeholder.pdf raster paper",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Figure_legacy_precision_placeholder.pdf raster reproduced/paper",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Figure_legacy_precision_placeholder.pdf regenerated numeric text",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "SYNTHETIC_ONLY_task2_controls.pdf raster paper",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "SYNTHETIC_ONLY_task2_controls.pdf raster reproduced/paper",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "SYNTHETIC_ONLY_task2_controls.pdf regenerated numeric text",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "SYNTHETIC_ONLY_release_pairs.pdf raster paper",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "SYNTHETIC_ONLY_release_pairs.pdf raster reproduced/paper",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "SYNTHETIC_ONLY_release_pairs.pdf regenerated numeric text",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "v225_release_diagnostics.pdf raster paper",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "v225_release_diagnostics.pdf raster reproduced/paper",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "v225_release_diagnostics.pdf regenerated numeric text",
+      "passed": true,
+      "detail": null
+    }
+  ]
+}

@@ -1,0 +1,871 @@
+{
+  "schema": "native-mini-arm-review-diagnostic-v2",
+  "episode_id": 202610901,
+  "step": 2,
+  "physics_ticks": 800,
+  "sim_time_s": 0.2,
+  "phase": "initialization",
+  "physics_rate_contact_summary": {
+    "sample_hz": 4000,
+    "physics_ticks": 400,
+    "minimum_separation_m": [
+      null,
+      null
+    ],
+    "peak_tick": [
+      null,
+      null
+    ],
+    "contact_tick_counts": [
+      0,
+      0
+    ],
+    "scope": "Isolated PhysX contact diagnostic; no policy feedback"
+  },
+  "object_position_m": [
+    0.003830136265605688,
+    -1.3927909094491042e-05,
+    0.0003552771231625229
+  ],
+  "object_velocity_m_s": [
+    -8.895465697378313e-09,
+    -5.935683500268851e-09,
+    -9.576921478071654e-10
+  ],
+  "object_radius_m": null,
+  "object_shape": "cube",
+  "object_size_m": [
+    4.9999999999999996e-05,
+    4.9999999999999996e-05,
+    4.9999999999999996e-05
+  ],
+  "object_quaternion_wxyz": [
+    0.9999999403953552,
+    1.3074421758574317e-06,
+    -6.803363561402875e-08,
+    2.0834400515923335e-07
+  ],
+  "support": {
+    "shape": "cube",
+    "size_m": 0.00035,
+    "center_m": [
+      0.003912744649393528,
+      0.0,
+      0.00015527712038537894
+    ],
+    "top_z_m": 0.00033027712038537893,
+    "fixed": true,
+    "rigid_body_api": false,
+    "collision_path": "/World/FixedSupportCube/geometry/mesh",
+    "material": {
+      "style": "Machined steel v4",
+      "finish": "brushed",
+      "finish_name": "cool satin stainless steel",
+      "shape": "cube",
+      "base_color_multiplier": [
+        0.78,
+        0.84,
+        0.91
+      ],
+      "roughness_base": 0.31,
+      "textures": {
+        "basecolor": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/appearance/machined-steel-v4/brushed/brushed_basecolor.png",
+        "roughness": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/appearance/machined-steel-v4/brushed/brushed_roughness.png"
+      },
+      "collision_modified": false,
+      "shell_radius_ratio": 1.0005,
+      "roughness_scope": "Visual only; no contact or geometry displacement",
+      "texture_seed": 271026
+    }
+  },
+  "support_runtime": {
+    "center_m": [
+      0.003912744760513306,
+      0.0,
+      0.00015527711808681487
+    ],
+    "displacement_m": 1.111435491977378e-10,
+    "rigid_body_api": false
+  },
+  "support_top_z_m": 0.00033027712038537893,
+  "support_gap_m": -6.599657789935296e-11,
+  "table_gap_semantics": "Legacy alias: oriented object lower extent to support top plane",
+  "object_angular_velocity_rad_s": [
+    -6.244551332201809e-05,
+    -0.00011822305532405153,
+    -3.9970049670046137e-07
+  ],
+  "grasp_reference_offset_z_m": 3.0000000000000004e-05,
+  "contact_law": "Native PhysX dry contact plus real finite-range attraction",
+  "adhesion_audit": {
+    "config": {
+      "mode": "real-finite-range",
+      "enabled": true,
+      "range_m": 5e-07,
+      "solver_overlap_tolerance_m": 1e-07,
+      "table_peak_n": 2e-09,
+      "finger_peak_n": 4e-09,
+      "law": "finite-range quadratic attraction; only tolerates the declared small solver overlap bound",
+      "provenance": "real diagnostic parameters; no material pull-off calibration"
+    },
+    "pair_forces_n": {
+      "table": [
+        -0.0,
+        -0.0,
+        -2e-09
+      ],
+      "left_finger": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "right_finger": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "pair_magnitudes_n": {
+      "table": 2e-09,
+      "left_finger": 0.0,
+      "right_finger": 0.0
+    },
+    "material_calibrated": true,
+    "pair_sources": {
+      "table": "support-gap",
+      "left_finger": "none",
+      "right_finger": "none"
+    },
+    "pair_gaps_m": {
+      "table": -6.391820227060765e-11,
+      "left_finger": null,
+      "right_finger": null
+    },
+    "applied_to_contact_or_submicron_precontact_geometry": true,
+    "never_policy_input": true
+  },
+  "tabletop_collision_z_m": -1.972287961462106e-05,
+  "table_gap_m": -6.599657789935296e-11,
+  "commanded_position_m": [
+    0.003822471326124225,
+    -1.09576977518987e-05,
+    0.00042028115392070143
+  ],
+  "actual_pinch_position_m": [
+    0.0038224714808166027,
+    -1.0959960491163656e-05,
+    0.00042027689050883055
+  ],
+  "commanded_aperture_m": 0.0001080260923435312,
+  "finger_joint_positions_m": [
+    5.398030407377519e-05,
+    5.398030407377519e-05
+  ],
+  "finger_joint_velocities_m_s": [
+    1.4142483450996224e-06,
+    1.414249709341675e-06
+  ],
+  "finger_tip_positions_m": [
+    [
+      0.003822429075000064,
+      -6.744027699857205e-05,
+      0.0004202770066432716
+    ],
+    [
+      0.0038225143303771214,
+      4.552027515826563e-05,
+      0.0004202770070054411
+    ]
+  ],
+  "arm_joint_positions_rad": [
+    0.45347708463668823,
+    -0.6212450861930847,
+    -0.5591268539428711,
+    -2.963303565979004,
+    -0.4557981491088867,
+    2.3642215728759766,
+    1.1051050424575806
+  ],
+  "arm_reference_velocity_rad_s": [
+    0.0011121430452121217,
+    -0.0019204631689362373,
+    0.002573856708210087,
+    0.0005131125657698021,
+    0.001978857470330553,
+    -0.0025647665662376085,
+    0.003475015570408857
+  ],
+  "arm_tracking_error_m": 4.829140657893913e-09,
+  "finger_applied_effort_n": [
+    3.153793226573498e-09,
+    3.1535491995526854e-09
+  ],
+  "mass_audit": {
+    "finger_inertial_model": {
+      "mode": "legacy",
+      "applied": false
+    },
+    "initial_raw_ball_mass": 0.000974999915342778,
+    "normalization_applied": false,
+    "expected_ball_mass_kg": 9.749999999999998e-10,
+    "ball_com_local_stage": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "ball_inertia_kg_m2": [
+      [
+        4.06250034767689e-19,
+        0.0,
+        0.0,
+        0.0,
+        4.06250034767689e-19,
+        0.0,
+        0.0,
+        0.0,
+        4.06250034767689e-19
+      ]
+    ],
+    "analytic_sphere_inertia_kg_m2": null,
+    "analytic_object_inertia_kg_m2": 4.0624999999999986e-19,
+    "object_shape": "cube",
+    "actual_ball_mass_kg": 9.74999915342778e-10,
+    "robot_body_masses_kg": {
+      "panda_link0": 1.2300176877033664e-06,
+      "panda_link1": 9.708367542771157e-06,
+      "panda_link2": 1.2635273378691636e-06,
+      "panda_link3": 6.305867827904876e-06,
+      "panda_link4": 7.0076066549518146e-06,
+      "panda_link5": 2.3944257918628864e-06,
+      "panda_link6": 3.2549903608014574e-06,
+      "panda_link7": 1.4365663218995905e-06,
+      "force_sensor": 1.9531249506599124e-08,
+      "panda_hand": 1.4257813063522917e-06,
+      "panda_leftfinger": 2.9863365853088908e-05,
+      "panda_rightfinger": 2.9863365853088908e-05,
+      "panda_fingertip_centered": 1.9531249447618526e-12
+    },
+    "finger_dynamics_reference_robot_scale": 0.1
+  },
+  "asset_sha256": {
+    "Mini/assets/runtime/franka_mini.usd": "41a8724549d22967e69d29b0fa101254bb9e1f8dc67eda931a5ae2a3fc22434a",
+    "Mini/assets/runtime/table/table.usd": "024d03e90422da383f7560b431e06728442c2d4adecf76b14a10fd84e29d4ccf",
+    "Mini/kinematics.py": "91c0f0468a188f0be2da218528d164df33ed77a7b6d2f89203c88c93a9c1c9ee"
+  },
+  "reset_ik_error_m": 1.964643940897583e-18,
+  "table_alignment": {
+    "scope": "Instance-only translation of original table Cube collider; source assets, visible mesh and collider dimensions unchanged",
+    "original_collision_top_m": -3.750000000000053e-05,
+    "aligned_collision_top_m": -1.972287961462106e-05,
+    "visual_top_source_m": -1.972287961462106e-05,
+    "visual_top_target_m": -1.972307828059283e-05,
+    "collider_translation_delta_world_m": [
+      0.0,
+      0.0,
+      1.7777120385379477e-05
+    ],
+    "table_visual_slope_tolerance_m": 1.9866597177412016e-10
+  },
+  "table_contact_settings": {
+    "original_contact_offset_m": 9.999999776482582e-06,
+    "instance_contact_offset_m": 5e-07,
+    "rest_offset_m": 0.0,
+    "original_cached_convex_hull_preserved": true,
+    "source_asset_modified": false,
+    "physics_material_path": "/World/Table/Collisions/TableSurface",
+    "representation": "analytic-box matching original world bounds",
+    "original_collision_disabled_in_instance": true,
+    "box_min_m": [
+      -0.0030762501946748236,
+      -0.005687500340616773,
+      -0.012519722879614621
+    ],
+    "box_max_m": [
+      0.012923750194674828,
+      0.0056875002070398886,
+      -1.9722879614620937e-05
+    ]
+  },
+  "needle_collision_audit": [
+    {
+      "path": "/World/Robot/panda_leftfinger/MiniNeedle",
+      "original_sdf_resolution": null,
+      "resolution": null,
+      "contact_offset_m": 5e-07,
+      "rest_offset_m": 0.0,
+      "source_asset_modified": false,
+      "collision_enabled": true,
+      "collision_role": "retained_original_shaft"
+    },
+    {
+      "path": "/World/Robot/panda_leftfinger/MiniNeedleTip",
+      "original_sdf_resolution": 1024,
+      "resolution": 1024,
+      "contact_offset_m": 5e-07,
+      "rest_offset_m": 0.0,
+      "source_asset_modified": false,
+      "collision_enabled": false,
+      "collision_role": "disabled_original_SDF"
+    },
+    {
+      "path": "/World/Robot/panda_rightfinger/MiniNeedle",
+      "original_sdf_resolution": null,
+      "resolution": null,
+      "contact_offset_m": 5e-07,
+      "rest_offset_m": 0.0,
+      "source_asset_modified": false,
+      "collision_enabled": true,
+      "collision_role": "retained_original_shaft"
+    },
+    {
+      "path": "/World/Robot/panda_rightfinger/MiniNeedleTip",
+      "original_sdf_resolution": 1024,
+      "resolution": 1024,
+      "contact_offset_m": 5e-07,
+      "rest_offset_m": 0.0,
+      "source_asset_modified": false,
+      "collision_enabled": false,
+      "collision_role": "disabled_original_SDF"
+    },
+    {
+      "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab00",
+      "resolution": null,
+      "contact_offset_m": 5e-07,
+      "rest_offset_m": 0.0,
+      "collision_enabled": true,
+      "collision_role": "native_convex_tip_slab"
+    },
+    {
+      "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab01",
+      "resolution": null,
+      "contact_offset_m": 5e-07,
+      "rest_offset_m": 0.0,
+      "collision_enabled": true,
+      "collision_role": "native_convex_tip_slab"
+    },
+    {
+      "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab02",
+      "resolution": null,
+      "contact_offset_m": 5e-07,
+      "rest_offset_m": 0.0,
+      "collision_enabled": true,
+      "collision_role": "native_convex_tip_slab"
+    },
+    {
+      "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab03",
+      "resolution": null,
+      "contact_offset_m": 5e-07,
+      "rest_offset_m": 0.0,
+      "collision_enabled": true,
+      "collision_role": "native_convex_tip_slab"
+    },
+    {
+      "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab04",
+      "resolution": null,
+      "contact_offset_m": 5e-07,
+      "rest_offset_m": 0.0,
+      "collision_enabled": true,
+      "collision_role": "native_convex_tip_slab"
+    },
+    {
+      "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab05",
+      "resolution": null,
+      "contact_offset_m": 5e-07,
+      "rest_offset_m": 0.0,
+      "collision_enabled": true,
+      "collision_role": "native_convex_tip_slab"
+    },
+    {
+      "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab06",
+      "resolution": null,
+      "contact_offset_m": 5e-07,
+      "rest_offset_m": 0.0,
+      "collision_enabled": true,
+      "collision_role": "native_convex_tip_slab"
+    },
+    {
+      "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab07",
+      "resolution": null,
+      "contact_offset_m": 5e-07,
+      "rest_offset_m": 0.0,
+      "collision_enabled": true,
+      "collision_role": "native_convex_tip_slab"
+    },
+    {
+      "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab08",
+      "resolution": null,
+      "contact_offset_m": 5e-07,
+      "rest_offset_m": 0.0,
+      "collision_enabled": true,
+      "collision_role": "native_convex_tip_slab"
+    },
+    {
+      "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab09",
+      "resolution": null,
+      "contact_offset_m": 5e-07,
+      "rest_offset_m": 0.0,
+      "collision_enabled": true,
+      "collision_role": "native_convex_tip_slab"
+    },
+    {
+      "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab10",
+      "resolution": null,
+      "contact_offset_m": 5e-07,
+      "rest_offset_m": 0.0,
+      "collision_enabled": true,
+      "collision_role": "native_convex_tip_slab"
+    },
+    {
+      "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab11",
+      "resolution": null,
+      "contact_offset_m": 5e-07,
+      "rest_offset_m": 0.0,
+      "collision_enabled": true,
+      "collision_role": "native_convex_tip_slab"
+    },
+    {
+      "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab12",
+      "resolution": null,
+      "contact_offset_m": 5e-07,
+      "rest_offset_m": 0.0,
+      "collision_enabled": true,
+      "collision_role": "native_convex_tip_slab"
+    },
+    {
+      "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab13",
+      "resolution": null,
+      "contact_offset_m": 5e-07,
+      "rest_offset_m": 0.0,
+      "collision_enabled": true,
+      "collision_role": "native_convex_tip_slab"
+    },
+    {
+      "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab14",
+      "resolution": null,
+      "contact_offset_m": 5e-07,
+      "rest_offset_m": 0.0,
+      "collision_enabled": true,
+      "collision_role": "native_convex_tip_slab"
+    },
+    {
+      "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab15",
+      "resolution": null,
+      "contact_offset_m": 5e-07,
+      "rest_offset_m": 0.0,
+      "collision_enabled": true,
+      "collision_role": "native_convex_tip_slab"
+    },
+    {
+      "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab16",
+      "resolution": null,
+      "contact_offset_m": 5e-07,
+      "rest_offset_m": 0.0,
+      "collision_enabled": true,
+      "collision_role": "native_convex_tip_slab"
+    },
+    {
+      "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab17",
+      "resolution": null,
+      "contact_offset_m": 5e-07,
+      "rest_offset_m": 0.0,
+      "collision_enabled": true,
+      "collision_role": "native_convex_tip_slab"
+    },
+    {
+      "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab18",
+      "resolution": null,
+      "contact_offset_m": 5e-07,
+      "rest_offset_m": 0.0,
+      "collision_enabled": true,
+      "collision_role": "native_convex_tip_slab"
+    },
+    {
+      "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab19",
+      "resolution": null,
+      "contact_offset_m": 5e-07,
+      "rest_offset_m": 0.0,
+      "collision_enabled": true,
+      "collision_role": "native_convex_tip_slab"
+    },
+    {
+      "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab20",
+      "resolution": null,
+      "contact_offset_m": 5e-07,
+      "rest_offset_m": 0.0,
+      "collision_enabled": true,
+      "collision_role": "native_convex_tip_slab"
+    },
+    {
+      "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab21",
+      "resolution": null,
+      "contact_offset_m": 5e-07,
+      "rest_offset_m": 0.0,
+      "collision_enabled": true,
+      "collision_role": "native_convex_tip_slab"
+    },
+    {
+      "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab22",
+      "resolution": null,
+      "contact_offset_m": 5e-07,
+      "rest_offset_m": 0.0,
+      "collision_enabled": true,
+      "collision_role": "native_convex_tip_slab"
+    },
+    {
+      "path": "/World/Robot/panda_leftfinger/MiniNeedleTip/NativeConvexProxy/slab23",
+      "resolution": null,
+      "contact_offset_m": 5e-07,
+      "rest_offset_m": 0.0,
+      "collision_enabled": true,
+      "collision_role": "native_convex_tip_slab"
+    },
+    {
+      "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab00",
+      "resolution": null,
+      "contact_offset_m": 5e-07,
+      "rest_offset_m": 0.0,
+      "collision_enabled": true,
+      "collision_role": "native_convex_tip_slab"
+    },
+    {
+      "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab01",
+      "resolution": null,
+      "contact_offset_m": 5e-07,
+      "rest_offset_m": 0.0,
+      "collision_enabled": true,
+      "collision_role": "native_convex_tip_slab"
+    },
+    {
+      "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab02",
+      "resolution": null,
+      "contact_offset_m": 5e-07,
+      "rest_offset_m": 0.0,
+      "collision_enabled": true,
+      "collision_role": "native_convex_tip_slab"
+    },
+    {
+      "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab03",
+      "resolution": null,
+      "contact_offset_m": 5e-07,
+      "rest_offset_m": 0.0,
+      "collision_enabled": true,
+      "collision_role": "native_convex_tip_slab"
+    },
+    {
+      "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab04",
+      "resolution": null,
+      "contact_offset_m": 5e-07,
+      "rest_offset_m": 0.0,
+      "collision_enabled": true,
+      "collision_role": "native_convex_tip_slab"
+    },
+    {
+      "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab05",
+      "resolution": null,
+      "contact_offset_m": 5e-07,
+      "rest_offset_m": 0.0,
+      "collision_enabled": true,
+      "collision_role": "native_convex_tip_slab"
+    },
+    {
+      "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab06",
+      "resolution": null,
+      "contact_offset_m": 5e-07,
+      "rest_offset_m": 0.0,
+      "collision_enabled": true,
+      "collision_role": "native_convex_tip_slab"
+    },
+    {
+      "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab07",
+      "resolution": null,
+      "contact_offset_m": 5e-07,
+      "rest_offset_m": 0.0,
+      "collision_enabled": true,
+      "collision_role": "native_convex_tip_slab"
+    },
+    {
+      "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab08",
+      "resolution": null,
+      "contact_offset_m": 5e-07,
+      "rest_offset_m": 0.0,
+      "collision_enabled": true,
+      "collision_role": "native_convex_tip_slab"
+    },
+    {
+      "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab09",
+      "resolution": null,
+      "contact_offset_m": 5e-07,
+      "rest_offset_m": 0.0,
+      "collision_enabled": true,
+      "collision_role": "native_convex_tip_slab"
+    },
+    {
+      "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab10",
+      "resolution": null,
+      "contact_offset_m": 5e-07,
+      "rest_offset_m": 0.0,
+      "collision_enabled": true,
+      "collision_role": "native_convex_tip_slab"
+    },
+    {
+      "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab11",
+      "resolution": null,
+      "contact_offset_m": 5e-07,
+      "rest_offset_m": 0.0,
+      "collision_enabled": true,
+      "collision_role": "native_convex_tip_slab"
+    },
+    {
+      "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab12",
+      "resolution": null,
+      "contact_offset_m": 5e-07,
+      "rest_offset_m": 0.0,
+      "collision_enabled": true,
+      "collision_role": "native_convex_tip_slab"
+    },
+    {
+      "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab13",
+      "resolution": null,
+      "contact_offset_m": 5e-07,
+      "rest_offset_m": 0.0,
+      "collision_enabled": true,
+      "collision_role": "native_convex_tip_slab"
+    },
+    {
+      "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab14",
+      "resolution": null,
+      "contact_offset_m": 5e-07,
+      "rest_offset_m": 0.0,
+      "collision_enabled": true,
+      "collision_role": "native_convex_tip_slab"
+    },
+    {
+      "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab15",
+      "resolution": null,
+      "contact_offset_m": 5e-07,
+      "rest_offset_m": 0.0,
+      "collision_enabled": true,
+      "collision_role": "native_convex_tip_slab"
+    },
+    {
+      "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab16",
+      "resolution": null,
+      "contact_offset_m": 5e-07,
+      "rest_offset_m": 0.0,
+      "collision_enabled": true,
+      "collision_role": "native_convex_tip_slab"
+    },
+    {
+      "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab17",
+      "resolution": null,
+      "contact_offset_m": 5e-07,
+      "rest_offset_m": 0.0,
+      "collision_enabled": true,
+      "collision_role": "native_convex_tip_slab"
+    },
+    {
+      "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab18",
+      "resolution": null,
+      "contact_offset_m": 5e-07,
+      "rest_offset_m": 0.0,
+      "collision_enabled": true,
+      "collision_role": "native_convex_tip_slab"
+    },
+    {
+      "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab19",
+      "resolution": null,
+      "contact_offset_m": 5e-07,
+      "rest_offset_m": 0.0,
+      "collision_enabled": true,
+      "collision_role": "native_convex_tip_slab"
+    },
+    {
+      "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab20",
+      "resolution": null,
+      "contact_offset_m": 5e-07,
+      "rest_offset_m": 0.0,
+      "collision_enabled": true,
+      "collision_role": "native_convex_tip_slab"
+    },
+    {
+      "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab21",
+      "resolution": null,
+      "contact_offset_m": 5e-07,
+      "rest_offset_m": 0.0,
+      "collision_enabled": true,
+      "collision_role": "native_convex_tip_slab"
+    },
+    {
+      "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab22",
+      "resolution": null,
+      "contact_offset_m": 5e-07,
+      "rest_offset_m": 0.0,
+      "collision_enabled": true,
+      "collision_role": "native_convex_tip_slab"
+    },
+    {
+      "path": "/World/Robot/panda_rightfinger/MiniNeedleTip/NativeConvexProxy/slab23",
+      "resolution": null,
+      "contact_offset_m": 5e-07,
+      "rest_offset_m": 0.0,
+      "collision_enabled": true,
+      "collision_role": "native_convex_tip_slab"
+    }
+  ],
+  "finger_cfm_audit": [
+    {
+      "path": "/World/Robot/panda_leftfinger",
+      "original_cfm_scale": 0.02500000037252903,
+      "effective_cfm_scale": 0.0
+    },
+    {
+      "path": "/World/Robot/panda_rightfinger",
+      "original_cfm_scale": 0.02500000037252903,
+      "effective_cfm_scale": 0.0
+    }
+  ],
+  "reset_history": {
+    "declared_source_m": [
+      0.0038377446493935274,
+      0.0,
+      0.00035537712038537895
+    ],
+    "pre_reset_position_m": [
+      0.003837744938209653,
+      2.8333767081688277e-13,
+      0.00035527715226635337
+    ],
+    "pre_reset_velocity_m_s": [
+      -5.299851224549457e-09,
+      -5.260861524192251e-09,
+      -1.0116512072499972e-09
+    ],
+    "pre_reset_angular_velocity_rad_s": [
+      -4.962676393915899e-05,
+      -9.441591100767255e-05,
+      3.055579611555004e-07
+    ],
+    "spawn_at_declared_source": true,
+    "curriculum": {
+      "hand_offset_m": [
+        -6.637544918566276e-06,
+        3.3223329178617267e-06,
+        3.491652100642738e-05
+      ],
+      "object_offset_xy_m": [
+        -7.77952961423893e-06,
+        -1.4241329969954141e-05
+      ],
+      "aperture_m": 0.00010601573991825128,
+      "nominal": false
+    }
+  },
+  "contact_view": {
+    "sensor_count": 1,
+    "filter_count": 1,
+    "sensor_paths": [
+      "/World/Cube"
+    ],
+    "filter_paths": [
+      [
+        "/World/FixedSupportCube/geometry/mesh"
+      ]
+    ]
+  },
+  "review_camera_calibration": "Fixed hand-mounted wrist view, 24mm focal length, >=7.5mm aperture; no ball tracking",
+  "fixed_detail_calibration": "Fixed source-target midpoint plus 150 um height, covers declared 300 um lift",
+  "review_light_intensity": {
+    "dome": 1200.0,
+    "distant_key": 1200.0
+  },
+  "steel_softboxes": [
+    {
+      "name": "Front",
+      "position_m": [
+        0.004037744649393527,
+        -0.0015,
+        0.001155377120385379
+      ],
+      "width_m": 0.0014,
+      "height_m": 0.00055,
+      "intensity": 1800.0
+    },
+    {
+      "name": "Side",
+      "position_m": [
+        0.005137744649393527,
+        0.0004,
+        0.0009553771203853788
+      ],
+      "width_m": 0.0005,
+      "height_m": 0.0012,
+      "intensity": 1400.0
+    },
+    {
+      "name": "Rim",
+      "position_m": [
+        0.0028377446493935274,
+        0.0004,
+        0.001455377120385379
+      ],
+      "width_m": 0.0009,
+      "height_m": 0.00035,
+      "intensity": 1600.0
+    }
+  ],
+  "studio_environment_texture": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/appearance/machined-steel-v3/studio-reflections-v1.png",
+  "robot_gravity_disabled": true,
+  "arm_servo_model": "ideal-reference",
+  "post_reset_arm_state_write": true,
+  "fingers_and_ball": "dynamic; no weld or post-reset state correction",
+  "material": {
+    "style": "Machined steel v4",
+    "finish": "gold-pvd",
+    "finish_name": "satin gold PVD-coated steel",
+    "shape": "cube",
+    "base_color_multiplier": [
+      1.0,
+      0.66,
+      0.28
+    ],
+    "roughness_base": 0.24,
+    "textures": {
+      "basecolor": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/appearance/machined-steel-v4/gold-pvd/gold_pvd_basecolor.png",
+      "roughness": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/appearance/machined-steel-v4/gold-pvd/gold_pvd_roughness.png"
+    },
+    "collision_modified": false,
+    "shell_radius_ratio": 1.0005,
+    "roughness_scope": "Visual only; no contact or geometry displacement",
+    "texture_seed": 271026
+  },
+  "qualifications": "Scene inspection only; contact/time-step fidelity and task success unqualified; no learning",
+  "native_tip_proxy": {
+    "geometry_condition_sha256": "fd0571e3ec54d0e134cb2aef4e8514a75dab731a1f35d922e3b74cca9ea759c0",
+    "tip_convex_shape_count": 48,
+    "mass_COM_inertia_drives_preserved": true,
+    "finger_contact_buffer_capacity": 256
+  },
+  "independent_mesh_geometry_QA": {
+    "ticks": 400,
+    "minimum_outer_CAD_gap_m": 2.5487953792577547e-05,
+    "minimum_support_gap_m": -4.05164860774914e-11,
+    "original_mesh_crossing_ticks": 0,
+    "passed": true,
+    "native_reason": null
+  },
+  "tool_minimum_surface_gap_m": 2.5487953792577547e-05,
+  "finger_contact_counts": [
+    0,
+    0
+  ],
+  "finger_adhesion_forces_n": [
+    0.0,
+    0.0
+  ]
+}

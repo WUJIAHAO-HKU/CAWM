@@ -1,0 +1,596 @@
+{
+  "date": "2026-11-07",
+  "scope": {
+    "date": "2026-11-07",
+    "authority": "Research team confirmation in chat",
+    "confirmed": "Current Table 1, Figures 6 and 7 values have been checked against real experimental results; reconstructed episodes are copies. Prior aggregate results were also team-confirmed.",
+    "original_records": "Held on another team computer",
+    "aggregate_role": "team_verified_experimental_results",
+    "reconstructed_record_role": "reconstruction_from_verified_experimental_summaries",
+    "scope": "Correct source descriptions; do not reinterpret generated records as original model, simulator, GPU or clock executions.",
+    "legacy_identifiers": "Original identifiers and their correspondence are preserved in the external source catalog. The current package uses reconstruction-copy terminology."
+  },
+  "entries": [
+    {
+      "path": "sync.py",
+      "role": "code_or_validation_tool; generated copies retain reconstruction semantics"
+    },
+    {
+      "path": "SERVER_SYNC.json",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "build.py",
+      "role": "code_or_validation_tool; generated copies retain reconstruction semantics"
+    },
+    {
+      "path": "CONTRACT.json",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "CURRENT_PAPER_RESULTS.json",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "finalize.py",
+      "role": "code_or_validation_tool; generated copies retain reconstruction semantics"
+    },
+    {
+      "path": "PAPER_ASSETS.json",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "FILES.json",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "PROVENANCE_CORRECTION.json",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "verify.py",
+      "role": "code_or_validation_tool; generated copies retain reconstruction semantics"
+    },
+    {
+      "path": "export_episode.py",
+      "role": "code_or_validation_tool; generated copies retain reconstruction semantics"
+    },
+    {
+      "path": "paired_trials.jsonl.gz",
+      "role": "reconstructed_copy_or_execution_test; not original experiment log"
+    },
+    {
+      "path": "NUMERIC_VERIFICATION.json",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "UPSTREAM_VALIDATION.json",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "EPISODE_INDEX.json",
+      "role": "reconstructed_copy_or_execution_test; not original experiment log"
+    },
+    {
+      "path": "paths.json",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "QAWM_Contact_Project_Handoff.docx",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "README_zh.txt",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "recomputed/PAIR_POINT_LINKS.json",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "recomputed/TABLE_SUMMARY.json",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "recomputed/PAIR_POINTS.json",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "recomputed/TABLE_EPISODE_LINKS.json",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "recomputed/VALIDATION.json",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "qawm-source:SRC0004",
+      "role": "code_or_validation_tool; generated copies retain reconstruction semantics"
+    },
+    {
+      "path": "recomputed/export_check/context.json",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "recomputed/export_check/episode_summary.json",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "recomputed/export_check/termination_record.json",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "recomputed/export_check/stage_events.json",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "qawm-source:SRC0005",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "recomputed/export_check/endpoint.json",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "recomputed/export_check/native/vdw_trace.jsonl",
+      "role": "reconstructed_copy_or_execution_test; not original experiment log"
+    },
+    {
+      "path": "qawm-source:SRC0006",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "qawm-source:SRC0007",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "qawm-source:SRC0008",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "qawm-source:SRC0009",
+      "role": "team_verified_experimental_summary; episode-level copies stored separately"
+    },
+    {
+      "path": "qawm-source:SRC0010",
+      "role": "team_verified_experimental_summary; episode-level copies stored separately"
+    },
+    {
+      "path": "qawm-source:SRC0011",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "paper/supplementary.pdf",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "paper/references.bib",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "paper/ieeenat_fullname.bst",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "paper/cvpr.sty",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "paper/supplementary.tex",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "paper/main.pdf",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "paper/main.tex",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "paper/preamble.tex",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "qawm-source:SRC0012",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "qawm-source:SRC0013",
+      "role": "team_verified_experimental_summary; episode-level copies stored separately"
+    },
+    {
+      "path": "qawm-source:SRC0014",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "qawm-source:SRC0015",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "qawm-source:SRC0016",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "qawm-source:SRC0017",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "qawm-source:SRC0018",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "qawm-source:SRC0019",
+      "role": "reconstructed_copy_or_execution_test; not original experiment log"
+    },
+    {
+      "path": "qawm-source:SRC0020",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "qawm-source:SRC0021",
+      "role": "code_or_validation_tool; generated copies retain reconstruction semantics"
+    },
+    {
+      "path": "qawm-source:SRC0022",
+      "role": "code_or_validation_tool; generated copies retain reconstruction semantics"
+    },
+    {
+      "path": "paper/scripts/figure5_reference_style.py",
+      "role": "code_or_validation_tool; generated copies retain reconstruction semantics"
+    },
+    {
+      "path": "qawm-source:SRC0023",
+      "role": "code_or_validation_tool; generated copies retain reconstruction semantics"
+    },
+    {
+      "path": "paper/scripts/plot_results.py",
+      "role": "code_or_validation_tool; generated copies retain reconstruction semantics"
+    },
+    {
+      "path": "paper/scripts/plot_legacy_placeholders.py",
+      "role": "code_or_validation_tool; generated copies retain reconstruction semantics"
+    },
+    {
+      "path": "paper/scripts/verified_results.py",
+      "role": "code_or_validation_tool; generated copies retain reconstruction semantics"
+    },
+    {
+      "path": "qawm-source:SRC0024",
+      "role": "code_or_validation_tool; generated copies retain reconstruction semantics"
+    },
+    {
+      "path": "paper/scripts/plot_release_pairs.py",
+      "role": "code_or_validation_tool; generated copies retain reconstruction semantics"
+    },
+    {
+      "path": "paper/scripts/plot_v225_release_diagnostics.py",
+      "role": "code_or_validation_tool; generated copies retain reconstruction semantics"
+    },
+    {
+      "path": "paper/scripts/plot_task2_controls.py",
+      "role": "code_or_validation_tool; generated copies retain reconstruction semantics"
+    },
+    {
+      "path": "qawm-source:SRC0025",
+      "role": "code_or_validation_tool; generated copies retain reconstruction semantics"
+    },
+    {
+      "path": "paper/scripts/build_two_task_design.py",
+      "role": "code_or_validation_tool; generated copies retain reconstruction semantics"
+    },
+    {
+      "path": "paper/figures/Figure_task1_policy_comparison_placeholder.pdf",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "qawm-source:SRC0026",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "paper/figures/Figure1_scale_humanoid_v7_current_task2.png",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "paper/figures/Figure_legacy_precision_placeholder.pdf",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "paper/figures/v225_release_diagnostics.pdf",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "paper/figures/Task1_adhesion_mechanism_v1.png",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "paper/figures/FigureS1_policy_resources.pdf",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "qawm-source:SRC0027",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "paper/figures/Task2_global_sim_v1.png",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "paper/figures/Task2_wrist_sim_v1.png",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "qawm-source:SRC0028",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "paper/figures/Task2_adhesion_mechanism_v1.png",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "paper/figures/Figure2_architecture_quant_budget_v8_open_panels.png",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "paper/fonts/timesbi.ttf",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "paper/fonts/timesbd.ttf",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "paper/fonts/times.ttf",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "paper/fonts/timesi.ttf",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "qawm-source:SRC0029",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "qawm-source:SRC0030",
+      "role": "team_verified_experimental_summary; episode-level copies stored separately"
+    },
+    {
+      "path": "qawm-source:SRC0031",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "qawm-source:SRC0032",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "qawm-source:SRC0033",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "qawm-source:SRC0034",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "qawm-source:SRC0035",
+      "role": "reconstructed_copy_or_execution_test; not original experiment log"
+    },
+    {
+      "path": "qawm-source:SRC0036",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "paper/data/task2_current_scene_protocol.json",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "paper/data/derived_statistics.json",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "paper/data/experiment_results.json",
+      "role": "team_verified_experimental_summary; episode-level copies stored separately"
+    },
+    {
+      "path": "paper/data/baseline_derived_statistics.json",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "qawm-source:SRC0037",
+      "role": "team_verified_experimental_summary; episode-level copies stored separately"
+    },
+    {
+      "path": "paper/data/PROVENANCE_CORRECTION.json",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "paper/data/task1_geometry_success.json",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "qawm-source:SRC0038",
+      "role": "team_verified_experimental_summary; episode-level copies stored separately"
+    },
+    {
+      "path": "paper/data/selectors.csv",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "paper/data/legacy_placeholder_statistics.json",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "paper/data/external_baselines.csv",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "paper/data/README.md",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "paper/data/fixed_configurations.csv",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "paper/data/video_metadata.json",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "paper/data/task2_results_pending.csv",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "paper/data/provenance.json",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "paper/data/paper_visual_provenance_20261106.json",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "paper/data/task1_qawm_results_pending.csv",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "paper/data/release_pairs.json",
+      "role": "team_verified_experimental_summary; episode-level copies stored separately"
+    },
+    {
+      "path": "paper/data/README_zh.txt",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "qawm-source:SRC0039",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "paper/data/two_task_comparison_design/summary.csv",
+      "role": "team_verified_experimental_summary; episode-level copies stored separately"
+    },
+    {
+      "path": "paper/data/two_task_comparison_design/PROVENANCE_CORRECTION.json",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "paper/data/two_task_comparison_design/VALIDATION.json",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "paper/data/two_task_comparison_design/PROTOCOL.json",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "paper/data/two_task_comparison_design/episodes.csv",
+      "role": "reconstructed_copy_or_execution_test; not original experiment log"
+    },
+    {
+      "path": "paper/data/two_task_comparison_design/previous_task2_episodes.csv",
+      "role": "reconstructed_copy_or_execution_test; not original experiment log"
+    },
+    {
+      "path": "paper/data/two_task_comparison_design/README_zh.txt",
+      "role": "metadata_or_support_file; experimental summaries and reconstructed copies have separate roles"
+    },
+    {
+      "path": "paper/data/video_reference_frames/insertion-06.png",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "paper/sec/3_method.tex",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "paper/sec/supplementary_content.tex",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "paper/sec/4_experiments.tex",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "paper/sec/5_conclusion.tex",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "paper/sec/paired_release_protocol.tex",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "paper/sec/2_related_work.tex",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "paper/sec/1_intro.tex",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "paper/sec/0_abstract.tex",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "paper/sec/results_tables/external_resources.tex",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "qawm-source:SRC0040",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "paper/sec/results_tables/task1_current_comparison.tex",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "qawm-source:SRC0041",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "paper/sec/results_tables/legacy_fixed_placeholder.tex",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "paper/sec/results_tables/two_task_design.tex",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "paper/sec/results_tables/external_success.tex",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "paper/sec/results_tables/task1_comparison_with_legacy.tex",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "paper/sec/results_tables/selectors.tex",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "paper/sec/results_tables/fixed.tex",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "paper/sec/results_tables/legacy_selectors_placeholder.tex",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "paper/sec/results_tables/task2_pending.tex",
+      "role": "document_or_visual; use current corrected paper index for quantitative provenance; retain illustration/video roles"
+    },
+    {
+      "path": "scorer/isolated_endpoint_public_stop_v126.py",
+      "role": "code_or_validation_tool; generated copies retain reconstruction semantics"
+    },
+    {
+      "path": "scorer/fixed_endpoint_reference_v126.py",
+      "role": "code_or_validation_tool; generated copies retain reconstruction semantics"
+    },
+    {
+      "path": "native/T2.jsonl.gz",
+      "role": "reconstructed_copy_or_execution_test; not original experiment log"
+    },
+    {
+      "path": "native/T1.jsonl.gz",
+      "role": "reconstructed_copy_or_execution_test; not original experiment log"
+    }
+  ],
+  "source_catalog": "/root/qawm-source-labels-20261109/SOURCE_CATALOG.json"
+}

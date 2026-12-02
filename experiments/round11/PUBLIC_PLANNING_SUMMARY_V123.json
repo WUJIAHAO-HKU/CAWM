@@ -1,0 +1,149 @@
+{
+  "index": 94,
+  "action": [
+    -0.06192715838551521,
+    0.08492767065763474,
+    0.10920549929141998,
+    0.06298578530550003,
+    0.15578454732894897
+  ],
+  "planner_keys": [
+    "optimizer",
+    "budget",
+    "mode",
+    "iterations",
+    "analytic_task_controller",
+    "best_sample_substitution",
+    "importance_correction",
+    "bounded_sampling",
+    "proposal_distribution",
+    "returned_sequence",
+    "returned_score",
+    "returned_feasible",
+    "returned_mean_re_evaluated",
+    "horizon",
+    "candidates",
+    "iterations_count",
+    "outcome",
+    "first_action",
+    "bounded_search_restart",
+    "predicted_return_scaling",
+    "visual_observability",
+    "adaptive_integration",
+    "warm_gaussian_reference",
+    "exact_invalid_prefix_pruning",
+    "temporal_RGB_measurement",
+    "visual_task_potential",
+    "support_RGB_geometry",
+    "geometry_acceptance",
+    "contact_consistent_RGB_observer",
+    "oriented_support_observation",
+    "grasp_dynamics_repair",
+    "static_residual_context_cache",
+    "physics_optimization",
+    "authorization_scope",
+    "declared_tool_static_clearance",
+    "qualified_original_tensor_fusion"
+  ],
+  "visual_task_potential": {
+    "settings": {
+      "distance_scale_m": 5e-05,
+      "goal_xy_scale_m": 5e-06,
+      "lift_scale_m": 2e-05,
+      "release_clearance_m": 2e-05,
+      "transport_xy_scale_m": 2.5e-05,
+      "goal_weight": 2.0,
+      "reach_weight": 1.0,
+      "lift_weight": 1.0,
+      "release_weight": 0.25,
+      "goal_xy_tolerance_m": 5e-06,
+      "support_gap_tolerance_m": 5e-07,
+      "penetration_tolerance_m": 1e-07,
+      "support_transition_scale_m": 5e-07
+    },
+    "last_terminal_components": {
+      "goal": [
+        -1.8110108375549316
+      ],
+      "goal_3d": [
+        -0.22787994146347046
+      ],
+      "goal_xy_precision": [
+        -1.583130955696106
+      ],
+      "reach": [
+        -0.025078659877181053
+      ],
+      "lift": [
+        0.0
+      ],
+      "release": [
+        0.23076479136943817
+      ],
+      "predicted_goal_distance_m": [
+        6.0342422329995316e-06
+      ],
+      "predicted_mean_finger_gap_m": [
+        4.0993614675244316e-05
+      ],
+      "predicted_minimum_finger_gap_m": [
+        3.982678026659414e-05
+      ],
+      "predicted_lift_height_m": [
+        0.0
+      ],
+      "predicted_goal_xy_m": [
+        6.0342422329995316e-06
+      ],
+      "predicted_support_membership": [
+        1.0
+      ],
+      "predicted_completed_region_membership": [
+        0.9581161141395569
+      ]
+    }
+  },
+  "temporal_RGB_measurement": [
+    {
+      "raw_stereo_valid": true,
+      "views": [
+        {
+          "view": 0,
+          "accepted": true,
+          "features": 23,
+          "bidirectional_features": 22,
+          "inliers": 22,
+          "inlier_fraction": 1.0,
+          "affine_scale": 1.0031505641083585,
+          "neural_difference_px": 2.3729466690969896,
+          "patch_correlation": 0.9951080652126993,
+          "reason": "current_bidirectional_RGB_measurement",
+          "pixel": [
+            287.17967380466126,
+            211.72874471461606
+          ]
+        },
+        {
+          "view": 1,
+          "accepted": true,
+          "features": 21,
+          "bidirectional_features": 21,
+          "inliers": 21,
+          "inlier_fraction": 1.0,
+          "affine_scale": 0.9952938002273709,
+          "neural_difference_px": 0.08248161223644274,
+          "patch_correlation": 0.8815721009764873,
+          "reason": "current_bidirectional_RGB_measurement",
+          "pixel": [
+            285.4970899594755,
+            266.01287163879823
+          ]
+        }
+      ],
+      "both_current_RGB_tracks_accepted": true,
+      "confidence_or_geometry_flags_overridden": false,
+      "current_RGB_tracks_accepted": 2,
+      "tracked_stereo_valid": true
+    }
+  ]
+}

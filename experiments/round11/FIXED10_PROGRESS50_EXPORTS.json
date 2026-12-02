@@ -1,0 +1,84 @@
+[
+  {
+    "schema": "qawm-fixed10-trained-progress-export-v1",
+    "variant_id": "M0",
+    "H": 1,
+    "checkpoint": {
+      "path": "/opt/qawm-contact/round11/full-task-fixed10-matched-v1/exports/M0/H1-progress50/checkpoint.pt",
+      "sha256": "b2c44f6cbe04919d99af7237e6aa70473ec0c2ed8d572cebd419ed9c381a2999"
+    },
+    "snapshot_sha256": "0f8d5cb542d58be49687c50bf6c221dd1dbfbb8f83a425efb6aad284ac112b17",
+    "dataset_manifest_sha256": "709d58e5bc6ff041223facf1d8eeebd34ece815b47a8aa676f0f86044893e7e3",
+    "training_episodes": 10,
+    "actual_new_data_phase_updates": {
+      "grounding": 0,
+      "H1": 69,
+      "H5": 0,
+      "H10": 0
+    },
+    "logical_parameters": 1098888,
+    "pretraining_lineage": {
+      "initial_checkpoint": "/opt/qawm-contact/round11/full-task-fixed10-matched-v1/initializers/M0/checkpoint.pt",
+      "sha256": "58056e61b327ba4cab3ccd857dbd6d50a4ccfe1a296ada07d3ea717c163ec2a8",
+      "source_checkpoint": "/opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference/runs/M0/seed0/H5/checkpoint.pt",
+      "source_sha256": "58056e61b327ba4cab3ccd857dbd6d50a4ccfe1a296ada07d3ea717c163ec2a8",
+      "source_variant": "M0",
+      "target_variant": "M0",
+      "prior_phase_updates": {
+        "grounding": 5000,
+        "H1": 100,
+        "H5": 100,
+        "H10": 0
+      },
+      "explicit_ablation_intervention": null,
+      "new_fixed10_optimizer_updates": 0,
+      "optimizer_transferred": false
+    },
+    "full_native_condition_sha256": "247a648b91f4dc996fe5c2361917bfa59179070e3f69253f70b2c4ae16254116",
+    "interim_training_progress": true,
+    "final_training_stage": false,
+    "scope": "Prospective newer-development checkpoint; actual counters retained; no final test outcome used",
+    "epoch": 1793601159.8920155
+  },
+  {
+    "schema": "qawm-fixed10-trained-progress-export-v1",
+    "variant_id": "A2",
+    "H": 1,
+    "checkpoint": {
+      "path": "/opt/qawm-contact/round11/full-task-fixed10-matched-v1/exports/A2/H1-progress50/checkpoint.pt",
+      "sha256": "e789853e0c0da6073f049ba2dc4b6b108da3f111516cd3adc3d988c2aa0e9771"
+    },
+    "snapshot_sha256": "0f8d5cb542d58be49687c50bf6c221dd1dbfbb8f83a425efb6aad284ac112b17",
+    "dataset_manifest_sha256": "709d58e5bc6ff041223facf1d8eeebd34ece815b47a8aa676f0f86044893e7e3",
+    "training_episodes": 10,
+    "actual_new_data_phase_updates": {
+      "grounding": 0,
+      "H1": 59,
+      "H5": 0,
+      "H10": 0
+    },
+    "logical_parameters": 988136,
+    "pretraining_lineage": {
+      "initial_checkpoint": "/opt/qawm-contact/round11/full-task-fixed10-matched-v1/initializers/A2/checkpoint.pt",
+      "sha256": "df4dd34f9133afe926ff8c0597af9d226ee55ea80b09e1fe0dd7f86c49987ecd",
+      "source_checkpoint": "/opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference/runs/A2/seed0/H5/checkpoint.pt",
+      "source_sha256": "df4dd34f9133afe926ff8c0597af9d226ee55ea80b09e1fe0dd7f86c49987ecd",
+      "source_variant": "A2",
+      "target_variant": "A2",
+      "prior_phase_updates": {
+        "grounding": 5000,
+        "H1": 100,
+        "H5": 100,
+        "H10": 0
+      },
+      "explicit_ablation_intervention": null,
+      "new_fixed10_optimizer_updates": 0,
+      "optimizer_transferred": false
+    },
+    "full_native_condition_sha256": "247a648b91f4dc996fe5c2361917bfa59179070e3f69253f70b2c4ae16254116",
+    "interim_training_progress": true,
+    "final_training_stage": false,
+    "scope": "Prospective newer-development checkpoint; actual counters retained; no final test outcome used",
+    "epoch": 1793601159.95095
+  }
+]

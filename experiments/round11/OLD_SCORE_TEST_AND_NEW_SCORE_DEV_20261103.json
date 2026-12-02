@@ -1,0 +1,89 @@
+{
+  "jobs/M0-synchronous-H10/seed2026111701/PAIRED_ATTEMPT.json": {
+    "episode_seed": 2026111701,
+    "success": false,
+    "outcome": "planning_or_perception_failure",
+    "executed_controls": 75,
+    "actual_status": {
+      "scope": "fixed10_paired_final_test",
+      "phase": "complete_diagnostic_attempt",
+      "PID": 27103,
+      "SDK_started": true,
+      "executed_controls": 75,
+      "formal_SR": null,
+      "formal_qualification": false,
+      "optimizer_updates": 0,
+      "plan_sha256": "3f11b7ad437a0483b7d0a468c6dd6cce213a2adac07edb804efe0d4ff2805f79",
+      "episode_seed": 2026111701,
+      "updated_epoch": 1793633245.9235592,
+      "SDK_start_requested": true,
+      "started_policy_call": 75,
+      "policy_call_started_epoch": 1793633207.5677586,
+      "started_control": 75,
+      "success": false,
+      "outcome": "planning_or_perception_failure"
+    },
+    "worker_pid": 27103,
+    "worker_exit_code": 0,
+    "started_epoch": 1793629697.1039834,
+    "ended_epoch": 1793633249.9244385,
+    "checkpoint_sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082",
+    "full_fixed_horizon_required": 300,
+    "hidden_truth_used_by_policy": false,
+    "teacher_actions_used": false
+  },
+  "development_prefix_only": {
+    "schema": "qawm-passive-observed-prefix-v33",
+    "pid": 14730,
+    "job": "M0-release-aligned-v39-development-H10",
+    "seed": 2026112101,
+    "observed_controls": 76,
+    "prefix_satisfies_same_endpoint_conditions": false,
+    "diagnostic_result": {
+      "success": false,
+      "complete": true,
+      "protocol": {
+        "control_hz": 10,
+        "decisions": 76,
+        "stable_steps": 10,
+        "xy_tolerance_m": 5e-06,
+        "max_window_drift_m": 2e-06,
+        "support_gap_tolerance_m": 5e-07,
+        "penetration_tolerance_m": 1e-07,
+        "speed_tolerance_m_s": 2e-06,
+        "angular_speed_tolerance_rad_s": 0.05,
+        "tool_clearance_m": 2e-05,
+        "lift_threshold_m": 2e-05,
+        "require_lift": true,
+        "metric_version": "cube-lift-place-v2"
+      },
+      "scope": "isolated fixed-horizon endpoint diagnostics; no control decisions",
+      "metric_version": "cube-lift-place-v2",
+      "peak_lift_m": 3.2164796721190214e-05,
+      "stages": {
+        "lifted": true,
+        "reached_target": false,
+        "tool_withdrawn": true,
+        "stable_placement": false
+      },
+      "final_xy_error_m": 1.5183279619205064e-05,
+      "final_support_gap_m": -1.340251023193345e-10,
+      "last_window_drift_m": 3.7725632171743443e-06,
+      "stable_window_seconds": 1.0,
+      "cube_half_side_m": 2.4999999999999998e-05
+    },
+    "formal_fixed_horizon": 300,
+    "formal_task_SR": null,
+    "policy_actions_or_episode_termination_changed": false,
+    "private_diagnostics_read_offline_only": true,
+    "evaluator_binding": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/runtime/round11/complete-k16-package/isolated_endpoint_v2.py",
+      "sha256": "1908f73a5b388e238cc0971cdea7fdc8ba57043074e9d13e4e14bcb18070a480"
+    },
+    "checkpoint": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-release-aligned-v39-development-H10/checkpoint.pt",
+      "sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082"
+    },
+    "epoch": 1793637462.7664738
+  }
+}

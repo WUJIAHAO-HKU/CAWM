@@ -1,0 +1,137 @@
+{
+  "scope": "Full model, saved TRAIN grasp, inference repair check; not native SR",
+  "tests": [
+    {
+      "label": "neural",
+      "mode": "hybrid",
+      "substep_s": 0.002,
+      "validity": [
+        [
+          false
+        ]
+      ],
+      "displacement_um": [
+        [
+          23.324275970458984,
+          -1.6420499086380005,
+          -16.388511657714844
+        ]
+      ],
+      "final_gaps_m": [
+        [
+          2.028536982834339e-08,
+          2.5832559913396835e-07,
+          0.0
+        ]
+      ],
+      "maximum_position_correction_um": [
+        22.08729012640241
+      ],
+      "maximum_rotation_correction_rad": [
+        0.04999999999999999
+      ],
+      "final_aperture_m": [
+        4.032045399071649e-05
+      ],
+      "audits": {
+        "feasible": [
+          false
+        ],
+        "baseline": [
+          true
+        ],
+        "position": [
+          false
+        ],
+        "residual": [
+          true
+        ]
+      },
+      "wall_s": 19.87071870401269
+    },
+    {
+      "label": "RGB_fit_diagnostic",
+      "mode": "physics_only",
+      "substep_s": 0.002,
+      "validity": [
+        [
+          false
+        ]
+      ],
+      "displacement_um": [
+        [
+          -0.008381903171539307,
+          -3.8026556968688965,
+          -18.210702896118164
+        ]
+      ],
+      "final_gaps_m": [
+        [
+          -8.924933354137465e-06,
+          -2.559590939199552e-06,
+          0.0
+        ]
+      ],
+      "maximum_position_correction_um": [
+        0.3297303551403764
+      ],
+      "maximum_rotation_correction_rad": [
+        0.009934071803342536
+      ],
+      "final_aperture_m": [
+        4.0320206608157605e-05
+      ],
+      "audits": {
+        "feasible": [
+          false
+        ],
+        "baseline": [
+          true
+        ],
+        "position": [
+          false
+        ],
+        "residual": [
+          true
+        ]
+      },
+      "wall_s": 12.668438200984383
+    }
+  ],
+  "repairs": {
+    "boxes": {
+      "schema": "qawm-per-candidate-collapsed-contact-box-v7",
+      "changed": [
+        "finger_normal_tensors",
+        "finger_normal_prepared"
+      ],
+      "thresholds_or_physical_laws_changed": false,
+      "source_sha256": "c017903b4a092209156761f9642bbe952f762061268aef189334485f4f706059"
+    },
+    "pose": {
+      "schema": "qawm-six-DoF-contact-position-projection-v7",
+      "coordinates": 7,
+      "iterations": 24,
+      "angular_coordinates_previously_missing": true,
+      "original_geometric_and_motor_tolerances_retained": true,
+      "source_sha256": "271abc1e5c8b5f0673db414dd523881bb171d214cf2272a77790f474b8332567"
+    },
+    "precision": {
+      "schema": "qawm-FP64-SI-contact-state-v8",
+      "NN_precision_changed": false,
+      "physical_state_and_contact_math_dtype": "float64",
+      "returned_state_dtype": "original NN dtype",
+      "physical_limits_or_validity_bits_changed": false,
+      "source_sha256": "ee77623507ac5bfb67c6b4f7f5774e9fea8785fe834e08012d08870a973c6891"
+    },
+    "tracking": {
+      "schema": "qawm-persistent-prismatic-target-tracking-v9",
+      "target": "declared commanded aperture /2",
+      "tracking_error": "target minus actual public finger joint q",
+      "original_speed_stroke_force_limits_retained": true,
+      "no_contact_truth_or_scripted_grasp": true,
+      "source_sha256": "0514ba4a182f0deab3e2c09b92cecf0ff62cd5fa879adb6e332a2ec5db6812c8"
+    }
+  },
+  "parameters": 1098888
+}

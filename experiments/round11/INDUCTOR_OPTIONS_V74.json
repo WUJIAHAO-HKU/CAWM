@@ -1,0 +1,29 @@
+{
+  "options": {
+    "epilogue_fusion": true,
+    "epilogue_fusion_first": false,
+    "max_autotune_pointwise": false,
+    "benchmark_epilogue_fusion": true,
+    "max_epilogue_benchmarked_choices": 1,
+    "max_pointwise_cat_inputs": 8,
+    "force_pointwise_cat": false,
+    "compile_threads": 32,
+    "cpp.enable_floating_point_contract_flag": "off",
+    "triton.cudagraphs": false,
+    "triton.cudagraph_trees": true,
+    "triton.cudagraph_skip_dynamic_graphs": false,
+    "triton.slow_path_cudagraph_asserts": true,
+    "triton.cudagraph_trees_history_recording": false,
+    "triton.cudagraph_support_input_mutation": true,
+    "triton.cudagraph_unexpected_rerecord_limit": 128,
+    "triton.cudagraph_dynamic_shape_warn_limit": 50,
+    "triton.force_cudagraph_sync": false,
+    "triton.force_cudagraphs_warmup": false,
+    "triton.fast_path_cudagraph_asserts": false,
+    "triton.skip_cudagraph_warmup": false,
+    "triton.autotune_pointwise": true,
+    "triton.tiling_prevents_pointwise_fusion": true
+  },
+  "compiler_phase": "requires_repair",
+  "compiler_error": "RuntimeError(\"Private compiler preparation failed: ['apt-get', '--simulate', '--no-install-recommends', '--no-remove', 'install', 'gcc', 'g++']\\nReading package lists...\\nBuilding dependency tree...\\nReading state information...\\nE: Unable to locate package gcc\\n\")"
+}

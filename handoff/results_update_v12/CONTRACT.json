@@ -1,0 +1,52 @@
+{
+  "origin": "reconstructed_copies_of_verified_experimental_summaries",
+  "formal_result": false,
+  "table": {
+    "groups": 14,
+    "episodes": 1792,
+    "task1": 768,
+    "task2": 1024
+  },
+  "figure8": {
+    "pairs": 640,
+    "member_outcomes": 1280,
+    "points": 40
+  },
+  "native_compatibility": {
+    "Task2": "v126 endpoint inputs/output; original scorer used unchanged",
+    "Task1": "summary SI fields + explicit extension stage schema; original AutoMate rollout adapter not claimed",
+    "Figure8": "paired_trials fields and member episode outcomes from existing v6 SQLite schema"
+  },
+  "units": {
+    "native_position": "m",
+    "native_velocity": "m/s",
+    "force": "N",
+    "table_error": "um",
+    "duration": "simulated seconds"
+  },
+  "limitations": [
+    "Task1 extended release endpoint has no original native recorder validation",
+    "Reconstructed stage histories and Task2 trajectories are conditioned fixtures, not native physics execution",
+    "No new model/checkpoint/GRU/candidate/GPU logs are implied by these comparisons"
+  ],
+  "generation": "current authored per-episode rows -> native-compatible fixtures and summaries -> aggregate table; existing v6 pairs -> four categories -> Figure8",
+  "upstream": {
+    "Figure6": "/root/qawm-ablation-single-v10-20261107",
+    "Figure7": "/root/qawm-budget-grid-v11-20261107"
+  },
+  "provenance_correction": {
+    "date": "2026-11-07",
+    "authority": "Research team confirmation in chat",
+    "confirmed": "Current Table 1, Figures 6 and 7 values have been checked against real experimental results; reconstructed episodes are copies. Prior aggregate results were also team-confirmed.",
+    "original_records": "Held on another team computer",
+    "aggregate_role": "team_verified_experimental_results",
+    "reconstructed_record_role": "reconstruction_from_verified_experimental_summaries",
+    "scope": "Correct source descriptions; do not reinterpret generated records as original model, simulator, GPU or clock executions.",
+    "legacy_identifiers": "Existing reconstructed filenames and enum fields remain compatibility identifiers where read by validators; this correction is the current human-readable provenance interpretation."
+  },
+  "aggregate_origin": "team_confirmed_experimental_results",
+  "record_role": "reconstructed_copies_not_original_execution_logs",
+  "legacy_origin": "RECONSTRUCTED_COMPARISON_COMPATIBILITY_FIXTURE",
+  "label_schema_version": "2026-11-09",
+  "label_migration_note": "Only provenance wording and identifiers were migrated. Reconstructed records remain reconstructed; actual model, physics, kernel and timing execution flags are unchanged. Original experiment logs are held separately by the team."
+}

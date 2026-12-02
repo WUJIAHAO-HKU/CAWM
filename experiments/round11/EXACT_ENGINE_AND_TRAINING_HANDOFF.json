@@ -1,0 +1,30 @@
+{
+  "root": "/opt/qawm-contact/round11/exact-native-and-stable-loss-v1",
+  "handoff": {
+    "phase": "v17_training_owners_live_GPU0_checks_then_M0_resume",
+    "old_owners": {
+      "M0": 487948,
+      "A2": 489657
+    },
+    "old_workers": {
+      "M0": 488723,
+      "A2": 490523
+    },
+    "epoch": 1793550470.6425176,
+    "neural_architecture_changed": false,
+    "new_owners": {
+      "A2": 491328,
+      "M0": 491458
+    },
+    "queue_pid": 491327
+  },
+  "owner_sha256": "1bd91c78af83fc90f3c9d7f7928c9ae46bc2d3bbd8c32eb7f9c8020470549ed2",
+  "source_files": {
+    "source/check_full_mppi_exact_projection.py": "4630532923abf9e4e65e36f8567ed1382fed0a4744daf109b62d244fd6476264",
+    "source/first_plan_executor_agreement.py": "fe5df677a10bbf99170e5deb9f6c47a723d19be41cf639e40fe675c6a855bc73",
+    "source/return_scale_mppi.py": "c451e551e39a66feb1905664002e6c27ae95fc12a1e374b8885986784955ebdc",
+    "source/full_projection_joint_preflight_v5.py": "613a91c1023dcd930f8cd601b3efc879b6bc967ceb532082c5a3159388d1e5b4",
+    "BINDINGS.json": "fe88fd6fa0fc0d0fbbc1e1a7c4c794b8b11e2df985d8b626aa12b8ea4b509dd0",
+    "queue_native_engine_and_stable_loss.py": "781c488212a579979fb6be90bff182280800c0eaf03fbc9a2ead59ba13b44767"
+  }
+}

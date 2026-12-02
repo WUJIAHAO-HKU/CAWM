@@ -1,0 +1,66 @@
+{
+  "active": {
+    "schema": "qawm-active-immutable-evaluation-family-control-v93",
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/static-clearance-v68",
+    "package": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-static-clearance-v68",
+      "sha256": "0262e45a9c005aa093f340cb7cc2b412a4cb89cc4dd62817714e7f556c79afd2"
+    },
+    "static_constraint": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/static-clearance-v68/CONSTRAINT_CONTRACT.json",
+      "sha256": "8b40625f447136f0c95bf1611a700d48a47475ace138adb32a1d69f52baa1327"
+    },
+    "development_job": "M0-static-clearance-v68-development-H10",
+    "formal_job_names": {
+      "M0": "M0-release-aligned-v39-H10",
+      "A1": "A1-release-aligned-v39-H10",
+      "A2": "A2-release-aligned-v39-H10",
+      "A3": "A3-release-aligned-v39-H10"
+    },
+    "epoch": 1793655043.1840634,
+    "pending_handoff": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/fused-tiny-QP-native-v94",
+      "pid": 58886,
+      "status": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/fused-tiny-QP-native-v94/STATUS.json",
+      "source_sha256": "756516d2e3f8404237e9c6d1ca4bcee9ee4d5bee36e8bcacea592b9ec0f57f39",
+      "prototype_precision_package": {
+        "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-precision-score-v89",
+        "sha256": "a294e40f97532408f4db6a36c469467d044221ee2a1f7a93d7b358832c74d420"
+      },
+      "target_family": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/precision-executor-v90"
+    }
+  },
+  "handoff": {
+    "pid": 58886,
+    "formal_SR": null,
+    "actual_optimizer_updates": 0,
+    "engineering_only": true,
+    "publication_latency_claimed": false,
+    "inference_admitted_for_native": false,
+    "all_physical_equations_and_checks_retained": true,
+    "phase": "waiting_native_shared_GPU_lease_after_complete_A100_proof",
+    "A100_speedup": 1.5406010330317381,
+    "epoch": 1793655552.7807105
+  },
+  "native_proof": {
+    "unavailable": "[Errno 2] No such file or directory: '/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/fused-tiny-QP-native-v94/NATIVE_NUMERICAL_PROOF.json'"
+  },
+  "callback_error": {
+    "unavailable": "[Errno 2] No such file or directory: '/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/fused-tiny-QP-native-v94/POST_PROOF_ACTIVATION_ERROR.json'"
+  },
+  "F90start": {
+    "unavailable": "[Errno 2] No such file or directory: '/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/precision-executor-v90/START.json'"
+  },
+  "F90publisher": {
+    "unavailable": "[Errno 2] No such file or directory: '/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/precision-executor-v90/PUBLISHER_STATUS.json'"
+  },
+  "epoch": 1793657199.421805,
+  "controls": 293,
+  "result_candidates": {},
+  "live": {
+    "11147": "/opt/data/private/qawm_assembly/envs/isaac-glibc235/bin/python -u /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/fixed10_native_evaluation_owner_repaired_v5.py ",
+    "41140": "/opt/data/private/qawm_assembly/envs/isaac-glibc235/bin/python -u /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-release-pruning-v42/run_diagnostic_native.py --plan /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-release-pruning-v42-development-H10/plan.json --output /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-release-pruning-v42-development-H10/seed2026112101 --seed 2026112101 --execute ",
+    "58886": "/opt/data/private/qawm_assembly/envs/isaac-glibc235/bin/python -u /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/fused-tiny-QP-native-v94/qualify_native_precision_handoff_v91.py ",
+    "58332": "python3 -u /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/native_qat_followup_dynamic_v93.py "
+  }
+}

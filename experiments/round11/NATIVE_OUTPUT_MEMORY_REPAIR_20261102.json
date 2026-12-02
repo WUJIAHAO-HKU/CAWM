@@ -1,0 +1,82 @@
+{
+  "schema": "qawm-native-output-memory-repair-progress-v1",
+  "recorded_at": "2026-11-02T03:18:23.871152+08:00",
+  "shared_storage_failure": {
+    "scope": "development_diagnostic_execution",
+    "phase": "diagnostic_failure",
+    "PID": 61849,
+    "SDK_started": true,
+    "executed_controls": 0,
+    "formal_SR": null,
+    "formal_qualification": false,
+    "optimizer_updates": 0,
+    "plan_sha256": "abe0e6282b63c70e9864b0adfa4263039fe63bd049ef062946f4c861e16abee2",
+    "episode_seed": 202610901,
+    "updated_epoch": 1793559698.2177474,
+    "SDK_start_requested": true,
+    "error": "OSError(5, 'Input/output error')",
+    "traceback": "Traceback (most recent call last):\n  File \"/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-H5-native-v21-pixel-goal/package/run_diagnostic_native.py\", line 72, in main\n    save('native_closed_loop',SDK_started=True)\n  File \"/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-H5-native-v21-pixel-goal/package/run_diagnostic_native.py\", line 23, in save\n    def save(phase,**kw):status.update(phase=phase,updated_epoch=time.time(),**kw);atomic(out/'status.json',status)\n                                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-H5-native-v21-pixel-goal/package/run_diagnostic_native.py\", line 7, in atomic\n    path=Path(path);tmp=path.with_suffix('.pending');tmp.write_text(json.dumps(doc,indent=2)+'\\n');tmp.replace(path)\n                                                                                                   ^^^^^^^^^^^^^^^^^\n  File \"/opt/data/private/qawm_assembly/envs/glibc235/python/lib/python3.11/pathlib.py\", line 1188, in replace\n    os.replace(self, target)\nOSError: [Errno 5] Input/output error: '/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-H5-native-v21-pixel-goal/seed202610901/status.pending' -> '/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-H5-native-v21-pixel-goal/seed202610901/status.json'\n"
+  },
+  "output_IO_fault_tests": {
+    "phase": "passed_actual_commit_ambiguity_retry_and_corruption_rejection",
+    "source_sha256": "2115fdc7c3c133d7bd31ec8cbbd4333a2bc89d2f42b364ee0c3ade3cf6795b8c",
+    "exact_committed_bytes_accepted": true,
+    "uncommitted_transient_rename_retried": true,
+    "corrupted_destination_rejected": true,
+    "temporary_test_files_only": true,
+    "model_data_actions_and_metrics_unchanged": true
+  },
+  "actual_full_reference_plan": {
+    "reference_wall_s": 80.82480772399867,
+    "reference_error": null,
+    "accelerated_error": "RuntimeError('CUDA error: out of memory\\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\\nCompile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.\\n')",
+    "phase": "rejected"
+  },
+  "actual_reference_feasible_candidates": 15,
+  "reference_returned_mean_feasible": true,
+  "memory_safe_deployment": {
+    "phase": "intermediate_H5_native_owner_started",
+    "pid": 1868,
+    "root": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-H5-native-v23-r2-memory-safe",
+    "epoch": 1793560541.4880605,
+    "formal_SR": null,
+    "binding": {
+      "root": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-H5-native-v23-r2-memory-safe",
+      "world_optimizer_steps": 148,
+      "phase_updates": {
+        "grounding": 5000,
+        "H1": 100,
+        "H5": 48,
+        "H10": 0
+      },
+      "coarse_substep_s": 0.002
+    }
+  },
+  "memory_safe_status": {
+    "scope": "development_diagnostic_execution",
+    "phase": "full_learned_policy_running",
+    "PID": 1888,
+    "SDK_started": true,
+    "executed_controls": 0,
+    "formal_SR": null,
+    "formal_qualification": false,
+    "optimizer_updates": 0,
+    "plan_sha256": "d0c7e1048239e8f96c0d76fa340c73d5ed43988a45f88cd9a11932017ebf47c0",
+    "episode_seed": 202610901,
+    "updated_epoch": 1793560690.3631864,
+    "SDK_start_requested": true,
+    "started_policy_call": 0,
+    "policy_call_started_epoch": 1793560690.3631833
+  },
+  "actual_final_teacher_watcher": {
+    "phase": "actual_final_teacher_watcher_live_with_output_IO_recovery",
+    "new_pid": 2116,
+    "retired_waiting_pid": 7896,
+    "old_source_and_status_archived": true,
+    "main_training_QAT_modified": false
+  },
+  "formal_training_QAT_configs_unchanged": true,
+  "formal_Task2_SR": null,
+  "formal_QAT_updates": 0,
+  "next_action": "Inspect the actual native first-input full MPPI comparison; if memory still fails, bound CAD graph workspace while preserving all exact geometry and solver equations. Propagate only the qualified memory fix to the actual-final-teacher binder."
+}

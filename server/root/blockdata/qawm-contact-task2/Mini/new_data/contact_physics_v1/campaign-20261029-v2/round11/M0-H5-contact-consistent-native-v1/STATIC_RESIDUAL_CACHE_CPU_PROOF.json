@@ -1,0 +1,42 @@
+{
+  "phase": "actual_full_H1_tensor_equality_passed",
+  "pid": 25502,
+  "GPU_jobs_started": 0,
+  "executed_actions": 0,
+  "optimizer_updates": 0,
+  "epoch": 1793580351.623874,
+  "differences": {
+    "object_position_m": 0.0,
+    "object_velocity_m_s": 0.0,
+    "object_quaternion_wxyz": 0.0,
+    "object_angular_velocity_rad_s": 0.0,
+    "contact_probability": 0.0,
+    "event_probability": 0.0,
+    "event_logits": 0.0,
+    "reward": 0.0,
+    "uncertainty": 0.0,
+    "residual_impulse": 0.0,
+    "predicted_visibility_logits": 0.0,
+    "feasible": 0.0,
+    "step_validity": 0.0
+  },
+  "cache_statistics": {
+    "callbacks": 10,
+    "raw_head_evaluations": 1,
+    "cache_hits": 9,
+    "training_or_reference_bypasses": 0,
+    "source_sha256": "a0f0bb02c97ac32ec5db50f2ad39dfc2d8ccac72c9a8e50ae25dfc8af24cdb45",
+    "original_method_source_sha256": "e9a7a8cad4c7eed71d1e18cbc9e25347101c91adbac0547769a16fe4738c69fa",
+    "load_adapter_still_evaluated_every_microstep": true,
+    "all_physical_steps_and_modules_retained": true,
+    "autograd_cache_enabled": false,
+    "deployment_admitted": false
+  },
+  "all_tensor_fields_equal": true,
+  "physical_step_validity": [
+    [
+      true
+    ]
+  ],
+  "scope": "CPU numerical equivalence only, not a GPU speed or task success result"
+}

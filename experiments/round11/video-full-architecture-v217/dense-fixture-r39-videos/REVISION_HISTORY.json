@@ -1,0 +1,67 @@
+{
+  "meaning": "Prior failed captures are retained separately and are not spliced into this video.",
+  "remote_capture_root": "/root/blockdata/qawm-video-v217",
+  "failed_attempts": [
+    {
+      "name": "dense-r8",
+      "finding": "Large-probe rotation followed by articulation instability and particle ejection."
+    },
+    {
+      "name": "dense-r9",
+      "finding": "Vertical-only release stopped at the fingertip/support clearance limit with the bond still active."
+    },
+    {
+      "name": "dense-r10",
+      "finding": "Oblique release triggered articulation instability; apparent bond rupture was not valid task success."
+    },
+    {
+      "name": "dense-r11",
+      "finding": "Smooth commanded joints but an actual finger velocity spike; per-tick fingertip guard stopped capture."
+    },
+    {
+      "name": "dense-r12",
+      "finding": "Restoring CFM alone did not resolve the fingertip jump."
+    },
+    {
+      "name": "release-sdf-r13",
+      "finding": "Release-only test retained original SDF collision; articulation jump remained."
+    },
+    {
+      "name": "release-inertia-r15",
+      "finding": "Composite inertia initialization blocked by an elementwise near-zero tolerance."
+    },
+    {
+      "name": "release-inertia-r17",
+      "finding": "Readback identified unchanged other-body masses and COM positions; inertia norm relative error below 2e-7."
+    },
+    {
+      "name": "release-inertia-r18 through release-compensated-r34",
+      "finding": "Solver, inertia and ideal compensation variants did not fix the needle/platform collision. Kinematic-tool experiments were also abandoned; none are spliced into the delivery."
+    },
+    {
+      "name": "CAD endpoint inspection",
+      "finding": "The named tip coordinate is the middle of a 100 um needle segment. The real endpoint is 50 um lower in the downward orientation. The previous flat-platform downward release was geometrically blocked."
+    },
+    {
+      "name": "release-fixture-r36",
+      "finding": "The isolated slotted fixture needed explicit PhysX contact-report APIs for the new finger/fixture contact views."
+    }
+  ],
+  "successful_release_diagnostic": {
+    "name": "release-fixture-r38",
+    "scope": "Release-only scripted physics, not a full task or trained-model result. Full recording is a separate run."
+  },
+  "scene_change": "Visible passive receiving fixture with two 24 um wide, 100 um deep needle-clearance slots; the original target location is retained. This is not the original flat-platform benchmark.",
+  "delivered_attempt": "dense-fixture-r39",
+  "delivered_attempt_result": {
+    "follow_after_open_um": 0.15608384273946285,
+    "detached": true,
+    "goal_error_um": 0.007671365430980868,
+    "stable_drift_um": 4.348876814219693e-05,
+    "support_gap_um": -5.4075362429902496e-05,
+    "passed": true,
+    "physics_ticks": 34640,
+    "frames": 3465,
+    "simulated_seconds": 28.866666666666667
+  }
+}

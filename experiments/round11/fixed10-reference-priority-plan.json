@@ -1,0 +1,583 @@
+{
+  "schema": "qawm-task2-development-native-plan-v1",
+  "variant": "M0",
+  "fitting_seed": 0,
+  "expected_architecture": "qawm-contact-full-neural-visual-graph-state-v5",
+  "budget": {
+    "horizon": 5,
+    "candidates": 16,
+    "iterations": 1,
+    "noise_std": 0.35,
+    "temperature": 1.0,
+    "discount": 0.99,
+    "profile": "FP32"
+  },
+  "decisions": 300,
+  "stable_tail_controls": 10,
+  "early_success_stop": false,
+  "scripted_action_fallback": false,
+  "declared_stationary_reset_prior": true,
+  "inference_backend": "cudagraph",
+  "compile_geometry": false,
+  "training_protocol": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/M0-H5-contact-consistent-native-v1/TRAINING_PROTOCOL.json",
+    "sha256": "5cd4ca49dfe6cbb57695cbcd5d04ef701297c81b4bad41f6ff0e7ba6915efdb2"
+  },
+  "campaign_manifest": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-transfer-v18/campaign/contract-manifest.json",
+    "sha256": "389e3d6bd1dada7138578bbbdc34ebe9cca162321c0831c2738914d2ed7ec0cb"
+  },
+  "model_source": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-transfer-v18/source",
+    "sha256": "7bd396b268362556aa4ee292730128de95715b1e2e9a8f60cf77ca8e1cc56021"
+  },
+  "runtime": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-transfer-v18/runtime",
+    "sha256": "794f46c9485326fcd61e96a3075dbafc6ddafd028435dbef9316431001393624"
+  },
+  "sensor_contract": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-native-v18/native-scene/sensor-contract.json",
+    "sha256": "811451fbedd45e7bd0e49bbeeca362aa9744ab5f6a5ff65c375c5881e1a6a194"
+  },
+  "planner": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/M0-H5-success-priority-native-v1/package/visual-task-formal-mppi.py",
+    "sha256": "7ca0756a0988d3c4cc121d81f03652bb2e48b87e3eed57404ca9aab50bdd2a46"
+  },
+  "ablation_helper": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/inference-transfer/formal-main-campaign-v1_ablation_variants.py",
+    "sha256": "8f8b3f0aac880178d3e1d8387c9babb322502df051ea3725b2a7bc9a1975070f"
+  },
+  "endpoint_evaluator": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/runtime/round11/complete-k16-package/isolated_endpoint_v2.py",
+    "sha256": "1908f73a5b388e238cc0971cdea7fdc8ba57043074e9d13e4e14bcb18070a480"
+  },
+  "native_bridge": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/runtime/round11/complete-k16-package/native_bridge.py",
+    "sha256": "7bc8399d7a2809c658f5f407afbfe9e4667ce4f4e9d4a63c0850eafb331bfd2a"
+  },
+  "phase_geometry_reference": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/runtime/round7/independent-evaluation-v2-context/phase_geometry_qa_reference.py",
+    "sha256": "e76ab586e45a48c70f334c10fc96a291d095cba5f400bb2e0c85d69de3e0f991"
+  },
+  "native_scene": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-native-v18/native-scene",
+    "sha256": "01852c9f808ee7e51d2dea9d0adfee277082946475d4cc9775d6b398c6077dd6"
+  },
+  "native_queue_lock": "/tmp/qawm-mini-modal-runtime/539f42af369636d0/queue.lock",
+  "native_project_root": "/opt/data/private/qawm_assembly",
+  "native_physics_reference": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-transfer-v18/runtime/full-condition.json",
+    "sha256": "1f8adfd84ba554e1f58c697f4e51553805a457f9940a76d08ce17247a8344c57"
+  },
+  "declared_robot_CAD": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-transfer-v18/runtime/declared-robot-colliders.json",
+    "sha256": "a499c5d85762693bcf77d85e0d2e649eab7194e63b84bd7997f89e73885d7624"
+  },
+  "full_native_condition_sha256": "7ec8f4cefdb991423d0cd9cb6c3955edf2f9df72ff353f73d54e891c5abe67d0",
+  "reset_catalogue": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-native-v18/reset-catalogue.json",
+    "sha256": "0ae0fff68188b6400db6a90bf71092a8f3d02b9959041a0ed3294ccc6a85399c"
+  },
+  "reset_contract": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-native-v18/reset-contract.json",
+    "sha256": "8966fcf30103ad4d230c0f77d4a065c2d4bcf8468394dc303d66cdcfcbcaad56"
+  },
+  "validation_condition_receipt": {
+    "path": null,
+    "sha256": null
+  },
+  "checkpoint": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/M0-H5-success-priority-native-v1/checkpoint.pt",
+    "sha256": "58056e61b327ba4cab3ccd857dbd6d50a4ccfe1a296ada07d3ea717c163ec2a8"
+  },
+  "endpoint_protocol": {
+    "control_hz": 10,
+    "decisions": 300,
+    "stable_steps": 10,
+    "xy_tolerance_m": 5e-06,
+    "max_window_drift_m": 2e-06,
+    "support_gap_tolerance_m": 5e-07,
+    "penetration_tolerance_m": 1e-07,
+    "speed_tolerance_m_s": 2e-06,
+    "angular_speed_tolerance_rad_s": 0.05,
+    "tool_clearance_m": 2e-05,
+    "lift_threshold_m": 2e-05,
+    "require_lift": true,
+    "metric_version": "cube-lift-place-v2"
+  },
+  "split": "development",
+  "episode_seeds": [
+    202610901,
+    202610902
+  ],
+  "component_readiness": {
+    "path": null,
+    "sha256": null
+  },
+  "allow_observer_migration": true,
+  "framework": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/runtime/source-v4-kernel5",
+    "sha256": "04d27c930862ed2ba3d47913a73226f874794951131502cc0868b658c087bb78"
+  },
+  "development_source": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/M0-H5-success-priority-native-v1/package",
+    "sha256": "8d1b06ef2391ec0aa88fb2fa5ce77663c8c8ee942eacc7d8bbb276134fe283ad"
+  },
+  "readiness_source": {
+    "path": "/opt/qawm-contact/round8/component-readiness-v1",
+    "sha256": null
+  },
+  "readiness_rules": {
+    "path": "/opt/qawm-contact/round8/component-readiness-v1/readiness-rules.json",
+    "sha256": null
+  },
+  "formal_SR_authorized": false,
+  "formal_qualification": false,
+  "hardware_or_search_budget_reduced": true,
+  "bind_before_execute": "Root measured component decision=allow and its three actual receipts; frozen repaired model/source/checkpoint",
+  "per_trial_hard_timeout_s": 21600,
+  "one_trial_per_SDK_process": true,
+  "package": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/M0-H5-success-priority-native-v1/package",
+    "sha256": "8d1b06ef2391ec0aa88fb2fa5ce77663c8c8ee942eacc7d8bbb276134fe283ad"
+  },
+  "diagnostic_protocol": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/inference-transfer/round9_task2-nonrealtime-execution-v3_protocol.json",
+    "sha256": "c319cc662b513dc7c7476e4ba85315d3ec6a398c16e0e9262e0354090e6ab9c6"
+  },
+  "diagnostic_execution_receipt": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/M0-H5-success-priority-native-v1/package/diagnostic_policy.py",
+    "sha256": "da31b77b24a93a68388f4d9897015ce598e4097ae2638087304f25770f1c1ac0"
+  },
+  "user_budget_amendment": {
+    "horizon": 5,
+    "candidates": 16,
+    "iterations": 1,
+    "architecture_unchanged": true,
+    "scope": "Explicit native development search budget; nominal H10 training recipe retained"
+  },
+  "frozen_training_receipt": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/M0-H5-success-priority-native-v1/training-receipt.json",
+    "sha256": "1db37684aa96abc47b64ab9b512476c9e921797abfe62b85f666fefcaa8ecf8f"
+  },
+  "intermediate_training_export": {
+    "checkpoint_sha256": "58056e61b327ba4cab3ccd857dbd6d50a4ccfe1a296ada07d3ea717c163ec2a8",
+    "phase_updates": {
+      "grounding": 5000,
+      "H1": 100,
+      "H5": 100,
+      "H10": 0
+    },
+    "full_training_curriculum_completed": false
+  },
+  "physics_execution_adapter": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/normal-projection-graph-candidate-v6-import-context/source/normal_projection_graph_candidate.py",
+    "sha256": "a5f802b3302ab3f76618a4e864b867c919684b7a86553c9472a28b7b4cae724c"
+  },
+  "score_scaling_adapter": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-native-v19-exact-projection/package/return_scale_mppi.py",
+    "sha256": "c451e551e39a66feb1905664002e6c27ae95fc12a1e374b8885986784955ebdc"
+  },
+  "development_score_scaling": "Standard deviation of current feasible predicted returns; nominal temperature is a dimensionless multiplier; flat returns retain nominal setting",
+  "training_scope": "Frozen H5-progress complete architecture DEVELOPMENT:5000 grounding,100 H1,100 H5,0 H10",
+  "executor_agreement_receipt": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/M0-H5-success-priority-native-v1/FIRST_EXECUTOR_AGREEMENT.json",
+  "contact_recovery_executor": true,
+  "contact_recovery_source_bindings": {
+    "coupled_friction_completion_candidate.py": "b6363ee74e147c3dd42c56fd684a1f3809d05d3cb1dd5e0084573774e18f253b",
+    "normal_projection_history_candidate.py": "0a8be60cacdd68c70e205b5be8ebb37a6eac0d9e684516f9030c4c51ea7978e3",
+    "consistent_residual_certificate_candidate.py": "db320110789e8ab66fb2a1e7c546acd093bf22fe89ee8d160e30c304d68583d5",
+    "joint_velocity_boundary_candidate.py": "282e9e58f5536b52731d60853a31003e8b573c1f39aec5fe28f075e85ecaeb16",
+    "joint_contact_velocity_candidate.py": "c2a6d1b39578daef6e2306f0d7d6877c52eafe5070a56f70a3630645e689d7c7"
+  },
+  "exact_geometry_adapter": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-native-v19-exact-projection/package/exact_geometry_execution.py",
+    "sha256": "a034a1431b0d1edd012c3850b07e4cd242777b09c39f19bd86a428aae26a6e20"
+  },
+  "execution_check": "First native public belief, identical RNG/warm sequence, original and accelerated full MPPI; mismatch aborts before action. Initial latency includes preflight.",
+  "intermediate_checkpoint": true,
+  "full_training_curriculum_completed": false,
+  "execution_scope": "Intermediate full-architecture M0 DEVELOPMENT, complete-task endpoint priority; native QA diagnostics do not terminate; no formal SR claim",
+  "contact_kernel_fusion": "none; original tensor equations and complete normal projection CUDA graph",
+  "normal_projection_graph_source": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/normal-projection-graph-candidate-v6-import-context/source",
+    "manifest": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/normal-projection-graph-candidate-v6-import-context/source/SOURCE_MANIFEST.json",
+      "sha256": "7fb3d179a0834d7a7837950377868c0dbf6c2a4b569e568824b8f6c14ba050f5"
+    }
+  },
+  "prior_rejected_executor_receipt": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-native-v18/FIRST_EXECUTOR_AGREEMENT.json",
+    "sha256": "fc3ad553631d88f8b703c888352f4db45b2d8f841847b5f87ca864f81518d170"
+  },
+  "numerical_development": {
+    "scope": "H5-completion full-model predictor DEVELOPMENT; all physical laws and constraints retained",
+    "prediction_result": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/adaptive-predictor-H5-complete-v3-extended/status.json",
+      "sha256": "6b727b993713ae67cc1d0251b5ab152ddd36d928229dc5060aed1f8894a5dfaf"
+    },
+    "selected_coarse_substep_s": 0.01,
+    "fine_fallback_s": 0.0005,
+    "candidate": {
+      "near_substep_s": 0.01,
+      "all_fifteen_predicted_steps_valid": true,
+      "step_validity": [
+        [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      ],
+      "forecast_wall_s_including_shape_checks": 10.440692841992131,
+      "microsteps_per_control": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "numerical_resolution": {
+        "near_substep_s": 0.01,
+        "original_near_substep_s": 0.0005,
+        "far_substep_s": 0.01,
+        "control_period_s": 0.1,
+        "source_sha256": "a34ed80faca730e7764c29023a633bca4b2347aeb87051c038cbcdd327811c5d",
+        "original_selector_source_sha256": "e5b9a91f93fffd9da1bea9fc0017e4d72c12310bd2f9dc67cf694765179ff5b5",
+        "effective_selector_bytecode_sha256": "33767f49c880c7829bee6faccd5b87d947df6dee784469805c9b56413bdbfbf5",
+        "solver_iterations_unchanged": true,
+        "all_contact_constraints_and_learned_modules_retained": true,
+        "native_simulation_rate_changed": false,
+        "admitted": false,
+        "adaptive_integration": {
+          "coarse_substep_s": 0.01,
+          "fine_substep_s": 0.0005,
+          "controls": 5,
+          "retries": 0,
+          "actual_microsteps_including_retries": 50,
+          "attempts": [
+            {
+              "coarse_feasible": [
+                true,
+                true,
+                true
+              ],
+              "coarse_microsteps": 10,
+              "retry": false
+            },
+            {
+              "coarse_feasible": [
+                true,
+                true,
+                true
+              ],
+              "coarse_microsteps": 10,
+              "retry": false
+            },
+            {
+              "coarse_feasible": [
+                true,
+                true,
+                true
+              ],
+              "coarse_microsteps": 10,
+              "retry": false
+            },
+            {
+              "coarse_feasible": [
+                true,
+                true,
+                true
+              ],
+              "coarse_microsteps": 10,
+              "retry": false
+            },
+            {
+              "coarse_feasible": [
+                true,
+                true,
+                true
+              ],
+              "coarse_microsteps": 10,
+              "retry": false
+            }
+          ],
+          "training_or_QAT_admitted": false,
+          "source_sha256": "9c3b1e6856fceba1cc59fde3960fe5134868909c6b592eecf058f7f3181a2d3d"
+        },
+        "scope": "Inference-only coarse-to-fine candidate; retry whole failed control from original input"
+      },
+      "RGB_comparable_offsets": [
+        {
+          "row": 0,
+          "offset": 0,
+          "error_um": 24.119688034057617
+        },
+        {
+          "row": 0,
+          "offset": 1,
+          "error_um": 19.48481559753418
+        },
+        {
+          "row": 0,
+          "offset": 2,
+          "error_um": 14.921542167663574
+        },
+        {
+          "row": 0,
+          "offset": 3,
+          "error_um": 10.717144966125488
+        },
+        {
+          "row": 0,
+          "offset": 4,
+          "error_um": 5.889891624450684
+        },
+        {
+          "row": 1,
+          "offset": 1,
+          "error_um": 19.189849853515625
+        },
+        {
+          "row": 1,
+          "offset": 2,
+          "error_um": 26.1043643951416
+        }
+      ],
+      "mean_position_error_to_RGB_reference_um": 17.20389951978411,
+      "maximum_position_error_to_RGB_reference_um": 26.1043643951416,
+      "mean_position_deviation_from_500us_um": 1.9726039171218872,
+      "maximum_position_deviation_from_500us_um": 3.869096517562866,
+      "mean_additional_RGB_error_um": 0.42497328349522184,
+      "maximum_additional_RGB_error_um": 1.121222972869873,
+      "maximum_event_probability_deviation": 0.005804300308227539,
+      "prediction_resolution_criteria_passed": true
+    },
+    "selection_uses_only_TRAIN_numerical_calibration": true,
+    "formal_training_QAT_or_final_evaluation_admitted": false
+  },
+  "visual_geometry_adapter": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/pixel-goal-plane-candidate-v1/pixel_likelihood_goal_plane_candidate.py",
+    "sha256": "ae30c27516be862dcd208b6f48bbafcbdb71733f6dd4e19c075270c6531ce2b3",
+    "actual_geometric_tests": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/pixel-goal-plane-candidate-v1/GEOMETRY_TESTS.json",
+      "sha256": "ea48b761467b78de54fa698a82ae68d7cddd39a00d1ec27cffb5cf5b7633ba00"
+    },
+    "public_RGB_replay": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/pixel-goal-plane-candidate-v1/RESULT.json",
+      "sha256": "8e34a74cfcef91e9ae4f52dcb05942cbf3fbd4e7b720df4b020809ade59ff130"
+    },
+    "all_visible_views_and_original3px_limits_retained": true,
+    "scope": "Image likelihood estimator correction; no new pose input or neural module removed"
+  },
+  "temporal_RGB_geometry_binding": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/M0-H5-contact-consistent-native-v1/TEMPORAL_RGB_BINDING.json",
+    "sha256": "f593a407da584ecd7e428fd9bd06efa010ddb1d4546efe027c5b5180a7ac4fbc"
+  },
+  "output_io_adapter": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-H5-complete-native-v24-temporal-RGB/package/native_output_io.py",
+    "sha256": "2115fdc7c3c133d7bd31ec8cbbd4333a2bc89d2f42b364ee0c3ade3cf6795b8c"
+  },
+  "executor_agreement_memory_adapter": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-H5-complete-native-v24-temporal-RGB/package/first_plan_executor_agreement_memory_safe.py",
+    "sha256": "fc539e42c7da2e08a5ff01d2053dd49a37055d3d9e3e75245b20af510316613f"
+  },
+  "optimizer_proposal": {
+    "type": "stationary full-rank AR1 Gaussian",
+    "rho": 0.8,
+    "same_marginal_std": 0.35,
+    "candidates": 16,
+    "control_dimensions": 5,
+    "source": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-H5-complete-native-v25-AR1-MPPI/package/correlated_mppi_candidate.py",
+      "sha256": "813544c6a7f6dc013656284e9c1ebdbb8afee5757882def8c6a96b79c3073c74"
+    },
+    "probability_checks": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/correlated-MPPI-candidate-v1/PROBABILITY_TESTS.json",
+      "sha256": "3b2c65883670e44149c94c0f11bcf14c7c519381e39a537a40eb06585c40d306"
+    },
+    "original_loop_equivalence": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/correlated-MPPI-candidate-v1/LOOP_EQUIVALENCE_TESTS.json",
+      "sha256": "68a5dbc32388e924b0596fd6ebe7439ac1474db96a53a62746bcd63fab71ba45"
+    },
+    "matching_covariance_importance_correction": true,
+    "task_direction_or_action_templates": false
+  },
+  "paired_development_comparison": {
+    "predecessor": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-H5-complete-native-v27-observable-MPPI",
+    "same_checkpoint": true,
+    "same_reset_seed": 202610902,
+    "same_physics_and_full_rate_QA": true,
+    "new_constraint": "Known robot command operating domain",
+    "resource_setting": "One Torch/BLAS CPU thread"
+  },
+  "optimizer_feasibility_update": {
+    "source": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-H5-complete-native-v26-feasible-MPPI/package/feasible_mppi_backtracking.py",
+      "sha256": "f3684052b2fff5f37445a415b8444e886201957210e089096f74b2a0582ab73a"
+    },
+    "tests": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/feasible-MPPI-backtracking-v1/BACKTRACKING_TESTS.json",
+      "sha256": "9375569db9c23d10dbcfe220a3528a468c1e7fcbc4f9739fa9f503b45e399709"
+    },
+    "all_attempts_full_model_re_evaluated": true,
+    "no_physical_flag_override": true
+  },
+  "visual_observability": {
+    "source": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/M0-H5-success-priority-native-v1/package/visual_observability_mppi.py",
+      "sha256": "7147917a7b48fd1117a76b4ca6a7a7ef1ce18f0bddf34af5f0aa11e08f967703"
+    },
+    "camera_motion_proof": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/visual-observability-MPPI-v1/CAMERA_MOTION_PROOF.json",
+      "sha256": "d6e4319d0be60aa03198458c59528519e344eca23b5795cc46c249ba9bcc32cf"
+    },
+    "corner_margin_px": 8.0,
+    "physical_step_flags_modified": false,
+    "all_learned_modules_and_physical_constraints_retained": true,
+    "hidden_object_state_used": false,
+    "occlusion_prediction_claimed": false
+  },
+  "declared_robot_command_domain": {
+    "limits": {
+      "aperture_min_m": 5.0508729e-05,
+      "aperture_max_m": 0.00095,
+      "command_height_above_support_min_m": 5.0500051999999997e-05,
+      "float32_command_guard_m": 2e-08
+    },
+    "source": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-native-v18/native-scene/source/contact_physics_v1/operating_envelope.py",
+      "sha256": "afbdbe6af94d357db31500046a0dc5aa375f2fbad68928fbf2b0bd4ab7bc2484"
+    },
+    "scope": "Known acquisition operating domain; not an object-dependent controller or a new hardware-limit claim",
+    "candidate_and_returned_sequence_checked": true,
+    "action_postprojection": false
+  },
+  "CPU_resource_settings": {
+    "OMP_NUM_THREADS": 1,
+    "OPENBLAS_NUM_THREADS": 1,
+    "MKL_NUM_THREADS": 1,
+    "benchmark": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/full-rate-geometry-CPU-threads-v2/RESULT.json",
+      "sha256": "17ddae4a6b6255138a87eb00d563ef00507c59602b3b9bc289a44be7de966a95"
+    }
+  },
+  "native_QA_execution": {
+    "source": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/M0-H5-success-priority-native-v1/package/buffered_native_geometry_qa.py",
+      "sha256": "fab4b0a18c52d9b4173b87f9cd7d08e993e2c3cb30bafe754d2406fa4e407833"
+    },
+    "batch_geometry": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-H5-complete-native-v29-buffered-QA/package/batched_phase_geometry.py",
+      "sha256": "4b4476049edd66542dccd10d20dfa97f1d60d135eec314b41b4f222b91a51368"
+    },
+    "offline_all800_tick_proof": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/batched-full-rate-geometry-v5/ADMISSION.json",
+      "sha256": "1d7469fbbbeaec9048b91c1b8eb2a341a49233bc8169240f5a91be2b550eb0d3"
+    },
+    "physics_rate_hz": 4000,
+    "control_rate_hz": 10,
+    "all400_states_retained": true,
+    "native_physics_or_actions_changed": false,
+    "independent_original_mesh_checks_retained": true,
+    "live_reference_shadow_required": true,
+    "private_simulator_tensors_never_model_inputs_or_training_labels": true,
+    "contact_positive_frames": "original_actual_live_reference_geometry_and_contact_snapshot",
+    "raw_capture_disagreements_retained_not_used_as_authoritative_contact_fields": true
+  },
+  "visual_task_potential": {
+    "source": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/M0-H5-success-priority-native-v1/package/visual_task_potential_v1.py",
+      "sha256": "395050cf4a41c82ef04366b3fb3052f76b46d7fd65f52e83e0a48f627f22204e"
+    },
+    "scope": "Prospective DEVELOPMENT scoring amendment, frozen before this trial; learned reward and full architecture retained",
+    "independent_evaluation_or_QAT_score_binding_changed": false,
+    "same_scoring_required_across_future_comparisons": true
+  },
+  "support_RGB_geometry": {
+    "source": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/M0-H5-success-priority-native-v1/package/support_consistent_rgb_geometry_v1.py",
+      "sha256": "b2422bbca07f6804f14636917793b2759fff18285617b0785147dd7ca93910e5"
+    },
+    "actual_completed_public_replay": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/support-consistent-RGB-v1/status.json",
+      "sha256": "e6be409ae9916037523e1ccdd94fb866cf5e0d963079033dca369b8ba5d30007"
+    },
+    "no_contact_labels_or_geometry_valid_flags_overridden": true,
+    "scope": "Current RGB pose inference with declared support/cube nonpenetration lower bound and original3px image residual; inference-only amendment"
+  },
+  "native_static_properties": {
+    "source": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/M0-H5-success-priority-native-v1/package/static_native_properties_v1.py",
+      "sha256": "c3adab94d0be5be7ff21ece7c3e93273494a1e926d5f39b74c20c829457eb504"
+    },
+    "original_joint_limit_and_local_COM_values_rechecked_each_control": true,
+    "current_pose_velocity_contacts_and_forces_never_cached": true,
+    "latency_improvement_not_yet_measured": true
+  },
+  "planning_feasibility_restart": {
+    "source": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/M0-H5-success-priority-native-v1/package/feasibility_restart_mppi.py",
+      "sha256": "91a4cd2b61be081c0f4acd6ab29084b59a2c752371cd3e02780dd99a8cfce7c4"
+    },
+    "maximum_restarts": 1,
+    "candidates_per_bank": 16,
+    "maximum_candidate_banks": 2,
+    "all_extra_rollout_cost_included": true,
+    "scope": "Development-only optimizer restart; full native300-control task and model are unchanged"
+  },
+  "contact_consistent_RGB_observer": {
+    "source": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/M0-H5-success-priority-native-v1/package/contact_consistent_rgb_observer_candidate.py",
+      "sha256": "e1e94c6318de02bb66acc2aece2e41a55b5e1483fbe7a14ed74539e9a51166fb"
+    },
+    "proof": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/M0-H5-contact-consistent-native-v1/CPU_OBSERVER_REPLAY_PROOF.json",
+      "sha256": "6f91000f57fbe373ca4062822507d43320ada0fa400340d911515f7a344f7cbc"
+    },
+    "current_pose_rejection_uses_public_CAD": true,
+    "unknown_measurement_uses_original_executed_action_world_prior": true,
+    "unchanged_confidence_lifetime": true,
+    "physical_flags_or_contact_labels_not_overridden": true,
+    "full_neural_model_retained": true
+  },
+  "static_residual_context_cache": {
+    "source": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/M0-H5-success-priority-native-v1/package/inference_static_residual_cache_candidate.py",
+      "sha256": "a0f0bb02c97ac32ec5db50f2ad39dfc2d8ccac72c9a8e50ae25dfc8af24cdb45"
+    },
+    "CPU_proof": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/M0-H5-contact-consistent-native-v1/STATIC_RESIDUAL_CACHE_CPU_PROOF.json",
+      "sha256": "1b02ad708c31c45e28cca069de9df60f6d255d9ec0b19e93e06416fa3b1e64fb"
+    },
+    "inference_only": true,
+    "training_and_autograd_unchanged": true,
+    "FP32_standard_head_only": true,
+    "dynamic_load_adapter_retained_every_microstep": true,
+    "reference_solver_uncached": true,
+    "complete_native_GPU_reference_agreement_required_before_first_action": true,
+    "measured_GPU_speedup_not_yet_established": true
+  },
+  "native_QA_evaluation_amendment": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/M0-H5-success-priority-native-v1/SUCCESS_PRIORITY_PROTOCOL.json",
+    "sha256": "39ac5141dd5a115ca113071a6d15123ffd08b5fc91ac81498080ea5891bc8ca9"
+  },
+  "CPU_training_overlap": {
+    "development_only": true,
+    "formal_inference_benchmark_eligible": false
+  }
+}

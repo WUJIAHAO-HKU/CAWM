@@ -1,0 +1,5187 @@
+{
+  "scope": "Read-only TRAIN coverage, no training changes",
+  "epoch": 1793611828.3167238,
+  "variants": {
+    "M0": {
+      "H1": {
+        "committed_batches": 100,
+        "committed_windows": 400,
+        "positive_RGB_attachment_windows": 86,
+        "negative_RGB_attachment_windows": 0,
+        "known_attachment_windows": 86,
+        "first_train_grasp_frame14to24_windows": 8,
+        "first_train_grasp_examples": [
+          {
+            "frame": 21,
+            "positive_attachment": true
+          },
+          {
+            "frame": 24,
+            "positive_attachment": true
+          },
+          {
+            "frame": 22,
+            "positive_attachment": true
+          },
+          {
+            "frame": 23,
+            "positive_attachment": true
+          },
+          {
+            "frame": 14,
+            "positive_attachment": false
+          },
+          {
+            "frame": 19,
+            "positive_attachment": true
+          },
+          {
+            "frame": 17,
+            "positive_attachment": false
+          },
+          {
+            "frame": 18,
+            "positive_attachment": true
+          }
+        ],
+        "last_committed_loss_records": [
+          {
+            "stats": {
+              "frame": 3,
+              "H": 1,
+              "image_support": [
+                {
+                  "COM_reference_visible": 8,
+                  "corner_reference_visible": 37,
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 8,
+                    "ellipse_95_count": 8
+                  },
+                  "visibility_known": [
+                    8,
+                    8
+                  ],
+                  "object_visibility_unknown": 0,
+                  "visible_colour_but_COM_reference_unknown": 0
+                },
+                {
+                  "COM_reference_visible": 8,
+                  "corner_reference_visible": 38,
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 8,
+                    "ellipse_95_count": 8
+                  },
+                  "visibility_known": [
+                    8,
+                    8
+                  ],
+                  "object_visibility_unknown": 0,
+                  "visible_colour_but_COM_reference_unknown": 0
+                },
+                {
+                  "COM_reference_visible": 8,
+                  "corner_reference_visible": 41,
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 8,
+                    "ellipse_95_count": 8
+                  },
+                  "visibility_known": [
+                    8,
+                    8
+                  ],
+                  "object_visibility_unknown": 0,
+                  "visible_colour_but_COM_reference_unknown": 0
+                },
+                {
+                  "COM_reference_visible": 8,
+                  "corner_reference_visible": 38,
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 8,
+                    "ellipse_95_count": 8
+                  },
+                  "visibility_known": [
+                    8,
+                    8
+                  ],
+                  "object_visibility_unknown": 0,
+                  "visible_colour_but_COM_reference_unknown": 0
+                }
+              ],
+              "neural_geometry_valid": [
+                [
+                  true,
+                  true
+                ],
+                [
+                  true,
+                  true
+                ],
+                [
+                  true,
+                  true
+                ],
+                [
+                  true,
+                  true
+                ]
+              ],
+              "velocity_valid": [
+                [
+                  true
+                ],
+                [
+                  true
+                ],
+                [
+                  true
+                ],
+                [
+                  true
+                ]
+              ],
+              "offsets": [
+                {
+                  "offset": 1,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 37,
+                  "event_support": {
+                    "weighted_support": 3.3020002841949463,
+                    "known_slots": 12,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        2,
+                        2,
+                        2
+                      ],
+                      [
+                        2,
+                        2,
+                        2
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 4,
+                    "ellipse_95_count": 5
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                }
+              ],
+              "motion_reference_views": 8,
+              "motion_row_support": [
+                true,
+                true,
+                true,
+                true
+              ],
+              "terms": {
+                "heatmap": 2.899167537689209,
+                "coordinate": 8.68774700164795,
+                "visibility": 0.24452635645866394,
+                "current_corners": 0.032099854201078415,
+                "current_uncertainty_nll": 8.584112167358398,
+                "raw_neural_CAD_nonpenetration": 9.183570861816406,
+                "motion_COM": 163510.078125,
+                "motion_corners": 0.5049270987510681,
+                "public_robot": 2.1291832581482595e-06,
+                "visible_events": 2.8887577056884766,
+                "reward": 1.2615232467651367,
+                "belief_consistency": 5.591700077056885,
+                "residual_regularization": 0.00376246334053576,
+                "future_uncertainty_nll": 4633.7548828125,
+                "future_measurement_availability": 0.22670137882232666
+              },
+              "geometry_input": "learned dual RGB COM/orientation; offline fitter is target-only",
+              "future_input_boundary": "all image-free rollout steps computed before detached future posterior targets"
+            }
+          },
+          {
+            "stats": {
+              "frame": 3,
+              "H": 1,
+              "image_support": [
+                {
+                  "COM_reference_visible": 8,
+                  "corner_reference_visible": 35,
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 8,
+                    "ellipse_95_count": 8
+                  },
+                  "visibility_known": [
+                    8,
+                    8
+                  ],
+                  "object_visibility_unknown": 0,
+                  "visible_colour_but_COM_reference_unknown": 0
+                },
+                {
+                  "COM_reference_visible": 8,
+                  "corner_reference_visible": 36,
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 8,
+                    "ellipse_95_count": 8
+                  },
+                  "visibility_known": [
+                    8,
+                    8
+                  ],
+                  "object_visibility_unknown": 0,
+                  "visible_colour_but_COM_reference_unknown": 0
+                },
+                {
+                  "COM_reference_visible": 8,
+                  "corner_reference_visible": 36,
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 8,
+                    "ellipse_95_count": 8
+                  },
+                  "visibility_known": [
+                    8,
+                    8
+                  ],
+                  "object_visibility_unknown": 0,
+                  "visible_colour_but_COM_reference_unknown": 0
+                },
+                {
+                  "COM_reference_visible": 8,
+                  "corner_reference_visible": 32,
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 8,
+                    "ellipse_95_count": 8
+                  },
+                  "visibility_known": [
+                    8,
+                    8
+                  ],
+                  "object_visibility_unknown": 0,
+                  "visible_colour_but_COM_reference_unknown": 0
+                }
+              ],
+              "neural_geometry_valid": [
+                [
+                  true,
+                  true
+                ],
+                [
+                  true,
+                  true
+                ],
+                [
+                  true,
+                  true
+                ],
+                [
+                  true,
+                  true
+                ]
+              ],
+              "velocity_valid": [
+                [
+                  true
+                ],
+                [
+                  true
+                ],
+                [
+                  true
+                ],
+                [
+                  true
+                ]
+              ],
+              "offsets": [
+                {
+                  "offset": 1,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 36,
+                  "event_support": {
+                    "weighted_support": 1.2036752700805664,
+                    "known_slots": 6,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        1,
+                        1,
+                        1
+                      ],
+                      [
+                        1,
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 4,
+                    "ellipse_95_count": 4
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                }
+              ],
+              "motion_reference_views": 8,
+              "motion_row_support": [
+                true,
+                true,
+                true,
+                true
+              ],
+              "terms": {
+                "heatmap": 2.8845443725585938,
+                "coordinate": 5.12070369720459,
+                "visibility": 0.3818032741546631,
+                "current_corners": 0.01925462670624256,
+                "current_uncertainty_nll": 10.592409133911133,
+                "raw_neural_CAD_nonpenetration": 3.5592057704925537,
+                "motion_COM": 306134.8125,
+                "motion_corners": 0.8836917877197266,
+                "public_robot": 4.095717940799659e-06,
+                "visible_events": 2.6260437965393066,
+                "reward": 1.0985069274902344,
+                "belief_consistency": 10.902844429016113,
+                "residual_regularization": 0.003356421831995249,
+                "future_uncertainty_nll": 1663.3828125,
+                "future_measurement_availability": 0.2721983790397644
+              },
+              "geometry_input": "learned dual RGB COM/orientation; offline fitter is target-only",
+              "future_input_boundary": "all image-free rollout steps computed before detached future posterior targets"
+            }
+          }
+        ]
+      },
+      "H5": {
+        "committed_batches": 38,
+        "committed_windows": 152,
+        "positive_RGB_attachment_windows": 44,
+        "negative_RGB_attachment_windows": 0,
+        "known_attachment_windows": 44,
+        "first_train_grasp_frame14to24_windows": 3,
+        "first_train_grasp_examples": [
+          {
+            "frame": 19,
+            "positive_attachment": true
+          },
+          {
+            "frame": 21,
+            "positive_attachment": true
+          },
+          {
+            "frame": 23,
+            "positive_attachment": true
+          }
+        ],
+        "last_committed_loss_records": [
+          {
+            "stats": {
+              "frame": 3,
+              "H": 5,
+              "image_support": [
+                {
+                  "COM_reference_visible": 8,
+                  "corner_reference_visible": 35,
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 8,
+                    "ellipse_95_count": 8
+                  },
+                  "visibility_known": [
+                    8,
+                    8
+                  ],
+                  "object_visibility_unknown": 0,
+                  "visible_colour_but_COM_reference_unknown": 0
+                },
+                {
+                  "COM_reference_visible": 8,
+                  "corner_reference_visible": 38,
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 8,
+                    "ellipse_95_count": 8
+                  },
+                  "visibility_known": [
+                    8,
+                    8
+                  ],
+                  "object_visibility_unknown": 0,
+                  "visible_colour_but_COM_reference_unknown": 0
+                },
+                {
+                  "COM_reference_visible": 8,
+                  "corner_reference_visible": 40,
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 8,
+                    "ellipse_95_count": 8
+                  },
+                  "visibility_known": [
+                    8,
+                    8
+                  ],
+                  "object_visibility_unknown": 0,
+                  "visible_colour_but_COM_reference_unknown": 0
+                },
+                {
+                  "COM_reference_visible": 8,
+                  "corner_reference_visible": 41,
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 8,
+                    "ellipse_95_count": 8
+                  },
+                  "visibility_known": [
+                    8,
+                    8
+                  ],
+                  "object_visibility_unknown": 0,
+                  "visible_colour_but_COM_reference_unknown": 0
+                }
+              ],
+              "neural_geometry_valid": [
+                [
+                  true,
+                  true
+                ],
+                [
+                  true,
+                  true
+                ],
+                [
+                  true,
+                  true
+                ],
+                [
+                  true,
+                  true
+                ]
+              ],
+              "velocity_valid": [
+                [
+                  true
+                ],
+                [
+                  true
+                ],
+                [
+                  true
+                ],
+                [
+                  true
+                ]
+              ],
+              "offsets": [
+                {
+                  "offset": 1,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 39,
+                  "event_support": {
+                    "weighted_support": 4.26237154006958,
+                    "known_slots": 12,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        2,
+                        2,
+                        2
+                      ],
+                      [
+                        2,
+                        2,
+                        2
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 4,
+                    "ellipse_95_count": 4
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                },
+                {
+                  "offset": 2,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 40,
+                  "event_support": {
+                    "weighted_support": 4.104558944702148,
+                    "known_slots": 12,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        2,
+                        2,
+                        2
+                      ],
+                      [
+                        2,
+                        2,
+                        2
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 4,
+                    "ellipse_95_count": 4
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                },
+                {
+                  "offset": 3,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 40,
+                  "event_support": {
+                    "weighted_support": 4.078129768371582,
+                    "known_slots": 12,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        2,
+                        2,
+                        2
+                      ],
+                      [
+                        2,
+                        2,
+                        2
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 4,
+                    "ellipse_95_count": 4
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                },
+                {
+                  "offset": 4,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 42,
+                  "event_support": {
+                    "weighted_support": 3.7742843627929688,
+                    "known_slots": 14,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        2,
+                        2,
+                        2
+                      ],
+                      [
+                        2,
+                        2,
+                        2
+                      ],
+                      [
+                        1,
+                        1,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 4,
+                    "ellipse_95_count": 4
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                },
+                {
+                  "offset": 5,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 40,
+                  "event_support": {
+                    "weighted_support": 2.9026732444763184,
+                    "known_slots": 9,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        1,
+                        1,
+                        1
+                      ],
+                      [
+                        1,
+                        1,
+                        1
+                      ],
+                      [
+                        1,
+                        1,
+                        1
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 4,
+                    "ellipse_95_count": 4
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                }
+              ],
+              "motion_reference_views": 40,
+              "motion_row_support": [
+                true,
+                true,
+                true,
+                true
+              ],
+              "terms": {
+                "heatmap": 2.885836124420166,
+                "coordinate": 6.7682576179504395,
+                "visibility": 0.07155942171812057,
+                "current_corners": 0.02522973343729973,
+                "current_uncertainty_nll": 9.557388305664062,
+                "raw_neural_CAD_nonpenetration": 3.0690479278564453,
+                "motion_COM": 50347.26171875,
+                "motion_corners": 0.4069494307041168,
+                "public_robot": 4.6282516450446565e-06,
+                "visible_events": 2.245015859603882,
+                "reward": 0.9348986744880676,
+                "belief_consistency": 11.926624298095703,
+                "residual_regularization": 0.001991653349250555,
+                "future_uncertainty_nll": 44.47423553466797,
+                "future_measurement_availability": 0.389891654253006
+              },
+              "geometry_input": "learned dual RGB COM/orientation; offline fitter is target-only",
+              "future_input_boundary": "all image-free rollout steps computed before detached future posterior targets"
+            }
+          },
+          {
+            "stats": {
+              "frame": 3,
+              "H": 5,
+              "image_support": [
+                {
+                  "COM_reference_visible": 8,
+                  "corner_reference_visible": 30,
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 8,
+                    "ellipse_95_count": 8
+                  },
+                  "visibility_known": [
+                    8,
+                    8
+                  ],
+                  "object_visibility_unknown": 0,
+                  "visible_colour_but_COM_reference_unknown": 0
+                },
+                {
+                  "COM_reference_visible": 8,
+                  "corner_reference_visible": 32,
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 8,
+                    "ellipse_95_count": 8
+                  },
+                  "visibility_known": [
+                    8,
+                    8
+                  ],
+                  "object_visibility_unknown": 0,
+                  "visible_colour_but_COM_reference_unknown": 0
+                },
+                {
+                  "COM_reference_visible": 8,
+                  "corner_reference_visible": 33,
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 8,
+                    "ellipse_95_count": 8
+                  },
+                  "visibility_known": [
+                    8,
+                    8
+                  ],
+                  "object_visibility_unknown": 0,
+                  "visible_colour_but_COM_reference_unknown": 0
+                },
+                {
+                  "COM_reference_visible": 8,
+                  "corner_reference_visible": 33,
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 8,
+                    "ellipse_95_count": 8
+                  },
+                  "visibility_known": [
+                    8,
+                    8
+                  ],
+                  "object_visibility_unknown": 0,
+                  "visible_colour_but_COM_reference_unknown": 0
+                }
+              ],
+              "neural_geometry_valid": [
+                [
+                  true,
+                  true
+                ],
+                [
+                  true,
+                  true
+                ],
+                [
+                  true,
+                  true
+                ],
+                [
+                  true,
+                  true
+                ]
+              ],
+              "velocity_valid": [
+                [
+                  true
+                ],
+                [
+                  true
+                ],
+                [
+                  true
+                ],
+                [
+                  true
+                ]
+              ],
+              "offsets": [
+                {
+                  "offset": 1,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 31,
+                  "event_support": {
+                    "weighted_support": 1.473854899406433,
+                    "known_slots": 6,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        1,
+                        1,
+                        1
+                      ],
+                      [
+                        1,
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 2,
+                    "ellipse_95_count": 4
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                },
+                {
+                  "offset": 2,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 34,
+                  "event_support": {
+                    "weighted_support": 1.5730875730514526,
+                    "known_slots": 8,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        1,
+                        1,
+                        1
+                      ],
+                      [
+                        1,
+                        1,
+                        1
+                      ],
+                      [
+                        1,
+                        1,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 2,
+                    "ellipse_95_count": 3
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                },
+                {
+                  "offset": 3,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 33,
+                  "event_support": {
+                    "weighted_support": 1.4731535911560059,
+                    "known_slots": 6,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        1,
+                        1,
+                        1
+                      ],
+                      [
+                        1,
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 2,
+                    "ellipse_95_count": 3
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                },
+                {
+                  "offset": 4,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 36,
+                  "event_support": {
+                    "weighted_support": 1.8063548803329468,
+                    "known_slots": 8,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        1,
+                        1,
+                        1
+                      ],
+                      [
+                        1,
+                        1,
+                        1
+                      ],
+                      [
+                        1,
+                        1,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 2,
+                    "ellipse_95_count": 2
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                },
+                {
+                  "offset": 5,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 38,
+                  "event_support": {
+                    "weighted_support": 2.8793296813964844,
+                    "known_slots": 10,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        2,
+                        2,
+                        1
+                      ],
+                      [
+                        2,
+                        2,
+                        1
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 2,
+                    "ellipse_95_count": 2
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                }
+              ],
+              "motion_reference_views": 40,
+              "motion_row_support": [
+                true,
+                true,
+                true,
+                true
+              ],
+              "terms": {
+                "heatmap": 2.885835647583008,
+                "coordinate": 5.298081398010254,
+                "visibility": 0.2710833251476288,
+                "current_corners": 0.017107605934143066,
+                "current_uncertainty_nll": 10.812665939331055,
+                "raw_neural_CAD_nonpenetration": 2.297804832458496,
+                "motion_COM": 80484.828125,
+                "motion_corners": 0.5589202046394348,
+                "public_robot": 4.430282388057094e-06,
+                "visible_events": 2.0737862586975098,
+                "reward": 0.8917173743247986,
+                "belief_consistency": 11.381011009216309,
+                "residual_regularization": 0.0019545152317732573,
+                "future_uncertainty_nll": 28.605188369750977,
+                "future_measurement_availability": 0.41724205017089844
+              },
+              "geometry_input": "learned dual RGB COM/orientation; offline fitter is target-only",
+              "future_input_boundary": "all image-free rollout steps computed before detached future posterior targets"
+            }
+          }
+        ]
+      },
+      "H10": {
+        "committed_batches": 10,
+        "committed_windows": 40,
+        "positive_RGB_attachment_windows": 19,
+        "negative_RGB_attachment_windows": 0,
+        "known_attachment_windows": 19,
+        "first_train_grasp_frame14to24_windows": 2,
+        "first_train_grasp_examples": [
+          {
+            "frame": 16,
+            "positive_attachment": true
+          },
+          {
+            "frame": 21,
+            "positive_attachment": true
+          }
+        ],
+        "last_committed_loss_records": [
+          {
+            "stats": {
+              "frame": 3,
+              "H": 10,
+              "image_support": [
+                {
+                  "COM_reference_visible": 8,
+                  "corner_reference_visible": 34,
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 8,
+                    "ellipse_95_count": 8
+                  },
+                  "visibility_known": [
+                    8,
+                    8
+                  ],
+                  "object_visibility_unknown": 0,
+                  "visible_colour_but_COM_reference_unknown": 0
+                },
+                {
+                  "COM_reference_visible": 8,
+                  "corner_reference_visible": 38,
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 8,
+                    "ellipse_95_count": 8
+                  },
+                  "visibility_known": [
+                    8,
+                    8
+                  ],
+                  "object_visibility_unknown": 0,
+                  "visible_colour_but_COM_reference_unknown": 0
+                },
+                {
+                  "COM_reference_visible": 8,
+                  "corner_reference_visible": 37,
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 8,
+                    "ellipse_95_count": 8
+                  },
+                  "visibility_known": [
+                    8,
+                    8
+                  ],
+                  "object_visibility_unknown": 0,
+                  "visible_colour_but_COM_reference_unknown": 0
+                },
+                {
+                  "COM_reference_visible": 8,
+                  "corner_reference_visible": 36,
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 8,
+                    "ellipse_95_count": 8
+                  },
+                  "visibility_known": [
+                    8,
+                    8
+                  ],
+                  "object_visibility_unknown": 0,
+                  "visible_colour_but_COM_reference_unknown": 0
+                }
+              ],
+              "neural_geometry_valid": [
+                [
+                  true,
+                  true
+                ],
+                [
+                  true,
+                  true
+                ],
+                [
+                  true,
+                  true
+                ],
+                [
+                  true,
+                  true
+                ]
+              ],
+              "velocity_valid": [
+                [
+                  true
+                ],
+                [
+                  true
+                ],
+                [
+                  true
+                ],
+                [
+                  true
+                ]
+              ],
+              "offsets": [
+                {
+                  "offset": 1,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 36,
+                  "event_support": {
+                    "weighted_support": 2.6555027961730957,
+                    "known_slots": 12,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        2,
+                        2,
+                        2
+                      ],
+                      [
+                        2,
+                        2,
+                        2
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 4,
+                    "ellipse_95_count": 4
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                },
+                {
+                  "offset": 2,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 37,
+                  "event_support": {
+                    "weighted_support": 2.5913801193237305,
+                    "known_slots": 12,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        2,
+                        2,
+                        2
+                      ],
+                      [
+                        2,
+                        2,
+                        2
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 4,
+                    "ellipse_95_count": 4
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                },
+                {
+                  "offset": 3,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 37,
+                  "event_support": {
+                    "weighted_support": 2.5907444953918457,
+                    "known_slots": 12,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        2,
+                        2,
+                        2
+                      ],
+                      [
+                        2,
+                        2,
+                        2
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 4,
+                    "ellipse_95_count": 4
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                },
+                {
+                  "offset": 4,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 38,
+                  "event_support": {
+                    "weighted_support": 2.911937713623047,
+                    "known_slots": 14,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        2,
+                        2,
+                        2
+                      ],
+                      [
+                        2,
+                        2,
+                        2
+                      ],
+                      [
+                        1,
+                        1,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 4,
+                    "ellipse_95_count": 4
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                },
+                {
+                  "offset": 5,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 37,
+                  "event_support": {
+                    "weighted_support": 3.4711689949035645,
+                    "known_slots": 12,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        2,
+                        2,
+                        2
+                      ],
+                      [
+                        2,
+                        2,
+                        2
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 4,
+                    "ellipse_95_count": 4
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                },
+                {
+                  "offset": 6,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 39,
+                  "event_support": {
+                    "weighted_support": 3.5368895530700684,
+                    "known_slots": 12,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        2,
+                        2,
+                        2
+                      ],
+                      [
+                        2,
+                        2,
+                        2
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 4,
+                    "ellipse_95_count": 4
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                },
+                {
+                  "offset": 7,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 40,
+                  "event_support": {
+                    "weighted_support": 3.6466481685638428,
+                    "known_slots": 14,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        2,
+                        2,
+                        2
+                      ],
+                      [
+                        2,
+                        2,
+                        2
+                      ],
+                      [
+                        1,
+                        1,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 4,
+                    "ellipse_95_count": 4
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                },
+                {
+                  "offset": 8,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 43,
+                  "event_support": {
+                    "weighted_support": 4.675480842590332,
+                    "known_slots": 12,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        2,
+                        2,
+                        2
+                      ],
+                      [
+                        2,
+                        2,
+                        2
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 4,
+                    "ellipse_95_count": 4
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                },
+                {
+                  "offset": 9,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 44,
+                  "event_support": {
+                    "weighted_support": 4.970777988433838,
+                    "known_slots": 16,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        3,
+                        3,
+                        2
+                      ],
+                      [
+                        3,
+                        3,
+                        2
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 4,
+                    "ellipse_95_count": 4
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                },
+                {
+                  "offset": 10,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 45,
+                  "event_support": {
+                    "weighted_support": 6.131052494049072,
+                    "known_slots": 18,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        3,
+                        3,
+                        3
+                      ],
+                      [
+                        3,
+                        3,
+                        3
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 4,
+                    "ellipse_95_count": 4
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                }
+              ],
+              "motion_reference_views": 80,
+              "motion_row_support": [
+                true,
+                true,
+                true,
+                true
+              ],
+              "terms": {
+                "heatmap": 2.90179705619812,
+                "coordinate": 7.582966327667236,
+                "visibility": 0.31602340936660767,
+                "current_corners": 0.026939788833260536,
+                "current_uncertainty_nll": 11.38050365447998,
+                "raw_neural_CAD_nonpenetration": 4.069940090179443,
+                "motion_COM": 169809.0,
+                "motion_corners": 0.6812555193901062,
+                "public_robot": 2.9131492738088127e-06,
+                "visible_events": 2.0956637859344482,
+                "reward": 1.0534266233444214,
+                "belief_consistency": 28.617002487182617,
+                "residual_regularization": 0.0018111728131771088,
+                "future_uncertainty_nll": 142.030029296875,
+                "future_measurement_availability": 0.3759925365447998
+              },
+              "geometry_input": "learned dual RGB COM/orientation; offline fitter is target-only",
+              "future_input_boundary": "all image-free rollout steps computed before detached future posterior targets"
+            }
+          },
+          {
+            "stats": {
+              "frame": 3,
+              "H": 10,
+              "image_support": [
+                {
+                  "COM_reference_visible": 8,
+                  "corner_reference_visible": 39,
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 8,
+                    "ellipse_95_count": 8
+                  },
+                  "visibility_known": [
+                    8,
+                    8
+                  ],
+                  "object_visibility_unknown": 0,
+                  "visible_colour_but_COM_reference_unknown": 0
+                },
+                {
+                  "COM_reference_visible": 8,
+                  "corner_reference_visible": 34,
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 8,
+                    "ellipse_95_count": 8
+                  },
+                  "visibility_known": [
+                    8,
+                    8
+                  ],
+                  "object_visibility_unknown": 0,
+                  "visible_colour_but_COM_reference_unknown": 0
+                },
+                {
+                  "COM_reference_visible": 8,
+                  "corner_reference_visible": 36,
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 8,
+                    "ellipse_95_count": 8
+                  },
+                  "visibility_known": [
+                    8,
+                    8
+                  ],
+                  "object_visibility_unknown": 0,
+                  "visible_colour_but_COM_reference_unknown": 0
+                },
+                {
+                  "COM_reference_visible": 8,
+                  "corner_reference_visible": 32,
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 8,
+                    "ellipse_95_count": 8
+                  },
+                  "visibility_known": [
+                    8,
+                    8
+                  ],
+                  "object_visibility_unknown": 0,
+                  "visible_colour_but_COM_reference_unknown": 0
+                }
+              ],
+              "neural_geometry_valid": [
+                [
+                  true,
+                  true
+                ],
+                [
+                  true,
+                  true
+                ],
+                [
+                  true,
+                  true
+                ],
+                [
+                  true,
+                  true
+                ]
+              ],
+              "velocity_valid": [
+                [
+                  true
+                ],
+                [
+                  true
+                ],
+                [
+                  true
+                ],
+                [
+                  true
+                ]
+              ],
+              "offsets": [
+                {
+                  "offset": 1,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 27,
+                  "event_support": {
+                    "weighted_support": 0.0,
+                    "known_slots": 0,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 0,
+                    "ellipse_95_count": 0
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                },
+                {
+                  "offset": 2,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 31,
+                  "event_support": {
+                    "weighted_support": 0.0,
+                    "known_slots": 0,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 0,
+                    "ellipse_95_count": 0
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                },
+                {
+                  "offset": 3,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 31,
+                  "event_support": {
+                    "weighted_support": 0.0,
+                    "known_slots": 0,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 0,
+                    "ellipse_95_count": 0
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                },
+                {
+                  "offset": 4,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 34,
+                  "event_support": {
+                    "weighted_support": 0.0,
+                    "known_slots": 0,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 0,
+                    "ellipse_95_count": 0
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                },
+                {
+                  "offset": 5,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 34,
+                  "event_support": {
+                    "weighted_support": 0.49329525232315063,
+                    "known_slots": 4,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        1,
+                        1,
+                        0
+                      ],
+                      [
+                        1,
+                        1,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 0,
+                    "ellipse_95_count": 0
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                },
+                {
+                  "offset": 6,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 32,
+                  "event_support": {
+                    "weighted_support": 1.711617350578308,
+                    "known_slots": 6,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        1,
+                        1,
+                        1
+                      ],
+                      [
+                        1,
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 0,
+                    "ellipse_95_count": 0
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                },
+                {
+                  "offset": 7,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 34,
+                  "event_support": {
+                    "weighted_support": 1.4717050790786743,
+                    "known_slots": 6,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        1,
+                        1,
+                        1
+                      ],
+                      [
+                        1,
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 0,
+                    "ellipse_95_count": 0
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                },
+                {
+                  "offset": 8,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 33,
+                  "event_support": {
+                    "weighted_support": 2.0725650787353516,
+                    "known_slots": 10,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        2,
+                        2,
+                        1
+                      ],
+                      [
+                        2,
+                        2,
+                        1
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 0,
+                    "ellipse_95_count": 0
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                },
+                {
+                  "offset": 9,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 35,
+                  "event_support": {
+                    "weighted_support": 3.355612277984619,
+                    "known_slots": 12,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        2,
+                        2,
+                        2
+                      ],
+                      [
+                        2,
+                        2,
+                        2
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 0,
+                    "ellipse_95_count": 0
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                },
+                {
+                  "offset": 10,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 36,
+                  "event_support": {
+                    "weighted_support": 3.053748607635498,
+                    "known_slots": 12,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        2,
+                        2,
+                        2
+                      ],
+                      [
+                        2,
+                        2,
+                        2
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 0,
+                    "ellipse_95_count": 0
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                }
+              ],
+              "motion_reference_views": 80,
+              "motion_row_support": [
+                true,
+                true,
+                true,
+                true
+              ],
+              "terms": {
+                "heatmap": 2.8792576789855957,
+                "coordinate": 6.82437801361084,
+                "visibility": 0.2538337707519531,
+                "current_corners": 0.03508858382701874,
+                "current_uncertainty_nll": 9.923567771911621,
+                "raw_neural_CAD_nonpenetration": 10.890701293945312,
+                "motion_COM": 309565.65625,
+                "motion_corners": 1.3023613691329956,
+                "public_robot": 4.572049419948598e-06,
+                "visible_events": 1.0208884477615356,
+                "reward": 1.0224665403366089,
+                "belief_consistency": 18.77727699279785,
+                "residual_regularization": 0.0017999729607254267,
+                "future_uncertainty_nll": 233.2591552734375,
+                "future_measurement_availability": 0.3520059585571289
+              },
+              "geometry_input": "learned dual RGB COM/orientation; offline fitter is target-only",
+              "future_input_boundary": "all image-free rollout steps computed before detached future posterior targets"
+            }
+          }
+        ]
+      }
+    },
+    "A2": {
+      "H1": {
+        "committed_batches": 100,
+        "committed_windows": 400,
+        "positive_RGB_attachment_windows": 88,
+        "negative_RGB_attachment_windows": 0,
+        "known_attachment_windows": 88,
+        "first_train_grasp_frame14to24_windows": 0,
+        "first_train_grasp_examples": [],
+        "last_committed_loss_records": [
+          {
+            "stats": {
+              "frame": 3,
+              "H": 1,
+              "image_support": [
+                {
+                  "COM_reference_visible": 8,
+                  "corner_reference_visible": 31,
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 8,
+                    "ellipse_95_count": 8
+                  },
+                  "visibility_known": [
+                    8,
+                    8
+                  ],
+                  "object_visibility_unknown": 0,
+                  "visible_colour_but_COM_reference_unknown": 0
+                },
+                {
+                  "COM_reference_visible": 8,
+                  "corner_reference_visible": 31,
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 8,
+                    "ellipse_95_count": 8
+                  },
+                  "visibility_known": [
+                    8,
+                    8
+                  ],
+                  "object_visibility_unknown": 0,
+                  "visible_colour_but_COM_reference_unknown": 0
+                },
+                {
+                  "COM_reference_visible": 8,
+                  "corner_reference_visible": 28,
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 8,
+                    "ellipse_95_count": 8
+                  },
+                  "visibility_known": [
+                    8,
+                    8
+                  ],
+                  "object_visibility_unknown": 0,
+                  "visible_colour_but_COM_reference_unknown": 0
+                },
+                {
+                  "COM_reference_visible": 8,
+                  "corner_reference_visible": 28,
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 8,
+                    "ellipse_95_count": 8
+                  },
+                  "visibility_known": [
+                    8,
+                    8
+                  ],
+                  "object_visibility_unknown": 0,
+                  "visible_colour_but_COM_reference_unknown": 0
+                }
+              ],
+              "neural_geometry_valid": [
+                [
+                  true,
+                  true
+                ],
+                [
+                  true,
+                  true
+                ],
+                [
+                  true,
+                  true
+                ],
+                [
+                  true,
+                  true
+                ]
+              ],
+              "velocity_valid": [
+                [
+                  true
+                ],
+                [
+                  true
+                ],
+                [
+                  true
+                ],
+                [
+                  true
+                ]
+              ],
+              "offsets": [
+                {
+                  "offset": 1,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 28,
+                  "event_support": {
+                    "weighted_support": 0.0,
+                    "known_slots": 0,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 0,
+                    "ellipse_95_count": 0
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                }
+              ],
+              "motion_reference_views": 8,
+              "motion_row_support": [
+                true,
+                true,
+                true,
+                true
+              ],
+              "terms": {
+                "heatmap": 2.9129319190979004,
+                "coordinate": 9.742379188537598,
+                "visibility": 0.00751266535371542,
+                "current_corners": 0.006866746582090855,
+                "current_uncertainty_nll": 11.0215425491333,
+                "raw_neural_CAD_nonpenetration": 0.4177526831626892,
+                "motion_COM": 6518481.0,
+                "motion_corners": 4.83895206451416,
+                "public_robot": 8.206812708522193e-06,
+                "visible_events": 4.266284942626953,
+                "reward": 0.04202892258763313,
+                "belief_consistency": 1.1193373203277588,
+                "residual_regularization": 0.05596107989549637,
+                "future_uncertainty_nll": 1289.333740234375,
+                "future_measurement_availability": 0.03639736399054527
+              },
+              "geometry_input": "learned dual RGB COM/orientation; offline fitter is target-only",
+              "future_input_boundary": "all image-free rollout steps computed before detached future posterior targets"
+            }
+          },
+          {
+            "stats": {
+              "frame": 3,
+              "H": 1,
+              "image_support": [
+                {
+                  "COM_reference_visible": 8,
+                  "corner_reference_visible": 37,
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 8,
+                    "ellipse_95_count": 8
+                  },
+                  "visibility_known": [
+                    8,
+                    8
+                  ],
+                  "object_visibility_unknown": 0,
+                  "visible_colour_but_COM_reference_unknown": 0
+                },
+                {
+                  "COM_reference_visible": 8,
+                  "corner_reference_visible": 37,
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 8,
+                    "ellipse_95_count": 8
+                  },
+                  "visibility_known": [
+                    8,
+                    8
+                  ],
+                  "object_visibility_unknown": 0,
+                  "visible_colour_but_COM_reference_unknown": 0
+                },
+                {
+                  "COM_reference_visible": 8,
+                  "corner_reference_visible": 40,
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 8,
+                    "ellipse_95_count": 8
+                  },
+                  "visibility_known": [
+                    8,
+                    8
+                  ],
+                  "object_visibility_unknown": 0,
+                  "visible_colour_but_COM_reference_unknown": 0
+                },
+                {
+                  "COM_reference_visible": 8,
+                  "corner_reference_visible": 36,
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 8,
+                    "ellipse_95_count": 8
+                  },
+                  "visibility_known": [
+                    8,
+                    8
+                  ],
+                  "object_visibility_unknown": 0,
+                  "visible_colour_but_COM_reference_unknown": 0
+                }
+              ],
+              "neural_geometry_valid": [
+                [
+                  true,
+                  true
+                ],
+                [
+                  true,
+                  true
+                ],
+                [
+                  true,
+                  true
+                ],
+                [
+                  true,
+                  true
+                ]
+              ],
+              "velocity_valid": [
+                [
+                  true
+                ],
+                [
+                  true
+                ],
+                [
+                  true
+                ],
+                [
+                  true
+                ]
+              ],
+              "offsets": [
+                {
+                  "offset": 1,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 38,
+                  "event_support": {
+                    "weighted_support": 1.5820643901824951,
+                    "known_slots": 6,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        1,
+                        1,
+                        1
+                      ],
+                      [
+                        1,
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 4,
+                    "ellipse_95_count": 4
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                }
+              ],
+              "motion_reference_views": 8,
+              "motion_row_support": [
+                true,
+                true,
+                true,
+                true
+              ],
+              "terms": {
+                "heatmap": 2.9068846702575684,
+                "coordinate": 9.164994239807129,
+                "visibility": 0.00810425728559494,
+                "current_corners": 0.0048864795826375484,
+                "current_uncertainty_nll": 9.039088249206543,
+                "raw_neural_CAD_nonpenetration": 0.22618360817432404,
+                "motion_COM": 2359747.75,
+                "motion_corners": 2.1190273761749268,
+                "public_robot": 4.098542376596015e-06,
+                "visible_events": 4.144102573394775,
+                "reward": 0.04794537276029587,
+                "belief_consistency": 1.1686359643936157,
+                "residual_regularization": 0.055225737392902374,
+                "future_uncertainty_nll": 1250.58447265625,
+                "future_measurement_availability": 0.049882132560014725
+              },
+              "geometry_input": "learned dual RGB COM/orientation; offline fitter is target-only",
+              "future_input_boundary": "all image-free rollout steps computed before detached future posterior targets"
+            }
+          }
+        ]
+      },
+      "H5": {
+        "committed_batches": 20,
+        "committed_windows": 80,
+        "positive_RGB_attachment_windows": 34,
+        "negative_RGB_attachment_windows": 0,
+        "known_attachment_windows": 34,
+        "first_train_grasp_frame14to24_windows": 0,
+        "first_train_grasp_examples": [],
+        "last_committed_loss_records": [
+          {
+            "stats": {
+              "frame": 3,
+              "H": 5,
+              "image_support": [
+                {
+                  "COM_reference_visible": 8,
+                  "corner_reference_visible": 42,
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 0,
+                    "ellipse_95_count": 2
+                  },
+                  "visibility_known": [
+                    8,
+                    8
+                  ],
+                  "object_visibility_unknown": 0,
+                  "visible_colour_but_COM_reference_unknown": 0
+                },
+                {
+                  "COM_reference_visible": 8,
+                  "corner_reference_visible": 43,
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 0,
+                    "ellipse_95_count": 2
+                  },
+                  "visibility_known": [
+                    8,
+                    8
+                  ],
+                  "object_visibility_unknown": 0,
+                  "visible_colour_but_COM_reference_unknown": 0
+                },
+                {
+                  "COM_reference_visible": 8,
+                  "corner_reference_visible": 43,
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 0,
+                    "ellipse_95_count": 1
+                  },
+                  "visibility_known": [
+                    8,
+                    8
+                  ],
+                  "object_visibility_unknown": 0,
+                  "visible_colour_but_COM_reference_unknown": 0
+                },
+                {
+                  "COM_reference_visible": 8,
+                  "corner_reference_visible": 42,
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 2,
+                    "ellipse_95_count": 3
+                  },
+                  "visibility_known": [
+                    8,
+                    8
+                  ],
+                  "object_visibility_unknown": 0,
+                  "visible_colour_but_COM_reference_unknown": 0
+                }
+              ],
+              "neural_geometry_valid": [
+                [
+                  true,
+                  true
+                ],
+                [
+                  true,
+                  true
+                ],
+                [
+                  true,
+                  true
+                ],
+                [
+                  true,
+                  true
+                ]
+              ],
+              "velocity_valid": [
+                [
+                  true
+                ],
+                [
+                  true
+                ],
+                [
+                  true
+                ],
+                [
+                  true
+                ]
+              ],
+              "offsets": [
+                {
+                  "offset": 1,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 43,
+                  "event_support": {
+                    "weighted_support": 3.920100688934326,
+                    "known_slots": 12,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        2,
+                        2,
+                        2
+                      ],
+                      [
+                        2,
+                        2,
+                        2
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 6,
+                    "ellipse_95_count": 6
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                },
+                {
+                  "offset": 2,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 41,
+                  "event_support": {
+                    "weighted_support": 3.4511895179748535,
+                    "known_slots": 12,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        2,
+                        2,
+                        2
+                      ],
+                      [
+                        2,
+                        2,
+                        2
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 6,
+                    "ellipse_95_count": 6
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                },
+                {
+                  "offset": 3,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 39,
+                  "event_support": {
+                    "weighted_support": 2.80289888381958,
+                    "known_slots": 12,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        2,
+                        2,
+                        2
+                      ],
+                      [
+                        2,
+                        2,
+                        2
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 6,
+                    "ellipse_95_count": 6
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                },
+                {
+                  "offset": 4,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 39,
+                  "event_support": {
+                    "weighted_support": 1.36436128616333,
+                    "known_slots": 6,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        1,
+                        1,
+                        1
+                      ],
+                      [
+                        1,
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 6,
+                    "ellipse_95_count": 6
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                },
+                {
+                  "offset": 5,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 38,
+                  "event_support": {
+                    "weighted_support": 0.0,
+                    "known_slots": 0,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 6,
+                    "ellipse_95_count": 6
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                }
+              ],
+              "motion_reference_views": 40,
+              "motion_row_support": [
+                true,
+                true,
+                true,
+                true
+              ],
+              "terms": {
+                "heatmap": 2.896635055541992,
+                "coordinate": 8.166482925415039,
+                "visibility": 0.009279351681470871,
+                "current_corners": 0.004353239666670561,
+                "current_uncertainty_nll": 7.384171009063721,
+                "raw_neural_CAD_nonpenetration": 0.1110345870256424,
+                "motion_COM": 251312.953125,
+                "motion_corners": 0.5337132811546326,
+                "public_robot": 2.7733556180464802e-06,
+                "visible_events": 1.5022605657577515,
+                "reward": 0.05574672296643257,
+                "belief_consistency": 11.730608940124512,
+                "residual_regularization": 0.0428243950009346,
+                "future_uncertainty_nll": 17923.044921875,
+                "future_measurement_availability": 0.07615946978330612
+              },
+              "geometry_input": "learned dual RGB COM/orientation; offline fitter is target-only",
+              "future_input_boundary": "all image-free rollout steps computed before detached future posterior targets"
+            }
+          },
+          {
+            "stats": {
+              "frame": 3,
+              "H": 5,
+              "image_support": [
+                {
+                  "COM_reference_visible": 8,
+                  "corner_reference_visible": 40,
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 2,
+                    "ellipse_95_count": 3
+                  },
+                  "visibility_known": [
+                    8,
+                    8
+                  ],
+                  "object_visibility_unknown": 0,
+                  "visible_colour_but_COM_reference_unknown": 0
+                },
+                {
+                  "COM_reference_visible": 8,
+                  "corner_reference_visible": 40,
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 0,
+                    "ellipse_95_count": 2
+                  },
+                  "visibility_known": [
+                    8,
+                    8
+                  ],
+                  "object_visibility_unknown": 0,
+                  "visible_colour_but_COM_reference_unknown": 0
+                },
+                {
+                  "COM_reference_visible": 8,
+                  "corner_reference_visible": 38,
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 1,
+                    "ellipse_95_count": 3
+                  },
+                  "visibility_known": [
+                    8,
+                    8
+                  ],
+                  "object_visibility_unknown": 0,
+                  "visible_colour_but_COM_reference_unknown": 0
+                },
+                {
+                  "COM_reference_visible": 8,
+                  "corner_reference_visible": 39,
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 0,
+                    "ellipse_95_count": 3
+                  },
+                  "visibility_known": [
+                    8,
+                    8
+                  ],
+                  "object_visibility_unknown": 0,
+                  "visible_colour_but_COM_reference_unknown": 0
+                }
+              ],
+              "neural_geometry_valid": [
+                [
+                  true,
+                  true
+                ],
+                [
+                  true,
+                  true
+                ],
+                [
+                  true,
+                  true
+                ],
+                [
+                  true,
+                  true
+                ]
+              ],
+              "velocity_valid": [
+                [
+                  true
+                ],
+                [
+                  true
+                ],
+                [
+                  true
+                ],
+                [
+                  true
+                ]
+              ],
+              "offsets": [
+                {
+                  "offset": 1,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 37,
+                  "event_support": {
+                    "weighted_support": 3.425140857696533,
+                    "known_slots": 12,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        2,
+                        2,
+                        2
+                      ],
+                      [
+                        2,
+                        2,
+                        2
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 4,
+                    "ellipse_95_count": 4
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                },
+                {
+                  "offset": 2,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 37,
+                  "event_support": {
+                    "weighted_support": 2.1127195358276367,
+                    "known_slots": 6,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        1,
+                        1,
+                        1
+                      ],
+                      [
+                        1,
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 4,
+                    "ellipse_95_count": 4
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                },
+                {
+                  "offset": 3,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 36,
+                  "event_support": {
+                    "weighted_support": 1.8495429754257202,
+                    "known_slots": 6,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        1,
+                        1,
+                        1
+                      ],
+                      [
+                        1,
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 4,
+                    "ellipse_95_count": 4
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                },
+                {
+                  "offset": 4,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 38,
+                  "event_support": {
+                    "weighted_support": 1.6313121318817139,
+                    "known_slots": 6,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        1,
+                        1,
+                        1
+                      ],
+                      [
+                        1,
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 4,
+                    "ellipse_95_count": 4
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                },
+                {
+                  "offset": 5,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 32,
+                  "event_support": {
+                    "weighted_support": 1.2208346128463745,
+                    "known_slots": 6,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        1,
+                        1,
+                        1
+                      ],
+                      [
+                        1,
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 4,
+                    "ellipse_95_count": 4
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                }
+              ],
+              "motion_reference_views": 40,
+              "motion_row_support": [
+                true,
+                true,
+                true,
+                true
+              ],
+              "terms": {
+                "heatmap": 2.9000792503356934,
+                "coordinate": 8.361398696899414,
+                "visibility": 0.009873012080788612,
+                "current_corners": 0.004615531302988529,
+                "current_uncertainty_nll": 7.75662088394165,
+                "raw_neural_CAD_nonpenetration": 0.17278872430324554,
+                "motion_COM": 2222454.0,
+                "motion_corners": 2.0783181190490723,
+                "public_robot": 4.92713706989889e-06,
+                "visible_events": 1.3883841037750244,
+                "reward": 0.07043803483247757,
+                "belief_consistency": 10.736832618713379,
+                "residual_regularization": 0.0266830176115036,
+                "future_uncertainty_nll": 722218.25,
+                "future_measurement_availability": 0.05493542551994324
+              },
+              "geometry_input": "learned dual RGB COM/orientation; offline fitter is target-only",
+              "future_input_boundary": "all image-free rollout steps computed before detached future posterior targets"
+            }
+          }
+        ]
+      },
+      "H10": {
+        "committed_batches": 10,
+        "committed_windows": 40,
+        "positive_RGB_attachment_windows": 21,
+        "negative_RGB_attachment_windows": 0,
+        "known_attachment_windows": 21,
+        "first_train_grasp_frame14to24_windows": 0,
+        "first_train_grasp_examples": [],
+        "last_committed_loss_records": [
+          {
+            "stats": {
+              "frame": 3,
+              "H": 10,
+              "image_support": [
+                {
+                  "COM_reference_visible": 8,
+                  "corner_reference_visible": 41,
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 8,
+                    "ellipse_95_count": 8
+                  },
+                  "visibility_known": [
+                    8,
+                    8
+                  ],
+                  "object_visibility_unknown": 0,
+                  "visible_colour_but_COM_reference_unknown": 0
+                },
+                {
+                  "COM_reference_visible": 8,
+                  "corner_reference_visible": 43,
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 2,
+                    "ellipse_95_count": 3
+                  },
+                  "visibility_known": [
+                    8,
+                    8
+                  ],
+                  "object_visibility_unknown": 0,
+                  "visible_colour_but_COM_reference_unknown": 0
+                },
+                {
+                  "COM_reference_visible": 8,
+                  "corner_reference_visible": 41,
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 2,
+                    "ellipse_95_count": 5
+                  },
+                  "visibility_known": [
+                    8,
+                    8
+                  ],
+                  "object_visibility_unknown": 0,
+                  "visible_colour_but_COM_reference_unknown": 0
+                },
+                {
+                  "COM_reference_visible": 8,
+                  "corner_reference_visible": 38,
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 1,
+                    "ellipse_95_count": 4
+                  },
+                  "visibility_known": [
+                    8,
+                    8
+                  ],
+                  "object_visibility_unknown": 0,
+                  "visible_colour_but_COM_reference_unknown": 0
+                }
+              ],
+              "neural_geometry_valid": [
+                [
+                  true,
+                  true
+                ],
+                [
+                  true,
+                  true
+                ],
+                [
+                  true,
+                  true
+                ],
+                [
+                  true,
+                  true
+                ]
+              ],
+              "velocity_valid": [
+                [
+                  true
+                ],
+                [
+                  true
+                ],
+                [
+                  true
+                ],
+                [
+                  true
+                ]
+              ],
+              "offsets": [
+                {
+                  "offset": 1,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 36,
+                  "event_support": {
+                    "weighted_support": 4.30108642578125,
+                    "known_slots": 12,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        2,
+                        2,
+                        2
+                      ],
+                      [
+                        2,
+                        2,
+                        2
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 4,
+                    "ellipse_95_count": 4
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                },
+                {
+                  "offset": 2,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 36,
+                  "event_support": {
+                    "weighted_support": 3.2067971229553223,
+                    "known_slots": 12,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        2,
+                        2,
+                        2
+                      ],
+                      [
+                        2,
+                        2,
+                        2
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 4,
+                    "ellipse_95_count": 4
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                },
+                {
+                  "offset": 3,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 38,
+                  "event_support": {
+                    "weighted_support": 2.9599995613098145,
+                    "known_slots": 12,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        2,
+                        2,
+                        2
+                      ],
+                      [
+                        2,
+                        2,
+                        2
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 4,
+                    "ellipse_95_count": 4
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                },
+                {
+                  "offset": 4,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 36,
+                  "event_support": {
+                    "weighted_support": 1.9208345413208008,
+                    "known_slots": 11,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        2,
+                        2,
+                        2
+                      ],
+                      [
+                        1,
+                        1,
+                        1
+                      ],
+                      [
+                        1,
+                        1,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 4,
+                    "ellipse_95_count": 4
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                },
+                {
+                  "offset": 5,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 37,
+                  "event_support": {
+                    "weighted_support": 0.7685656547546387,
+                    "known_slots": 5,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        1,
+                        1,
+                        1
+                      ],
+                      [
+                        1,
+                        1,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 4,
+                    "ellipse_95_count": 4
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                },
+                {
+                  "offset": 6,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 36,
+                  "event_support": {
+                    "weighted_support": 0.0,
+                    "known_slots": 0,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 4,
+                    "ellipse_95_count": 4
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                },
+                {
+                  "offset": 7,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 35,
+                  "event_support": {
+                    "weighted_support": 0.0,
+                    "known_slots": 0,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 4,
+                    "ellipse_95_count": 4
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                },
+                {
+                  "offset": 8,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 33,
+                  "event_support": {
+                    "weighted_support": 0.10000000149011612,
+                    "known_slots": 2,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        1,
+                        1,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 4,
+                    "ellipse_95_count": 4
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                },
+                {
+                  "offset": 9,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 31,
+                  "event_support": {
+                    "weighted_support": 0.0,
+                    "known_slots": 0,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 4,
+                    "ellipse_95_count": 4
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                },
+                {
+                  "offset": 10,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 28,
+                  "event_support": {
+                    "weighted_support": 0.0,
+                    "known_slots": 0,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 4,
+                    "ellipse_95_count": 4
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                }
+              ],
+              "motion_reference_views": 80,
+              "motion_row_support": [
+                true,
+                true,
+                true,
+                true
+              ],
+              "terms": {
+                "heatmap": 2.9056031703948975,
+                "coordinate": 10.426185607910156,
+                "visibility": 0.009382788091897964,
+                "current_corners": 0.004708114080131054,
+                "current_uncertainty_nll": 6.488125324249268,
+                "raw_neural_CAD_nonpenetration": 0.1765240877866745,
+                "motion_COM": 2209902.0,
+                "motion_corners": 1.936937928199768,
+                "public_robot": 4.921986146655399e-06,
+                "visible_events": 2.126755475997925,
+                "reward": 0.09155268967151642,
+                "belief_consistency": 4.872593879699707,
+                "residual_regularization": 0.06570933014154434,
+                "future_uncertainty_nll": 114971.2890625,
+                "future_measurement_availability": 0.05907449126243591
+              },
+              "geometry_input": "learned dual RGB COM/orientation; offline fitter is target-only",
+              "future_input_boundary": "all image-free rollout steps computed before detached future posterior targets"
+            }
+          },
+          {
+            "stats": {
+              "frame": 3,
+              "H": 10,
+              "image_support": [
+                {
+                  "COM_reference_visible": 8,
+                  "corner_reference_visible": 37,
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 5,
+                    "ellipse_95_count": 8
+                  },
+                  "visibility_known": [
+                    8,
+                    8
+                  ],
+                  "object_visibility_unknown": 0,
+                  "visible_colour_but_COM_reference_unknown": 0
+                },
+                {
+                  "COM_reference_visible": 8,
+                  "corner_reference_visible": 33,
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 1,
+                    "ellipse_95_count": 4
+                  },
+                  "visibility_known": [
+                    8,
+                    8
+                  ],
+                  "object_visibility_unknown": 0,
+                  "visible_colour_but_COM_reference_unknown": 0
+                },
+                {
+                  "COM_reference_visible": 8,
+                  "corner_reference_visible": 32,
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 3,
+                    "ellipse_95_count": 4
+                  },
+                  "visibility_known": [
+                    8,
+                    8
+                  ],
+                  "object_visibility_unknown": 0,
+                  "visible_colour_but_COM_reference_unknown": 0
+                },
+                {
+                  "COM_reference_visible": 8,
+                  "corner_reference_visible": 33,
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 2,
+                    "ellipse_95_count": 5
+                  },
+                  "visibility_known": [
+                    8,
+                    8
+                  ],
+                  "object_visibility_unknown": 0,
+                  "visible_colour_but_COM_reference_unknown": 0
+                }
+              ],
+              "neural_geometry_valid": [
+                [
+                  true,
+                  true
+                ],
+                [
+                  true,
+                  true
+                ],
+                [
+                  true,
+                  true
+                ],
+                [
+                  true,
+                  true
+                ]
+              ],
+              "velocity_valid": [
+                [
+                  true
+                ],
+                [
+                  true
+                ],
+                [
+                  true
+                ],
+                [
+                  true
+                ]
+              ],
+              "offsets": [
+                {
+                  "offset": 1,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 37,
+                  "event_support": {
+                    "weighted_support": 2.1918399333953857,
+                    "known_slots": 6,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        1,
+                        1,
+                        1
+                      ],
+                      [
+                        1,
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 1,
+                    "ellipse_95_count": 1
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                },
+                {
+                  "offset": 2,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 35,
+                  "event_support": {
+                    "weighted_support": 2.0841917991638184,
+                    "known_slots": 8,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        1,
+                        1,
+                        1
+                      ],
+                      [
+                        1,
+                        1,
+                        1
+                      ],
+                      [
+                        1,
+                        1,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 1,
+                    "ellipse_95_count": 2
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                },
+                {
+                  "offset": 3,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 32,
+                  "event_support": {
+                    "weighted_support": 1.8541682958602905,
+                    "known_slots": 6,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        1,
+                        1,
+                        1
+                      ],
+                      [
+                        1,
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 2,
+                    "ellipse_95_count": 2
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                },
+                {
+                  "offset": 4,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 32,
+                  "event_support": {
+                    "weighted_support": 1.798865556716919,
+                    "known_slots": 6,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        1,
+                        1,
+                        1
+                      ],
+                      [
+                        1,
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 2,
+                    "ellipse_95_count": 2
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                },
+                {
+                  "offset": 5,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 34,
+                  "event_support": {
+                    "weighted_support": 1.6453614234924316,
+                    "known_slots": 6,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        1,
+                        1,
+                        1
+                      ],
+                      [
+                        1,
+                        1,
+                        1
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 2,
+                    "ellipse_95_count": 2
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                },
+                {
+                  "offset": 6,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 35,
+                  "event_support": {
+                    "weighted_support": 1.3000000715255737,
+                    "known_slots": 8,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        1,
+                        1,
+                        1
+                      ],
+                      [
+                        1,
+                        1,
+                        1
+                      ],
+                      [
+                        1,
+                        1,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 2,
+                    "ellipse_95_count": 2
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                },
+                {
+                  "offset": 7,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 31,
+                  "event_support": {
+                    "weighted_support": 0.10000000149011612,
+                    "known_slots": 2,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        1,
+                        1,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 2,
+                    "ellipse_95_count": 2
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                },
+                {
+                  "offset": 8,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 34,
+                  "event_support": {
+                    "weighted_support": 0.0,
+                    "known_slots": 0,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 2,
+                    "ellipse_95_count": 2
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                },
+                {
+                  "offset": 9,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 31,
+                  "event_support": {
+                    "weighted_support": 0.0,
+                    "known_slots": 0,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 2,
+                    "ellipse_95_count": 2
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                },
+                {
+                  "offset": 10,
+                  "physics_and_QA_valid": [
+                    true,
+                    true,
+                    true,
+                    true
+                  ],
+                  "COM_reference_views": 8,
+                  "corner_reference_points": 29,
+                  "event_support": {
+                    "weighted_support": 0.0,
+                    "known_slots": 0,
+                    "positive": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ],
+                    "negative": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  },
+                  "uncertainty_calibration": {
+                    "count": 8,
+                    "ellipse_68_count": 2,
+                    "ellipse_95_count": 2
+                  },
+                  "future_posterior_used_as_stopgradient_target": true
+                }
+              ],
+              "motion_reference_views": 80,
+              "motion_row_support": [
+                true,
+                true,
+                true,
+                true
+              ],
+              "terms": {
+                "heatmap": 2.90964937210083,
+                "coordinate": 10.663744926452637,
+                "visibility": 0.00861856248229742,
+                "current_corners": 0.005691750906407833,
+                "current_uncertainty_nll": 5.416816234588623,
+                "raw_neural_CAD_nonpenetration": 0.34213683009147644,
+                "motion_COM": 1804201.25,
+                "motion_corners": 2.2899956703186035,
+                "public_robot": 6.914052846695995e-06,
+                "visible_events": 2.0858349800109863,
+                "reward": 0.1389080137014389,
+                "belief_consistency": 5.809682369232178,
+                "residual_regularization": 0.03570684418082237,
+                "future_uncertainty_nll": 86074.625,
+                "future_measurement_availability": 0.055338382720947266
+              },
+              "geometry_input": "learned dual RGB COM/orientation; offline fitter is target-only",
+              "future_input_boundary": "all image-free rollout steps computed before detached future posterior targets"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

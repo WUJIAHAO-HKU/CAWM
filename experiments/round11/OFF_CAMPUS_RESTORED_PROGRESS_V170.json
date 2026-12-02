@@ -1,0 +1,61 @@
+{
+  "schema": "qawm-off-campus-connectivity-and-public-completion-audit-v170",
+  "epoch": 1793709198.7030308,
+  "network": {
+    "direct_training_tailscale_offline": true,
+    "both_campus_jumps_authenticated": true,
+    "selected_jump": "100.103.192.125",
+    "native_active_port": 25118,
+    "native_proposed_port_25821_unreachable_from_both_jumps": true,
+    "bounded_loopback_tunnel_expires_epoch": 1793752194.5276668,
+    "passwords_persisted": false,
+    "private_keys_copied": false
+  },
+  "identity": {
+    "native_hostname": "interactive89897",
+    "native_gpu": "NVIDIA GeForce RTX 4090, 24564 MiB, 19699 MiB, 34 %",
+    "training_gpu": "NVIDIA A100-SXM4-80GB, 81920 MiB, 69387 MiB, 100 %\nNVIDIA A100-SXM4-80GB, 81920 MiB, 3303 MiB, 54 %",
+    "checkpoint": {
+      "expected": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082",
+      "actual": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082"
+    },
+    "package_manifest": {
+      "expected": "7acd4be02dfeb95a45077ddfc33a7cec5fa3f68b85455ff87888cc67ca76780c",
+      "actual": "7acd4be02dfeb95a45077ddfc33a7cec5fa3f68b85455ff87888cc67ca76780c"
+    }
+  },
+  "public_completion_audit": {
+    "seed": 2026112501,
+    "control": 173,
+    "RGB_estimated_xy_error_um": 113.3687230513584,
+    "required_xy_error_um": 10,
+    "RGB_conservative_tool_clearance_um": 1.316001124414566,
+    "required_tool_clearance_um": 20,
+    "observed_peak_lift_um": 48.21060947644217,
+    "bottom_gap_um": -2.94264746345572,
+    "eligible": false,
+    "trigger": false,
+    "unchanged_scoring_and_actor": true
+  },
+  "independent_scoring_only": {
+    "control": 174,
+    "object_xy_to_public_RGB_target_um": 113.19050944774241,
+    "support_gap_um": -8.51929115597836e-05,
+    "tool_minimum_surface_gap_um": 8.180332703375026,
+    "actor_received_private_values": false
+  },
+  "QAT_actual_updates": {
+    "ordinary": 139,
+    "contact": 139
+  },
+  "local_monitor_restored": {
+    "evaluation_error": null,
+    "training_error": null,
+    "epoch": 1793709159.0017662
+  },
+  "formal_completed_episodes": 0,
+  "formal_SR": null,
+  "remote_training_or_eval_interrupted": false,
+  "neural_weights_changed": false,
+  "full_architecture_changed": false
+}

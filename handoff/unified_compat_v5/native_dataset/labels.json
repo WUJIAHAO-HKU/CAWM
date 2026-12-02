@@ -1,0 +1,32 @@
+{
+  "data_origin": "synthetic",
+  "ground_truth_used": false,
+  "future_frames_used": false,
+  "position_semantics": "rgb_fitted_physical_center",
+  "source_dataset_manifest_sha256": "d763ef0946ea1c21af6f145ce6c48fda20b31098aedc672ee2f64871eba6b4c6",
+  "full_native_condition_sha256": "be41e55b4c72d0f7e8024146c0dafca7464fa30b5c445e92d49ee317986ebe3f",
+  "episodes": [
+    {
+      "episode_id": "SYNTHETIC_stable_release",
+      "split": "train",
+      "source_shard_sha256": "235239b34d36be30907c00c1fcef03ab0ab7f7b089bccbdd32aa48a9789b232a",
+      "shard": "labels/stable_release.pt",
+      "sha256": "a9a9590d786db0b69d6ddfad2a52e5d2a7b45e540512b22902fb2408298a6f8c"
+    },
+    {
+      "episode_id": "SYNTHETIC_retained_adhesion",
+      "split": "train",
+      "source_shard_sha256": "ada053711b0bc6835ab6b3b3cdd70635b8546f4c963c5ff3251e2494358bfecb",
+      "shard": "labels/retained_adhesion.pt",
+      "sha256": "3cd3e05cdae14ba91f1e495e28369a47a85c4fc0aba6cac8a98cf23fb24e039e"
+    },
+    {
+      "episode_id": "SYNTHETIC_off_target",
+      "split": "train",
+      "source_shard_sha256": "9978ea7b0346385262f4132249530e2ee0a80d5ede7510739b0eff8a6ed5f6cc",
+      "shard": "labels/off_target.pt",
+      "sha256": "3cd3e05cdae14ba91f1e495e28369a47a85c4fc0aba6cac8a98cf23fb24e039e"
+    }
+  ],
+  "annotation_status": "all unknown and masked in format fixture"
+}

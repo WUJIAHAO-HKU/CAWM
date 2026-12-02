@@ -1,0 +1,170 @@
+{
+  "phase": "prospective_xy10um_acceptance_passed",
+  "epoch": 1793700527.0160937,
+  "requirement": {
+    "episode_seeds": [
+      2026112101,
+      2026112102
+    ],
+    "minimum_successes": 1,
+    "purpose": "Verify corrected score can complete development task before spending on independent tests; not an80percent performance claim",
+    "maximum_controls": 300,
+    "observation_controls": 10,
+    "termination_protocol": "public-completion-fixed1s-v126"
+  },
+  "attempts": [
+    {
+      "seed": 2026112101,
+      "complete": true,
+      "success_xy10um": true,
+      "success_xy5um": true,
+      "executed_controls": 104,
+      "original_outcome": "success",
+      "primary": {
+        "success": true,
+        "complete": true,
+        "protocol": {
+          "control_hz": 10,
+          "decisions": 300,
+          "stable_steps": 10,
+          "xy_tolerance_m": 1e-05,
+          "max_window_drift_m": 2e-06,
+          "support_gap_tolerance_m": 5e-07,
+          "penetration_tolerance_m": 1e-07,
+          "speed_tolerance_m_s": 2e-06,
+          "angular_speed_tolerance_rad_s": 0.05,
+          "tool_clearance_m": 2e-05,
+          "lift_threshold_m": 2e-05,
+          "require_lift": true,
+          "metric_version": "cube-lift-place-v2-xy10um-primary-v124"
+        },
+        "scope": "Independent diagnostic scoring after public completion and exactly1s natural-physics observation",
+        "metric_version": "cube-lift-place-v2-xy10um-primary-v124",
+        "peak_lift_m": 6.504703196696937e-05,
+        "stages": {
+          "lifted": true,
+          "reached_target": true,
+          "tool_withdrawn": true,
+          "stable_placement": true
+        },
+        "final_xy_error_m": 4.3351475016966e-06,
+        "final_support_gap_m": -6.465266794763243e-11,
+        "last_window_drift_m": 3.751665644813329e-12,
+        "stable_window_seconds": 1.0,
+        "cube_half_side_m": 2.4999999999999998e-05,
+        "actual_controls": 104,
+        "task_controls": 94,
+        "observation_controls": 10,
+        "termination_protocol": "public-completion-fixed1s-v126"
+      },
+      "secondary": {
+        "success": true,
+        "complete": true,
+        "protocol": {
+          "control_hz": 10,
+          "decisions": 300,
+          "stable_steps": 10,
+          "xy_tolerance_m": 5e-06,
+          "max_window_drift_m": 2e-06,
+          "support_gap_tolerance_m": 5e-07,
+          "penetration_tolerance_m": 1e-07,
+          "speed_tolerance_m_s": 2e-06,
+          "angular_speed_tolerance_rad_s": 0.05,
+          "tool_clearance_m": 2e-05,
+          "lift_threshold_m": 2e-05,
+          "require_lift": true,
+          "metric_version": "cube-lift-place-v2-xy5um-secondary-v124"
+        },
+        "scope": "Independent diagnostic scoring after public completion and exactly1s natural-physics observation",
+        "metric_version": "cube-lift-place-v2-xy5um-secondary-v124",
+        "peak_lift_m": 6.504703196696937e-05,
+        "stages": {
+          "lifted": true,
+          "reached_target": true,
+          "tool_withdrawn": true,
+          "stable_placement": true
+        },
+        "final_xy_error_m": 4.3351475016966e-06,
+        "final_support_gap_m": -6.465266794763243e-11,
+        "last_window_drift_m": 3.751665644813329e-12,
+        "stable_window_seconds": 1.0,
+        "cube_half_side_m": 2.4999999999999998e-05,
+        "actual_controls": 104,
+        "task_controls": 94,
+        "observation_controls": 10,
+        "termination_protocol": "public-completion-fixed1s-v126"
+      },
+      "sidecar": {
+        "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-development-H10/seed2026112101/ENDPOINT_XY5_XY10_PUBLIC_STOP_V126.json",
+        "sha256": "9a97846f76498ea87e3c1c2b3d743be06af2b3bcb283fe6c6560e9b9446ee6ed"
+      }
+    },
+    {
+      "seed": 2026112102,
+      "complete": false,
+      "success_xy10um": false,
+      "success_xy5um": false,
+      "executed_controls": 77,
+      "original_outcome": "planning_or_perception_failure",
+      "primary": {
+        "success": false,
+        "complete": false,
+        "reason": "planning_or_perception_failure",
+        "observed": 77,
+        "maximum_controls": 300,
+        "observation_controls": 0,
+        "protocol": {
+          "control_hz": 10,
+          "decisions": 300,
+          "stable_steps": 10,
+          "xy_tolerance_m": 1e-05,
+          "max_window_drift_m": 2e-06,
+          "support_gap_tolerance_m": 5e-07,
+          "penetration_tolerance_m": 1e-07,
+          "speed_tolerance_m_s": 2e-06,
+          "angular_speed_tolerance_rad_s": 0.05,
+          "tool_clearance_m": 2e-05,
+          "lift_threshold_m": 2e-05,
+          "require_lift": true,
+          "metric_version": "cube-lift-place-v2-xy10um-primary-v124"
+        },
+        "termination_protocol": "public-completion-fixed1s-v126"
+      },
+      "secondary": {
+        "success": false,
+        "complete": false,
+        "reason": "planning_or_perception_failure",
+        "observed": 77,
+        "maximum_controls": 300,
+        "observation_controls": 0,
+        "protocol": {
+          "control_hz": 10,
+          "decisions": 300,
+          "stable_steps": 10,
+          "xy_tolerance_m": 5e-06,
+          "max_window_drift_m": 2e-06,
+          "support_gap_tolerance_m": 5e-07,
+          "penetration_tolerance_m": 1e-07,
+          "speed_tolerance_m_s": 2e-06,
+          "angular_speed_tolerance_rad_s": 0.05,
+          "tool_clearance_m": 2e-05,
+          "lift_threshold_m": 2e-05,
+          "require_lift": true,
+          "metric_version": "cube-lift-place-v2-xy5um-secondary-v124"
+        },
+        "termination_protocol": "public-completion-fixed1s-v126"
+      },
+      "sidecar": {
+        "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-development-H10/seed2026112102/ENDPOINT_XY5_XY10_PUBLIC_STOP_V126.json",
+        "sha256": "4f53fc8305b8a56e23d76eea3525a0181fee94852d64b3928112b603b6f5cda7"
+      }
+    }
+  ],
+  "posthoc_reassessment_of_development_explicit": true,
+  "independent_test_outcomes_used": false,
+  "endpoint_metric_contract": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/resilient-transport-v147/EVALUATION_ENDPOINT_CONTRACT.json",
+    "sha256": "2f5a09f980147638ae0d451aedefcb7063d9398f3c7a1129596701e29f498166"
+  },
+  "formal_SR": null
+}

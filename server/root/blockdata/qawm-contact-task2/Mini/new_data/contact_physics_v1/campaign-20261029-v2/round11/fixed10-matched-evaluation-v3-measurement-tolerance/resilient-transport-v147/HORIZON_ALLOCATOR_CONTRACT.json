@@ -1,0 +1,17 @@
+{
+  "schema": "qawm-development-horizon-allocation-v140",
+  "settings": {
+    "default_horizon": 5,
+    "transport_horizon": 3,
+    "minimum_lift_m": 5e-06,
+    "maximum_finger_gap_m": 2e-06,
+    "minimum_target_distance_m": 2.5e-05
+  },
+  "source": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-resilient-transport-v147/transport_horizon_allocator_v140.py",
+    "sha256": "60a78ef5e5d976f29268f02b4236de2716380f6524f2c691260c5d36075f5e1d"
+  },
+  "learned_or_PPO_allocator": false,
+  "common_all_models": true,
+  "task_actions_overridden": false
+}

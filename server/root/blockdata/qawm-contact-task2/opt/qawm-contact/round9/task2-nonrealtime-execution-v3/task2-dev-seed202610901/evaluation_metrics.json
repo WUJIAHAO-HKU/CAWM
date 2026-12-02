@@ -1,0 +1,93 @@
+{
+  "scope": "Developer native integration; synchronized full learned observation+MPPI, excludes bridge/physics/storage",
+  "raw_calls": [
+    {
+      "policy_ms": 864.325100556016,
+      "observe_ms": 864.1935437917709,
+      "planning_ms": 0.13155676424503326,
+      "first_in_episode": true,
+      "batch": 1,
+      "scope": "CUDA-synchronized permitted GPU-ready input to GPU-ready learned-MPPI action; excludes bridge/sim/storage/H2D",
+      "budget": {
+        "horizon": 10,
+        "candidates": 128,
+        "iterations": 2,
+        "noise_std": 0.35,
+        "temperature": 1.0,
+        "discount": 0.99,
+        "profile": "FP32"
+      },
+      "device": "cuda:0",
+      "deadline_ms": 100,
+      "deadline_missed": true,
+      "call_succeeded": false,
+      "development_only": true,
+      "first_only_declared_stationary_reset_prior": true,
+      "later_missing_velocity_zero_filled": false
+    }
+  ],
+  "all_calls": {
+    "n": 1,
+    "mean": 864.325100556016,
+    "p50": 864.325100556016,
+    "p95": 864.325100556016,
+    "p99": 864.325100556016
+  },
+  "first_calls": {
+    "n": 1,
+    "mean": 864.325100556016,
+    "p50": 864.325100556016,
+    "p95": 864.325100556016,
+    "p99": 864.325100556016
+  },
+  "steady_calls": {
+    "n": 0,
+    "mean": null,
+    "p50": null,
+    "p95": null,
+    "p99": null
+  },
+  "batch": 1,
+  "deadline_ms": 100,
+  "deadline_misses": 1,
+  "budget": {
+    "horizon": 10,
+    "candidates": 128,
+    "iterations": 2,
+    "noise_std": 0.35,
+    "temperature": 1.0,
+    "discount": 0.99,
+    "profile": "FP32"
+  },
+  "parameters": {
+    "logical_parameters": 1098888,
+    "resident_PyTorch_parameters": 1098888,
+    "resident_parameter_bytes": 4395552,
+    "resident_buffer_bytes": 27,
+    "per_module": {
+      "vision": 100162,
+      "graph": 222112,
+      "fusion": 353280,
+      "posterior": 150144,
+      "imagination": 125568,
+      "contact_head": 579,
+      "event_head": 28035,
+      "reward_head": 12609,
+      "uncertainty_head": 579,
+      "residual_head": 13257,
+      "orientation_head": 25030,
+      "visibility_head": 1026,
+      "node_roi_project": 4288,
+      "edge_roi_project": 2144,
+      "node_prior": 40512,
+      "edge_prior": 17184,
+      "measurement_visibility_head": 386,
+      "residual_load_adapter": 1993
+    },
+    "precision": "FP32",
+    "batch": 1
+  },
+  "checkpoint_sha256": "40b0d1d61a09269d9e4c56bea1cf6e97d47b2151fb57adb48bcd0959fdeeb239",
+  "inference_backend": "tensor",
+  "standalone_deployment_latency_claim": false
+}

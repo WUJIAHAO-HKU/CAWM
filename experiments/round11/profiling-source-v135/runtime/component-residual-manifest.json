@@ -1,0 +1,15 @@
+{
+  "schema": "qawm-load-aware-residual-components-v3",
+  "base_manifest_sha256": "31e16ba2a3c91b776897f4bdf1165299e513ddf2b2e7dd49585208548d862f23",
+  "runtime_change": "Normal-QP feasibility roundoff certificate retains pre-cancellation|y|+|dy| and propagates per-row bounds through final impulse reconstruction/convex blending; zero-input bound0, no physical/contact tolerance changed",
+  "optimizer_updates": 0,
+  "real_H1_qualified": false,
+  "files": {
+    "load_aware_residual.py": "11eb65d14f15d327aa0844d9e79d6383b1a15189b79fdf86f212ffa17f02247b",
+    "load_aware_step.py": "4236d55353f0ff02dab934601c9ff7e9e590cd32d8f4c3f66f57bb268f81b909",
+    "normal_feasibility.py": "9152f085f7b9dc42d6f2bb3a17183900a28f52e3afcf811d0e5081446cf26d37",
+    "test_load_aware_residual.py": "d81b0b71c95bf920653889edf6d5fae035d5c8408b4b4103b1c935cbd4ec25eb",
+    "test_normal_feasibility.py": "53bdf0b8e12bd90ff8fb69f187860a52affbbfe90743c639488cc9989a400358",
+    "test_roundoff_certificate.py": "0c6f4e870104dd0d906465615d78b7967ed6eb263a9330c28fc27a6ef174c13e"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "server": "ssh-cn-huabei1.ebcloud.com:32914",
+  "remote_root": "/root/blockdata/qawm-paper-results/synthetic-v1-20261106",
+  "uploaded_utc": "2026-11-06T01:40:51.834488+00:00",
+  "files": 52,
+  "bytes": 9910036,
+  "manifest_sha256": "8b545225cab21ed2003113d363c7e7904e4d456bbc2caef2963468bd17bb4b9c",
+  "validation_output": "{\"status\": \"PASS\", \"scope\": \"synthetic provenance and aggregate reproduction, NOT experimental validity\", \"n_checks\": 433, \"failures\": []}\nWrote reproduced/summary.json — synthetic aggregate reproduction only\n",
+  "plot_runtime_dependencies": {
+    "numpy": true,
+    "matplotlib": true,
+    "h5py": true,
+    "jsonschema": true
+  }
+}

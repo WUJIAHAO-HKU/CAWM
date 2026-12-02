@@ -1,0 +1,318 @@
+{
+  "data_origin": "synthetic_training_execution",
+  "formal": false,
+  "branches": {
+    "M0": {
+      "snapshots": [
+        {
+          "step": 0,
+          "path": "M0/step-0000.pt",
+          "sha256": "a7fe0b7596193c18a33099cdbf851635a56560769618d488bbd99d58846570e3",
+          "model_digest": "b4c839ff6104517165f3e0f67e05e4a2a94ab217c660a1b32ca8b17f0766b4cc",
+          "optimizer_digest": "1ffe6f26b84386084fb452ce07e992abd9d20d8b32f39dfcf4ee89e0d1f9d270",
+          "scaler_digest": "be51832945ae45b0ca3741df4f6277846240da3239fa5d1ab53dd8e301e20e2a",
+          "rng_digest": "980e0d0b9d2c53afb4e556c8855bbe7e155ffc23cf76be8a03f392902ea0f56e",
+          "bytes": 4462923
+        },
+        {
+          "step": 1,
+          "path": "M0/step-0001.pt",
+          "sha256": "c792d1a9948c0d460caffd1dec259e0ac8a9fe8c473967b9b960711b27d8fbcd",
+          "model_digest": "c241980d27be3bffe8033c818a6942a5ca052cb982f4a50e626d44454c0219c4",
+          "optimizer_digest": "5b5851d62262eabb529f36428b029bd7615ab3c0c9097a0e40004ab1c37ddcfc",
+          "scaler_digest": "118b3a53416c883924672d1e1d7309593378757ed69814ae239c00ce5fed9d24",
+          "rng_digest": "ba7662d0a041626999228fc0b47e077f828c4d835298958f934544fd7b79145c",
+          "bytes": 13336267
+        },
+        {
+          "step": 2,
+          "path": "M0/step-0002.pt",
+          "sha256": "5085f376c875d5421fb77eef0e5f95b3ad4095998a643e6fe091a886a72cf70d",
+          "model_digest": "438485525f44957ca9ca25697a777df35a982497d6ed078c73876a9d049ba4dc",
+          "optimizer_digest": "88eb0110b6c45a4a232df60d6c1068c9aaea3b3be88aee83332f5e4c8ca6e2b5",
+          "scaler_digest": "204d39917516cdbe5f1aacd3f851d51e9887b0e9f7e893d40059884175135016",
+          "rng_digest": "e69bbefa30a866ec5c6f7e248c683ec3c422dc873a25a26dded7963835b1ecb1",
+          "bytes": 13336267
+        }
+      ],
+      "losses": [
+        0.02200695499777794,
+        0.021988525986671448
+      ],
+      "resume_checks": [
+        {
+          "restored_step": 0,
+          "next_step": 1,
+          "model_optimizer_scaler_rng_loss_exact": true
+        },
+        {
+          "restored_step": 1,
+          "next_step": 2,
+          "model_optimizer_scaler_rng_loss_exact": true
+        }
+      ],
+      "objective": "synthetic numerical objective; QAT branches also execute both fakequant profiles"
+    },
+    "A1": {
+      "snapshots": [
+        {
+          "step": 0,
+          "path": "A1/step-0000.pt",
+          "sha256": "b6c5f97000fc0d9388530fc51dd8c3504ec72372be9eb2834b37b857329b5d83",
+          "model_digest": "b4c839ff6104517165f3e0f67e05e4a2a94ab217c660a1b32ca8b17f0766b4cc",
+          "optimizer_digest": "1ffe6f26b84386084fb452ce07e992abd9d20d8b32f39dfcf4ee89e0d1f9d270",
+          "scaler_digest": "be51832945ae45b0ca3741df4f6277846240da3239fa5d1ab53dd8e301e20e2a",
+          "rng_digest": "980e0d0b9d2c53afb4e556c8855bbe7e155ffc23cf76be8a03f392902ea0f56e",
+          "bytes": 4462923
+        },
+        {
+          "step": 1,
+          "path": "A1/step-0001.pt",
+          "sha256": "b434fdaea9d0b09078fcd37ad209a667738b9342cd99e6861a9f234f95c8979a",
+          "model_digest": "c241980d27be3bffe8033c818a6942a5ca052cb982f4a50e626d44454c0219c4",
+          "optimizer_digest": "5b5851d62262eabb529f36428b029bd7615ab3c0c9097a0e40004ab1c37ddcfc",
+          "scaler_digest": "118b3a53416c883924672d1e1d7309593378757ed69814ae239c00ce5fed9d24",
+          "rng_digest": "ba7662d0a041626999228fc0b47e077f828c4d835298958f934544fd7b79145c",
+          "bytes": 13336267
+        },
+        {
+          "step": 2,
+          "path": "A1/step-0002.pt",
+          "sha256": "93e2b7318e0bd969291f23d9cfce5c847231d3f8924e7e8fc5c752d14d719a2d",
+          "model_digest": "438485525f44957ca9ca25697a777df35a982497d6ed078c73876a9d049ba4dc",
+          "optimizer_digest": "88eb0110b6c45a4a232df60d6c1068c9aaea3b3be88aee83332f5e4c8ca6e2b5",
+          "scaler_digest": "204d39917516cdbe5f1aacd3f851d51e9887b0e9f7e893d40059884175135016",
+          "rng_digest": "e69bbefa30a866ec5c6f7e248c683ec3c422dc873a25a26dded7963835b1ecb1",
+          "bytes": 13336267
+        }
+      ],
+      "losses": [
+        0.02200695499777794,
+        0.021988525986671448
+      ],
+      "resume_checks": [
+        {
+          "restored_step": 0,
+          "next_step": 1,
+          "model_optimizer_scaler_rng_loss_exact": true
+        },
+        {
+          "restored_step": 1,
+          "next_step": 2,
+          "model_optimizer_scaler_rng_loss_exact": true
+        }
+      ],
+      "objective": "synthetic numerical objective; QAT branches also execute both fakequant profiles"
+    },
+    "A2": {
+      "snapshots": [
+        {
+          "step": 0,
+          "path": "A2/step-0000.pt",
+          "sha256": "c0576ca84fd9313fdc4a66e4de866ce914c39a0e93a59681941f711fdd080582",
+          "model_digest": "f58d3152d285b09c01a9102e2108cce50afed87e7452b30cdf4aead8a1b33af9",
+          "optimizer_digest": "0fc097a4fd871214718bb6d91dc23384d3774e9cb95ce5313b932334bd4637a0",
+          "scaler_digest": "be51832945ae45b0ca3741df4f6277846240da3239fa5d1ab53dd8e301e20e2a",
+          "rng_digest": "980e0d0b9d2c53afb4e556c8855bbe7e155ffc23cf76be8a03f392902ea0f56e",
+          "bytes": 4014991
+        },
+        {
+          "step": 1,
+          "path": "A2/step-0001.pt",
+          "sha256": "407d7f002a8672fb43e8366bc0d634634eccc0cd133d3d100d5b2b35ec09bcb8",
+          "model_digest": "e337dae4e3ce2149aa2aa837dcad2d77e64115edf065fbe0916d8c69bdec7ddb",
+          "optimizer_digest": "a954018c7c48269cc13f67ed75d1bfedf0046ae95ccc928e2888a6280727fea2",
+          "scaler_digest": "118b3a53416c883924672d1e1d7309593378757ed69814ae239c00ce5fed9d24",
+          "rng_digest": "ba7662d0a041626999228fc0b47e077f828c4d835298958f934544fd7b79145c",
+          "bytes": 11989451
+        },
+        {
+          "step": 2,
+          "path": "A2/step-0002.pt",
+          "sha256": "b31b83d199471339b97d189b34f3909749875514ac32f5d17952a633b03d3770",
+          "model_digest": "dc0e95f410ad6f17debc2d3a238eaf77d30baa8a917894ce8f1e04050f1046cf",
+          "optimizer_digest": "67f2389d467dd0bb9ce226c7b06e3c728f3673c20c7c04790263a098ed96f643",
+          "scaler_digest": "204d39917516cdbe5f1aacd3f851d51e9887b0e9f7e893d40059884175135016",
+          "rng_digest": "e69bbefa30a866ec5c6f7e248c683ec3c422dc873a25a26dded7963835b1ecb1",
+          "bytes": 11989451
+        }
+      ],
+      "losses": [
+        0.04252130910754204,
+        0.042511481791734695
+      ],
+      "resume_checks": [
+        {
+          "restored_step": 0,
+          "next_step": 1,
+          "model_optimizer_scaler_rng_loss_exact": true
+        },
+        {
+          "restored_step": 1,
+          "next_step": 2,
+          "model_optimizer_scaler_rng_loss_exact": true
+        }
+      ],
+      "objective": "synthetic numerical objective; QAT branches also execute both fakequant profiles"
+    },
+    "A3": {
+      "snapshots": [
+        {
+          "step": 0,
+          "path": "A3/step-0000.pt",
+          "sha256": "26b676b0ec5a9c9196a4ad15cb4af7d3edfbd16d79c01538b6fe2e1b15b4506e",
+          "model_digest": "6d4006cade94ace592395e76760e1cf6e8d3c5f1ad3175d0009b7cb6124e8d98",
+          "optimizer_digest": "461fd072ceb705692bcc346293d5d3df0a0700a306209d03cbc1aba2bd20b709",
+          "scaler_digest": "be51832945ae45b0ca3741df4f6277846240da3239fa5d1ab53dd8e301e20e2a",
+          "rng_digest": "980e0d0b9d2c53afb4e556c8855bbe7e155ffc23cf76be8a03f392902ea0f56e",
+          "bytes": 4399563
+        },
+        {
+          "step": 1,
+          "path": "A3/step-0001.pt",
+          "sha256": "a23caa614a3b4ad1cb163d4fa20d55c016e2c667ef7e64763ca3dc0e032a98ec",
+          "model_digest": "b162bc7d6a7f23c03463f29c6e89d34d3c710e57062ea3137acd47396e61f337",
+          "optimizer_digest": "7362973582f785a2c48cbe061e8e4e313995c33f87bcba4271446b0583894366",
+          "scaler_digest": "118b3a53416c883924672d1e1d7309593378757ed69814ae239c00ce5fed9d24",
+          "rng_digest": "ba7662d0a041626999228fc0b47e077f828c4d835298958f934544fd7b79145c",
+          "bytes": 13144587
+        },
+        {
+          "step": 2,
+          "path": "A3/step-0002.pt",
+          "sha256": "a059b50b3ec19cbb1295560a0e72b938fa44ec01511866eec4dcec21b861a85b",
+          "model_digest": "9e87efaf2d7ad66b18e4249fe2056952090c01adc9efe8d763a7b2f53e9b3708",
+          "optimizer_digest": "9cbcb57300e1694b4ca1e94b90a15226913b8188a68e566a1168e6e450779ad9",
+          "scaler_digest": "204d39917516cdbe5f1aacd3f851d51e9887b0e9f7e893d40059884175135016",
+          "rng_digest": "e69bbefa30a866ec5c6f7e248c683ec3c422dc873a25a26dded7963835b1ecb1",
+          "bytes": 13144587
+        }
+      ],
+      "losses": [
+        0.020496638491749763,
+        0.020479468628764153
+      ],
+      "resume_checks": [
+        {
+          "restored_step": 0,
+          "next_step": 1,
+          "model_optimizer_scaler_rng_loss_exact": true
+        },
+        {
+          "restored_step": 1,
+          "next_step": 2,
+          "model_optimizer_scaler_rng_loss_exact": true
+        }
+      ],
+      "objective": "synthetic numerical objective; QAT branches also execute both fakequant profiles"
+    },
+    "ordinary": {
+      "snapshots": [
+        {
+          "step": 0,
+          "path": "ordinary/step-0000.pt",
+          "sha256": "ff0b634aaaa865282fea0d947912dccc73c42fa55958db42c6c4ace190899744",
+          "model_digest": "e9a3a43be1d4e3e8d23b515b9882f3064a8ea3322d57b31f8c1c7588f2945a25",
+          "optimizer_digest": "1ffe6f26b84386084fb452ce07e992abd9d20d8b32f39dfcf4ee89e0d1f9d270",
+          "scaler_digest": "be51832945ae45b0ca3741df4f6277846240da3239fa5d1ab53dd8e301e20e2a",
+          "rng_digest": "fd8b78cc4f5d0efae226ae99fee909209d1417048251cfd2d67d8b3503f81151",
+          "bytes": 4797067
+        },
+        {
+          "step": 1,
+          "path": "ordinary/step-0001.pt",
+          "sha256": "297cd1e5a79ed3829ebbfe04ac187fd4987fd65ad673c7cfdbc05732e2379aa7",
+          "model_digest": "ee3a1d591b2c202753cb5e8af119e3edd24b6615fa1b91ca41a7678522dec2a7",
+          "optimizer_digest": "3c5c5262504d1740dfd7e975882b497524147d80d5370437518c05da080aa8a5",
+          "scaler_digest": "118b3a53416c883924672d1e1d7309593378757ed69814ae239c00ce5fed9d24",
+          "rng_digest": "dad9bfd1f293666a63ff9d6cf3e633cb3d4c1beb85029bb09c6d438d2f6a9458",
+          "bytes": 13670411
+        },
+        {
+          "step": 2,
+          "path": "ordinary/step-0002.pt",
+          "sha256": "1dd90704dac27167b2df0306c6376a0c2eb14a048082847a0e3f5852555e593f",
+          "model_digest": "a478415e0fff640269579e856094759447d150b67a2cbd5fd27928f8840ddd1f",
+          "optimizer_digest": "b89fc892ad6f42d579c339812a7bcf80b847a22b92dbcfadaa9078e5cd2cb702",
+          "scaler_digest": "204d39917516cdbe5f1aacd3f851d51e9887b0e9f7e893d40059884175135016",
+          "rng_digest": "10037470de03a1c178dfecf08190c6063239a13d5dcf709da19b3da15c6ed548",
+          "bytes": 13670411
+        }
+      ],
+      "losses": [
+        0.02205267734825611,
+        0.022027509286999702
+      ],
+      "resume_checks": [
+        {
+          "restored_step": 0,
+          "next_step": 1,
+          "model_optimizer_scaler_rng_loss_exact": true
+        },
+        {
+          "restored_step": 1,
+          "next_step": 2,
+          "model_optimizer_scaler_rng_loss_exact": true
+        }
+      ],
+      "objective": "synthetic numerical objective; QAT branches also execute both fakequant profiles"
+    },
+    "contact": {
+      "snapshots": [
+        {
+          "step": 0,
+          "path": "contact/step-0000.pt",
+          "sha256": "9fc209ed80eeeae6df9845553945648d785ea3d07378c07e1a7cd05a7efee3a3",
+          "model_digest": "706e3b927260929b0d51d7bbfa640edc723f5442501cc1b5061251e7bbc1893d",
+          "optimizer_digest": "1ffe6f26b84386084fb452ce07e992abd9d20d8b32f39dfcf4ee89e0d1f9d270",
+          "scaler_digest": "be51832945ae45b0ca3741df4f6277846240da3239fa5d1ab53dd8e301e20e2a",
+          "rng_digest": "fd8b78cc4f5d0efae226ae99fee909209d1417048251cfd2d67d8b3503f81151",
+          "bytes": 4796107
+        },
+        {
+          "step": 1,
+          "path": "contact/step-0001.pt",
+          "sha256": "90e5c590ef7d1da0a40d55cf2d1a1247edc21a43330a74b53138c918b9a59dc3",
+          "model_digest": "1887db64c7484b77489b4d7a6d23df8f68e7b0573189ef61c7e91209966dce4d",
+          "optimizer_digest": "5a61850766715d7876ba9a0471f19e72d231687b3f4cfe1fc46e41c2d482bc53",
+          "scaler_digest": "118b3a53416c883924672d1e1d7309593378757ed69814ae239c00ce5fed9d24",
+          "rng_digest": "dad9bfd1f293666a63ff9d6cf3e633cb3d4c1beb85029bb09c6d438d2f6a9458",
+          "bytes": 13669451
+        },
+        {
+          "step": 2,
+          "path": "contact/step-0002.pt",
+          "sha256": "089d61c1b30cedf150be8f8b1c1639c5ca6955e8ff6a768c98bbd2141e72f010",
+          "model_digest": "0f5cc572fd91b121ea82fd0724f9182f35108e8580ed874ec8b32665c4d6b961",
+          "optimizer_digest": "33b3c1dfecea2f735d56bee63a72f8a3f446c19d608436cda5b07ec83dac193c",
+          "scaler_digest": "204d39917516cdbe5f1aacd3f851d51e9887b0e9f7e893d40059884175135016",
+          "rng_digest": "10037470de03a1c178dfecf08190c6063239a13d5dcf709da19b3da15c6ed548",
+          "bytes": 13669451
+        }
+      ],
+      "losses": [
+        0.02205679379403591,
+        0.022031810134649277
+      ],
+      "resume_checks": [
+        {
+          "restored_step": 0,
+          "next_step": 1,
+          "model_optimizer_scaler_rng_loss_exact": true
+        },
+        {
+          "restored_step": 1,
+          "next_step": 2,
+          "model_optimizer_scaler_rng_loss_exact": true
+        }
+      ],
+      "objective": "synthetic numerical objective; QAT branches also execute both fakequant profiles"
+    }
+  },
+  "historical_missing_snapshots_reconstructed": false,
+  "steps_per_branch": 2,
+  "status": "PASS",
+  "checkpoints": 18,
+  "actual_updates": 12,
+  "resumed_updates": 12
+}

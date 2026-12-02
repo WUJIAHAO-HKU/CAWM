@@ -1,0 +1,669 @@
+{
+  "owner": {
+    "pid": 28868,
+    "formal_SR": null,
+    "phase": "requires_repair",
+    "GPU_idle_preflight": "",
+    "epoch": 1793767608.6402686,
+    "mode": "candidate",
+    "worker_pid": 28870,
+    "error": "AssertionError()",
+    "traceback": "Traceback (most recent call last):\n  File \"/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/selective-refinement-qualification-v205/native_qualification_owner_v205.py\", line 43, in <module>\n    assert ref['input_bindings']==can['input_bindings'] and ref['checkpoint']==can['checkpoint']\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "workers": {
+    "candidate": {
+      "phase": "complete",
+      "pid": 28870,
+      "epoch": 1793767607.5051925
+    }
+  },
+  "proofs": {
+    "GPU_ROWWISE_COMPARISON_R3.json": {
+      "all_passed": true,
+      "rows": [
+        {
+          "case": "2026112101-30-imagined2",
+          "feasible_identical": true,
+          "fields": {
+            "object_position_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "object_velocity_m_s": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "object_yaw_rad": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "finger_tip_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "finger_velocity_m_s": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "commanded_position_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "commanded_yaw_rad": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "commanded_aperture_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "support_plane_z_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "support_center_xy_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "support_half_width_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "tabletop_plane_z_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "contact_probability": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "object_quaternion_wxyz": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "object_angular_velocity_rad_s": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "finger_rotation_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "hand_position_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "finger_angular_velocity_rad_s": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "finger_joint_position_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "finger_rotation_reference_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "yaw_reference_rad": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "estimated_finger_gap_bias_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            }
+          },
+          "impulses_close": true,
+          "passed": true,
+          "reference_seconds": 72.57318498939276,
+          "candidate_seconds": 70.93632636219263
+        },
+        {
+          "case": "2026112101-62-imagined4",
+          "feasible_identical": true,
+          "fields": {
+            "object_position_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "object_velocity_m_s": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "object_yaw_rad": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "finger_tip_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "finger_velocity_m_s": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "commanded_position_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "commanded_yaw_rad": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "commanded_aperture_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "support_plane_z_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "support_center_xy_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "support_half_width_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "tabletop_plane_z_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "contact_probability": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "object_quaternion_wxyz": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "object_angular_velocity_rad_s": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "finger_rotation_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "hand_position_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "finger_angular_velocity_rad_s": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "finger_joint_position_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "finger_rotation_reference_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "yaw_reference_rad": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "estimated_finger_gap_bias_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            }
+          },
+          "impulses_close": true,
+          "passed": true,
+          "reference_seconds": 23.485378421843052,
+          "candidate_seconds": 23.08687551319599
+        },
+        {
+          "case": "2026112102-30-imagined2",
+          "feasible_identical": true,
+          "fields": {
+            "object_position_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "object_velocity_m_s": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "object_yaw_rad": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "finger_tip_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "finger_velocity_m_s": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "commanded_position_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "commanded_yaw_rad": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "commanded_aperture_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "support_plane_z_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "support_center_xy_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "support_half_width_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "tabletop_plane_z_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "contact_probability": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "object_quaternion_wxyz": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "object_angular_velocity_rad_s": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "finger_rotation_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "hand_position_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "finger_angular_velocity_rad_s": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "finger_joint_position_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "finger_rotation_reference_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "yaw_reference_rad": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "estimated_finger_gap_bias_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            }
+          },
+          "impulses_close": true,
+          "passed": true,
+          "reference_seconds": 3.9223705381155014,
+          "candidate_seconds": 3.8539876118302345
+        },
+        {
+          "case": "2026112102-70-imagined4",
+          "feasible_identical": true,
+          "fields": {
+            "object_position_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "object_velocity_m_s": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "object_yaw_rad": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "finger_tip_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "finger_velocity_m_s": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "commanded_position_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "commanded_yaw_rad": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "commanded_aperture_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "support_plane_z_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "support_center_xy_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "support_half_width_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "tabletop_plane_z_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "contact_probability": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "object_quaternion_wxyz": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "object_angular_velocity_rad_s": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "finger_rotation_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "hand_position_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "finger_angular_velocity_rad_s": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "finger_joint_position_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "finger_rotation_reference_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "yaw_reference_rad": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "estimated_finger_gap_bias_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            }
+          },
+          "impulses_close": true,
+          "passed": true,
+          "reference_seconds": 31.27672516554594,
+          "candidate_seconds": 18.58631233125925
+        },
+        {
+          "case": "2026112102-100-imagined4",
+          "feasible_identical": true,
+          "fields": {
+            "object_position_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "object_velocity_m_s": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "object_yaw_rad": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "finger_tip_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "finger_velocity_m_s": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "commanded_position_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "commanded_yaw_rad": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "commanded_aperture_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "support_plane_z_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "support_center_xy_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "support_half_width_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "tabletop_plane_z_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "contact_probability": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "object_quaternion_wxyz": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "object_angular_velocity_rad_s": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "finger_rotation_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "hand_position_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "finger_angular_velocity_rad_s": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "finger_joint_position_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "finger_rotation_reference_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "yaw_reference_rad": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            },
+            "estimated_finger_gap_bias_m": {
+              "maximum_absolute_error": 0.0,
+              "passed": true,
+              "bitwise_equal": true
+            }
+          },
+          "impulses_close": true,
+          "passed": true,
+          "reference_seconds": 16.83288163691759,
+          "candidate_seconds": 4.6974601075053215
+        }
+      ]
+    }
+  },
+  "logs": {
+    "candidate.log": "{\"mode\": \"candidate\", \"completed_frames\": [0, 30, 62], \"weights_unchanged\": true}\n",
+    "owner.log": "Traceback (most recent call last):\n  File \"/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/selective-refinement-qualification-v205/native_qualification_owner_v205.py\", line 43, in <module>\n    assert ref['input_bindings']==can['input_bindings'] and ref['checkpoint']==can['checkpoint']\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "candidate": [
+    {
+      "frame": 0,
+      "action": [
+        -0.056439440697431564,
+        -0.0906258374452591,
+        -0.2385709285736084,
+        -0.1450795829296112,
+        0.030992265790700912
+      ],
+      "policy_ms": 67180.23374094628,
+      "planning_ms": 64283.75061094994
+    },
+    {
+      "frame": 30,
+      "action": [
+        -0.05110853165388107,
+        0.11150886863470078,
+        -0.021618206053972244,
+        -0.02218317613005638,
+        0.13150781393051147
+      ],
+      "policy_ms": 14757.413039973471,
+      "planning_ms": 14688.337503990624
+    },
+    {
+      "frame": 62,
+      "action": [
+        -0.07501862943172455,
+        -0.06283475458621979,
+        -0.08807854354381561,
+        -0.008777691051363945,
+        0.08132371306419373
+      ],
+      "policy_ms": 28256.79316400783,
+      "planning_ms": 28133.508244005498
+    }
+  ]
+}

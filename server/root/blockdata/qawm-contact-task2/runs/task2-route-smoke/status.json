@@ -1,0 +1,10 @@
+{
+  "phase": "failed",
+  "pid": 60681,
+  "mode": "smoke",
+  "lease": "/tmp/qawm-mini-modal-runtime/e9294b0962c2e807/queue.lock",
+  "started": 1793464072.2848966,
+  "gpu_idle_preflight": true,
+  "error": "Traceback (most recent call last):\n  File \"/root/blockdata/qawm-contact-task2/Mini/contact_physics_v1/run.py\", line 107, in <module>\n    try:main()\n        ^^^^^^\n  File \"/root/blockdata/qawm-contact-task2/Mini/contact_physics_v1/run.py\", line 57, in main\n    source_copy=out/'scene-source';source_copy.mkdir(exist_ok=False)\n                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/miniconda3/envs/isaacsim51/lib/python3.11/pathlib.py\", line 1116, in mkdir\n    os.mkdir(self, mode)\nFileExistsError: [Errno 17] File exists: '/root/blockdata/qawm-contact-task2/runs/task2-route-smoke/scene-source'\n",
+  "ended": 1793464072.3414202
+}

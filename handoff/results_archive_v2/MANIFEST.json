@@ -1,0 +1,1991 @@
+{
+  "created_utc": "2026-11-06T05:07:29.860983+00:00",
+  "files": [
+    {
+      "path": "PACKAGE.json",
+      "bytes": 647,
+      "sha256": "308e082b9bc2a02a3ad63323ee506d6b068c162962868851914e58501e9fbaaf"
+    },
+    {
+      "path": "README_zh.txt",
+      "bytes": 914,
+      "sha256": "f45ee3a7c59c03f0cf9b97b7e6d3e831fc2fda555ea62d6facf205577acc1d72"
+    },
+    {
+      "path": "TEST_PACKAGE_GUIDE_zh.txt",
+      "bytes": 5481,
+      "sha256": "353cece4c28a68f194aa833679577bdd6cc02fd95f073f90dde340f22a97b306"
+    },
+    {
+      "path": "measured/EXTERNAL_RECORD_INDEX.json",
+      "bytes": 776,
+      "sha256": "538c8477665fbc6f1899417a99565c1c1583867d0a97c3f1de13727a3db7f6ff"
+    },
+    {
+      "path": "reports/MISSING_REAL_RECORDS.txt",
+      "bytes": 3257,
+      "sha256": "aa55d6525611e4cd16684cff08cd99d5b7bf7bd332d819d8ff4da08864fbb866"
+    },
+    {
+      "path": "reports/missing_real_records.json",
+      "bytes": 15069,
+      "sha256": "0b943ddb664266ab86df1ca677223e89203e29f112d97c589bef25abf8fa3924"
+    },
+    {
+      "path": "scripts/create_specifications.py",
+      "bytes": 7826,
+      "sha256": "38f7165d2c5c4a5df0d9b4bbc3a2b824ce2e441e143801ac9fb0deb4d575e8af"
+    },
+    {
+      "path": "scripts/generate_fixtures.py",
+      "bytes": 18178,
+      "sha256": "c180b4b0bb97a216a08aac055f6cc51b33ee55a1d42660d6ca6f71ebb7a39cd0"
+    },
+    {
+      "path": "scripts/preview_fixtures.py",
+      "bytes": 2755,
+      "sha256": "f0acb773881fda9903713a0214a7532fa2a7c5262fc9ba29394620d50d974a07"
+    },
+    {
+      "path": "scripts/read_fixture.py",
+      "bytes": 1168,
+      "sha256": "de68d1578ace2243a1f88bd249cd4d5704341ea42c8e7c817bdd967259b8cb4c"
+    },
+    {
+      "path": "scripts/recompute.py",
+      "bytes": 2455,
+      "sha256": "2fac1843afe4cac1d2509ed9156425a9a68007c300e92fce05f4538908e6179f"
+    },
+    {
+      "path": "scripts/reproduce_figures.py",
+      "bytes": 693,
+      "sha256": "82021faa52840e513870bdf5401f44106f39622a6adf62ed3a36cc41ec88a725"
+    },
+    {
+      "path": "scripts/seal.py",
+      "bytes": 825,
+      "sha256": "c4bcf7ca4d9f4266f3e11717795c458fff0a39d3796568fd09ae9e4c9132cc5d"
+    },
+    {
+      "path": "scripts/test_episode_contract.py",
+      "bytes": 3725,
+      "sha256": "ae57e210794413fc595479759efbe12de17fb715f1d3b61090a2ea16be823800"
+    },
+    {
+      "path": "scripts/test_validation.py",
+      "bytes": 1596,
+      "sha256": "12f732e64d0740559fff612ec4a829b3ac99a1db9e2e6aeca9dc6205d239e0c8"
+    },
+    {
+      "path": "scripts/validate.py",
+      "bytes": 8232,
+      "sha256": "ffb5147345b461ceaaa4bd21f0cdfb1cf962b022cac387f16665935b6f501a7b"
+    },
+    {
+      "path": "scripts/validate_episode.py",
+      "bytes": 5897,
+      "sha256": "569155f313954c1993d25922328e60890928e5ca3070eaaca8744d2494082e50"
+    },
+    {
+      "path": "scripts/validate_fixtures.py",
+      "bytes": 5412,
+      "sha256": "6847c058da47ead7289b562db6bb09512c9dc51184d373c84353cca2fc0480c2"
+    },
+    {
+      "path": "source_snapshot/qawm-contact-paper-cvpr2026/data/SYNTHETIC_ONLY_release_pairs.json",
+      "bytes": 786,
+      "sha256": "12731546bebce821af9ac74a95d03b1ef3c5fb45e9086f2b7826918bd75196ff"
+    },
+    {
+      "path": "source_snapshot/qawm-contact-paper-cvpr2026/data/task1_geometry_success.json",
+      "bytes": 1799,
+      "sha256": "3f89aabb7077717cb100dfa4f725acbfd75e5bb6bdfee41e2d716c273fb6970f"
+    },
+    {
+      "path": "source_snapshot/qawm-contact-paper-cvpr2026/data/task2_current_scene_protocol.json",
+      "bytes": 6812,
+      "sha256": "b66d623b9935701b7cda163703af8194714e861abbdb7332c23abdf72a913afe"
+    },
+    {
+      "path": "source_snapshot/qawm-contact-paper-cvpr2026/figures/SYNTHETIC_ONLY_release_pairs.pdf",
+      "bytes": 21094,
+      "sha256": "a87ba9b09f380dd0caa803d392a566144c3bc5c7e9f50b47331b5bda4d9fd1a5"
+    },
+    {
+      "path": "source_snapshot/qawm-contact-paper-cvpr2026/figures/SYNTHETIC_ONLY_task2_controls.pdf",
+      "bytes": 31796,
+      "sha256": "7fff31d2791e882ed2c665ad9070a226c0bbfcf2f7d8abb01c49c7ff1de17864"
+    },
+    {
+      "path": "source_snapshot/qawm-contact-paper-cvpr2026/main.pdf",
+      "bytes": 7966163,
+      "sha256": "d8e3d8ea5c58149688d7356a24c57bd5912ad186151ff1d2df2aa60310e9eeed"
+    },
+    {
+      "path": "source_snapshot/qawm-contact-paper-cvpr2026/main.tex",
+      "bytes": 892,
+      "sha256": "87e8a82c8e14d5c1f4e2bf16a4d725c222d7a2941c2b3fe9a64aca34fc1d41a4"
+    },
+    {
+      "path": "source_snapshot/qawm-contact-paper-cvpr2026/scripts/plot_synthetic_pairs.py",
+      "bytes": 1726,
+      "sha256": "51be699bc88c8f88d5678a812ff3bc1868139c71056616c67ce37cbbfd97485b"
+    },
+    {
+      "path": "source_snapshot/qawm-contact-paper-cvpr2026/scripts/plot_synthetic_task2_controls.py",
+      "bytes": 2876,
+      "sha256": "1b5ad031427f9f3c378ae0da5ebde630ddc1d590fa11c99d19163535241247a0"
+    },
+    {
+      "path": "source_snapshot/qawm-contact-paper-cvpr2026/sec/4_experiments.tex",
+      "bytes": 12516,
+      "sha256": "7bdaa4ddf4c906729b866861051361e18104acd87d77ed8fea046a61da27d413"
+    },
+    {
+      "path": "source_snapshot/qawm-contact-paper-cvpr2026/sec/paired_release_protocol.tex",
+      "bytes": 4389,
+      "sha256": "fb67b4f673abae558e9986102420bccb8c8a63c743ab3b876a028fd390fe754d"
+    },
+    {
+      "path": "source_snapshot/qawm-contact-paper-cvpr2026/sec/results_tables/synthetic_task2_controls.tex",
+      "bytes": 2177,
+      "sha256": "9a06b8a9c65a2c71af6ceb42d50c4051bf3e3f2d8dbf7866f495cfe39f3e48d7"
+    },
+    {
+      "path": "source_snapshot/qawm-contact-paper-cvpr2026/sec/results_tables/synthetic_task2_main.tex",
+      "bytes": 1038,
+      "sha256": "4bcba62f6abc15bbafeaaa36dbd41e06975d9004a1912a25c1a83d104fe2e7cf"
+    },
+    {
+      "path": "source_snapshot/qawm-contact-paper-cvpr2026/supplementary.pdf",
+      "bytes": 276971,
+      "sha256": "43495972963b7eb40e24a1788e8ef5931e11351f4fbd1efa1ac68da191b3d0e7"
+    },
+    {
+      "path": "source_snapshot/qawm-contact-paper-cvpr2026/supplementary.tex",
+      "bytes": 571,
+      "sha256": "4b5929a8411168862b7ba93432a305ab9760260521453f8c2ed7282f08768844"
+    },
+    {
+      "path": "source_snapshot/qawm-project-handoff-20261104/synthetic/SYNTHETIC_ONLY_01_task_results.png",
+      "bytes": 162362,
+      "sha256": "af267e098736600f431275e421cd419cfc615a68b80073c41a41a57798b0a980"
+    },
+    {
+      "path": "source_snapshot/qawm-project-handoff-20261104/synthetic/SYNTHETIC_ONLY_01_task_results.svg",
+      "bytes": 127487,
+      "sha256": "6fae11cb77f12757852abef8047e88f37a349ddfe944743a87f73ef527e7a053"
+    },
+    {
+      "path": "source_snapshot/qawm-project-handoff-20261104/synthetic/SYNTHETIC_ONLY_02_ablation.png",
+      "bytes": 196215,
+      "sha256": "624b8a139b8778172424f433cbdf490b6f1e18cf6a04c72db9c7412956decb19"
+    },
+    {
+      "path": "source_snapshot/qawm-project-handoff-20261104/synthetic/SYNTHETIC_ONLY_02_ablation.svg",
+      "bytes": 135878,
+      "sha256": "c663721b540c79f019a508e563ac40de3d8993f544bee5cfec15d04967abf67e"
+    },
+    {
+      "path": "source_snapshot/qawm-project-handoff-20261104/synthetic/SYNTHETIC_ONLY_03_QAT.png",
+      "bytes": 250596,
+      "sha256": "7f48f070ab59b4546d07323da73ff4b4a9a95b1c622b0ff4ef35d6be6f02926e"
+    },
+    {
+      "path": "source_snapshot/qawm-project-handoff-20261104/synthetic/SYNTHETIC_ONLY_03_QAT.svg",
+      "bytes": 158078,
+      "sha256": "d1ab49561218a3c7ea918d770a5fa9f00b83eb16252c28d4de9b65f45d9f834c"
+    },
+    {
+      "path": "source_snapshot/qawm-project-handoff-20261104/synthetic/SYNTHETIC_ONLY_04_budget.png",
+      "bytes": 242203,
+      "sha256": "2688d333bcd2f36b587e6a26517dc1da9cfa350a4eaacbb5336572fe76a38cc2"
+    },
+    {
+      "path": "source_snapshot/qawm-project-handoff-20261104/synthetic/SYNTHETIC_ONLY_04_budget.svg",
+      "bytes": 152917,
+      "sha256": "8c6c43078f38bf3b7199f2de3736b3307dfc7509cd139d44eb9c3de3a988c933"
+    },
+    {
+      "path": "source_snapshot/qawm-project-handoff-20261104/synthetic/SYNTHETIC_ONLY_data.json",
+      "bytes": 3044,
+      "sha256": "65c9835488ac4726815c3b7dc2d65cbb017876f3b22fdf09052328742ae9a371"
+    },
+    {
+      "path": "source_snapshot/qawm-project-handoff-20261104/synthetic/SYNTHETIC_ONLY_manifest.json",
+      "bytes": 364,
+      "sha256": "e6e0e2fe15724c7d1bd738a13b8ba2b86f031a58d7b49ea8eda866de7fb5b08c"
+    },
+    {
+      "path": "source_snapshot/qawm-project-handoff-20261104/synthetic/SYNTHETIC_ONLY_release_pairs.json",
+      "bytes": 786,
+      "sha256": "12731546bebce821af9ac74a95d03b1ef3c5fb45e9086f2b7826918bd75196ff"
+    },
+    {
+      "path": "source_snapshot/qawm-project-handoff-20261104/synthetic/render_synthetic.py",
+      "bytes": 11283,
+      "sha256": "b1085c8c318ced67eef242561c388d36c2b920898cf460bc12195ddcc41f1158"
+    },
+    {
+      "path": "specifications/episode_manifest.schema.json",
+      "bytes": 2306,
+      "sha256": "cc93fcb76a4ef89f150cb2733bedd08e40c299f7929898c6c8689374ac8baa48"
+    },
+    {
+      "path": "specifications/figure_sources.json",
+      "bytes": 1008,
+      "sha256": "a236fa4cd983907f7252d1defd5a5c35d991c4cbab682714133f5958782f58b4"
+    },
+    {
+      "path": "specifications/paper_protocol.json",
+      "bytes": 1777,
+      "sha256": "57a052a15adb24e6f70e327b49cfbb01fc6c5f04599d9c0b2d60c9c8fb5da64c"
+    },
+    {
+      "path": "specifications/recording_contract.json",
+      "bytes": 8594,
+      "sha256": "ca407449bc7d2167928b4627925de9bee7538c8a44d901e2ff86a1ad3f1b4e04"
+    },
+    {
+      "path": "synthetic/aggregates/metrics.jsonl",
+      "bytes": 34062,
+      "sha256": "042fa4639bb86a17f20538543a639005e264c18e5740d1feee1ab4d501e9931f"
+    },
+    {
+      "path": "synthetic/full_records/INDEX.json",
+      "bytes": 948,
+      "sha256": "e7a91d66acbe8aadcccb935885f1be8630deec99dde4582903915c86ff9af4f4"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/config.json",
+      "bytes": 750,
+      "sha256": "52507abb8af5aa04f1c50126452a7086ff8b47c7649858aed417e7a8f6ccb625"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/controls.jsonl",
+      "bytes": 113748,
+      "sha256": "51b087160e8fe7357672cfc3139da10520462c4dbe38bf499ec53500ba10016a"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/manifest.json",
+      "bytes": 15886,
+      "sha256": "e259d3a48a53c34f2a353b7838894a17189c504ded33f8f5a5954b24b9050da4"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/outcome.json",
+      "bytes": 501,
+      "sha256": "f44297b26f56cd5b9c9e9eeedd736757a965a96139f722914b0f512ce86fa3d7"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0000.h5",
+      "bytes": 58489,
+      "sha256": "c0af4ca697bfb24f7bd965eea7ef43cac8bf0e3ce92af118f92a929a59822cb6"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0001.h5",
+      "bytes": 58052,
+      "sha256": "d4c329e108c95ec00a78250b125161084ee1f658220595af5c3e506428c5a521"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0002.h5",
+      "bytes": 57949,
+      "sha256": "09a963589d41abb9913e289b46a0dbbda6491af0c3e25de090f4d4116af8797e"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0003.h5",
+      "bytes": 58212,
+      "sha256": "41629e54bb7b8aedb014414c25703da690406c947fa418014195e8a8bde305d4"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0004.h5",
+      "bytes": 58268,
+      "sha256": "13ab30d075718e934dc4ecc1cadedd79c0aadbc0c9d81cad3eb351f0cb68e533"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0005.h5",
+      "bytes": 58040,
+      "sha256": "643f84bb9707d0fecd65b41dd7874773138c1dd04c4381b297f9e2e2b56d44c7"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0006.h5",
+      "bytes": 57892,
+      "sha256": "1557f2afeba8fb625300e2a84ea6f4dac73050aaf81e3806b685e9452a45f1f0"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0007.h5",
+      "bytes": 57964,
+      "sha256": "4bfd4d92891b9f82055013f8504e4f0eeb94e117fcf528fda856fefb09070728"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0008.h5",
+      "bytes": 57754,
+      "sha256": "8405dab6be8ee900d07aa961ffb4ac0ebf639fb8a00e43742010ef0ce8b8f160"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0009.h5",
+      "bytes": 57870,
+      "sha256": "0f030ae5cfecbc67fbc55b8d9cbe0dc66a1b492940ff948b0475aada26f6275c"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0010.h5",
+      "bytes": 75559,
+      "sha256": "cdef6697b8a16b105b6767a2df1536ad16d32d32a67739bd4a49e4f2f93c9d2c"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0011.h5",
+      "bytes": 76177,
+      "sha256": "5dab08fc6ac63e17da9c5e9ff607b2a95a7bab3177d537ee2f8f5e32d1234b30"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0012.h5",
+      "bytes": 76315,
+      "sha256": "d3da8c4ad3c831557a5ccf63a86a3309dccb18f3f56344fff5e971244a837ca8"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0013.h5",
+      "bytes": 75868,
+      "sha256": "646a0444b34cfc73a862073f7f2fda64c0a0583a5fe63f86b91af0d40d95e41c"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0014.h5",
+      "bytes": 76218,
+      "sha256": "6b43b5054cd538ef98e30da65e858deb3a1dea6b6bdd8b257886bd39a4fdec41"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0015.h5",
+      "bytes": 75845,
+      "sha256": "4a6dd72581d37086f83e4f7e029a4ad9780ab815380d661a599431f9ad32e580"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0016.h5",
+      "bytes": 75631,
+      "sha256": "a8ebbd75ebf81f0eac8733c46c7c8980f1f0238588885c13835d032e73610343"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0017.h5",
+      "bytes": 75924,
+      "sha256": "0e8ddc3c5763e1f853295c0e7421442a3c7eadee467823a45be3f4cfc4accdce"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0018.h5",
+      "bytes": 76422,
+      "sha256": "0a131688f0fe65c734e5d92f63f249e38eca77b7a48a4169c6e47c5ecb58375c"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0019.h5",
+      "bytes": 75638,
+      "sha256": "476c94a6837a603c2e7087f45a853c50921886b3eadc88d7462c750cba9eefd0"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0020.h5",
+      "bytes": 76168,
+      "sha256": "612b9df88ffb7c5a7c86209a8f6b60feb41482ceeb86509e44e4b7b9186fe5a7"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0021.h5",
+      "bytes": 75688,
+      "sha256": "90bd4cc3bc94cc7057534c61bae009809127ee8f15faacb47bbe935ded61e9b7"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0022.h5",
+      "bytes": 76195,
+      "sha256": "4342614c2e743301f2752e24adb118123c8d868ee6306b3a564dcd7356dbba90"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0023.h5",
+      "bytes": 76219,
+      "sha256": "e46f6ec13c1092fd43c10d89387eff1b26f73f04169e5a646f2878bed4d23586"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0024.h5",
+      "bytes": 75172,
+      "sha256": "672bd03859befc948ee67755c927a9446ddb4406ca586a1b96c04c740f758257"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0025.h5",
+      "bytes": 75387,
+      "sha256": "7ab5685fe68e9fb84f7605275df2562e1aea7fdc8a02e47ca673004b815c2a92"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0026.h5",
+      "bytes": 75249,
+      "sha256": "115f4de20fa9e439e4f0dc80283ce7a027bf1119f1a8d35a3d4d2fcc463d8b8a"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0027.h5",
+      "bytes": 75340,
+      "sha256": "1ccd75f02bf69d2342297469c1c14e940d522213bcc18109ae12380c9b865fff"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0028.h5",
+      "bytes": 75945,
+      "sha256": "7ee1e0deb8a5aa9eba6d805161764a8e75c70c750409fe55423c477f8e4fee48"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0029.h5",
+      "bytes": 76360,
+      "sha256": "c2ad0626fc567c1029f9859fafbc484f2923e7508b2a7a524f05aaf8e814f4f6"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0030.h5",
+      "bytes": 75542,
+      "sha256": "ff22ac66eea2767dc0630a43b1d38d8ac498c7e3563fe1ff3e23365af188cad9"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0031.h5",
+      "bytes": 76022,
+      "sha256": "f03ca7ebd1c87b37c766d90bf3369ed73d0ca17152c87849fed8c169b85993fc"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0032.h5",
+      "bytes": 76090,
+      "sha256": "c9710612af1b498c77c4c627da298e0648efb102b2f992b93bb6b4c9777cf6b6"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0033.h5",
+      "bytes": 76116,
+      "sha256": "b907401b3778e16d5f9429f5dea2168b1e646054a3e8e073cbaf24f603013863"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0034.h5",
+      "bytes": 76150,
+      "sha256": "c9f4df9b1aa5160501d003f096963090844376b00e676baf0a359180af4388d3"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0035.h5",
+      "bytes": 76616,
+      "sha256": "6636bd84aa5ec2ee2b05a1c8461f6531fbc7d9e61c4ac3c7ee6117dbb8f08b34"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0036.h5",
+      "bytes": 76259,
+      "sha256": "65cdac3e38e38e1f5e3bdc9cdd52f7d94a5d37d0ad10b6c3124c05a928b01bf9"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0037.h5",
+      "bytes": 76179,
+      "sha256": "a98ced773ce0049f2910faa4040e71f49f241d65017ad22aadc60451483da44f"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0038.h5",
+      "bytes": 76613,
+      "sha256": "c0a3b5917a48fc1cb505598d20551c0cdab3778a6bb3c647f0e0dfa322d6d2b7"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0039.h5",
+      "bytes": 76555,
+      "sha256": "e69fc61fa06ce9d95643235242e910de018a29cc77f8828c8b7e26e62be9c403"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0040.h5",
+      "bytes": 76606,
+      "sha256": "0b30a285017db24ea01c23f8132ce8cc690ffa5d9c1cde0162ea4765711f5203"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0041.h5",
+      "bytes": 76930,
+      "sha256": "5cbe4d8b7cea7e2ffcc8721ded29c1c938a923ee1aca847b00b6996fafe726ad"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0042.h5",
+      "bytes": 77381,
+      "sha256": "304b9c1c9a8201816e290017ff25c7611faa942d822607885c8b4ded77b3b016"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0043.h5",
+      "bytes": 170037,
+      "sha256": "04c3058aabc368587ee95e1bee1ecad6a8de639835f499b045dce164112792a4"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0044.h5",
+      "bytes": 169886,
+      "sha256": "cb9084f9d1bfa9898ef8dfb577b5bb9d8fcafba2321ac89a00e2538109dd22af"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0045.h5",
+      "bytes": 168376,
+      "sha256": "2ee7f0253630de7fd8b7cbce1688980b0e8417035de7e9dfa012841b1a34bc2f"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0046.h5",
+      "bytes": 169159,
+      "sha256": "63917cefb4a2054091775b5fb03a2c56a327488bb79d33d95c2c5c0d0a0d0e96"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0047.h5",
+      "bytes": 169184,
+      "sha256": "fc8fdc84b3954e74bd55834f1d6c39e9910048d288b205c59de7487d455d1472"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0048.h5",
+      "bytes": 168616,
+      "sha256": "0a86a4b78a3d88d0de63d94284c859fcafe8d032b78ea867b5ca87c0e6c13092"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0049.h5",
+      "bytes": 169154,
+      "sha256": "a77cac1b2565f8d503c98e0b92803efb9cb5648f0bcf047393ea78637c53321f"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0050.h5",
+      "bytes": 167014,
+      "sha256": "fbc0b7272003442bcd30d5be3f696928ef15148081c1efbbb6efb694187b38e9"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0051.h5",
+      "bytes": 58188,
+      "sha256": "6eee9ade44e8700f808b41604549873ef45485b1e52e332df88ee369e765c87f"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0052.h5",
+      "bytes": 57599,
+      "sha256": "21b9838ec9b600b5720f18d45180634bf2ef1c6b083f5ee6ac65730a8e6d2492"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0053.h5",
+      "bytes": 57591,
+      "sha256": "16faa44cb823cb461fc6fd76ae5c6f12737340b8a51b02dfb990a4c1f7eb3fe3"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0054.h5",
+      "bytes": 57991,
+      "sha256": "f58a4552e1e6a3290464f8ee7de3a57419acc16370793f8b8cb030f30945877c"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0055.h5",
+      "bytes": 57594,
+      "sha256": "6d8b45fe3c37207c37891dd7eea602b4da5fa87fe4baeb095f1d2149a7452710"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0056.h5",
+      "bytes": 57634,
+      "sha256": "31a2c99ff00211bf135ecb7c29501fe46a5882d9b95c9221d949b61db6f01930"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0057.h5",
+      "bytes": 57904,
+      "sha256": "f075b6fceb160f25c15015c7a4a87efa0b6238a987ca68e7771759404d695bd0"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0058.h5",
+      "bytes": 57415,
+      "sha256": "ee3f4867993ace47be24a6426cfc599eaab47de2a9eefa8886f57e5f99bc34f1"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0059.h5",
+      "bytes": 57723,
+      "sha256": "dc4abd2d58511aaf35e3b2b4c216f9c4b7ba1d1350b2e3c5a161c1728ef6873f"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0060.h5",
+      "bytes": 57360,
+      "sha256": "ae42df89f1be5374635af22091b230c9d527345fcc1161259421dba86a1e68b0"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0061.h5",
+      "bytes": 57577,
+      "sha256": "3100fdee674e12da5bd5c24f192de3da2323cd95b761b29ae014c256d1d8661c"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0062.h5",
+      "bytes": 57316,
+      "sha256": "7afc67dbe27e4a1a6bfcd5b9d5917b226ed7a938a01cf3a67b15bb0ae7006f09"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0063.h5",
+      "bytes": 57585,
+      "sha256": "42b64f6e890722cd1f9f4c7a8a8aa5752eef8479d7d3ded4bfa1af86b0a810ec"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0064.h5",
+      "bytes": 56999,
+      "sha256": "ef5cf050c83584fd3065c7d09cb7dcb34de1bcce2e2886cb9f95f9e639cb23da"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0065.h5",
+      "bytes": 167055,
+      "sha256": "c09d7ea5b4140b15cabbf727ff450d0e1af909d689ad01bc27a8be10a0dcce38"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0066.h5",
+      "bytes": 167402,
+      "sha256": "5a6a33002118e42946b9f25860a826c5490f49941ce8d93c8856f9e45f235e00"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0067.h5",
+      "bytes": 168256,
+      "sha256": "7fd04553e402030ff0831d2b980a64705c8b6c13115a77554119a65463820b05"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0068.h5",
+      "bytes": 168801,
+      "sha256": "13c1f2b3c14b8fa0507b3d57e85db2f00ce518f21eb7a29e4a75ffebb7c1bbc2"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0069.h5",
+      "bytes": 167407,
+      "sha256": "9f7e73ab1dfb9e2f6b930c2319db943e1910d9bf2669e2e3a9a538314a6e2cc8"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0070.h5",
+      "bytes": 168532,
+      "sha256": "3e67b832e970cc570bf6bb71242f71810a0224c1503f575d5adf89f66110554b"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0071.h5",
+      "bytes": 167760,
+      "sha256": "fcc181983a97254dddcd2cc015517701384caccbb5a99df2fef1b9f429331c7b"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0072.h5",
+      "bytes": 167334,
+      "sha256": "db5371c29750539625995c082ec3832d6000ec64ba7dd6d5bc0fdf28064f8c30"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0073.h5",
+      "bytes": 168803,
+      "sha256": "f8e7b29d4eb8d769a71aef66fd3c16615af65174e5e3de30763794e764eeecb0"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0074.h5",
+      "bytes": 168926,
+      "sha256": "f604c60a374ffd433465ddb72af13a771a10b4f980e772cfe2a3b06ad7ada09e"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0075.h5",
+      "bytes": 168004,
+      "sha256": "9b282846ced3eeb77dc098b2f087158b293b497636702a1ada4af257ce6a9a25"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0076.h5",
+      "bytes": 168501,
+      "sha256": "cb2226b41f5e9a74598f2e3b14a9d463dda4c322c66189b868d650ba34145c1c"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0077.h5",
+      "bytes": 166948,
+      "sha256": "1833c8af98df3a81ec3ef4617b305f910de870c50eafdecd2acba3ec71ca891e"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0078.h5",
+      "bytes": 166876,
+      "sha256": "39fe73a48c34cd67051940f0aff24201a5083f3649d3fc4cd9fb46778ea7fa15"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0079.h5",
+      "bytes": 165895,
+      "sha256": "e5d043e445faabf1ed2d868b51b5f5f6601596b0a32b6fd136f0ed14e96d402d"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0080.h5",
+      "bytes": 163966,
+      "sha256": "af71f67a238f84df3dce8e99ef81b42d784dc84b0f1d2de5cd67951ec8537bd0"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0081.h5",
+      "bytes": 164644,
+      "sha256": "e2870aeee9717f9999bd473e1d71728dfca944b9483c027a5c1d127ba62f531f"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0082.h5",
+      "bytes": 163748,
+      "sha256": "c9d91cbfec7d984442b9229881619d8c81bdda5c135426c55d769e381df833fb"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0083.h5",
+      "bytes": 160897,
+      "sha256": "4902b885263aad4199f63907ad6232ca2565ec19a588182f831f89a9db9c949c"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0084.h5",
+      "bytes": 158791,
+      "sha256": "a92591989d8ff21731b91c6a8d908c9297d6108dd6c226b24e7803352a499674"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0085.h5",
+      "bytes": 156664,
+      "sha256": "dbf843d08e35c3e8be64e5581031419277e69539bb9ccb4c996eb7ae085bac06"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0086.h5",
+      "bytes": 154474,
+      "sha256": "3851d81f615dba2fde3061703cf46d19d37e72966c771a793ad3d2b7b4d5a860"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0087.h5",
+      "bytes": 153217,
+      "sha256": "968450b9c27b9e4459d4b04059ac293f6ad038e142f05605954c0712dd15f42f"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0088.h5",
+      "bytes": 71890,
+      "sha256": "7dee2a008ddf8eeff5ffe9afc99d0dee9c632249570acff7b3029b3d260277cc"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0089.h5",
+      "bytes": 71681,
+      "sha256": "c4512a71a7dda05e7ce4d417cf48e6dc36b190d789505c673ca5bc6ad9b755bb"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0090.h5",
+      "bytes": 70883,
+      "sha256": "9ceb8c7efcc07c79d5d7a0dd79565054aeb3d7ece7a6d2a7737061ad67606222"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0091.h5",
+      "bytes": 70537,
+      "sha256": "eceebf68963b9742ce6294815284d727532d847345340d0f961b45739e6b6af7"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0092.h5",
+      "bytes": 70746,
+      "sha256": "da5de1e3cc11dd2d1c2accd43ada0a18a6a91aa01c05a8ee76a7ede27116cacc"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0093.h5",
+      "bytes": 70831,
+      "sha256": "d1872480ca1693ec908502c01442a088d4af49582b423ff8da2b418280b301cd"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0094.h5",
+      "bytes": 70926,
+      "sha256": "13669eb622c01f69fde70bfd5538343e59e2a7ec8101aa347b4b03dfc36ca662"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0095.h5",
+      "bytes": 71274,
+      "sha256": "1365a06c197e2f4f2a7711781f3065310594bc7aa2b93d7d95809a59d70bed0e"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0096.h5",
+      "bytes": 69951,
+      "sha256": "76c4a2dd429f9922885501671ef4ffe1bf605e2a39c124fd112758a4e8e65487"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0097.h5",
+      "bytes": 70616,
+      "sha256": "3aabf83291eda5522bf9ebac21ab17a425d2cbb074b782fcbe4e00dea054a294"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0098.h5",
+      "bytes": 70160,
+      "sha256": "ad98b33ff27f1a41e91152abc7478a7116e99e0f2c4c995a85299f5cba14d276"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0099.h5",
+      "bytes": 71057,
+      "sha256": "9c33a34913e622a444363f3e01fd24c792a5fc96436309211d189f9dfbf661d2"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/planning/control_0100.h5",
+      "bytes": 71448,
+      "sha256": "2685b91cc18c07dbd0cb4ba1a6b892d77c617b32be610a374360035c0132ab8a"
+    },
+    {
+      "path": "synthetic/full_records/episodes/off_target/streams.h5",
+      "bytes": 2154541,
+      "sha256": "c2a1a70e974520c30835433de8b932e3caa9c53495015884190d5d4f0efcab9a"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/config.json",
+      "bytes": 757,
+      "sha256": "4ed70e427a236fafecfdf06dcd46f3f5a8335fb4dffea9a404fe284cb2ce6078"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/controls.jsonl",
+      "bytes": 113763,
+      "sha256": "96e98977c34c84da5272dc7d26ec8dfc9787bafc6c549399cf303d96e707e10b"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/manifest.json",
+      "bytes": 15893,
+      "sha256": "035f5407e731fdab62a173b63dc5859e7abb4c25363579fb611c2ec290bd1d9e"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/outcome.json",
+      "bytes": 506,
+      "sha256": "eabae4d9debeb79bb9fd2a40ebca3ed7e58bc8dd0981cc087acd03d3830b7224"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0000.h5",
+      "bytes": 58330,
+      "sha256": "d6c3c83d91e638baa932c70f60734388557df3f535d3a30a697b780dddf1c125"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0001.h5",
+      "bytes": 58225,
+      "sha256": "471ad96af75a3a58badf974016d1fb69da2290758d4e90961d6e42b52d214bb2"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0002.h5",
+      "bytes": 58328,
+      "sha256": "be66f443161e60658091749a54acfd36ebbbd9536f07c2b04587c86cead95cce"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0003.h5",
+      "bytes": 58725,
+      "sha256": "acd0977399929c4ced0d7ee0e5020deb03a7a30514e5f28ba94aacbcec27802c"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0004.h5",
+      "bytes": 58543,
+      "sha256": "2ee381640e2bc196093403e615b15608a72b789892b7a7116f6256c8a4246b91"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0005.h5",
+      "bytes": 58084,
+      "sha256": "f318a0fb6693175c9d4b86613993d9a501de73f4e39b6eae51c3dd25a2a238cd"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0006.h5",
+      "bytes": 57836,
+      "sha256": "4d8189a936f924bfd9a544fb7fbb698c5adf48ceb9fe610e923789270a10c7d0"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0007.h5",
+      "bytes": 58313,
+      "sha256": "bc54959ed8cc468769b0add7867c8173b3d58f11b5981a5811697c6acf66a88a"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0008.h5",
+      "bytes": 57839,
+      "sha256": "bd43ed5cf201991200b49fcbc86ec1a6137a30c8739f68c23bc1ac4678f2572f"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0009.h5",
+      "bytes": 57889,
+      "sha256": "6c0911ff6857949a87cb3b14d13f4596dc71fd7945461f7392ef0b04d600bc6c"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0010.h5",
+      "bytes": 75851,
+      "sha256": "26ee6d7fdbe2c1f897bacd915f02da3a8241848cb706f9b7359d0578024ad79b"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0011.h5",
+      "bytes": 75911,
+      "sha256": "6041f3ba4267e86430d683d488ebafd4879d0ca1967135afbf99cf4da762f1c4"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0012.h5",
+      "bytes": 75902,
+      "sha256": "76ec6b92629d7d3fee9eea150d21f4160e30f0a81f122a5235416eaee3293cc3"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0013.h5",
+      "bytes": 75975,
+      "sha256": "91d24fac9794571a98c5115ecb9d959317b7c300d54412baa0930592ce9accca"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0014.h5",
+      "bytes": 75810,
+      "sha256": "82d5fabb3452863145ef6c88c3fd6a70c677db499f5856f62673314e567c8c16"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0015.h5",
+      "bytes": 76333,
+      "sha256": "bb7c0b22a6a917be42a1f33c9f638e905e8665bb5dc3d32061c8cd2747ac5710"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0016.h5",
+      "bytes": 75876,
+      "sha256": "950b864ea322801dd55f8c26155d30190c8eb8e90ecf4d051592eef2f5c0c9dd"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0017.h5",
+      "bytes": 75977,
+      "sha256": "fb3683c8c3912499c18ab8634596a741905bc281cfa86e1c73a0de57d21f1155"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0018.h5",
+      "bytes": 75855,
+      "sha256": "50c73709a90e2c3e75909f21ad947f13cb5f67ab50c6c30f3a1b84b6a52304fa"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0019.h5",
+      "bytes": 75315,
+      "sha256": "f40e83a4fff04cc6dc0edf9cc364b03edd880b8fcebfa02905f6368e356c71ec"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0020.h5",
+      "bytes": 75112,
+      "sha256": "b7db61c732b4b39f00f68d7c489f907bc35e3d964e0bc473e86982e94e73475a"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0021.h5",
+      "bytes": 76310,
+      "sha256": "a52b099778e884fcb0a85d8e7e6a237d853bcdb180dc38146f7b576fb40c073e"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0022.h5",
+      "bytes": 75699,
+      "sha256": "08136f1878fc367379440524d000c4fefbf30855d618e6bac346341f96f5559b"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0023.h5",
+      "bytes": 75562,
+      "sha256": "7782f1ea1eea38650979664b04dc37f62b3dcd669c8483cb1e65d3fd25aa6840"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0024.h5",
+      "bytes": 75944,
+      "sha256": "89faf455012dc920286309914e1e637cc8ba9bad4d3c50218c95726e68696977"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0025.h5",
+      "bytes": 75476,
+      "sha256": "fd0aa0bfdcfdf0c76565e98033a9a8ec97fa0eadcb334620f06997fe6e1d5db8"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0026.h5",
+      "bytes": 75123,
+      "sha256": "814e592df8959a305163fa544836db18192fff15a49787814ebc72725f3c4d35"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0027.h5",
+      "bytes": 75948,
+      "sha256": "47c4f45707e523cbb3d5d3ff21e07e49be3675c918f5966555d9054c03a41a71"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0028.h5",
+      "bytes": 75241,
+      "sha256": "4d08b178c8eac0a8976a733161e9443c7b4e1444a4c655402e8bf9d283713461"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0029.h5",
+      "bytes": 75448,
+      "sha256": "b75f13dabbdafa6ba6fe3111b4264c325d26404c26a44eb2426379f68b6338e1"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0030.h5",
+      "bytes": 75899,
+      "sha256": "08a23314a677dee22df548755aa72b961f9251cb3e952e93fb28a19de581be6a"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0031.h5",
+      "bytes": 75973,
+      "sha256": "0953b58157ad40160e8bc0498b82e65bc6ec29820c0b94bd0a06f51ec23c60fb"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0032.h5",
+      "bytes": 76132,
+      "sha256": "171668c2d97341adc0ae0c9aad751d81bdbe6edb53e7c529d3226f6bd5c96913"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0033.h5",
+      "bytes": 76237,
+      "sha256": "dce88f768283afaa2085cf098fd68198795eaea6459b8653e8c50b5eae812ffa"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0034.h5",
+      "bytes": 75650,
+      "sha256": "e9fa69e93cfd0a8eaa9bf3434f0c35bde8085d87f40c3ebae45f020682f6fdb3"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0035.h5",
+      "bytes": 76628,
+      "sha256": "b9370a88183c336331b2a0dda244266c680f0c6cbab7a67faff74970a0cda241"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0036.h5",
+      "bytes": 76047,
+      "sha256": "f6603066f9484debe3838c601424d159870427a9c96d63d31968ea62db009897"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0037.h5",
+      "bytes": 77700,
+      "sha256": "e0552f5c84cf541e96afbe3211700346e29099a2d4db5e5b956d46ec16b5419a"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0038.h5",
+      "bytes": 76148,
+      "sha256": "cb50a67d386ec1c3aea97f522e7e7fb71dd5050576e81df1eaae7f33712a7a58"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0039.h5",
+      "bytes": 76641,
+      "sha256": "ba34cffefacae3f54d0243a97046e5b5792606d0e76dada1eed93d354fe5418f"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0040.h5",
+      "bytes": 76858,
+      "sha256": "039356ab37f48b30ac48062c7361f5aa938228640ac8e323bd39af19895c5b45"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0041.h5",
+      "bytes": 76141,
+      "sha256": "c7451dfd44e8f859bbf833a3959be940df3ff7ab63dca92612ac0f8d1e288773"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0042.h5",
+      "bytes": 75988,
+      "sha256": "b3a10075d4dc0ec3fd77ec91476727386fd325590130fd3ee58f452d1d758452"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0043.h5",
+      "bytes": 171144,
+      "sha256": "b0946a4e2202b9fa5917cf80f6bf4cf3d58cf10c1b3f123c6067324812393442"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0044.h5",
+      "bytes": 170094,
+      "sha256": "9c4266d98215159e64e24911b71c784999232301cab4e196c885658e139b4b79"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0045.h5",
+      "bytes": 168490,
+      "sha256": "8a7392dd0ca0f9cae070f61df7629b76e6da19b9fb95c6132f216d453ddd4e8a"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0046.h5",
+      "bytes": 167047,
+      "sha256": "1f2a0203adbd5e06a261aa12a7dcb02dee1e08102691f52084dfd82f8a24c0ba"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0047.h5",
+      "bytes": 169420,
+      "sha256": "9738b24b13576e6701b01fcafc8524bcf15fc23919b6c5cbebbb318e7579d8d5"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0048.h5",
+      "bytes": 168646,
+      "sha256": "0eff22098deaad587506a55f4327772a4ac330c3ddbec5a3ef8ee3e0894f205d"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0049.h5",
+      "bytes": 168942,
+      "sha256": "ab2833d2a8e9680a778d9f7f8a8287b24d2ffc979d6c87eaa41ed5cdd1bfe951"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0050.h5",
+      "bytes": 168360,
+      "sha256": "eac84768328382cdc6a7ca7c0b58c6804e7af9a8cf60856481a8799f9ef5a36a"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0051.h5",
+      "bytes": 57999,
+      "sha256": "825a05dafdcbb3c9662e3d77b94d68e9bafb0c9d105d75d1c06e71519ff00ee1"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0052.h5",
+      "bytes": 57850,
+      "sha256": "499aa7ad9793447796a1c1af621e04a7d772569cd40aa435c60468f9bd122400"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0053.h5",
+      "bytes": 57861,
+      "sha256": "9b02d1d46c1ab50d87a4d9fd396f22be52292a2b4a20e5f618f8dfaf77d1695f"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0054.h5",
+      "bytes": 58050,
+      "sha256": "8d3863ca625b71716a9c5a127f549c44bcdda4e4e72ff47ea1d6900da9392052"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0055.h5",
+      "bytes": 57716,
+      "sha256": "641b16edbc7dbe7de5e5ac2f789f6510ddca38e1df12f11850eca950fd493108"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0056.h5",
+      "bytes": 57771,
+      "sha256": "79b57105c64f0ba895f4c9b5526892462c3a718aa365dbeca70593888ecc53f0"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0057.h5",
+      "bytes": 57824,
+      "sha256": "c5b350035ef68335bc47a1374d27e788547870b0ed13d107f5d5ffb8fc9aa197"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0058.h5",
+      "bytes": 57858,
+      "sha256": "5402f2da9f7aa3adc9437253c1a9edab5ba550d659c3f8bb1f6ea308bf4159df"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0059.h5",
+      "bytes": 57245,
+      "sha256": "4884be694f88090477204bedcf4ad6f46850ca8261b3b2371846bfa0a66d21f4"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0060.h5",
+      "bytes": 57651,
+      "sha256": "f51b02758bbaf067ced5cb715f38996bb319a2ae9ca193e06a9eac7add933911"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0061.h5",
+      "bytes": 57135,
+      "sha256": "2e681fbe598774163e80b1f127d200b101c4b13751102a9de723b741e7e4b800"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0062.h5",
+      "bytes": 57387,
+      "sha256": "2e7ec825170a366b31ef77a5a8d77a096296f7af3c7d7a066f507a25ce73c2d0"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0063.h5",
+      "bytes": 56725,
+      "sha256": "0b420ff62fe11de97b8618ad436b12d0689a40297896fee5077455936a0f6636"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0064.h5",
+      "bytes": 57069,
+      "sha256": "60502ccf14bcc95084335d808ec273cd8cc073cf02400098b0fb947931bb4338"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0065.h5",
+      "bytes": 166929,
+      "sha256": "8ff93588a556a68b0e086d516bb3286f37ab0332be6aca364ec117a603b0e55a"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0066.h5",
+      "bytes": 167245,
+      "sha256": "fde3d74f5fd5a218aef3fae07dde7546e9dfc36632d19ebfeb2f7813a4e40a1c"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0067.h5",
+      "bytes": 168907,
+      "sha256": "cea2d20e724148fc50725bc37af746f1793d439b57137ff90e5e2ca1672e53d7"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0068.h5",
+      "bytes": 169038,
+      "sha256": "03603c5ebb146f2696c8ab33d122bc16c4804ab6f1abd2acfdf41fa2978ebd7a"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0069.h5",
+      "bytes": 168056,
+      "sha256": "b6b460cb91a81bfdd3e3fb184861f455092551f2336e7da9c35e287aa13019b8"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0070.h5",
+      "bytes": 167988,
+      "sha256": "2c5f91840a5c6d2da6c3d56e8607e48be6be9c8dfd884fe8529712d90b53b4ab"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0071.h5",
+      "bytes": 168491,
+      "sha256": "3fe27bf9ff6187687914c6e961e9539706e0be8b99234ce90e8c4113ba0df9fe"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0072.h5",
+      "bytes": 168019,
+      "sha256": "8680876bd4afad0fc5abd0c9b806d7d9dbeb05f11c1b4dbeca4ed0bb76cfde67"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0073.h5",
+      "bytes": 167984,
+      "sha256": "685521bfb971fae29ac8c6cd07be1d7013da72eb25383e91e875873c4a87c3bd"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0074.h5",
+      "bytes": 169309,
+      "sha256": "5617d517c1b63f20b9e1c8b9d8126b9b64ee4c98fd12eecd4219d9ed4eb09f64"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0075.h5",
+      "bytes": 168047,
+      "sha256": "4098d7cec86474e85a3d6d97b7fbf597bef01ad09a4e95d34b030021da35fe69"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0076.h5",
+      "bytes": 168075,
+      "sha256": "60d60e37e462d142c80763471a07de8a36ceaaf046cdcb72e4fd81f2196512e2"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0077.h5",
+      "bytes": 166727,
+      "sha256": "52b2c31764c629a45054f760692b4141036aa9259301243d5b45bf8ba3c7f366"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0078.h5",
+      "bytes": 166879,
+      "sha256": "e61a66e371746d16d2a8d03c61626ccb9a72c1e7406754e402a3dd2f98efaee1"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0079.h5",
+      "bytes": 165583,
+      "sha256": "7bc8748d9aea2e4adbd52b42dc84962e28b03e45cab181f9731aaadd3560ad22"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0080.h5",
+      "bytes": 166015,
+      "sha256": "80c022e5bed6d9cdcedea128b375b030f235d5c5d78249bc71e6fb30fba865a6"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0081.h5",
+      "bytes": 163791,
+      "sha256": "78d3fa155d42e686887a2e6ede5bc6a3b043e99d1865fdcc661744bb97f341e1"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0082.h5",
+      "bytes": 162367,
+      "sha256": "afd2379573ce656eee7efece05480edcac2339f0740b90c0fb0cf378fa30bbb7"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0083.h5",
+      "bytes": 160394,
+      "sha256": "3c9a1c0bc888917031f246249062581a3250d729a10de3597657d99caa6703fb"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0084.h5",
+      "bytes": 155746,
+      "sha256": "06c357014ba81835df54d105e2cf2f16be92956d3d966f6e25e86bb5d927a3ee"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0085.h5",
+      "bytes": 153648,
+      "sha256": "130329dfd5b4916edd8ff87603a3d1dd5245728e76d583ee7bf1c30e6859cb2c"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0086.h5",
+      "bytes": 151408,
+      "sha256": "5b3a55b7eb91dc720b55adf849e4e53a083fbe93b7558f3b806e184618e96a25"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0087.h5",
+      "bytes": 147479,
+      "sha256": "5bdad32f370aecc8a62f02a3785c8ac388b9a61e56ee720a48a40263b7ff05f4"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0088.h5",
+      "bytes": 71580,
+      "sha256": "4f07acb038b1c9d00a645ca993ca56eef5e09127a1ca27e939351659a7015a74"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0089.h5",
+      "bytes": 70080,
+      "sha256": "92b1e65f56491d629a698797705449840474f74d4d62417aa99bc0736da33649"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0090.h5",
+      "bytes": 70277,
+      "sha256": "8bdce7b55c420bd112cf8aa184819c505d805c4cc39a9379d34ec3a3907b964a"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0091.h5",
+      "bytes": 69431,
+      "sha256": "ec16a29285d54a175f643537119c8e8ef1f1a86c577ba08c89dd36367b8c6924"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0092.h5",
+      "bytes": 69160,
+      "sha256": "7ddd5a698f875d6136fc0665b9682e76e6e1930f8270173df4e13bf19b0e04e1"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0093.h5",
+      "bytes": 70415,
+      "sha256": "52cca385415338b31d84309272cb8029e5d5fcd6537468c5a1845936ed61ad78"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0094.h5",
+      "bytes": 71174,
+      "sha256": "2abaa6988be13c20a598a1fd8d54b8e4f4c636b6ee0646680a530df69abcce2b"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0095.h5",
+      "bytes": 70639,
+      "sha256": "0c7bb41b0e7280015c5688a0a56b54b350ed6ad8f002419d38412b6dfbf7aead"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0096.h5",
+      "bytes": 70463,
+      "sha256": "47f1cc2baac614dc026cf2deee3bc20c27ccfbeceb1c80893736b98d4ef80ba8"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0097.h5",
+      "bytes": 70927,
+      "sha256": "a85b56169703bcc922d8fa7abe0730958a74e669c6c27e8f436da7eb953673a1"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0098.h5",
+      "bytes": 70353,
+      "sha256": "d0d4e99cf9b9e63751f6ded62e0365f0c1666d0f46317b86b7c7681bc8e0db43"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0099.h5",
+      "bytes": 70640,
+      "sha256": "4ea7b7db802c80fa7bcd321f87391a2e794071a8ac92649554d5abb339803070"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/planning/control_0100.h5",
+      "bytes": 70363,
+      "sha256": "07d8b5ef859e72a0aaee384926177d48edd49bbd03f3283e7db002767078912d"
+    },
+    {
+      "path": "synthetic/full_records/episodes/retained_adhesion/streams.h5",
+      "bytes": 2377322,
+      "sha256": "74a5d499a2f96c5317b42a684b3d1efb76b5e69e804582945af0fd8b7c148dac"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/config.json",
+      "bytes": 754,
+      "sha256": "80dda4afe25158c8e8d08470e565c8853441f25ed37725fa715abd91019988cb"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/controls.jsonl",
+      "bytes": 113748,
+      "sha256": "51b087160e8fe7357672cfc3139da10520462c4dbe38bf499ec53500ba10016a"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/manifest.json",
+      "bytes": 15890,
+      "sha256": "10f0448c226ef5d3a16803e4edb6bcb012d509b7ef3ca5c770de47f0be236485"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/outcome.json",
+      "bytes": 511,
+      "sha256": "466d821af0e726af1a3713907e46e33677d985249049a8d0b5f609e3d07bbe0d"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0000.h5",
+      "bytes": 58608,
+      "sha256": "c767cd486c044a249f334dce2d22f562548e23520dc3675ee318abfc21a0bc76"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0001.h5",
+      "bytes": 57909,
+      "sha256": "9f53f91901307cd4ab0f90173f68dd2d8b47ae533e9cab521d066b620f17e51f"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0002.h5",
+      "bytes": 57825,
+      "sha256": "c0f1a8daf9e2f06b2124f5b76067d69e3a737f9c9e982d39d95059956d03bcab"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0003.h5",
+      "bytes": 58266,
+      "sha256": "6a309ef55a471bc2b7e315c882a254f42e44bf5932b61bf1d3f7f993c81576d3"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0004.h5",
+      "bytes": 58270,
+      "sha256": "1655d3314f2d3c47043458ed31181712de18d88a1f044e6eca9d0fbb1c557b57"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0005.h5",
+      "bytes": 58031,
+      "sha256": "d1a7206ed3226a1817f4816862ff880e1a0ac25fb21e558893a4c6d187b1ae1f"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0006.h5",
+      "bytes": 57967,
+      "sha256": "ae850d5dbf0404ca32e16597458a4a586a662fededbd8e190760af47b21ece12"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0007.h5",
+      "bytes": 57951,
+      "sha256": "5f81f51c4b5b810e7d42669fe17e26b7d1e80084d9f2c1b2416378a07f84ca93"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0008.h5",
+      "bytes": 58129,
+      "sha256": "b5dd878d7ab64262373519be031c4ba7db857e4fde2408551f8b4cdfcb3781a5"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0009.h5",
+      "bytes": 57908,
+      "sha256": "0438d2e38a238670bfff26042a848e711c75b7a026695d347b858e1397aa1f4f"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0010.h5",
+      "bytes": 76500,
+      "sha256": "784fa01e159f981bebb98614003ea1f5eafddd5c0d58506a943073b8478a7bd5"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0011.h5",
+      "bytes": 75837,
+      "sha256": "552c471310d98d7a4dcaa3aeb51c7aa3ee1d26f995f2a6105297f7cb75b4b426"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0012.h5",
+      "bytes": 76791,
+      "sha256": "6bdb1462309e27d6a080fca9df068ca10959152334e1e3cc959d0266b8b29e33"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0013.h5",
+      "bytes": 76164,
+      "sha256": "e4c53b7cbba2dcf732db4938fa4298280ce0afd69f301bbc17b1c40d5585b4f8"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0014.h5",
+      "bytes": 75748,
+      "sha256": "7317d0dc967a9e6d54db9eadc60a82a90142393968d7ee4be304196b4bcd0f59"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0015.h5",
+      "bytes": 75322,
+      "sha256": "c8ffd81bdf9ed06ac1c27402b02173443682f992408b9d80d32418bd38e840fc"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0016.h5",
+      "bytes": 76116,
+      "sha256": "5a705cc688bb9ef8bcbc753dfb8889f7a0ad0a2fc1875f04a251bb3c0c49999d"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0017.h5",
+      "bytes": 75873,
+      "sha256": "1202175780dd3abfbd2149fd85038a04e5c524c319bf66bb4da28f0fc8aa77b7"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0018.h5",
+      "bytes": 75939,
+      "sha256": "f0a68c0833b280fbb8a696beb9ff29b89a2cfb19e3387af3a1a88d22d3138b6b"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0019.h5",
+      "bytes": 76306,
+      "sha256": "6fbd223c849edbd5da487261a296c218d3584a42e2f80696a5266328d09bfa1d"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0020.h5",
+      "bytes": 75947,
+      "sha256": "bfbae7c438c32b92b6256ca4e8dcbc36505b46f55c3e0da195fdf7d5c30ca840"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0021.h5",
+      "bytes": 75655,
+      "sha256": "f19afe292ef7946960dda374474cef58107ee83b20c3760041673043e87ddd8c"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0022.h5",
+      "bytes": 75257,
+      "sha256": "9cd9e128b2cf5b0773aaff99485e284b5c091fa7750a6775319661bd9b831b04"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0023.h5",
+      "bytes": 75522,
+      "sha256": "609b8d514d9f3feacabe2f3b0b11bbd1d91dfec022d3519424708dde16b3be8c"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0024.h5",
+      "bytes": 75863,
+      "sha256": "aaf86c7818e290f54eb2e5fe52eec6d45ae4c7bd044b26d2a359326d658b43b1"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0025.h5",
+      "bytes": 75024,
+      "sha256": "f29fa6209c89a63e414861e9a6b42a4f4e841c29ae1c39393c6223a2313cbbea"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0026.h5",
+      "bytes": 75281,
+      "sha256": "ec9780e6e3dbeb455c123a45c03f00c824b508b215067bc8d65b49fe002c19b7"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0027.h5",
+      "bytes": 75323,
+      "sha256": "c36131fc896a838bbb552eb961916d25e5407df9bae07e7027fce7b8bbc1604a"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0028.h5",
+      "bytes": 75703,
+      "sha256": "b37aff27c9bcd4ac93ffa45a342efed494fcd6394fc0b194ef3a8c5f714da14f"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0029.h5",
+      "bytes": 76282,
+      "sha256": "3a831a4b8d0bc213ffdd1951c583bfa7ff20800eed6b5e2c41e65b3241acb9e9"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0030.h5",
+      "bytes": 75494,
+      "sha256": "7bdb3aaec1650a5e33d0ca59a0cc8d0aea9681425acdf6138a3cd8345b788fa4"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0031.h5",
+      "bytes": 75881,
+      "sha256": "2a970abfd9ba73d0a8186fe35d2a1bb0553062ba5851f60fa585b47b5f38c5e8"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0032.h5",
+      "bytes": 75984,
+      "sha256": "566a092bea82f7ae1e913c2b07c197b077d6076c49e8054468669b8a08730850"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0033.h5",
+      "bytes": 76190,
+      "sha256": "79decb418f54b5d5ed25c4e1382aa3bc1c9265cbf8a36e3588aa1bb5980b6f87"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0034.h5",
+      "bytes": 75500,
+      "sha256": "0d373cb8e4dc5f44640b238edcddd1ab622caefcf6eaac002ec9b7bf3a8533d4"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0035.h5",
+      "bytes": 76081,
+      "sha256": "8240e0e81c5b6dd2bd1317c1b9f589290f888fb4a8ae93e9bb8c1e6c0942a5ad"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0036.h5",
+      "bytes": 76779,
+      "sha256": "47677c5c44462c48d1f1f66ac2115447f890c5ec770d57a66b39fb6f9c811760"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0037.h5",
+      "bytes": 76563,
+      "sha256": "15ebb775ab3bedacf4f5842d07a353c723d7642e144d7199dbacdf1cbf1e0fa5"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0038.h5",
+      "bytes": 77012,
+      "sha256": "8229acbde40dc8ee84deef8c4b8d723ce41ff2555d576bb7928ad1aae2e5d09d"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0039.h5",
+      "bytes": 76805,
+      "sha256": "1bbc03b87343a729f58611c2ba832ab99f690b3e3fdb8ec7428b7c3b09c0963a"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0040.h5",
+      "bytes": 76415,
+      "sha256": "c8f5b9781eb89612baeffbb5cd71eac55f9d2de33658a7311caf715928f22d09"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0041.h5",
+      "bytes": 76997,
+      "sha256": "da8da2e0e4e02399b3c37f5415247131d0684780e090d53ab534f609802b1564"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0042.h5",
+      "bytes": 76458,
+      "sha256": "971e40eff7cce930240ef1fdd59323f0872dccae0b74c47f6b33ef7fc47e6a95"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0043.h5",
+      "bytes": 171551,
+      "sha256": "1b643933a5ba1bdc10ef68d7529708b8bb34ba52136623e03eb929e1baec853f"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0044.h5",
+      "bytes": 171309,
+      "sha256": "b7448d51c9164ce4b9a64a149031978751ae8ac89cdc1357de6ef3912d9ec063"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0045.h5",
+      "bytes": 168468,
+      "sha256": "33c378a5c0314f8d64b7e556df41a72cc9e83d063663870d05935710faf9156f"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0046.h5",
+      "bytes": 167941,
+      "sha256": "1e70b1b0b4eeff03996d3ba358a0689f6fd58fc276f412c0afa58d18f32868af"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0047.h5",
+      "bytes": 168204,
+      "sha256": "0abe6c4da81ba4584f620e74dc914b89968ff669fe67d290eaf4f757ccd22a2a"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0048.h5",
+      "bytes": 167318,
+      "sha256": "d13af86ca501f7f29b4ef8a21ab3133828c11b9f0c7566e944a3b521c16c99de"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0049.h5",
+      "bytes": 167360,
+      "sha256": "a1ccfa445cf25993e54eda42a4b522003219d957bb799a40f79df80e10e19b04"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0050.h5",
+      "bytes": 167582,
+      "sha256": "fd4c2e5277a71b6172c3b98d4572c89130437980720f65f43a521b82fbbb409e"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0051.h5",
+      "bytes": 57915,
+      "sha256": "4cb71437b5ef7cfd75bdb0e8b8a3cc307f76c698619921f78373bbc73a3f9198"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0052.h5",
+      "bytes": 58102,
+      "sha256": "4f5970f4caa9c98892e0aea170e04f700d3d3b4839e820c243e314ae96a1101b"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0053.h5",
+      "bytes": 57977,
+      "sha256": "8a554213a01abeafc0ec7952019ad9b5cb116cf871fa8d3cc1140846541e4c24"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0054.h5",
+      "bytes": 57598,
+      "sha256": "56773c1df7650b542f43be68efbae6507e2df125dbaf7485f829f0a48c3b3b46"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0055.h5",
+      "bytes": 57680,
+      "sha256": "a820aaac396ae94eeecfaad17beee5e481b357644ad33dcd9393295709a5a20d"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0056.h5",
+      "bytes": 57485,
+      "sha256": "3e035b1960484518dbfc68873614d5f277a932de93f73df81009c3a3c74ee3bc"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0057.h5",
+      "bytes": 57619,
+      "sha256": "afb893f67fa92002ebe3a3f1d321094c39f728b7f4fd885af0b0a4e288df9980"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0058.h5",
+      "bytes": 57212,
+      "sha256": "c7d22a473d1c12c9e172a111dd3beb187e1371be98b83c24380bc1dac4996324"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0059.h5",
+      "bytes": 57783,
+      "sha256": "0f4a8a11fee3db1a9673018b417595bf56b5ec46452ce0e0ec347f017ff5b26d"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0060.h5",
+      "bytes": 57857,
+      "sha256": "dbd9af10760db72f37cb36bfe48a75c054b728cf85ea1ad6e872e9195b608bfc"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0061.h5",
+      "bytes": 57406,
+      "sha256": "905aa509a695c78952c080f0bff3c4f835868463ca4b067f45e68efa29847b83"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0062.h5",
+      "bytes": 57129,
+      "sha256": "8568e024424a9a2af6da42f191675abdc9b7c78065f90c98c350d3d1f16de5fc"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0063.h5",
+      "bytes": 57453,
+      "sha256": "eac99ddd2d868e73d6d48db7cc4e6828820f7f8a60b95d41a9a4d19bbe3d8f81"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0064.h5",
+      "bytes": 57238,
+      "sha256": "05cd12c5af7b05474133aa0dcc04404273da4594e9001daa3d7d7b25bb379b6d"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0065.h5",
+      "bytes": 168533,
+      "sha256": "5767941b8e2155e91811bd45f0132814115b5c82e03551d91fd222bb9dbf2069"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0066.h5",
+      "bytes": 168535,
+      "sha256": "4ae199f0f594ae7fefe85a733827a8e58399d0e98ce3c9f946c850284fe9b1e4"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0067.h5",
+      "bytes": 168932,
+      "sha256": "e681bb7efb8cddbe555370169a4de26889ec6b543c2f0c287cb6b75c915f50e6"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0068.h5",
+      "bytes": 167821,
+      "sha256": "2c642303c099e695bac4f311637042d660664b6ab81872a6b330a43ec580a4ac"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0069.h5",
+      "bytes": 168014,
+      "sha256": "d739bcd482bf408d356442b791358f2299c1e7c90e568d4453ece7540a3845ba"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0070.h5",
+      "bytes": 167641,
+      "sha256": "494bb307c7549de64727b21c4381c82a1273c3317f744079e0c6040d70199b74"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0071.h5",
+      "bytes": 166625,
+      "sha256": "45d36ad5b0a20483d810a5e3b494245d3bd9dee286bd82d5ba8e96c8a9f5ad02"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0072.h5",
+      "bytes": 167206,
+      "sha256": "35589aa93b2b9774a9938bf5b6b5733b36c67f1022cb91df54f2efe0fc9b7e1b"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0073.h5",
+      "bytes": 167552,
+      "sha256": "5bc471c7771dc74183a2d0469204560b86f769f953dfaf42e5eea46a8a19eab7"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0074.h5",
+      "bytes": 169295,
+      "sha256": "344c73e7257de1a4c7c41b10fe85cb03e580827f25a77c5d2ad7e69822336929"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0075.h5",
+      "bytes": 167628,
+      "sha256": "c05709f58803ec874e1a5ce2005f886a28a335dff0b20cdf2e21785100710849"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0076.h5",
+      "bytes": 167114,
+      "sha256": "979887ae734173e68a621547186fe13f8f4c2621ec15a2ca00025e7690dd2244"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0077.h5",
+      "bytes": 167292,
+      "sha256": "dc35bfe25a586763fedccaec1d373f04869161b15eb345ad21058491fa81b37b"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0078.h5",
+      "bytes": 164944,
+      "sha256": "0d84d622e434b3bfe01c38bd6564242a40a463c84ec4fcbc7fb8394bac7b2623"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0079.h5",
+      "bytes": 165554,
+      "sha256": "890ae3339ae63161dd8e197652593213b60092238ec9e9fe68a07129b085d2c6"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0080.h5",
+      "bytes": 166050,
+      "sha256": "b9e6ef5359adbf038b516e34db9bef29ef716ccbb3a74ed97abfb8127a81b438"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0081.h5",
+      "bytes": 166282,
+      "sha256": "774cda8d4b7add2c7e6c89504accdd9e1a3b4c5c6ea3252c7f7a592cb708f688"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0082.h5",
+      "bytes": 163164,
+      "sha256": "7a0ea42a5a4260e1a7a8e3780277a097ef29c7d7fdd76b175548f59901be1151"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0083.h5",
+      "bytes": 162698,
+      "sha256": "9b37102ddfe99efdee9d45943b1a38c735390e41be2e820c710f9192545859fc"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0084.h5",
+      "bytes": 159061,
+      "sha256": "8012a4ef684867f023f7a79531bec5c87ac2cf7300d305f1caf5654acbc1b722"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0085.h5",
+      "bytes": 158350,
+      "sha256": "ca76406bb48c94adb3078de3351b433d38eb656de58b32314d0e2b60be60204b"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0086.h5",
+      "bytes": 154494,
+      "sha256": "ded2ab40b09e0a9d6c47154cadda145e5b0da48ef5a0644168c0a1698010d315"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0087.h5",
+      "bytes": 154994,
+      "sha256": "35ba5f289b505eea380bc7cbe77bea06177fc5375b1f7e2d81c49bb362585fea"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0088.h5",
+      "bytes": 72551,
+      "sha256": "4ad18a3d0691fcc09630bd98b4b5b567d34b797a1f9c2ff65fe07b82ed443d85"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0089.h5",
+      "bytes": 72302,
+      "sha256": "e3a4e31e7c41a64ad05cba8fa2fc413e55a7e3887f4a68fa73b287b449f04d4b"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0090.h5",
+      "bytes": 70534,
+      "sha256": "e62d25f48f69dec34b8467b25b53fa72314c22f37caacc4c4093697639bfcdb6"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0091.h5",
+      "bytes": 71252,
+      "sha256": "f06dc0bd8ab4db93de1e9848f78677b434f3ba89df1dbadb994cea007a3d1add"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0092.h5",
+      "bytes": 72168,
+      "sha256": "e027c5cda7a4174ce0b2559a37bafcc530a1ceccb6d5399bef875fb8a452583b"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0093.h5",
+      "bytes": 70805,
+      "sha256": "708321bd4b9855efab3bf2507b4af833d6600e41d793a7253e1f22a4e32d8ca7"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0094.h5",
+      "bytes": 70915,
+      "sha256": "6f9d1f73ef8de17c19ac27440bf904a0907ecd7c49d63d2ce6d52fea5543201b"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0095.h5",
+      "bytes": 70660,
+      "sha256": "b8d8f047996e16833c31468ea2b4a65e15fce96eeab836e5953d2e9de31cea81"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0096.h5",
+      "bytes": 71175,
+      "sha256": "836026bccf69d8dc7f4793a29a72259961b07b9e393151fdca886e8ff390d130"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0097.h5",
+      "bytes": 70877,
+      "sha256": "7b2020212a2e46f296cbc660ed70bc214061e577de26339f66e157b7c2256403"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0098.h5",
+      "bytes": 71401,
+      "sha256": "1ef1ec681b99f2950ab8a5847ce6fee8261e7e7643c5b41c7c38ea36edb5f0b6"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0099.h5",
+      "bytes": 70164,
+      "sha256": "1af27e006b2b4ed03c43c3c7cfe41bedfe4c4f102d89483bd725d304d822cb45"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/planning/control_0100.h5",
+      "bytes": 71513,
+      "sha256": "d9174fd19490488e9bdced69f6cf7c74f81a8df5eec898137a8327ddebbdc9a5"
+    },
+    {
+      "path": "synthetic/full_records/episodes/stable_release/streams.h5",
+      "bytes": 2153588,
+      "sha256": "444c36b8fd66a281ba5d1ebcf1e08f8f3453a72daa9ac3835d63356c9c9becd1"
+    },
+    {
+      "path": "synthetic/full_records/precision/metrics.json",
+      "bytes": 364,
+      "sha256": "2d1474197387100ecbb5c5171599c606902e1a05dcc9fb42830ec62759d2beff"
+    },
+    {
+      "path": "synthetic/full_records/precision/paired_outputs.h5",
+      "bytes": 293187,
+      "sha256": "daf0eef9bc1f66aa2d7c2b4e8a967d15945aa18f51ba9f4e4e4a687aaab0491d"
+    },
+    {
+      "path": "synthetic/full_records/training/A1_no_history/manifest.json",
+      "bytes": 678,
+      "sha256": "d5d210f6f59a97f91a7a8db712b0a885d66d8f28fccb62846f41bc2734caf5b6"
+    },
+    {
+      "path": "synthetic/full_records/training/A1_no_history/toy_parameter_history.h5",
+      "bytes": 139848,
+      "sha256": "9468431796df794bda2a59a60c24140b7163ac000a8c6a5377b3c473d7019176"
+    },
+    {
+      "path": "synthetic/full_records/training/A1_no_history/updates.jsonl",
+      "bytes": 2034749,
+      "sha256": "02f04bc921c88c927092f940d8b3713fe365cb1ad445ca5ec3fe638c3fc16348"
+    },
+    {
+      "path": "synthetic/full_records/training/A2_pooled/manifest.json",
+      "bytes": 674,
+      "sha256": "b3c80ddc2987ebb7a7871f8d1b324e8265bb1abf0138a33482cfb33a2503cb74"
+    },
+    {
+      "path": "synthetic/full_records/training/A2_pooled/toy_parameter_history.h5",
+      "bytes": 137128,
+      "sha256": "45096b4c0057b5f730d7470527f294928b40b030b164e6d42049026ec0c99bf4"
+    },
+    {
+      "path": "synthetic/full_records/training/A2_pooled/updates.jsonl",
+      "bytes": 2038257,
+      "sha256": "a695e201029c133e595cde52437ecb903837730289c23501cecc88dac7acaec5"
+    },
+    {
+      "path": "synthetic/full_records/training/A3_residual_off/manifest.json",
+      "bytes": 680,
+      "sha256": "047ff8f4ed1ff4ed1b77df1f7b0d1bd688383740eccef4fd4df1662b68958518"
+    },
+    {
+      "path": "synthetic/full_records/training/A3_residual_off/toy_parameter_history.h5",
+      "bytes": 137742,
+      "sha256": "56699ca8cd93583ec7c1ed4831e48f32a389020b29ff9001cbc3058aaa07d7b1"
+    },
+    {
+      "path": "synthetic/full_records/training/A3_residual_off/updates.jsonl",
+      "bytes": 2034706,
+      "sha256": "176a21939719f62121fc2b60c57154b2e0d289aafa3a9df2c33d8fc3084f707d"
+    },
+    {
+      "path": "synthetic/full_records/training/M0/manifest.json",
+      "bytes": 667,
+      "sha256": "9907686822a07e6f3d6e7f5fb703a8eec80c09e9583420e3b5b6ed0cff88efb7"
+    },
+    {
+      "path": "synthetic/full_records/training/M0/toy_parameter_history.h5",
+      "bytes": 138715,
+      "sha256": "7f72a471c0d0f42dccdd1acab0e815b068e594b18731c50ddb4a34fabd62c25c"
+    },
+    {
+      "path": "synthetic/full_records/training/M0/updates.jsonl",
+      "bytes": 2009964,
+      "sha256": "76796575649d32a2c4faf5f219c6693d7d52327c7f23c40e78ca3db0ca08f50e"
+    },
+    {
+      "path": "synthetic/full_records/training/contact_QAT/manifest.json",
+      "bytes": 676,
+      "sha256": "e93258bd97dbd3fbfc9c8eba50a1ef09f48765b4d2972e595c029f5eb98bc9b4"
+    },
+    {
+      "path": "synthetic/full_records/training/contact_QAT/toy_parameter_history.h5",
+      "bytes": 138277,
+      "sha256": "53ea927da2632ace66ae8691d2685e860ebb5949f227992cf2c10d3278fc9329"
+    },
+    {
+      "path": "synthetic/full_records/training/contact_QAT/updates.jsonl",
+      "bytes": 2029654,
+      "sha256": "57dfb644f5fd0f4157d87874f40ac036f49d74ab766de6fcc24f9ddb2d209bcb"
+    },
+    {
+      "path": "synthetic/full_records/training/ordinary_QAT/manifest.json",
+      "bytes": 677,
+      "sha256": "d3b5567492be4a1f43ca17b08974626ef7da3d23f5c7ae8773676a57aeacec89"
+    },
+    {
+      "path": "synthetic/full_records/training/ordinary_QAT/toy_parameter_history.h5",
+      "bytes": 139558,
+      "sha256": "a97b3a5405f805ba1567908f3c79206f366e64e5061c17e339d6e6833b6ea944"
+    },
+    {
+      "path": "synthetic/full_records/training/ordinary_QAT/updates.jsonl",
+      "bytes": 2029409,
+      "sha256": "17ad656ff204ea0c1a662ebe15df233f5f8be88beab3a9cbbb8eab31804309f3"
+    },
+    {
+      "path": "synthetic/pairs/counts.json",
+      "bytes": 5217,
+      "sha256": "2317f833a7bd2c3bf9609ff490e2e50388ba96d854668d58f99ac2482c734efd"
+    },
+    {
+      "path": "synthetic/pairs/illustrative_branch_outcomes.json",
+      "bytes": 487,
+      "sha256": "9313478052f1ddb7a45f149c82a298f70f6ef0fc740989582d592c5b4713d3f3"
+    },
+    {
+      "path": "synthetic/video_context/ILLUSTRATIVE_BUDGET_SCHEDULE.json",
+      "bytes": 15405,
+      "sha256": "0d6c52d96fafdd5952ddd0cbc8018987dd789630fc3f8b50d7f417ebe02a2e78"
+    },
+    {
+      "path": "synthetic/video_context/PROVENANCE.json",
+      "bytes": 199,
+      "sha256": "f7b818022dd9fe8e4a77f3677895657697732a8c490a20083dcc60236a7eff8f"
+    },
+    {
+      "path": "templates/control_step.NOT_A_RECORD.json",
+      "bytes": 634,
+      "sha256": "11bea17f08dd130cd20cd027adb32e13d0305ba5a3c101aff0d5de29690077b6"
+    },
+    {
+      "path": "templates/episode_manifest.NOT_A_RECORD.json",
+      "bytes": 549,
+      "sha256": "7ff467bbad11a96aa56ce795dd78c9b05838ad86c3dc75b91323b27770076ede"
+    },
+    {
+      "path": "templates/outcome.NOT_A_RECORD.json",
+      "bytes": 386,
+      "sha256": "757e68f79133914887bba2b3b5514ea42576b9d7854191e6d00d667d3543170a"
+    }
+  ],
+  "excluded_mutable": [
+    "reports/validation*",
+    "reports/remote*",
+    "reproduced/",
+    "__pycache__/"
+  ]
+}

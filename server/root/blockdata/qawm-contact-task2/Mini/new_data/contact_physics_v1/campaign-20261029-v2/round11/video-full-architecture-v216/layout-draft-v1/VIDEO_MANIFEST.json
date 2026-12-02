@@ -1,0 +1,54 @@
+{
+  "schema": "qawm-scripted-mechanism-video-v216",
+  "disclosure": "NOT MODEL RESULTS",
+  "physics": "Actual recorded Isaac simulation with scripted actions",
+  "control": "Recorded development approach plus authored mechanical probe; no autonomous policy",
+  "history": "Analytic 128-D low-pass feature illustration, not GRU activations",
+  "graph": "Actual probabilities filtered from hardware events, not visual model predictions",
+  "futures": "Hand-authored geometric hypotheses, not world model outputs or validated counterfactual rollouts",
+  "allocation": "Hand-authored stage schedule, not learned allocation",
+  "target_task_success_claimed": false,
+  "probe": {
+    "scope": "mechanical_development_diagnostic",
+    "seed": 2026112101,
+    "follow_after_open": true,
+    "follow_lift_um": 17.259095329791307,
+    "detachment_observed": true,
+    "retained_on_support_1s": true,
+    "last_second_drift_um": 0.0009313225746154785,
+    "passed": true
+  },
+  "events": {
+    "lift": 28,
+    "open": 29,
+    "shear": 33,
+    "break": 64,
+    "observe": 74
+  },
+  "simulated_seconds": 8.3,
+  "fps": 30,
+  "playback_speed": 0.25,
+  "files": [
+    {
+      "name": "ACTUAL_01_dualRGB_history_contact.mp4",
+      "frames": 1008,
+      "seconds": 33.6,
+      "bytes": 4055688,
+      "sha256": "d1756baaafdc7056131002e87899314e1b11355dca2620c62013ac508fdc518f"
+    },
+    {
+      "name": "ACTUAL_02_candidate_futures.mp4",
+      "frames": 1008,
+      "seconds": 33.6,
+      "bytes": 3881993,
+      "sha256": "4507eb34bda69a304b83316a971597250ad51b3e50a1f711f6d55a60ac8c02f9"
+    },
+    {
+      "name": "ACTUAL_03_budget_allocation.mp4",
+      "frames": 1008,
+      "seconds": 33.6,
+      "bytes": 3633920,
+      "sha256": "19085b63d6b3162dc67a6e6ce77a0203b6c0f459085154d2b84ea26aea4374d6"
+    }
+  ]
+}

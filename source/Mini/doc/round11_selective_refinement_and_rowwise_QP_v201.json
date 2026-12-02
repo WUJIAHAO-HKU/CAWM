@@ -1,0 +1,55 @@
+{
+  "schema": "qawm-selective-refinement-development-v201",
+  "date": "2026-11-04T12:18:33.482526+08:00",
+  "user_scope": "Implement selective failed-row fine integration and reduce repeated contact computation/synchronization",
+  "training_remains_user_paused": true,
+  "active_frozen520_formal_runtime_modified": false,
+  "new_neural_parameters_or_training_updates": 0,
+  "candidate_files": {
+    "selective_refinement.py": "fcc9a9d2f004cc658f8d48fb7db30aa9f386b8a1825c4685f9e75f7f87c1c33d",
+    "position_cache.py": "082f47e80b5c67f7b70c0763237a33f688c4e6c4adb76d6e1f0e97512c18ea74",
+    "position_rowwise.py": "f021e1a797c865ead74abcab66d951da60507b54cc8caf1d6d0fa77698d856c3",
+    "compare_physics_r3.py": "cc57a4420f7e900334975b0e9d99058ad617e10ab629fda8cefd3c98ac3955c0",
+    "qualification_owner_r3.py": "280cb49b4e764e939d8dca87f5f279b21fce82d240397aad54e930c86a7fa748"
+  },
+  "changes": [
+    "Fine integration only on coarse-failed rows, retain dense neural callback context and restore merged audits",
+    "Cache numerical-selector compilation/metadata rather than repeated inspect/hash/file reads",
+    "One host copy of coarse feasibility flags for branch/counters",
+    "Cache position-QP combination indices, masks and identity matrices; fuse tensor scalar conjunctions",
+    "Row-wise KKT-certified termination rather than continuing solved rows through higher active-set sizes"
+  ],
+  "CPU_reference_cases": 2,
+  "GPU_round1": {
+    "all_six_cases_passed": true,
+    "fine_retry_branch_exercised": false,
+    "proof_not_sufficient_for_admission": true
+  },
+  "GPU_round2": {
+    "phase": "strict_intermediate_equivalence_failed",
+    "failure_preserved": true,
+    "all_feasibility_flags_identical": true,
+    "subset_batches": [
+      2,
+      3,
+      1
+    ],
+    "differences": "Two retry inputs have quaternion/velocity/impulse differences beyond the strict per-field comparison; all coarse-accepted rows remained bitwise equal. No native admission.",
+    "data": "Full original raw reference/selective results and row-localized differences retained"
+  },
+  "GPU_round3": {
+    "owner_pid": 697957,
+    "purpose": "Separate row-wise KKT/cache optimization from integration subgroup numerical effects",
+    "expected_status": "/opt/qawm-contact/round11/selective-refinement-v201/GPU_QUALIFICATION_R3_STATUS.json"
+  },
+  "failed_harness_attempts": [
+    "Missing canonical-wrapper --output in initial introspection command",
+    "Wrapper precreated output directory, changed new worker to reject existing result files rather than the empty directory",
+    "Missing bound static-residual cache dependency, copied verified declared source"
+  ],
+  "next_actions": [
+    "Complete R3 fixed-development GPU comparisons, not fresh-test tuning",
+    "Only qualified useful source versions enter complete-MPPI reference/candidate replay",
+    "Retain formal trial, fixed520 weights,16 candidates and original success endpoint unchanged"
+  ]
+}

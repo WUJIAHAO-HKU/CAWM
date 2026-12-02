@@ -1,0 +1,46 @@
+{
+  "schema": "qawm-B2-public-camera-mount-inventory-v1",
+  "source_dataset_manifest_sha256": "9bc1df685c62f95506f2cb798983d1ed6de58c7638c657ef1c982f0a3bf0d4c4",
+  "camera_condition_sha256": "7142e70e8bf69529ef11b7c708c4fe40c1115b7474b3f55a34b15708816502db",
+  "frames": 101,
+  "episodes": [
+    {
+      "episode_id": "202610601",
+      "frames": 33,
+      "max_K_entry_difference_px": 0.0,
+      "max_wrist_R_entry_difference_vs_public_CAD_FK": 9.506975632567194e-07,
+      "max_wrist_position_difference_vs_public_hand_and_FK_m": 1.892711674889025e-09,
+      "max_fixed_C2W_entry_difference": 0.0
+    },
+    {
+      "episode_id": "202610602",
+      "frames": 20,
+      "max_K_entry_difference_px": 0.0,
+      "max_wrist_R_entry_difference_vs_public_CAD_FK": 7.290394518251475e-07,
+      "max_wrist_position_difference_vs_public_hand_and_FK_m": 1.1110725323587372e-09,
+      "max_fixed_C2W_entry_difference": 0.0
+    },
+    {
+      "episode_id": "202610603",
+      "frames": 33,
+      "max_K_entry_difference_px": 0.0,
+      "max_wrist_R_entry_difference_vs_public_CAD_FK": 1.2093474745789035e-06,
+      "max_wrist_position_difference_vs_public_hand_and_FK_m": 1.8227766648490351e-09,
+      "max_fixed_C2W_entry_difference": 0.0
+    },
+    {
+      "episode_id": "202610604",
+      "frames": 15,
+      "max_K_entry_difference_px": 0.0,
+      "max_wrist_R_entry_difference_vs_public_CAD_FK": 7.231090114467875e-07,
+      "max_wrist_position_difference_vs_public_hand_and_FK_m": 1.4832621169680088e-09,
+      "max_fixed_C2W_entry_difference": 0.0
+    }
+  ],
+  "method": "All public q/fingerq plus fixed declared robot CAD; no object pose/diagnostics",
+  "max_K_entry_difference_px": 0.0,
+  "max_wrist_R_entry_difference": 1.2093474745789035e-06,
+  "max_wrist_position_difference_m": 1.892711674889025e-09,
+  "max_fixed_C2W_entry_difference": 0.0,
+  "new_GPU_or_physics_job": false
+}

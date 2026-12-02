@@ -1,0 +1,155 @@
+{
+  "epoch": 1793681723.5322907,
+  "runs": {
+    "M0-memory-safe-executor-v114-development-H10": {
+      "checkpoint": {
+        "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-memory-safe-executor-v114-development-H10/checkpoint.pt",
+        "sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082"
+      },
+      "package": {
+        "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-memory-safe-executor-v114",
+        "sha256": "8d49bff948b4df032c73479802b43265be6cafa6b3e3aeef212714656d875561"
+      },
+      "endpoint": {
+        "control_hz": 10,
+        "decisions": 300,
+        "stable_steps": 10,
+        "xy_tolerance_m": 5e-06,
+        "max_window_drift_m": 2e-06,
+        "support_gap_tolerance_m": 5e-07,
+        "penetration_tolerance_m": 1e-07,
+        "speed_tolerance_m_s": 2e-06,
+        "angular_speed_tolerance_rad_s": 0.05,
+        "tool_clearance_m": 2e-05,
+        "lift_threshold_m": 2e-05,
+        "require_lift": true,
+        "metric_version": "cube-lift-place-v2"
+      },
+      "status": {
+        "scope": "fixed10_paired_development",
+        "phase": "full_learned_policy_running",
+        "PID": 11769,
+        "SDK_started": true,
+        "executed_controls": 203,
+        "formal_SR": null,
+        "formal_qualification": false,
+        "optimizer_updates": 0,
+        "plan_sha256": "0e97f6b32652a7592decea441f6ba0bed09a9a247922676c9962497de5096ed7",
+        "episode_seed": 2026112101,
+        "updated_epoch": 1793676860.4656634,
+        "SDK_start_requested": true,
+        "started_policy_call": 203,
+        "policy_call_started_epoch": 1793676860.4656618,
+        "started_control": 203
+      },
+      "attempt": {
+        "episode_seed": 2026112101,
+        "success": false,
+        "outcome": "user_authorized_protocol_superseded_development",
+        "executed_controls": 203,
+        "actual_status": {
+          "scope": "fixed10_paired_development",
+          "phase": "full_learned_policy_running",
+          "PID": 11769,
+          "SDK_started": true,
+          "executed_controls": 203,
+          "formal_SR": null,
+          "formal_qualification": false,
+          "optimizer_updates": 0,
+          "plan_sha256": "0e97f6b32652a7592decea441f6ba0bed09a9a247922676c9962497de5096ed7",
+          "episode_seed": 2026112101,
+          "updated_epoch": 1793676860.4656634,
+          "SDK_start_requested": true,
+          "started_policy_call": 203,
+          "policy_call_started_epoch": 1793676860.4656618,
+          "started_control": 203
+        },
+        "worker_pid": 11769,
+        "old_fixed_horizon_required": 300,
+        "all_partial_recordings_retained": true,
+        "interruption_is_not_new_protocol_success": true,
+        "new_protocol": {
+          "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/public-stop-v126/PUBLIC_COMPLETION_CONTRACT.json",
+          "sha256": "d1f734d1d1a5a23d48e8b8616b3e7330ba3bc6449c8f5b326b4943c25d0a9247"
+        },
+        "formal_SR": null
+      },
+      "public_monitor_latest": null
+    },
+    "M0-public-stop-recorded-v128-development-H10": {
+      "checkpoint": {
+        "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-public-stop-recorded-v128-development-H10/checkpoint.pt",
+        "sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082"
+      },
+      "package": {
+        "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-public-stop-recorded-v128",
+        "sha256": "66273566b23fe6e61511e224c026a1902f132d0cc3135fdeef7b6cc2d38a35ab"
+      },
+      "endpoint": {
+        "control_hz": 10,
+        "decisions": 300,
+        "stable_steps": 10,
+        "xy_tolerance_m": 1e-05,
+        "max_window_drift_m": 2e-06,
+        "support_gap_tolerance_m": 5e-07,
+        "penetration_tolerance_m": 1e-07,
+        "speed_tolerance_m_s": 2e-06,
+        "angular_speed_tolerance_rad_s": 0.05,
+        "tool_clearance_m": 2e-05,
+        "lift_threshold_m": 2e-05,
+        "require_lift": true,
+        "metric_version": "cube-lift-place-public-stop-v126-xy10um"
+      },
+      "status": {
+        "scope": "fixed10_paired_development",
+        "phase": "full_learned_policy_running",
+        "PID": 20263,
+        "SDK_started": true,
+        "executed_controls": 73,
+        "formal_SR": null,
+        "formal_qualification": false,
+        "optimizer_updates": 0,
+        "plan_sha256": "d8eccebe4d5295973e62327e3c0171e502a20f77e241b404855a7b0939fd76d1",
+        "episode_seed": 2026112101,
+        "updated_epoch": 1793681687.77864,
+        "SDK_start_requested": true,
+        "started_policy_call": 73,
+        "policy_call_started_epoch": 1793681687.7786376,
+        "started_control": 73
+      },
+      "attempt": null,
+      "public_monitor_latest": {
+        "control": 73,
+        "valid": true,
+        "eligible": false,
+        "trigger": false,
+        "input": "Same-frame dualRGB, optical calibration, declared support/CAD and robot telemetry only",
+        "private_diagnostics_or_policy_prediction_used": false,
+        "estimated_object_position_m": [
+          0.003928253601610196,
+          3.8422153036339436e-06,
+          0.00035754331886226465
+        ],
+        "RGB_target_position_m": [
+          0.003987460213938551,
+          -1.332498742030009e-07,
+          0.0003552771074231714
+        ],
+        "estimated_xy_error_m": 5.933992978408617e-05,
+        "estimated_bottom_gap_m": 4.973727269664638e-07,
+        "conservative_tool_clearance_m": -1.0340421845501665e-05,
+        "peak_observed_public_lift_m": 1.914387742410985e-05,
+        "consecutive_public_confirmations": 0,
+        "RGB_fit": {
+          "measured": true,
+          "box_RMS_px": 0.2694599100255257,
+          "triangulation": {
+            "ray_angle_deg": 54.656543953000664,
+            "ray_condition": 4.744693483124939
+          }
+        },
+        "monitor_ms": 33.951058983802795
+      }
+    }
+  }
+}

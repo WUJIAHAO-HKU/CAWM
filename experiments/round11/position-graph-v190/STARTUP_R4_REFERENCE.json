@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "objective": {
+    "wrappers_preserved": true,
+    "grad_assertion_only_removed": true,
+    "checked": [
+      {
+        "name": "full_joint_objective",
+        "code": "/opt/qawm-contact/round11/canonical-runtime-v23-synchronous-grasp/early_failed_training_windows.py",
+        "globals_checked": 3
+      },
+      {
+        "name": "full_joint_objective",
+        "code": "<read-only-base-objective-v194>",
+        "globals_checked": 21
+      }
+    ]
+  },
+  "position_type": "RotationalPositionArithmeticHistoryIntegratedContinuousPositionLoadAwareAcceleratedCAD",
+  "optimizer_updates": 0
+}

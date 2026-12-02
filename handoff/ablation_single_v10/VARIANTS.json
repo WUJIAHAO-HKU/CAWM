@@ -1,0 +1,65 @@
+[
+  {
+    "variant": "full",
+    "declared_design": "All modules; joint H/K/precision allocation",
+    "execution_verified": false,
+    "checkpoint": null,
+    "origin": "reconstructed_endpoint_conditioned_fixture"
+  },
+  {
+    "variant": "no_history",
+    "declared_design": "Remove cross-frame history information",
+    "execution_verified": false,
+    "checkpoint": null,
+    "origin": "reconstructed_endpoint_conditioned_fixture"
+  },
+  {
+    "variant": "pooled",
+    "declared_design": "Pool relation features instead of explicit graph message passing",
+    "execution_verified": false,
+    "checkpoint": null,
+    "origin": "reconstructed_endpoint_conditioned_fixture"
+  },
+  {
+    "variant": "no_relations",
+    "declared_design": "Remove learned relation/edge features; retain entity features",
+    "execution_verified": false,
+    "checkpoint": null,
+    "origin": "reconstructed_endpoint_conditioned_fixture"
+  },
+  {
+    "variant": "no_residual",
+    "declared_design": "Disable learned contact residual; retain base physical transition",
+    "execution_verified": false,
+    "checkpoint": null,
+    "origin": "reconstructed_endpoint_conditioned_fixture"
+  },
+  {
+    "variant": "fixed_h",
+    "declared_design": "Fix H=5; adapt K and precision",
+    "execution_verified": false,
+    "checkpoint": null,
+    "origin": "reconstructed_endpoint_conditioned_fixture"
+  },
+  {
+    "variant": "fixed_k",
+    "declared_design": "Fix K=16; adapt H and precision",
+    "execution_verified": false,
+    "checkpoint": null,
+    "origin": "reconstructed_endpoint_conditioned_fixture"
+  },
+  {
+    "variant": "fixed_precision",
+    "declared_design": "Fix FP16; adapt H and K",
+    "execution_verified": false,
+    "checkpoint": null,
+    "origin": "reconstructed_endpoint_conditioned_fixture"
+  },
+  {
+    "variant": "no_allocator",
+    "declared_design": "Fix H=5, K=16, FP16; no allocator",
+    "execution_verified": false,
+    "checkpoint": null,
+    "origin": "reconstructed_endpoint_conditioned_fixture"
+  }
+]

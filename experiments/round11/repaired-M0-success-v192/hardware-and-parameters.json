@@ -1,0 +1,89 @@
+{
+  "hardware": {
+    "PID": 16276,
+    "python": "3.11.14 (main, Oct 14 2025, 21:26:53) [Clang 20.1.4 ]",
+    "platform": "Linux-4.4.0-116-generic-x86_64-with-glibc2.35",
+    "torch": "2.7.0+cu128",
+    "cuda": "12.8",
+    "GPU": "NVIDIA GeForce RTX 4090",
+    "idle_preflight": ""
+  },
+  "parameters": {
+    "logical_parameters": 1098888,
+    "resident_PyTorch_parameters": 1098888,
+    "resident_parameter_bytes": 4395552,
+    "resident_buffer_bytes": 27,
+    "per_module": {
+      "vision": 100162,
+      "graph": 222112,
+      "fusion": 353280,
+      "posterior": 150144,
+      "imagination": 125568,
+      "contact_head": 579,
+      "event_head": 28035,
+      "reward_head": 12609,
+      "uncertainty_head": 579,
+      "residual_head": 13257,
+      "orientation_head": 25030,
+      "visibility_head": 1026,
+      "node_roi_project": 4288,
+      "edge_roi_project": 2144,
+      "node_prior": 40512,
+      "edge_prior": 17184,
+      "measurement_visibility_head": 386,
+      "residual_load_adapter": 1993
+    },
+    "precision": "FP32",
+    "batch": 1
+  },
+  "checkpoint_lineage": {
+    "architecture_in_checkpoint": "qawm-contact-full-neural-visual-graph-state-v5",
+    "loaded_architecture": "qawm-contact-full-neural-visual-graph-state-v5",
+    "actual_registered_variant": {
+      "variant": "M0",
+      "model_class": "FullVisualQAWMContact",
+      "graph_class": "VisualContactGraph",
+      "posterior_class": "GRUCell",
+      "neural_parameters": 1098888,
+      "trained_active_parameters": 1098888,
+      "actual_training_updates": {
+        "grounding": 0,
+        "H1": 200,
+        "H5": 100,
+        "H10": 100
+      },
+      "variant_helper_sha256": "8f8b3f0aac880178d3e1d8387c9babb322502df051ea3725b2a7bc9a1975070f",
+      "checkpoint_not_relabelled": true,
+      "ablation_definition": null
+    },
+    "explicit_observer_migration": {
+      "source_architecture": "qawm-contact-full-neural-visual-graph-state-v5",
+      "target_architecture": "qawm-contact-full-neural-visual-graph-state-v5",
+      "explicitly_authorized": true,
+      "neural_tensor_keys_and_shapes_unchanged": true,
+      "optimizer_updates_performed": 0,
+      "qualification_promoted": false
+    },
+    "actual_phase_counts": {
+      "grounding": 0,
+      "H1": 200,
+      "H5": 100,
+      "H10": 100
+    },
+    "completed_training_budget": false,
+    "formal_complete_claimed": false,
+    "diagnostic_execution_receipt_sha256": "606b9953a83694348f72d20a13cdf5eb2939f4e735803af014da75714d53b525",
+    "formal_precision_target_met": false,
+    "known_development_accuracy": null
+  },
+  "checkpoint_sha256": "a36d890acbca91f2aff195046cf5457ecffdd4376a9019c70b5362d306f589c1",
+  "budget": {
+    "horizon": 5,
+    "candidates": 16,
+    "iterations": 1,
+    "noise_std": 0.35,
+    "temperature": 1.0,
+    "discount": 0.99,
+    "profile": "FP32"
+  }
+}

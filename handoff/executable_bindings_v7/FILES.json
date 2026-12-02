@@ -1,0 +1,219 @@
+{
+  "files": [
+    {
+      "path": "ABLATION_BINDINGS.json",
+      "bytes": 2209,
+      "sha256": "8a629d5acad3d3d54c251ed62882c975443cde8157a8d3f31fe786ba911a90e4"
+    },
+    {
+      "path": "ablations/A1-training.json",
+      "bytes": 410,
+      "sha256": "f482c283431ce4dc22f53f2a03a0730bff1236630b2914ddd5c3dfb709f7a211"
+    },
+    {
+      "path": "ablations/A1.pt",
+      "bytes": 4431469,
+      "sha256": "5ff9f96dfd04ecc8b4d87acc3c041195c6438d12e8b6ba35916f8e18c0083db3"
+    },
+    {
+      "path": "ablations/A2-training.json",
+      "bytes": 408,
+      "sha256": "36abb581d536a3b9731f909002e5477f9a4b79e31a7cdf2e938e4a8cfb8eb7e2"
+    },
+    {
+      "path": "ablations/A2.pt",
+      "bytes": 3984805,
+      "sha256": "fa8b7d9b04fe56813f8972c02ecb860778a84b76ef52210a39c1e9c70ff70ca3"
+    },
+    {
+      "path": "ablations/A3-training.json",
+      "bytes": 410,
+      "sha256": "404551dc793cde201ed813a0b96a6e62470d7f52e35d8775d3abe8df898fb1f7"
+    },
+    {
+      "path": "ablations/A3.pt",
+      "bytes": 4368613,
+      "sha256": "fd9d590170de6d45c20212bb3120cb5d3a8b14d18187611d3dba842ed457fbd9"
+    },
+    {
+      "path": "ablations/M0-training.json",
+      "bytes": 410,
+      "sha256": "f482c283431ce4dc22f53f2a03a0730bff1236630b2914ddd5c3dfb709f7a211"
+    },
+    {
+      "path": "ablations/M0.pt",
+      "bytes": 4431469,
+      "sha256": "893dcbbcb6cf8f015deb01a5215e643f686a938899e07a082c309bae62e63b14"
+    },
+    {
+      "path": "allocator/decisions.json",
+      "bytes": 41088,
+      "sha256": "e980bc8d783db1149ea7e773620265b91e5279c45347ad974e72f579be44ffe6"
+    },
+    {
+      "path": "allocator/executed_trials.json",
+      "bytes": 667630,
+      "sha256": "c77e2fedca3b267f4ad2335e30d1aeb9445f6546703b51f9176843ec5b8f9d75"
+    },
+    {
+      "path": "allocator/EXECUTION_BINDING.json",
+      "bytes": 734,
+      "sha256": "9e74212ec279e9f3f2aa00a85ba9f3ac36cd4fa6512a8d974aa007ab61d2ddaa"
+    },
+    {
+      "path": "allocator/training.json",
+      "bytes": 3295,
+      "sha256": "d673002759c73403034e807bbba5d80b5c32abf19edc64ced719aaa97b0be39b"
+    },
+    {
+      "path": "allocator/utility.pt",
+      "bytes": 13709,
+      "sha256": "dd9bff75975ec4696442c13594c3a6230827daf9f3cfa8b1fd07c649b9c471dc"
+    },
+    {
+      "path": "finalize.py",
+      "bytes": 2615,
+      "sha256": "b62c06523bc8bec979c6bd15e5293c0289e7b112c8672408a1038e54eede6983"
+    },
+    {
+      "path": "PROVENANCE.json",
+      "bytes": 887,
+      "sha256": "68fd363bd63359e5fd059ebfeb1d0ab72d0b4e5ddd0e76012c1f1016257d2156"
+    },
+    {
+      "path": "qat/contact-binding.json",
+      "bytes": 430,
+      "sha256": "58ea1339b92f06d4bb485f00b544bdf7cd4e1696dcd51c8e53593d5656b7b104"
+    },
+    {
+      "path": "qat/contact-kernel-calls.json",
+      "bytes": 17366,
+      "sha256": "d568f7c92da7160d4a3b82938fdc7662a47c1dca970d35d03632cd7553c8b0b9"
+    },
+    {
+      "path": "qat/contact-layer-comparison.json",
+      "bytes": 12690,
+      "sha256": "3ac9a429283252758871710b1d99efba41a184be6f7e96f22787e437a795259e"
+    },
+    {
+      "path": "qat/contact-probe-tensors.pt",
+      "bytes": 953955,
+      "sha256": "7896e796390f53aca1c862a648524290a4d6aa71369d5cd99383f0d49f43cf35"
+    },
+    {
+      "path": "qat/contact-training.json",
+      "bytes": 687,
+      "sha256": "465909d08d0b107f436732686b90caa6249ef50047ae079120d61763b4acb117"
+    },
+    {
+      "path": "qat/contact.pt",
+      "bytes": 4770385,
+      "sha256": "afeef0bf153df77a976e2c93910a3bf081d93b357148ba6bc1264779f020c58d"
+    },
+    {
+      "path": "qat/ordinary-binding.json",
+      "bytes": 430,
+      "sha256": "cccaddbc9740e986ba3853bc5464c3db648aa66bab5eac770197a75f8a348129"
+    },
+    {
+      "path": "qat/ordinary-kernel-calls.json",
+      "bytes": 17366,
+      "sha256": "037839aaedab30b703c33210511e90601af745384d47d02c977d3493759efc91"
+    },
+    {
+      "path": "qat/ordinary-layer-comparison.json",
+      "bytes": 12690,
+      "sha256": "fba089810cdedec5fb7a6ac2843cb3ae63165b73986eac9dd88f9fb6f8fc53e0"
+    },
+    {
+      "path": "qat/ordinary-probe-tensors.pt",
+      "bytes": 954165,
+      "sha256": "3f7476edb54b0900c362b309849b75aba45c73678e1855692c7e60f438feff40"
+    },
+    {
+      "path": "qat/ordinary-training.json",
+      "bytes": 605,
+      "sha256": "2f88afc5ba451c2aa0dd52d5bed1a5f37af8d470ab975ab89637fffc5c971fe5"
+    },
+    {
+      "path": "qat/ordinary.pt",
+      "bytes": 4772078,
+      "sha256": "e64fdc7b8236cd0181eb8e37b4292a6b472783ae020371e31019ba02889b762e"
+    },
+    {
+      "path": "QAT_EXECUTION_BINDINGS.json",
+      "bytes": 927,
+      "sha256": "9bdbb8e3e71d246f274ead9452c941458befb03e1598c98e952a140414bd4180"
+    },
+    {
+      "path": "README_zh.txt",
+      "bytes": 3689,
+      "sha256": "44d4cedc50797b541a4546844f50247c3d7a4007994a7d22338e50de29812053"
+    },
+    {
+      "path": "REPLAY_VALIDATION.json",
+      "bytes": 18738,
+      "sha256": "ace689ba47da8fffcabed3584119d1d1f4ae4a945bdb2176b437da5215b5e98a"
+    },
+    {
+      "path": "REPORT.json",
+      "bytes": 2469,
+      "sha256": "0b01ad2c105cdf2d8ba2ce10f2755dd94f8f539e447994cc66cb1f1f1fced064"
+    },
+    {
+      "path": "run_bindings.py",
+      "bytes": 18418,
+      "sha256": "e71058953fbdc8cfdae0f4329453b05ca890df38d00a70e7ce18f0ae1b6d4470"
+    },
+    {
+      "path": "SOURCE_BINDINGS.json",
+      "bytes": 1330,
+      "sha256": "567ce04f8c147afb7bee6f79ad1154b73ec04a44341ee3beae501ce9cea1edfe"
+    },
+    {
+      "path": "sources/deployment.py",
+      "bytes": 1355,
+      "sha256": "f0281b253a24f2879a75ef1bf549a1470d82fea11ea348cf5f8534774f5b3bbd"
+    },
+    {
+      "path": "sources/full_model.py",
+      "bytes": 29920,
+      "sha256": "9ad1fd3f3a0c5820e02ff73b7e7316559f4869d32434804676798f80bfc66335"
+    },
+    {
+      "path": "sources/learned_allocator.py",
+      "bytes": 7985,
+      "sha256": "55d2c15a6c770e8fdabe971e6726fd1252dc17f55c95a0ce250919151e81d605"
+    },
+    {
+      "path": "sources/profiles.py",
+      "bytes": 8816,
+      "sha256": "1ccc3c8acb19631d7bbd10df1829925786956ba6f0cdafb566573018305e58bf"
+    },
+    {
+      "path": "sources/qat_export.py",
+      "bytes": 7439,
+      "sha256": "78b946272cbb070534b7adf4de69d736e93d86cf9bedc834f62768c3259a3af9"
+    },
+    {
+      "path": "sources/variants.py",
+      "bytes": 5789,
+      "sha256": "8f8b3f0aac880178d3e1d8387c9babb322502df051ea3725b2a7bc9a1975070f"
+    },
+    {
+      "path": "synthetic_allocator_loader.py",
+      "bytes": 1267,
+      "sha256": "ed40d4d86a6d2ccd2e9d313b812ab021d8c4ff2d01b2f3e6f6f79b241dbf3238"
+    },
+    {
+      "path": "V6_COMPONENT_LINKS.json",
+      "bytes": 6924,
+      "sha256": "e1377117de38c803c4098693b0bcd31c3fbe9e2f78a11c548cb6dd2a29e30ef9"
+    },
+    {
+      "path": "verify_bindings.py",
+      "bytes": 4105,
+      "sha256": "82d8042ee6898e7caa5c412367d3153bd4786d00e04c95687ffd6e970d53971b"
+    }
+  ]
+}

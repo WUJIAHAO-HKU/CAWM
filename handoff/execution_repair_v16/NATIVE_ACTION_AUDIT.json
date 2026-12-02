@@ -1,0 +1,65 @@
+{
+  "passed": true,
+  "trials": [
+    {
+      "path": "/root/qawm-execution-repair-v16-20261109/utility-2026112101-p0-W8A8-H3-K8",
+      "checks": {
+        "action_equals_first_planned": true,
+        "action_equals_executed": true,
+        "budget_matches": true,
+        "finite_scores": true,
+        "full_candidate_shapes": true,
+        "qat_kernel_used": true
+      },
+      "passed": true
+    },
+    {
+      "path": "/root/qawm-execution-repair-v16-20261109/utility-2026112101-p1-FP16-H1-K8",
+      "checks": {
+        "action_equals_first_planned": true,
+        "action_equals_executed": true,
+        "budget_matches": true,
+        "finite_scores": true,
+        "full_candidate_shapes": true,
+        "qat_kernel_used": true
+      },
+      "passed": true
+    },
+    {
+      "path": "/root/qawm-execution-repair-v16-20261109/utility-first-r1",
+      "checks": {
+        "action_equals_first_planned": true,
+        "action_equals_executed": true,
+        "budget_matches": true,
+        "finite_scores": true,
+        "full_candidate_shapes": true,
+        "qat_kernel_used": true
+      },
+      "passed": true
+    },
+    {
+      "path": "/root/qawm-execution-repair-v16-20261109/utility-int8-r2",
+      "checks": {
+        "action_equals_first_planned": true,
+        "action_equals_executed": true,
+        "budget_matches": true,
+        "finite_scores": true,
+        "full_candidate_shapes": true,
+        "qat_kernel_used": true
+      },
+      "passed": true
+    },
+    {
+      "path": "/root/qawm-execution-repair-v16-20261109/utility-2026112101-p0-FP16-H1-K16",
+      "checks": {
+        "action_equals_first_planned": true,
+        "action_equals_executed": true,
+        "budget_matches": true,
+        "finite_scores": true,
+        "full_candidate_shapes": true,
+        "qat_kernel_used": true
+      },
+      "passed": true
+    }
+  ]
+}

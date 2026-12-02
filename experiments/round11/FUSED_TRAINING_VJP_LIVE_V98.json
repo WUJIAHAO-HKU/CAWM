@@ -1,0 +1,512 @@
+{
+  "epoch": 1793656651.802581,
+  "status": {
+    "pid": 596729,
+    "formal_SR": null,
+    "actual_optimizer_updates": 0,
+    "training_admitted": false,
+    "scope": "Micro-VJP and recurrent-buffer engineering qualification; actual full-model QAT remains unchanged",
+    "phase": "micro_VJP_screen_complete",
+    "GPU": "NVIDIA A100-SXM4-80GB",
+    "torch": "2.7.1+cu128",
+    "NN_weights_sha256": "ac55def19595bc8aada4824a05e1c318d217bc2a1b75abb693d705526ce148c5",
+    "checkpoint": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-release-pruning-v42-development-H10/checkpoint.pt",
+      "sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082"
+    },
+    "selected_GPU_idle_preflight": true,
+    "other_GPU_apps": "GPU-bd40624f-4248-fb1b-e9b1-000ca511251b, 3719636\n",
+    "epoch": 1793656541.2015777,
+    "frame": 45,
+    "recurrent": true,
+    "rows": [
+      {
+        "frame": 0,
+        "batch": 4,
+        "physical_microstep_s": 0.002,
+        "two_forward_calls_before_backward": false,
+        "forward_bitwise_equal": true,
+        "gradient_checks": [
+          {
+            "input": 0,
+            "finite": true,
+            "bitwise_equal": true,
+            "comparison_passed": true,
+            "max_absolute_difference": 0.0,
+            "reference_max_abs": 881.6954345703125
+          },
+          {
+            "input": 1,
+            "finite": true,
+            "bitwise_equal": true,
+            "comparison_passed": true,
+            "max_absolute_difference": 0.0,
+            "reference_max_abs": 0.0028401759918779135
+          },
+          {
+            "input": 2,
+            "finite": true,
+            "bitwise_equal": true,
+            "comparison_passed": true,
+            "max_absolute_difference": 0.0,
+            "reference_max_abs": 6.631665229797363
+          },
+          {
+            "input": 3,
+            "finite": true,
+            "bitwise_equal": true,
+            "comparison_passed": true,
+            "max_absolute_difference": 0.0,
+            "reference_max_abs": 0.7247173190116882
+          },
+          {
+            "input": 4,
+            "finite": true,
+            "bitwise_equal": true,
+            "comparison_passed": true,
+            "max_absolute_difference": 0.0,
+            "reference_max_abs": 0.922927737236023
+          },
+          {
+            "input": 5,
+            "finite": true,
+            "bitwise_equal": true,
+            "comparison_passed": true,
+            "max_absolute_difference": 0.0,
+            "reference_max_abs": 6.40034556909086e-07
+          },
+          {
+            "input": 6,
+            "finite": true,
+            "bitwise_equal": true,
+            "comparison_passed": true,
+            "max_absolute_difference": 0.0,
+            "reference_max_abs": 0.0
+          },
+          {
+            "input": 7,
+            "finite": true,
+            "bitwise_equal": true,
+            "comparison_passed": true,
+            "max_absolute_difference": 0.0,
+            "reference_max_abs": 0.0
+          },
+          {
+            "input": 8,
+            "finite": true,
+            "bitwise_equal": true,
+            "comparison_passed": true,
+            "max_absolute_difference": 0.0,
+            "reference_max_abs": 0.0
+          }
+        ],
+        "all_VJP_comparisons_passed": true,
+        "reference_engineering_seconds": 2.689607188105583,
+        "fused_engineering_seconds": 22.794568091630936
+      },
+      {
+        "frame": 0,
+        "batch": 4,
+        "physical_microstep_s": 0.002,
+        "two_forward_calls_before_backward": true,
+        "forward_bitwise_equal": true,
+        "gradient_checks": [
+          {
+            "input": 0,
+            "finite": true,
+            "bitwise_equal": true,
+            "comparison_passed": true,
+            "max_absolute_difference": 0.0,
+            "reference_max_abs": 881.6954345703125
+          },
+          {
+            "input": 1,
+            "finite": true,
+            "bitwise_equal": true,
+            "comparison_passed": true,
+            "max_absolute_difference": 0.0,
+            "reference_max_abs": 0.0028401759918779135
+          },
+          {
+            "input": 2,
+            "finite": true,
+            "bitwise_equal": true,
+            "comparison_passed": true,
+            "max_absolute_difference": 0.0,
+            "reference_max_abs": 6.631665229797363
+          },
+          {
+            "input": 3,
+            "finite": true,
+            "bitwise_equal": true,
+            "comparison_passed": true,
+            "max_absolute_difference": 0.0,
+            "reference_max_abs": 0.7247173190116882
+          },
+          {
+            "input": 4,
+            "finite": true,
+            "bitwise_equal": true,
+            "comparison_passed": true,
+            "max_absolute_difference": 0.0,
+            "reference_max_abs": 0.922927737236023
+          },
+          {
+            "input": 5,
+            "finite": true,
+            "bitwise_equal": true,
+            "comparison_passed": true,
+            "max_absolute_difference": 0.0,
+            "reference_max_abs": 6.40034556909086e-07
+          },
+          {
+            "input": 6,
+            "finite": true,
+            "bitwise_equal": true,
+            "comparison_passed": true,
+            "max_absolute_difference": 0.0,
+            "reference_max_abs": 0.0
+          },
+          {
+            "input": 7,
+            "finite": true,
+            "bitwise_equal": true,
+            "comparison_passed": true,
+            "max_absolute_difference": 0.0,
+            "reference_max_abs": 0.0
+          },
+          {
+            "input": 8,
+            "finite": true,
+            "bitwise_equal": true,
+            "comparison_passed": true,
+            "max_absolute_difference": 0.0,
+            "reference_max_abs": 0.0
+          },
+          {
+            "input": 9,
+            "finite": true,
+            "bitwise_equal": true,
+            "comparison_passed": true,
+            "max_absolute_difference": 0.0,
+            "reference_max_abs": 326.227294921875
+          },
+          {
+            "input": 10,
+            "finite": true,
+            "bitwise_equal": true,
+            "comparison_passed": true,
+            "max_absolute_difference": 0.0,
+            "reference_max_abs": 0.001050865277647972
+          },
+          {
+            "input": 11,
+            "finite": true,
+            "bitwise_equal": true,
+            "comparison_passed": true,
+            "max_absolute_difference": 0.0,
+            "reference_max_abs": 2.4537148475646973
+          },
+          {
+            "input": 12,
+            "finite": true,
+            "bitwise_equal": true,
+            "comparison_passed": true,
+            "max_absolute_difference": 0.0,
+            "reference_max_abs": 0.2681453824043274
+          },
+          {
+            "input": 13,
+            "finite": true,
+            "bitwise_equal": true,
+            "comparison_passed": true,
+            "max_absolute_difference": 0.0,
+            "reference_max_abs": 0.3414832651615143
+          },
+          {
+            "input": 14,
+            "finite": true,
+            "bitwise_equal": true,
+            "comparison_passed": true,
+            "max_absolute_difference": 0.0,
+            "reference_max_abs": 2.368127667295994e-07
+          },
+          {
+            "input": 15,
+            "finite": true,
+            "bitwise_equal": true,
+            "comparison_passed": true,
+            "max_absolute_difference": 0.0,
+            "reference_max_abs": 0.0
+          },
+          {
+            "input": 16,
+            "finite": true,
+            "bitwise_equal": true,
+            "comparison_passed": true,
+            "max_absolute_difference": 0.0,
+            "reference_max_abs": 0.0
+          },
+          {
+            "input": 17,
+            "finite": true,
+            "bitwise_equal": true,
+            "comparison_passed": true,
+            "max_absolute_difference": 0.0,
+            "reference_max_abs": 0.0
+          }
+        ],
+        "all_VJP_comparisons_passed": true,
+        "reference_engineering_seconds": 0.19554497301578522,
+        "fused_engineering_seconds": 0.06829792261123657
+      },
+      {
+        "frame": 45,
+        "batch": 4,
+        "physical_microstep_s": 0.002,
+        "two_forward_calls_before_backward": false,
+        "forward_bitwise_equal": true,
+        "gradient_checks": [
+          {
+            "input": 0,
+            "finite": true,
+            "bitwise_equal": true,
+            "comparison_passed": true,
+            "max_absolute_difference": 0.0,
+            "reference_max_abs": 1358.31640625
+          },
+          {
+            "input": 1,
+            "finite": true,
+            "bitwise_equal": true,
+            "comparison_passed": true,
+            "max_absolute_difference": 0.0,
+            "reference_max_abs": 0.0018559638410806656
+          },
+          {
+            "input": 2,
+            "finite": true,
+            "bitwise_equal": true,
+            "comparison_passed": true,
+            "max_absolute_difference": 0.0,
+            "reference_max_abs": 8.345867156982422
+          },
+          {
+            "input": 3,
+            "finite": true,
+            "bitwise_equal": true,
+            "comparison_passed": true,
+            "max_absolute_difference": 0.0,
+            "reference_max_abs": 0.7245580554008484
+          },
+          {
+            "input": 4,
+            "finite": true,
+            "bitwise_equal": true,
+            "comparison_passed": true,
+            "max_absolute_difference": 0.0,
+            "reference_max_abs": 0.9229612350463867
+          },
+          {
+            "input": 5,
+            "finite": true,
+            "bitwise_equal": true,
+            "comparison_passed": true,
+            "max_absolute_difference": 0.0,
+            "reference_max_abs": 6.394649858521007e-07
+          },
+          {
+            "input": 6,
+            "finite": true,
+            "bitwise_equal": true,
+            "comparison_passed": true,
+            "max_absolute_difference": 0.0,
+            "reference_max_abs": 0.0
+          },
+          {
+            "input": 7,
+            "finite": true,
+            "bitwise_equal": true,
+            "comparison_passed": true,
+            "max_absolute_difference": 0.0,
+            "reference_max_abs": 0.0
+          },
+          {
+            "input": 8,
+            "finite": true,
+            "bitwise_equal": true,
+            "comparison_passed": true,
+            "max_absolute_difference": 0.0,
+            "reference_max_abs": 0.0
+          }
+        ],
+        "all_VJP_comparisons_passed": true,
+        "reference_engineering_seconds": 0.09067975729703903,
+        "fused_engineering_seconds": 0.03431946039199829
+      },
+      {
+        "frame": 45,
+        "batch": 4,
+        "physical_microstep_s": 0.002,
+        "two_forward_calls_before_backward": true,
+        "forward_bitwise_equal": true,
+        "gradient_checks": [
+          {
+            "input": 0,
+            "finite": true,
+            "bitwise_equal": true,
+            "comparison_passed": true,
+            "max_absolute_difference": 0.0,
+            "reference_max_abs": 1358.31640625
+          },
+          {
+            "input": 1,
+            "finite": true,
+            "bitwise_equal": true,
+            "comparison_passed": true,
+            "max_absolute_difference": 0.0,
+            "reference_max_abs": 0.0018559638410806656
+          },
+          {
+            "input": 2,
+            "finite": true,
+            "bitwise_equal": true,
+            "comparison_passed": true,
+            "max_absolute_difference": 0.0,
+            "reference_max_abs": 8.345867156982422
+          },
+          {
+            "input": 3,
+            "finite": true,
+            "bitwise_equal": true,
+            "comparison_passed": true,
+            "max_absolute_difference": 0.0,
+            "reference_max_abs": 0.7245580554008484
+          },
+          {
+            "input": 4,
+            "finite": true,
+            "bitwise_equal": true,
+            "comparison_passed": true,
+            "max_absolute_difference": 0.0,
+            "reference_max_abs": 0.9229612350463867
+          },
+          {
+            "input": 5,
+            "finite": true,
+            "bitwise_equal": true,
+            "comparison_passed": true,
+            "max_absolute_difference": 0.0,
+            "reference_max_abs": 6.394649858521007e-07
+          },
+          {
+            "input": 6,
+            "finite": true,
+            "bitwise_equal": true,
+            "comparison_passed": true,
+            "max_absolute_difference": 0.0,
+            "reference_max_abs": 0.0
+          },
+          {
+            "input": 7,
+            "finite": true,
+            "bitwise_equal": true,
+            "comparison_passed": true,
+            "max_absolute_difference": 0.0,
+            "reference_max_abs": 0.0
+          },
+          {
+            "input": 8,
+            "finite": true,
+            "bitwise_equal": true,
+            "comparison_passed": true,
+            "max_absolute_difference": 0.0,
+            "reference_max_abs": 0.0
+          },
+          {
+            "input": 9,
+            "finite": true,
+            "bitwise_equal": true,
+            "comparison_passed": true,
+            "max_absolute_difference": 0.0,
+            "reference_max_abs": 502.5770568847656
+          },
+          {
+            "input": 10,
+            "finite": true,
+            "bitwise_equal": true,
+            "comparison_passed": true,
+            "max_absolute_difference": 0.0,
+            "reference_max_abs": 0.0006867062766104937
+          },
+          {
+            "input": 11,
+            "finite": true,
+            "bitwise_equal": true,
+            "comparison_passed": true,
+            "max_absolute_difference": 0.0,
+            "reference_max_abs": 3.0879740715026855
+          },
+          {
+            "input": 12,
+            "finite": true,
+            "bitwise_equal": true,
+            "comparison_passed": true,
+            "max_absolute_difference": 0.0,
+            "reference_max_abs": 0.26808643341064453
+          },
+          {
+            "input": 13,
+            "finite": true,
+            "bitwise_equal": true,
+            "comparison_passed": true,
+            "max_absolute_difference": 0.0,
+            "reference_max_abs": 0.34149566292762756
+          },
+          {
+            "input": 14,
+            "finite": true,
+            "bitwise_equal": true,
+            "comparison_passed": true,
+            "max_absolute_difference": 0.0,
+            "reference_max_abs": 2.3660203396502766e-07
+          },
+          {
+            "input": 15,
+            "finite": true,
+            "bitwise_equal": true,
+            "comparison_passed": true,
+            "max_absolute_difference": 0.0,
+            "reference_max_abs": 0.0
+          },
+          {
+            "input": 16,
+            "finite": true,
+            "bitwise_equal": true,
+            "comparison_passed": true,
+            "max_absolute_difference": 0.0,
+            "reference_max_abs": 0.0
+          },
+          {
+            "input": 17,
+            "finite": true,
+            "bitwise_equal": true,
+            "comparison_passed": true,
+            "max_absolute_difference": 0.0,
+            "reference_max_abs": 0.0
+          }
+        ],
+        "all_VJP_comparisons_passed": true,
+        "reference_engineering_seconds": 0.17964962869882584,
+        "fused_engineering_seconds": 0.0683164894580841
+      }
+    ],
+    "compile_options": {
+      "calls": 99,
+      "enable_fp_fusion": false
+    },
+    "NN_weights_unchanged": true,
+    "full_H1_H5_H10_neural_parameter_gradient_comparison_still_required": true
+  },
+  "cmdline": null
+}

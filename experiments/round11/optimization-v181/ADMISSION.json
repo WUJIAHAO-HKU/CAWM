@@ -1,0 +1,19 @@
+{
+  "schema": "qawm-rotational-position-pilot-admission-v181",
+  "position_source_sha256": "827b043e78751c567ec204befedfa5a19155765ea5d21096c75e3d39076e7e42",
+  "forward_records": 9,
+  "accepted_records": 8,
+  "full_model_gradient_all_finite": true,
+  "nonzero_gradient_tensors": 102,
+  "full_model_parameter_count": 1098888,
+  "effective_batch": 4,
+  "checked_horizon": 1,
+  "neural_architecture_changed": false,
+  "loss_sampler_and_thresholds_changed": false,
+  "changes": "Seven generalized DOF incremental position projection with rigid-body rotation",
+  "scope": "Authorize only a bounded full-model pilot; no final SR claim",
+  "bindings": {
+    "cpu-incremental-all-replay.json": "b2cad3779fad2143f9e51e6148f0775f33acf4518d1d8a8a97281c60f693b7dc",
+    "cpu-incremental-gradient-replay.json": "1664d913d399663d5ebdd321c21ee6842448567bbcde947428ed9da1df230362"
+  }
+}

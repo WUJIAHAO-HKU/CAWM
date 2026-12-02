@@ -1,0 +1,56 @@
+{
+  "phase": "passed_geometric_roundtrip_and_incompatible_views_rejection",
+  "source_sha256": "ae30c27516be862dcd208b6f48bbafcbdb71733f6dd4e19c075270c6531ce2b3",
+  "real_points_on_declared_plane": [
+    {
+      "offset_m": [
+        -2e-05,
+        0
+      ],
+      "valid": [
+        [
+          true
+        ]
+      ],
+      "error_m": 8.29913915367797e-12,
+      "both_views_retained": true
+    },
+    {
+      "offset_m": [
+        0,
+        0
+      ],
+      "valid": [
+        [
+          true
+        ]
+      ],
+      "error_m": 1.3073986337985843e-12,
+      "both_views_retained": true
+    },
+    {
+      "offset_m": [
+        2e-05,
+        1e-05
+      ],
+      "valid": [
+        [
+          true
+        ]
+      ],
+      "error_m": 1.000444171950221e-11,
+      "both_views_retained": true
+    }
+  ],
+  "incompatible_visible_views_rejected": true,
+  "incompatible_reprojection_px": [
+    [
+      27.729761123657227,
+      7.932032585144043
+    ]
+  ],
+  "all_views_invisible_rejected": true,
+  "original3px_visibility_positive_depth_and_incidence_limits_unchanged": true,
+  "simulator_truth_used": false,
+  "formal_training_or_results_modified": false
+}

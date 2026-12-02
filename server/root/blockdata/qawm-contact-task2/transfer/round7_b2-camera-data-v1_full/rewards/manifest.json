@@ -1,0 +1,73 @@
+{
+  "schema": "qawm-trusted-environment-reward-sidecar-v1",
+  "source_dataset_manifest_sha256": "9bc1df685c62f95506f2cb798983d1ed6de58c7638c657ef1c982f0a3bf0d4c4",
+  "data_admission_contract_sha256": "3f0cc9c6cf251715fa3b1080930a292e66b93c45ea3f32e313038a11cc4cbaf3",
+  "reward_contract_sha256": "b52754cdd23ea3b0b8151d8b2a62604994baffa6540e50f09040b709258fe0be",
+  "environment_feedback_source_sha256": "f3f3aca969fad8d2ccd8c791a2d5b2e9d6dcbe5e045d092140e134726609a032",
+  "input_to_model": false,
+  "ground_truth_components_exported": false,
+  "original_rewards_preserved": true,
+  "initial_state_source": "frozen_reset_assignment_at_zero_physics_ticks",
+  "initial_state_is_dynamic_readback": false,
+  "reset_source_sha256": "c98ef2d6b0c642321ace423273f41c86766cfa1b05703e02ff03c8ad91d406fc",
+  "subsequent_state_source": "Actual retained safe control endpoints; firstunsafe endpoint is excluded",
+  "episodes": [
+    {
+      "episode_id": "202610601",
+      "split": "train",
+      "source_shard_sha256": "552985dcea14914be139e789f6dba9498ec6e874b9880f3acd2bce337e501c20",
+      "shard": "episode-202610601-rewards.pt",
+      "sha256": "767b2619e56c9e2599395eb8787d2671533ed7e92c834fd13ce968ce78633ec2",
+      "transitions": 32,
+      "retained_raw_transition_slice": [
+        0,
+        32
+      ],
+      "physical_source_shard_sha256": "d009fda2545fe2c432d678b260f86884f08dda89e9a9d00a7e1c5576833f9862"
+    },
+    {
+      "episode_id": "202610602",
+      "split": "train",
+      "source_shard_sha256": "36c9264c2fcc8edebd3742adbaca07d7f1f97e3035ea93f456cced9549880cec",
+      "shard": "episode-202610602-rewards.pt",
+      "sha256": "a87300ac3f3680adca0182681b5d1e86f4cfa4bec1668dfa8e0f10cc286832a1",
+      "transitions": 19,
+      "retained_raw_transition_slice": [
+        0,
+        19
+      ],
+      "physical_source_shard_sha256": "3f84b69e92d3c9904fd2d3a6cf994dfac3403da5ae2e869a3524d06c79ef6677"
+    },
+    {
+      "episode_id": "202610603",
+      "split": "train",
+      "source_shard_sha256": "816fd43fb6bf1030eeeb2474fd3f7efe8b163fc551ce648833f23116addebbb5",
+      "shard": "episode-202610603-rewards.pt",
+      "sha256": "eb6d1e82a86e36bdf4222ce0bd638fae4d438c3fa760af5ccccf40f6445e9241",
+      "transitions": 32,
+      "retained_raw_transition_slice": [
+        0,
+        32
+      ],
+      "physical_source_shard_sha256": "b070bdaa509b888daf355c2f061d3b26b2711d317cfe63958612dd667989df32"
+    },
+    {
+      "episode_id": "202610604",
+      "split": "train",
+      "source_shard_sha256": "d2770280ed3d0b6b95254e105cfc1cf21f80ab51837bc90f4ee0718ce41ba66b",
+      "shard": "episode-202610604-rewards.pt",
+      "sha256": "ea3041fb31ec5ede804d033ce2d190b78ccd59080dfffc30f8924a206d70852d",
+      "transitions": 14,
+      "retained_raw_transition_slice": [
+        0,
+        14
+      ],
+      "physical_source_shard_sha256": "be993661c6ed27cc2856b6af5eb2619fe10ff8b6ddc91d2b6484ccd1583a5d52"
+    }
+  ],
+  "camera_condition_sha256": "7142e70e8bf69529ef11b7c708c4fe40c1115b7474b3f55a34b15708816502db",
+  "physical_parent_reward_manifest_sha256": "fe17bc253c3ebb393af9864e73e1fb6aecdabb6fe60fd9240ecd240917c85bb0",
+  "camera_rebinding_only": true,
+  "rewards_recomputed": false,
+  "all_scalar_artifact_bytes_reused": true
+}

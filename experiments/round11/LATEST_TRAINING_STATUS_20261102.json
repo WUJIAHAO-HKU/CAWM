@@ -1,0 +1,2483 @@
+{
+  "epoch": 1793630213.5226748,
+  "MAIN_OWNER_GPU0_COMPLETED_V23.json": {
+    "pid": 553344,
+    "gpu": 0,
+    "variants": [
+      "M0"
+    ],
+    "phase": "all_assigned_fixed10_variants_trained",
+    "schedule": [
+      [
+        1,
+        100
+      ],
+      [
+        5,
+        100
+      ],
+      [
+        10,
+        100
+      ]
+    ],
+    "variant": "M0",
+    "H": 10,
+    "substage_target": 100,
+    "effective_batch": 4,
+    "actual_completed_updates": {
+      "grounding": 0,
+      "H1": 100,
+      "H5": 100,
+      "H10": 98
+    },
+    "command": [
+      "b9e695bb0dc5e8b5b7552fd31178a89c544cb87649acc2743fbf59f1032a7e53",
+      "--resume",
+      "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/runs/M0/H10/checkpoint.pt"
+    ],
+    "epoch": 1793629671.8642623,
+    "child_pid": 566807,
+    "actual_status": {
+      "phase": "backward",
+      "pid": 566807,
+      "actual_optimizer_updates_this_block": 1,
+      "actual_motion_updates_this_block": 1,
+      "formal": false,
+      "complete": false,
+      "elapsed_s": 118.44063653796911,
+      "GPU_preflight": "GPU-bd40624f-4248-fb1b-e9b1-000ca511251b, 2842479, 2514 MiB\n",
+      "current": {
+        "attempt": 91,
+        "epoch": 2,
+        "episode_id": [
+          "202611040005",
+          "202611040005",
+          "202611030002"
+        ],
+        "sample_indices": [
+          322,
+          283,
+          16
+        ],
+        "frame_or_start": [
+          45,
+          6,
+          16
+        ],
+        "physical_microbatch": 4,
+        "phase_key": "H10",
+        "phase_updates": 99,
+        "effective_batch_pending": 0,
+        "geometry_weight": 1.0,
+        "phase_learning_rates": [
+          {
+            "role": "vision",
+            "lr": 1e-05
+          },
+          {
+            "role": "other",
+            "lr": 0.0001
+          }
+        ]
+      },
+      "phase_updates": {
+        "grounding": 0,
+        "H1": 100,
+        "H5": 100,
+        "H10": 99
+      },
+      "rejected_samples": 2,
+      "last_gradient_evidence": {
+        "vision": {
+          "tensors": 14,
+          "nonzero_gradient_tensors": 14,
+          "changed_tensors": 14,
+          "gradient_abs_max": 27.703109741210938
+        },
+        "graph": {
+          "tensors": 36,
+          "nonzero_gradient_tensors": 36,
+          "changed_tensors": 36,
+          "gradient_abs_max": 2.9439070224761963
+        },
+        "fusion": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 0.19404172897338867
+        },
+        "posterior": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 0.14782147109508514
+        },
+        "imagination": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 1.5166527032852173
+        },
+        "contact_head": {
+          "tensors": 2,
+          "nonzero_gradient_tensors": 2,
+          "changed_tensors": 2,
+          "gradient_abs_max": 0.731629490852356
+        },
+        "event_head": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 1.814968228340149
+        },
+        "reward_head": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 0.7440977096557617
+        },
+        "uncertainty_head": {
+          "tensors": 2,
+          "nonzero_gradient_tensors": 2,
+          "changed_tensors": 2,
+          "gradient_abs_max": 0.007395182270556688
+        },
+        "residual_head": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 2.8673782348632812
+        },
+        "orientation_head": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 48.85874557495117
+        },
+        "visibility_head": {
+          "tensors": 2,
+          "nonzero_gradient_tensors": 2,
+          "changed_tensors": 2,
+          "gradient_abs_max": 0.00359060219489038
+        },
+        "node_roi_project": {
+          "tensors": 2,
+          "nonzero_gradient_tensors": 2,
+          "changed_tensors": 2,
+          "gradient_abs_max": 2.1551220417022705
+        },
+        "edge_roi_project": {
+          "tensors": 2,
+          "nonzero_gradient_tensors": 2,
+          "changed_tensors": 2,
+          "gradient_abs_max": 0.45584869384765625
+        },
+        "node_prior": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 0.5973731279373169
+        },
+        "edge_prior": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 0.08264020830392838
+        },
+        "measurement_visibility_head": {
+          "tensors": 2,
+          "nonzero_gradient_tensors": 2,
+          "changed_tensors": 2,
+          "gradient_abs_max": 0.04106832295656204
+        },
+        "residual_load_adapter": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 64.07589721679688
+        }
+      }
+    },
+    "export": {
+      "schema": "qawm-fixed10-interleaved-trained-export-v1",
+      "variant_id": "M0",
+      "H": 10,
+      "checkpoint": {
+        "path": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/exports/M0/H10/checkpoint.pt",
+        "sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082"
+      },
+      "snapshot_sha256": "0f8d5cb542d58be49687c50bf6c221dd1dbfbb8f83a425efb6aad284ac112b17",
+      "dataset_manifest_sha256": "709d58e5bc6ff041223facf1d8eeebd34ece815b47a8aa676f0f86044893e7e3",
+      "training_episodes": 10,
+      "actual_new_data_phase_updates": {
+        "grounding": 0,
+        "H1": 100,
+        "H5": 100,
+        "H10": 100
+      },
+      "logical_parameters": 1098888,
+      "pretraining_lineage": {
+        "initial_checkpoint": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/initializers/M0/checkpoint.pt",
+        "sha256": "4e0ff7eafae368bf56dd713f1e3e867dd2268d7cd73ca641e3f8c4fe63dc27a2",
+        "variant": "M0",
+        "inherited_same_phase_counts": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 10,
+          "H10": 10
+        },
+        "same_visual_auxiliary_updates": 48,
+        "auxiliary_episode": 202611030002,
+        "auxiliary_steps_not_world_updates": true,
+        "formal_result": false
+      },
+      "all_active_learned_modules_trainable": true,
+      "full_native_condition_sha256": "247a648b91f4dc996fe5c2361917bfa59179070e3f69253f70b2c4ae16254116",
+      "interim_training_progress": false,
+      "minimum_stage_updates": 100,
+      "final_training_stage": true,
+      "heldout_success_rate": null,
+      "curriculum": [
+        [
+          1,
+          100
+        ],
+        [
+          5,
+          100
+        ],
+        [
+          10,
+          100
+        ]
+      ],
+      "epoch": 1793629671.8629844
+    }
+  },
+  "MAIN_OWNER_GPU1_COMPLETED_V23.json": {
+    "pid": 553345,
+    "gpu": 1,
+    "variants": [
+      "A2"
+    ],
+    "phase": "all_assigned_fixed10_variants_trained",
+    "schedule": [
+      [
+        1,
+        100
+      ],
+      [
+        5,
+        100
+      ],
+      [
+        10,
+        100
+      ]
+    ],
+    "variant": "A2",
+    "H": 10,
+    "substage_target": 100,
+    "effective_batch": 4,
+    "actual_completed_updates": {
+      "grounding": 0,
+      "H1": 100,
+      "H5": 100,
+      "H10": 91
+    },
+    "command": [
+      "b9e695bb0dc5e8b5b7552fd31178a89c544cb87649acc2743fbf59f1032a7e53",
+      "--resume",
+      "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/runs/A2/H10/checkpoint.pt"
+    ],
+    "epoch": 1793629956.8906457,
+    "child_pid": 566524,
+    "actual_status": {
+      "phase": "backward",
+      "pid": 566524,
+      "actual_optimizer_updates_this_block": 8,
+      "actual_motion_updates_this_block": 8,
+      "formal": false,
+      "complete": false,
+      "elapsed_s": 686.2873858362436,
+      "GPU_preflight": "GPU-c790eb1c-3ed2-2bac-9c2d-08c039287c00, 2567382, 3048 MiB\n",
+      "current": {
+        "attempt": 120,
+        "epoch": 5,
+        "episode_id": [
+          "202611040012",
+          "202611040006",
+          "202611040002"
+        ],
+        "sample_indices": [
+          388,
+          222,
+          59
+        ],
+        "frame_or_start": [
+          1,
+          0,
+          4
+        ],
+        "physical_microbatch": 4,
+        "phase_key": "H10",
+        "phase_updates": 99,
+        "effective_batch_pending": 0,
+        "geometry_weight": 1.0,
+        "phase_learning_rates": [
+          {
+            "role": "vision",
+            "lr": 1e-05
+          },
+          {
+            "role": "other",
+            "lr": 0.0001
+          }
+        ]
+      },
+      "phase_updates": {
+        "grounding": 0,
+        "H1": 100,
+        "H5": 100,
+        "H10": 99
+      },
+      "rejected_samples": 277,
+      "last_gradient_evidence": {
+        "vision": {
+          "tensors": 14,
+          "nonzero_gradient_tensors": 14,
+          "changed_tensors": 14,
+          "gradient_abs_max": 405.8755798339844
+        },
+        "graph": {
+          "tensors": 20,
+          "nonzero_gradient_tensors": 20,
+          "changed_tensors": 20,
+          "gradient_abs_max": 1.3501650094985962
+        },
+        "fusion": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 4.443572998046875
+        },
+        "posterior": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 1.9260942935943604
+        },
+        "imagination": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 3.1250898838043213
+        },
+        "contact_head": {
+          "tensors": 2,
+          "nonzero_gradient_tensors": 2,
+          "changed_tensors": 2,
+          "gradient_abs_max": 1.576066493988037
+        },
+        "event_head": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 4.333873748779297
+        },
+        "reward_head": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 0.2952490746974945
+        },
+        "uncertainty_head": {
+          "tensors": 2,
+          "nonzero_gradient_tensors": 2,
+          "changed_tensors": 2,
+          "gradient_abs_max": 8.099089975066587e-13
+        },
+        "residual_head": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 8.697946548461914
+        },
+        "orientation_head": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 230.76441955566406
+        },
+        "visibility_head": {
+          "tensors": 2,
+          "nonzero_gradient_tensors": 2,
+          "changed_tensors": 2,
+          "gradient_abs_max": 0.013560966588556767
+        },
+        "node_roi_project": {
+          "tensors": 2,
+          "nonzero_gradient_tensors": 2,
+          "changed_tensors": 2,
+          "gradient_abs_max": 5.729329586029053
+        },
+        "edge_roi_project": {
+          "tensors": 2,
+          "nonzero_gradient_tensors": 2,
+          "changed_tensors": 2,
+          "gradient_abs_max": 0.0030028298497200012
+        },
+        "node_prior": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 1.1948288679122925
+        },
+        "edge_prior": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 0.0003738817758858204
+        },
+        "measurement_visibility_head": {
+          "tensors": 2,
+          "nonzero_gradient_tensors": 2,
+          "changed_tensors": 2,
+          "gradient_abs_max": 0.0014600347494706511
+        },
+        "residual_load_adapter": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 92.24324035644531
+        }
+      }
+    },
+    "export": {
+      "schema": "qawm-fixed10-interleaved-trained-export-v1",
+      "variant_id": "A2",
+      "H": 10,
+      "checkpoint": {
+        "path": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/exports/A2/H10/checkpoint.pt",
+        "sha256": "482f1815172b135eda43622b68a55fc92b017b58928fb9dc7dedf352eb8b9031"
+      },
+      "snapshot_sha256": "0f8d5cb542d58be49687c50bf6c221dd1dbfbb8f83a425efb6aad284ac112b17",
+      "dataset_manifest_sha256": "709d58e5bc6ff041223facf1d8eeebd34ece815b47a8aa676f0f86044893e7e3",
+      "training_episodes": 10,
+      "actual_new_data_phase_updates": {
+        "grounding": 0,
+        "H1": 100,
+        "H5": 100,
+        "H10": 100
+      },
+      "logical_parameters": 988136,
+      "pretraining_lineage": {
+        "initial_checkpoint": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/initializers/A2/checkpoint.pt",
+        "sha256": "d423781fae6984897280994787beb00c644e158881fcf488579d1968b96f5a1e",
+        "variant": "A2",
+        "inherited_same_phase_counts": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 10,
+          "H10": 10
+        },
+        "same_visual_auxiliary_updates": 48,
+        "auxiliary_episode": 202611030002,
+        "auxiliary_steps_not_world_updates": true,
+        "formal_result": false
+      },
+      "all_active_learned_modules_trainable": true,
+      "full_native_condition_sha256": "247a648b91f4dc996fe5c2361917bfa59179070e3f69253f70b2c4ae16254116",
+      "interim_training_progress": false,
+      "minimum_stage_updates": 100,
+      "final_training_stage": true,
+      "heldout_success_rate": null,
+      "curriculum": [
+        [
+          1,
+          100
+        ],
+        [
+          5,
+          100
+        ],
+        [
+          10,
+          100
+        ]
+      ],
+      "epoch": 1793629956.8893397
+    }
+  },
+  "OWNER_GPU0.json": {
+    "pid": 566985,
+    "gpu": 0,
+    "variants": [
+      "A3"
+    ],
+    "phase": "failed",
+    "schedule": [
+      [
+        1,
+        100
+      ],
+      [
+        5,
+        100
+      ],
+      [
+        10,
+        100
+      ]
+    ],
+    "variant": "A3",
+    "H": 1,
+    "substage_target": 10,
+    "effective_batch": 4,
+    "actual_completed_updates": {
+      "grounding": 0,
+      "H1": 0,
+      "H5": 0,
+      "H10": 0
+    },
+    "command": [
+      "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/initializers/A3/checkpoint.pt",
+      "--initialize-from-sha",
+      "1bebd6cb66ebd29bd2aca16af696237edf12a01480f62aa5b041340ce8375fb4"
+    ],
+    "epoch": 1793629786.220395,
+    "child_pid": 566986,
+    "actual_status": {
+      "phase": "backward",
+      "pid": 566986,
+      "actual_optimizer_updates_this_block": 6,
+      "actual_motion_updates_this_block": 6,
+      "formal": false,
+      "complete": false,
+      "elapsed_s": 96.70004075020552,
+      "GPU_preflight": "GPU-bd40624f-4248-fb1b-e9b1-000ca511251b, 2842479, 2514 MiB\n",
+      "current": {
+        "attempt": 7,
+        "epoch": 1,
+        "episode_id": [
+          "202611040001",
+          "202611040001",
+          "202611040002"
+        ],
+        "sample_indices": [
+          136,
+          151,
+          88
+        ],
+        "frame_or_start": [
+          7,
+          22,
+          24
+        ],
+        "physical_microbatch": 4,
+        "phase_key": "H1",
+        "phase_updates": 6,
+        "effective_batch_pending": 0,
+        "geometry_weight": 1.0,
+        "phase_learning_rates": [
+          {
+            "role": "vision",
+            "lr": 1e-05
+          },
+          {
+            "role": "other",
+            "lr": 0.0001
+          }
+        ]
+      },
+      "phase_updates": {
+        "grounding": 0,
+        "H1": 6,
+        "H5": 0,
+        "H10": 0
+      },
+      "rejected_samples": 29,
+      "last_gradient_evidence": {
+        "vision": {
+          "tensors": 14,
+          "nonzero_gradient_tensors": 14,
+          "changed_tensors": 14,
+          "gradient_abs_max": 18.978797912597656
+        },
+        "graph": {
+          "tensors": 36,
+          "nonzero_gradient_tensors": 36,
+          "changed_tensors": 36,
+          "gradient_abs_max": 5.09771728515625
+        },
+        "fusion": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 0.39829641580581665
+        },
+        "posterior": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 0.5489889979362488
+        },
+        "imagination": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 3.0084102153778076
+        },
+        "contact_head": {
+          "tensors": 2,
+          "nonzero_gradient_tensors": 2,
+          "changed_tensors": 2,
+          "gradient_abs_max": 6.057976245880127
+        },
+        "event_head": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 23.7011661529541
+        },
+        "reward_head": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 11.396344184875488
+        },
+        "uncertainty_head": {
+          "tensors": 2,
+          "nonzero_gradient_tensors": 2,
+          "changed_tensors": 2,
+          "gradient_abs_max": 6.296268838923424e-05
+        },
+        "orientation_head": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 30.488834381103516
+        },
+        "visibility_head": {
+          "tensors": 2,
+          "nonzero_gradient_tensors": 2,
+          "changed_tensors": 2,
+          "gradient_abs_max": 0.004973321221768856
+        },
+        "node_roi_project": {
+          "tensors": 2,
+          "nonzero_gradient_tensors": 2,
+          "changed_tensors": 2,
+          "gradient_abs_max": 3.2576491832733154
+        },
+        "edge_roi_project": {
+          "tensors": 2,
+          "nonzero_gradient_tensors": 2,
+          "changed_tensors": 2,
+          "gradient_abs_max": 0.9416130185127258
+        },
+        "node_prior": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 0.5012925863265991
+        },
+        "edge_prior": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 0.08420166373252869
+        },
+        "measurement_visibility_head": {
+          "tensors": 2,
+          "nonzero_gradient_tensors": 2,
+          "changed_tensors": 2,
+          "gradient_abs_max": 0.858417272567749
+        }
+      }
+    },
+    "error": "RuntimeError('Full objective trainer exited1; /opt/qawm-contact/round11/fixed10-grasp-repaired-v2/runs/A3/H1/worker.log')",
+    "traceback": "Traceback (most recent call last):\n  File \"/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/remaining_corrected_training_owner_v31.py\", line 52, in <module>\n    if child.returncode:raise RuntimeError('Full objective trainer exited'+str(child.returncode)+'; '+str(out/'worker.log'))\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Full objective trainer exited1; /opt/qawm-contact/round11/fixed10-grasp-repaired-v2/runs/A3/H1/worker.log\n"
+  },
+  "OWNER_GPU1.json": {
+    "pid": 567271,
+    "gpu": 1,
+    "variants": [
+      "A1"
+    ],
+    "phase": "full_joint_training",
+    "schedule": [
+      [
+        1,
+        100
+      ],
+      [
+        5,
+        100
+      ],
+      [
+        10,
+        100
+      ]
+    ],
+    "variant": "A1",
+    "H": 5,
+    "substage_target": 10,
+    "effective_batch": 4,
+    "actual_completed_updates": {
+      "grounding": 0,
+      "H1": 10,
+      "H5": 0,
+      "H10": 0
+    },
+    "command": [
+      "b9e695bb0dc5e8b5b7552fd31178a89c544cb87649acc2743fbf59f1032a7e53",
+      "--resume",
+      "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/runs/A1/H1/checkpoint.pt"
+    ],
+    "epoch": 1793630211.478372,
+    "child_pid": 567436,
+    "actual_status": {
+      "phase": "backward",
+      "pid": 567436,
+      "actual_optimizer_updates_this_block": 1,
+      "actual_motion_updates_this_block": 1,
+      "formal": false,
+      "complete": false,
+      "elapsed_s": 78.23047305643559,
+      "GPU_preflight": "",
+      "current": {
+        "attempt": 3,
+        "epoch": 1,
+        "episode_id": [
+          "202611040016",
+          "202611040020",
+          "202611040020"
+        ],
+        "sample_indices": [
+          483,
+          541,
+          563
+        ],
+        "frame_or_start": [
+          2,
+          0,
+          22
+        ],
+        "physical_microbatch": 4,
+        "phase_key": "H5",
+        "phase_updates": 1,
+        "effective_batch_pending": 0,
+        "geometry_weight": 1.0,
+        "phase_learning_rates": [
+          {
+            "role": "vision",
+            "lr": 1e-05
+          },
+          {
+            "role": "other",
+            "lr": 0.0001
+          }
+        ]
+      },
+      "phase_updates": {
+        "grounding": 0,
+        "H1": 10,
+        "H5": 1,
+        "H10": 0
+      },
+      "rejected_samples": 4,
+      "last_gradient_evidence": {
+        "vision": {
+          "tensors": 14,
+          "nonzero_gradient_tensors": 14,
+          "changed_tensors": 14,
+          "gradient_abs_max": 227.44384765625
+        },
+        "graph": {
+          "tensors": 36,
+          "nonzero_gradient_tensors": 36,
+          "changed_tensors": 36,
+          "gradient_abs_max": 553.8546142578125
+        },
+        "fusion": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 2.613436222076416
+        },
+        "posterior": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 3,
+          "changed_tensors": 3,
+          "gradient_abs_max": 0.9592910408973694
+        },
+        "imagination": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 3,
+          "changed_tensors": 3,
+          "gradient_abs_max": 324.6719055175781
+        },
+        "contact_head": {
+          "tensors": 2,
+          "nonzero_gradient_tensors": 2,
+          "changed_tensors": 2,
+          "gradient_abs_max": 22.17684555053711
+        },
+        "event_head": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 76.71607971191406
+        },
+        "reward_head": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 3.0852928161621094
+        },
+        "uncertainty_head": {
+          "tensors": 2,
+          "nonzero_gradient_tensors": 2,
+          "changed_tensors": 2,
+          "gradient_abs_max": 0.07303847372531891
+        },
+        "residual_head": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 0.325405091047287
+        },
+        "orientation_head": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 1243.1873779296875
+        },
+        "visibility_head": {
+          "tensors": 2,
+          "nonzero_gradient_tensors": 2,
+          "changed_tensors": 2,
+          "gradient_abs_max": 0.15977473556995392
+        },
+        "node_roi_project": {
+          "tensors": 2,
+          "nonzero_gradient_tensors": 2,
+          "changed_tensors": 2,
+          "gradient_abs_max": 344.34326171875
+        },
+        "edge_roi_project": {
+          "tensors": 2,
+          "nonzero_gradient_tensors": 2,
+          "changed_tensors": 2,
+          "gradient_abs_max": 43.37238693237305
+        },
+        "node_prior": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 97.00918579101562
+        },
+        "edge_prior": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 6.165826320648193
+        },
+        "measurement_visibility_head": {
+          "tensors": 2,
+          "nonzero_gradient_tensors": 2,
+          "changed_tensors": 2,
+          "gradient_abs_max": 0.986320972442627
+        },
+        "residual_load_adapter": {
+          "tensors": 4,
+          "nonzero_gradient_tensors": 4,
+          "changed_tensors": 4,
+          "gradient_abs_max": 1.931135654449463
+        }
+      }
+    },
+    "export": {
+      "schema": "qawm-fixed10-interleaved-trained-export-v1",
+      "variant_id": "A1",
+      "H": 1,
+      "checkpoint": {
+        "path": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/exports/A1/H1-progress10/checkpoint.pt",
+        "sha256": "6583998108cf520b315f642c8a191203607b5992fb5a3061398908d314c78ca5"
+      },
+      "snapshot_sha256": "0f8d5cb542d58be49687c50bf6c221dd1dbfbb8f83a425efb6aad284ac112b17",
+      "dataset_manifest_sha256": "709d58e5bc6ff041223facf1d8eeebd34ece815b47a8aa676f0f86044893e7e3",
+      "training_episodes": 10,
+      "actual_new_data_phase_updates": {
+        "grounding": 0,
+        "H1": 10,
+        "H5": 0,
+        "H10": 0
+      },
+      "logical_parameters": 1098888,
+      "pretraining_lineage": {
+        "initial_checkpoint": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/initializers/A1/checkpoint.pt",
+        "sha256": "7ed9d3dff1356f77de59e970a2312483bd5720c1e5dd7bff3e30877c6f90eebd",
+        "variant": "A1",
+        "common_M0_parent": {
+          "schema": "explicit-pretrained-ablation-initialization-v1",
+          "parent_variant": "M0",
+          "target_variant": "A1",
+          "definition": {
+            "change": "no learned observed-history carry",
+            "interpretation": "common geometric/velocity tracking remains; not single-frame sensing"
+          },
+          "source_parent_checkpoint": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/initializers/M0/checkpoint.pt",
+          "source_parent_sha256": "4e0ff7eafae368bf56dd713f1e3e867dd2268d7cd73ca641e3f8c4fe63dc27a2",
+          "removed_tensor_keys": [],
+          "new_target_variant_training_updates": 0,
+          "method": "Actual registered variant, strict load of every retained parent tensor; initializer only, not trained ablation evidence"
+        },
+        "inherited_same_phase_counts": {
+          "grounding": 0,
+          "H1": 100,
+          "H5": 10,
+          "H10": 10
+        },
+        "inherited_world_updates": 320,
+        "same_visual_auxiliary_updates": 48,
+        "auxiliary_episode": 202611030002,
+        "auxiliary_steps_not_world_updates": true,
+        "additional_auxiliary_updates_for_this_initializer": 0,
+        "new_corrected_backend_training_updates": 0,
+        "formal_result": false
+      },
+      "all_active_learned_modules_trainable": true,
+      "full_native_condition_sha256": "247a648b91f4dc996fe5c2361917bfa59179070e3f69253f70b2c4ae16254116",
+      "interim_training_progress": true,
+      "minimum_stage_updates": 10,
+      "final_training_stage": false,
+      "heldout_success_rate": null,
+      "curriculum": [
+        [
+          1,
+          100
+        ],
+        [
+          5,
+          100
+        ],
+        [
+          10,
+          100
+        ]
+      ],
+      "epoch": 1793630131.4262059
+    }
+  },
+  "A1-CORRECTED_QUEUE_V31.json": {
+    "phase": "remaining_ablation_training_started",
+    "owner_pid": 567271,
+    "main_completed_status_preserved": true,
+    "pid": 554951,
+    "gpu": 1,
+    "variant": "A1",
+    "epoch": 1793629980.1687667
+  },
+  "A3-CORRECTED_QUEUE_V31.json": {
+    "phase": "remaining_ablation_training_started",
+    "owner_pid": 566985,
+    "main_completed_status_preserved": true,
+    "pid": 554950,
+    "gpu": 0,
+    "variant": "A3",
+    "epoch": 1793629680.1113496
+  },
+  "runs/M0/H1/status.json": {
+    "phase": "complete",
+    "pid": 555012,
+    "actual_optimizer_updates_this_block": 90,
+    "actual_motion_updates_this_block": 90,
+    "formal": false,
+    "complete": true,
+    "elapsed_s": 1154.6886678040028,
+    "GPU_preflight": "GPU-bd40624f-4248-fb1b-e9b1-000ca511251b, 2363103, 1812 MiB\n",
+    "current": {
+      "attempt": 92,
+      "epoch": 2,
+      "episode_id": [
+        "202611040001",
+        "202611040005",
+        "202611040003"
+      ],
+      "sample_indices": [
+        155,
+        343,
+        210
+      ],
+      "frame_or_start": [
+        26,
+        21,
+        16
+      ],
+      "physical_microbatch": 4,
+      "phase_key": "H1",
+      "phase_updates": 99,
+      "effective_batch_pending": 0,
+      "geometry_weight": 1.0,
+      "phase_learning_rates": [
+        {
+          "role": "vision",
+          "lr": 1e-05
+        },
+        {
+          "role": "other",
+          "lr": 0.0001
+        }
+      ]
+    },
+    "phase_updates": {
+      "grounding": 0,
+      "H1": 100,
+      "H5": 10,
+      "H10": 10
+    },
+    "rejected_samples": 436,
+    "last_gradient_evidence": {
+      "vision": {
+        "tensors": 14,
+        "nonzero_gradient_tensors": 14,
+        "changed_tensors": 14,
+        "gradient_abs_max": 70.9371337890625
+      },
+      "graph": {
+        "tensors": 36,
+        "nonzero_gradient_tensors": 36,
+        "changed_tensors": 36,
+        "gradient_abs_max": 1.603491187095642
+      },
+      "fusion": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 0.021972890943288803
+      },
+      "posterior": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 0.0003134275902993977
+      },
+      "imagination": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 0.5471122860908508
+      },
+      "contact_head": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 0.5892890095710754
+      },
+      "event_head": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 1.7648608684539795
+      },
+      "reward_head": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 0.989635169506073
+      },
+      "uncertainty_head": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 2.2835323761682957e-05
+      },
+      "residual_head": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 0.5418421030044556
+      },
+      "orientation_head": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 116.72586822509766
+      },
+      "visibility_head": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 0.0013509693089872599
+      },
+      "node_roi_project": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 0.7091774940490723
+      },
+      "edge_roi_project": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 0.24168819189071655
+      },
+      "node_prior": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 0.17810684442520142
+      },
+      "edge_prior": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 0.038522884249687195
+      },
+      "measurement_visibility_head": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 0.14339469373226166
+      },
+      "residual_load_adapter": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 14.79484748840332
+      }
+    },
+    "pending_effective_batch_samples": 0,
+    "checkpoint_sha256": "87caa9a32123bde15e39b7085b902b4426f6f024bd48aec76cf48b2828c7a088",
+    "initial_this_phase": 10,
+    "stop_reason": "budget_complete",
+    "raw_sampler_draws_this_block": 802,
+    "control_qualified": false,
+    "orientation_qualified": false
+  },
+  "runs/M0/H10/status.json": {
+    "phase": "complete",
+    "pid": 566807,
+    "actual_optimizer_updates_this_block": 2,
+    "actual_motion_updates_this_block": 2,
+    "formal": false,
+    "complete": true,
+    "elapsed_s": 156.4735607802868,
+    "GPU_preflight": "GPU-bd40624f-4248-fb1b-e9b1-000ca511251b, 2842479, 2514 MiB\n",
+    "current": {
+      "attempt": 91,
+      "epoch": 2,
+      "episode_id": [
+        "202611040005",
+        "202611040005",
+        "202611030002"
+      ],
+      "sample_indices": [
+        322,
+        283,
+        16
+      ],
+      "frame_or_start": [
+        45,
+        6,
+        16
+      ],
+      "physical_microbatch": 4,
+      "phase_key": "H10",
+      "phase_updates": 99,
+      "effective_batch_pending": 0,
+      "geometry_weight": 1.0,
+      "phase_learning_rates": [
+        {
+          "role": "vision",
+          "lr": 1e-05
+        },
+        {
+          "role": "other",
+          "lr": 0.0001
+        }
+      ]
+    },
+    "phase_updates": {
+      "grounding": 0,
+      "H1": 100,
+      "H5": 100,
+      "H10": 100
+    },
+    "rejected_samples": 2,
+    "last_gradient_evidence": {
+      "vision": {
+        "tensors": 14,
+        "nonzero_gradient_tensors": 14,
+        "changed_tensors": 14,
+        "gradient_abs_max": 14.484917640686035
+      },
+      "graph": {
+        "tensors": 36,
+        "nonzero_gradient_tensors": 36,
+        "changed_tensors": 36,
+        "gradient_abs_max": 1.751914381980896
+      },
+      "fusion": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 0.23636184632778168
+      },
+      "posterior": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 0.18649089336395264
+      },
+      "imagination": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 2.404376268386841
+      },
+      "contact_head": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 1.0615290403366089
+      },
+      "event_head": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 1.6940308809280396
+      },
+      "reward_head": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 1.2078766822814941
+      },
+      "uncertainty_head": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 0.008788222447037697
+      },
+      "residual_head": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 2.4061391353607178
+      },
+      "orientation_head": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 31.508136749267578
+      },
+      "visibility_head": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 0.0047237384133040905
+      },
+      "node_roi_project": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 1.0580413341522217
+      },
+      "edge_roi_project": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 0.24172915518283844
+      },
+      "node_prior": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 0.4667302966117859
+      },
+      "edge_prior": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 0.0669860914349556
+      },
+      "measurement_visibility_head": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 0.04113144427537918
+      },
+      "residual_load_adapter": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 53.74857711791992
+      }
+    },
+    "pending_effective_batch_samples": 0,
+    "checkpoint_sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082",
+    "initial_this_phase": 98,
+    "stop_reason": "budget_complete",
+    "raw_sampler_draws_this_block": 10,
+    "control_qualified": false,
+    "orientation_qualified": false
+  },
+  "runs/M0/H5/status.json": {
+    "phase": "complete",
+    "pid": 556156,
+    "actual_optimizer_updates_this_block": 90,
+    "actual_motion_updates_this_block": 90,
+    "formal": false,
+    "complete": true,
+    "elapsed_s": 3809.381635695696,
+    "GPU_preflight": "GPU-bd40624f-4248-fb1b-e9b1-000ca511251b, 2400984, 2958 MiB\n",
+    "current": {
+      "attempt": 93,
+      "epoch": 2,
+      "episode_id": [
+        "202611040020",
+        "202611040006",
+        "202611040001"
+      ],
+      "sample_indices": [
+        561,
+        246,
+        135
+      ],
+      "frame_or_start": [
+        20,
+        4,
+        14
+      ],
+      "physical_microbatch": 4,
+      "phase_key": "H5",
+      "phase_updates": 99,
+      "effective_batch_pending": 0,
+      "geometry_weight": 1.0,
+      "phase_learning_rates": [
+        {
+          "role": "vision",
+          "lr": 1e-05
+        },
+        {
+          "role": "other",
+          "lr": 0.0001
+        }
+      ]
+    },
+    "phase_updates": {
+      "grounding": 0,
+      "H1": 100,
+      "H5": 100,
+      "H10": 10
+    },
+    "rejected_samples": 347,
+    "last_gradient_evidence": {
+      "vision": {
+        "tensors": 14,
+        "nonzero_gradient_tensors": 14,
+        "changed_tensors": 14,
+        "gradient_abs_max": 36.84613800048828
+      },
+      "graph": {
+        "tensors": 36,
+        "nonzero_gradient_tensors": 36,
+        "changed_tensors": 36,
+        "gradient_abs_max": 1.280272126197815
+      },
+      "fusion": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 0.009222871623933315
+      },
+      "posterior": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 0.004794794600456953
+      },
+      "imagination": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 0.5076851844787598
+      },
+      "contact_head": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 0.22994667291641235
+      },
+      "event_head": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 0.2189386636018753
+      },
+      "reward_head": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 0.05879412591457367
+      },
+      "uncertainty_head": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 8.714860086911358e-06
+      },
+      "residual_head": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 0.6011930108070374
+      },
+      "orientation_head": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 20.67019271850586
+      },
+      "visibility_head": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 0.001743485452607274
+      },
+      "node_roi_project": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 0.31765303015708923
+      },
+      "edge_roi_project": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 0.14564691483974457
+      },
+      "node_prior": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 0.14049425721168518
+      },
+      "edge_prior": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 0.028613559901714325
+      },
+      "measurement_visibility_head": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 0.05620040372014046
+      },
+      "residual_load_adapter": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 14.661014556884766
+      }
+    },
+    "pending_effective_batch_samples": 0,
+    "checkpoint_sha256": "65d2b521c16b9af716de1dc014406687dbbe681b18ad8855a32d2b5f1dddca40",
+    "initial_this_phase": 10,
+    "stop_reason": "budget_complete",
+    "raw_sampler_draws_this_block": 716,
+    "control_qualified": false,
+    "orientation_qualified": false
+  },
+  "runs/A2/H1/status.json": {
+    "phase": "complete",
+    "pid": 554834,
+    "actual_optimizer_updates_this_block": 90,
+    "actual_motion_updates_this_block": 90,
+    "formal": false,
+    "complete": true,
+    "elapsed_s": 941.8205000758171,
+    "GPU_preflight": "GPU-c790eb1c-3ed2-2bac-9c2d-08c039287c00, 2330764, 2826 MiB\n",
+    "current": {
+      "attempt": 92,
+      "epoch": 2,
+      "episode_id": [
+        "202611040006",
+        "202611040006",
+        "202611040002"
+      ],
+      "sample_indices": [
+        286,
+        262,
+        81
+      ],
+      "frame_or_start": [
+        28,
+        4,
+        17
+      ],
+      "physical_microbatch": 4,
+      "phase_key": "H1",
+      "phase_updates": 99,
+      "effective_batch_pending": 0,
+      "geometry_weight": 1.0,
+      "phase_learning_rates": [
+        {
+          "role": "vision",
+          "lr": 1e-05
+        },
+        {
+          "role": "other",
+          "lr": 0.0001
+        }
+      ]
+    },
+    "phase_updates": {
+      "grounding": 0,
+      "H1": 100,
+      "H5": 10,
+      "H10": 10
+    },
+    "rejected_samples": 579,
+    "last_gradient_evidence": {
+      "vision": {
+        "tensors": 14,
+        "nonzero_gradient_tensors": 14,
+        "changed_tensors": 14,
+        "gradient_abs_max": 40.3544807434082
+      },
+      "graph": {
+        "tensors": 20,
+        "nonzero_gradient_tensors": 20,
+        "changed_tensors": 20,
+        "gradient_abs_max": 0.3353668749332428
+      },
+      "fusion": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 0.757074773311615
+      },
+      "posterior": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 0.858259379863739
+      },
+      "imagination": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 1.2814003229141235
+      },
+      "contact_head": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 0.5088376998901367
+      },
+      "event_head": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 1.4937455654144287
+      },
+      "reward_head": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 0.6113669872283936
+      },
+      "uncertainty_head": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 5.2102783892893356e-11
+      },
+      "residual_head": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 1.4245374202728271
+      },
+      "orientation_head": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 35.295509338378906
+      },
+      "visibility_head": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 0.004738204181194305
+      },
+      "node_roi_project": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 0.2491557002067566
+      },
+      "edge_roi_project": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 0.00551988510414958
+      },
+      "node_prior": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 0.03732290491461754
+      },
+      "edge_prior": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 0.00022833947150502354
+      },
+      "measurement_visibility_head": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 0.004833837039768696
+      },
+      "residual_load_adapter": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 14.17970085144043
+      }
+    },
+    "pending_effective_batch_samples": 0,
+    "checkpoint_sha256": "d127c7378fc667050f6adf2709983b05ada6a29d4304df5a285bcd85fe9bc755",
+    "initial_this_phase": 10,
+    "stop_reason": "budget_complete",
+    "raw_sampler_draws_this_block": 945,
+    "control_qualified": false,
+    "orientation_qualified": false
+  },
+  "runs/A2/H10/status.json": {
+    "phase": "complete",
+    "pid": 566524,
+    "actual_optimizer_updates_this_block": 9,
+    "actual_motion_updates_this_block": 9,
+    "formal": false,
+    "complete": true,
+    "elapsed_s": 722.5618163570762,
+    "GPU_preflight": "GPU-c790eb1c-3ed2-2bac-9c2d-08c039287c00, 2567382, 3048 MiB\n",
+    "current": {
+      "attempt": 120,
+      "epoch": 5,
+      "episode_id": [
+        "202611040012",
+        "202611040006",
+        "202611040002"
+      ],
+      "sample_indices": [
+        388,
+        222,
+        59
+      ],
+      "frame_or_start": [
+        1,
+        0,
+        4
+      ],
+      "physical_microbatch": 4,
+      "phase_key": "H10",
+      "phase_updates": 99,
+      "effective_batch_pending": 0,
+      "geometry_weight": 1.0,
+      "phase_learning_rates": [
+        {
+          "role": "vision",
+          "lr": 1e-05
+        },
+        {
+          "role": "other",
+          "lr": 0.0001
+        }
+      ]
+    },
+    "phase_updates": {
+      "grounding": 0,
+      "H1": 100,
+      "H5": 100,
+      "H10": 100
+    },
+    "rejected_samples": 311,
+    "last_gradient_evidence": {
+      "vision": {
+        "tensors": 14,
+        "nonzero_gradient_tensors": 14,
+        "changed_tensors": 14,
+        "gradient_abs_max": 346.2794189453125
+      },
+      "graph": {
+        "tensors": 20,
+        "nonzero_gradient_tensors": 20,
+        "changed_tensors": 20,
+        "gradient_abs_max": 0.4363158345222473
+      },
+      "fusion": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 0.5418518781661987
+      },
+      "posterior": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 0.8643402457237244
+      },
+      "imagination": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 1.1306012868881226
+      },
+      "contact_head": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 0.9037330150604248
+      },
+      "event_head": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 3.4935591220855713
+      },
+      "reward_head": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 0.7234851717948914
+      },
+      "uncertainty_head": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 7.450721354988754e-13
+      },
+      "residual_head": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 3.0060782432556152
+      },
+      "orientation_head": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 141.1236572265625
+      },
+      "visibility_head": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 0.0016685649752616882
+      },
+      "node_roi_project": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 1.9337828159332275
+      },
+      "edge_roi_project": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 0.002497879322618246
+      },
+      "node_prior": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 0.6887176036834717
+      },
+      "edge_prior": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 0.00020267559739295393
+      },
+      "measurement_visibility_head": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 0.001777227153070271
+      },
+      "residual_load_adapter": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 28.279678344726562
+      }
+    },
+    "pending_effective_batch_samples": 0,
+    "checkpoint_sha256": "482f1815172b135eda43622b68a55fc92b017b58928fb9dc7dedf352eb8b9031",
+    "initial_this_phase": 91,
+    "stop_reason": "budget_complete",
+    "raw_sampler_draws_this_block": 347,
+    "control_qualified": false,
+    "orientation_qualified": false
+  },
+  "runs/A2/H5/status.json": {
+    "phase": "complete",
+    "pid": 555788,
+    "actual_optimizer_updates_this_block": 90,
+    "actual_motion_updates_this_block": 90,
+    "formal": false,
+    "complete": true,
+    "elapsed_s": 3851.169007718563,
+    "GPU_preflight": "GPU-c790eb1c-3ed2-2bac-9c2d-08c039287c00, 2370180, 3142 MiB\n",
+    "current": {
+      "attempt": 104,
+      "epoch": 2,
+      "episode_id": [
+        "202611040020",
+        "202611040006",
+        "202611040020"
+      ],
+      "sample_indices": [
+        544,
+        242,
+        545
+      ],
+      "frame_or_start": [
+        3,
+        0,
+        4
+      ],
+      "physical_microbatch": 4,
+      "phase_key": "H5",
+      "phase_updates": 99,
+      "effective_batch_pending": 0,
+      "geometry_weight": 1.0,
+      "phase_learning_rates": [
+        {
+          "role": "vision",
+          "lr": 1e-05
+        },
+        {
+          "role": "other",
+          "lr": 0.0001
+        }
+      ]
+    },
+    "phase_updates": {
+      "grounding": 0,
+      "H1": 100,
+      "H5": 100,
+      "H10": 10
+    },
+    "rejected_samples": 699,
+    "last_gradient_evidence": {
+      "vision": {
+        "tensors": 14,
+        "nonzero_gradient_tensors": 14,
+        "changed_tensors": 14,
+        "gradient_abs_max": 111.25065612792969
+      },
+      "graph": {
+        "tensors": 20,
+        "nonzero_gradient_tensors": 20,
+        "changed_tensors": 20,
+        "gradient_abs_max": 0.39700931310653687
+      },
+      "fusion": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 0.5309625864028931
+      },
+      "posterior": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 0.7446597814559937
+      },
+      "imagination": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 0.9426209330558777
+      },
+      "contact_head": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 1.5148425102233887
+      },
+      "event_head": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 6.375731945037842
+      },
+      "reward_head": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 0.36504730582237244
+      },
+      "uncertainty_head": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 1.0698675018822046e-12
+      },
+      "residual_head": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 2.5341339111328125
+      },
+      "orientation_head": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 51.648895263671875
+      },
+      "visibility_head": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 0.0011266167275607586
+      },
+      "node_roi_project": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 0.39806294441223145
+      },
+      "edge_roi_project": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 0.004409282002598047
+      },
+      "node_prior": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 0.13293975591659546
+      },
+      "edge_prior": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 0.0002492564090061933
+      },
+      "measurement_visibility_head": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 0.006251485086977482
+      },
+      "residual_load_adapter": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 7.19624662399292
+      }
+    },
+    "pending_effective_batch_samples": 0,
+    "checkpoint_sha256": "6ba7f81443ceb7d82585ddd13ef28dcc142533b68d423c1fa77c69197dc55f0e",
+    "initial_this_phase": 10,
+    "stop_reason": "budget_complete",
+    "raw_sampler_draws_this_block": 1101,
+    "control_qualified": false,
+    "orientation_qualified": false
+  },
+  "runs/A1/H1/status.json": {
+    "phase": "complete",
+    "pid": 567284,
+    "actual_optimizer_updates_this_block": 10,
+    "actual_motion_updates_this_block": 10,
+    "formal": false,
+    "complete": true,
+    "elapsed_s": 145.99353712797165,
+    "GPU_preflight": "",
+    "current": {
+      "attempt": 10,
+      "epoch": 1,
+      "episode_id": [
+        "202611040006",
+        "202611040020",
+        "202611040010"
+      ],
+      "sample_indices": [
+        274,
+        578,
+        398
+      ],
+      "frame_or_start": [
+        16,
+        1,
+        12
+      ],
+      "physical_microbatch": 4,
+      "phase_key": "H1",
+      "phase_updates": 9,
+      "effective_batch_pending": 0,
+      "geometry_weight": 1.0,
+      "phase_learning_rates": [
+        {
+          "role": "vision",
+          "lr": 1e-05
+        },
+        {
+          "role": "other",
+          "lr": 0.0001
+        }
+      ]
+    },
+    "phase_updates": {
+      "grounding": 0,
+      "H1": 10,
+      "H5": 0,
+      "H10": 0
+    },
+    "rejected_samples": 44,
+    "last_gradient_evidence": {
+      "vision": {
+        "tensors": 14,
+        "nonzero_gradient_tensors": 14,
+        "changed_tensors": 14,
+        "gradient_abs_max": 183.00778198242188
+      },
+      "graph": {
+        "tensors": 36,
+        "nonzero_gradient_tensors": 36,
+        "changed_tensors": 36,
+        "gradient_abs_max": 403.9665832519531
+      },
+      "fusion": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 0.45738229155540466
+      },
+      "posterior": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 3,
+        "changed_tensors": 3,
+        "gradient_abs_max": 2.1669864654541016
+      },
+      "imagination": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 3,
+        "changed_tensors": 3,
+        "gradient_abs_max": 221.20570373535156
+      },
+      "contact_head": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 2.9976699352264404
+      },
+      "event_head": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 15.960088729858398
+      },
+      "reward_head": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 4.620388031005859
+      },
+      "uncertainty_head": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 0.08195017278194427
+      },
+      "residual_head": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 0.11076292395591736
+      },
+      "orientation_head": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 165.98683166503906
+      },
+      "visibility_head": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 0.11625701934099197
+      },
+      "node_roi_project": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 208.87274169921875
+      },
+      "edge_roi_project": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 55.8290901184082
+      },
+      "node_prior": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 34.24684143066406
+      },
+      "edge_prior": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 4.893272876739502
+      },
+      "measurement_visibility_head": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 1.0268634557724
+      },
+      "residual_load_adapter": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 0.5712047815322876
+      }
+    },
+    "pending_effective_batch_samples": 0,
+    "checkpoint_sha256": "6583998108cf520b315f642c8a191203607b5992fb5a3061398908d314c78ca5",
+    "initial_this_phase": 0,
+    "stop_reason": "budget_complete",
+    "raw_sampler_draws_this_block": 84,
+    "control_qualified": false,
+    "orientation_qualified": false
+  },
+  "runs/A1/H5/status.json": {
+    "phase": "backward",
+    "pid": 567436,
+    "actual_optimizer_updates_this_block": 1,
+    "actual_motion_updates_this_block": 1,
+    "formal": false,
+    "complete": false,
+    "elapsed_s": 78.23047305643559,
+    "GPU_preflight": "",
+    "current": {
+      "attempt": 3,
+      "epoch": 1,
+      "episode_id": [
+        "202611040016",
+        "202611040020",
+        "202611040020"
+      ],
+      "sample_indices": [
+        483,
+        541,
+        563
+      ],
+      "frame_or_start": [
+        2,
+        0,
+        22
+      ],
+      "physical_microbatch": 4,
+      "phase_key": "H5",
+      "phase_updates": 1,
+      "effective_batch_pending": 0,
+      "geometry_weight": 1.0,
+      "phase_learning_rates": [
+        {
+          "role": "vision",
+          "lr": 1e-05
+        },
+        {
+          "role": "other",
+          "lr": 0.0001
+        }
+      ]
+    },
+    "phase_updates": {
+      "grounding": 0,
+      "H1": 10,
+      "H5": 1,
+      "H10": 0
+    },
+    "rejected_samples": 4,
+    "last_gradient_evidence": {
+      "vision": {
+        "tensors": 14,
+        "nonzero_gradient_tensors": 14,
+        "changed_tensors": 14,
+        "gradient_abs_max": 227.44384765625
+      },
+      "graph": {
+        "tensors": 36,
+        "nonzero_gradient_tensors": 36,
+        "changed_tensors": 36,
+        "gradient_abs_max": 553.8546142578125
+      },
+      "fusion": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 2.613436222076416
+      },
+      "posterior": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 3,
+        "changed_tensors": 3,
+        "gradient_abs_max": 0.9592910408973694
+      },
+      "imagination": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 3,
+        "changed_tensors": 3,
+        "gradient_abs_max": 324.6719055175781
+      },
+      "contact_head": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 22.17684555053711
+      },
+      "event_head": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 76.71607971191406
+      },
+      "reward_head": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 3.0852928161621094
+      },
+      "uncertainty_head": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 0.07303847372531891
+      },
+      "residual_head": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 0.325405091047287
+      },
+      "orientation_head": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 1243.1873779296875
+      },
+      "visibility_head": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 0.15977473556995392
+      },
+      "node_roi_project": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 344.34326171875
+      },
+      "edge_roi_project": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 43.37238693237305
+      },
+      "node_prior": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 97.00918579101562
+      },
+      "edge_prior": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 6.165826320648193
+      },
+      "measurement_visibility_head": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 0.986320972442627
+      },
+      "residual_load_adapter": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 1.931135654449463
+      }
+    }
+  },
+  "runs/A3/H1/status.json": {
+    "phase": "failed",
+    "pid": 566986,
+    "actual_optimizer_updates_this_block": 6,
+    "actual_motion_updates_this_block": 6,
+    "formal": false,
+    "complete": false,
+    "elapsed_s": 100.39692492038012,
+    "GPU_preflight": "GPU-bd40624f-4248-fb1b-e9b1-000ca511251b, 2842479, 2514 MiB\n",
+    "current": {
+      "attempt": 7,
+      "epoch": 1,
+      "episode_id": [
+        "202611040001",
+        "202611040001",
+        "202611040002"
+      ],
+      "sample_indices": [
+        136,
+        151,
+        88
+      ],
+      "frame_or_start": [
+        7,
+        22,
+        24
+      ],
+      "physical_microbatch": 4,
+      "phase_key": "H1",
+      "phase_updates": 6,
+      "effective_batch_pending": 0,
+      "geometry_weight": 1.0,
+      "phase_learning_rates": [
+        {
+          "role": "vision",
+          "lr": 1e-05
+        },
+        {
+          "role": "other",
+          "lr": 0.0001
+        }
+      ]
+    },
+    "phase_updates": {
+      "grounding": 0,
+      "H1": 6,
+      "H5": 0,
+      "H10": 0
+    },
+    "rejected_samples": 29,
+    "last_gradient_evidence": {
+      "vision": {
+        "tensors": 14,
+        "nonzero_gradient_tensors": 14,
+        "changed_tensors": 14,
+        "gradient_abs_max": 18.978797912597656
+      },
+      "graph": {
+        "tensors": 36,
+        "nonzero_gradient_tensors": 36,
+        "changed_tensors": 36,
+        "gradient_abs_max": 5.09771728515625
+      },
+      "fusion": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 0.39829641580581665
+      },
+      "posterior": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 0.5489889979362488
+      },
+      "imagination": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 3.0084102153778076
+      },
+      "contact_head": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 6.057976245880127
+      },
+      "event_head": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 23.7011661529541
+      },
+      "reward_head": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 11.396344184875488
+      },
+      "uncertainty_head": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 6.296268838923424e-05
+      },
+      "orientation_head": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 30.488834381103516
+      },
+      "visibility_head": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 0.004973321221768856
+      },
+      "node_roi_project": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 3.2576491832733154
+      },
+      "edge_roi_project": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 0.9416130185127258
+      },
+      "node_prior": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 0.5012925863265991
+      },
+      "edge_prior": {
+        "tensors": 4,
+        "nonzero_gradient_tensors": 4,
+        "changed_tensors": 4,
+        "gradient_abs_max": 0.08420166373252869
+      },
+      "measurement_visibility_head": {
+        "tensors": 2,
+        "nonzero_gradient_tensors": 2,
+        "changed_tensors": 2,
+        "gradient_abs_max": 0.858417272567749
+      }
+    },
+    "error": "RuntimeError('Nonfinite gradient:vision.features.0.weight')",
+    "traceback": "Traceback (most recent call last):\n  File \"/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/entry/train_full_joint.py\", line 302, in main\n    if param.grad is not None and not bool(torch.isfinite(param.grad).all()):raise RuntimeError('Nonfinite gradient:'+n)\n                                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Nonfinite gradient:vision.features.0.weight\n"
+  },
+  "gpu": "0, 0 %, 1 MiB\n1, 100 %, 1925 MiB",
+  "processes": "/bin/sh: 1: rg: not found"
+}

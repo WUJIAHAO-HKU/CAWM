@@ -1,0 +1,78 @@
+{
+  "epoch": 1793652079.5116115,
+  "phase": "complete_model_reference_prediction",
+  "pid": 590274,
+  "live_cmdline": "/opt/qawm-contact/envs/train/bin/python -u /opt/qawm-contact/round11/fused-tiny-QP-qualification-v81/qualify_fused_tiny_qp_v79.py ",
+  "frame": 75,
+  "batch": 16,
+  "horizon": 5,
+  "compile_options": {
+    "calls": 98,
+    "enable_fp_fusion": false
+  },
+  "rows": [
+    {
+      "frame": 0,
+      "batch": 1,
+      "horizon": 1,
+      "tensors": 111,
+      "all_forward_tensors_bitwise_equal": true,
+      "changed_float_tensors": [],
+      "numerical_comparison_passed": true,
+      "failed": [],
+      "baseline_engineering_s": 4.685079030692577,
+      "fused_engineering_s": 10.926011838018894
+    },
+    {
+      "frame": 0,
+      "batch": 16,
+      "horizon": 5,
+      "tensors": 351,
+      "all_forward_tensors_bitwise_equal": true,
+      "changed_float_tensors": [],
+      "numerical_comparison_passed": true,
+      "failed": [],
+      "baseline_engineering_s": 13.809199087321758,
+      "fused_engineering_s": 8.54292494058609
+    },
+    {
+      "frame": 45,
+      "batch": 1,
+      "horizon": 1,
+      "tensors": 111,
+      "all_forward_tensors_bitwise_equal": true,
+      "changed_float_tensors": [],
+      "numerical_comparison_passed": true,
+      "failed": [],
+      "baseline_engineering_s": 2.6477596312761307,
+      "fused_engineering_s": 1.5521671324968338
+    },
+    {
+      "frame": 45,
+      "batch": 16,
+      "horizon": 5,
+      "tensors": 351,
+      "all_forward_tensors_bitwise_equal": true,
+      "changed_float_tensors": [],
+      "numerical_comparison_passed": true,
+      "failed": [],
+      "baseline_engineering_s": 73.49606455117464,
+      "fused_engineering_s": 44.039320796728134
+    },
+    {
+      "frame": 75,
+      "batch": 1,
+      "horizon": 1,
+      "tensors": 111,
+      "all_forward_tensors_bitwise_equal": true,
+      "changed_float_tensors": [],
+      "numerical_comparison_passed": true,
+      "failed": [],
+      "baseline_engineering_s": 2.6236818954348564,
+      "fused_engineering_s": 1.5326780825853348
+    }
+  ],
+  "steady": null,
+  "error": null,
+  "traceback": null
+}

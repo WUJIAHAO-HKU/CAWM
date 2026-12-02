@@ -1,0 +1,62 @@
+{
+  "01_contact_graph.mp4": {
+    "sha256": "532d922d7ac89d4d87a844a89412010b2c3fb8897e1f08276b0a7219df2a170b",
+    "decoded": 2331,
+    "seconds": 77.7
+  },
+  "02_candidate_futures.mp4": {
+    "sha256": "c0c3c20092426929492efccfcc841fe7dc8bd115bdb1fcc5ac7b8520a9c16cce",
+    "decoded": 2331,
+    "seconds": 77.7
+  },
+  "03_QAT_precision_atlas.mp4": {
+    "sha256": "66cc005e562acac6c46d59a3c0db8b3d0a0cd7fe487a1b00715582d66e181f21",
+    "decoded": 2331,
+    "seconds": 77.7
+  },
+  "native-r1/full_dual_rgb.mp4": {
+    "sha256": "98efe660749cb85bd67f85bfb5f34363ff7381c54a0f6a20b918117cb0cf65e5",
+    "decoded": 2331,
+    "seconds": 38.85
+  },
+  "support": {
+    "all": {
+      "n": 388,
+      "known": 388,
+      "TP": 299,
+      "FN": 8,
+      "FP": 4,
+      "TN": 77
+    },
+    "initial": {
+      "n": 89,
+      "known": 89,
+      "TP": 89,
+      "FN": 0,
+      "FP": 0,
+      "TN": 0
+    },
+    "clear_lift": {
+      "n": 76,
+      "known": 76,
+      "TP": 0,
+      "FN": 0,
+      "FP": 0,
+      "TN": 76
+    },
+    "last": {
+      "n": 10,
+      "known": 10,
+      "TP": 10,
+      "FN": 0,
+      "FP": 0,
+      "TN": 0
+    },
+    "fit_accepted": 356
+  },
+  "anchors": {
+    "local": 69,
+    "M0": 6,
+    "QAT": 80
+  }
+}

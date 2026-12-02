@@ -1,0 +1,127 @@
+{
+  "native": {
+    "epoch": 1793681233.9037397,
+    "start": {
+      "epoch": 1793677707.407362,
+      "publisher_pid": 20217,
+      "native_owner_pid": 20222,
+      "quant_followup_pid": 20218,
+      "active_family": {
+        "schema": "qawm-active-immutable-evaluation-family-control-v93",
+        "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/public-stop-recorded-v128",
+        "package": {
+          "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-public-stop-recorded-v128",
+          "sha256": "66273566b23fe6e61511e224c026a1902f132d0cc3135fdeef7b6cc2d38a35ab"
+        },
+        "static_constraint": {
+          "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/public-stop-v126/CONSTRAINT_CONTRACT.json",
+          "sha256": "8b40625f447136f0c95bf1611a700d48a47475ace138adb32a1d69f52baa1327"
+        },
+        "development_job": "M0-public-stop-recorded-v128-development-H10",
+        "formal_job_names": {
+          "M0": "M0-public-stop-xy10-v128-H10",
+          "A1": "A1-public-stop-xy10-v128-H10",
+          "A2": "A2-public-stop-xy10-v128-H10",
+          "A3": "A3-public-stop-xy10-v128-H10"
+        },
+        "endpoint_metric_contract": {
+          "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/public-stop-recorded-v128/EVALUATION_ENDPOINT_CONTRACT.json",
+          "sha256": "2f5a09f980147638ae0d451aedefcb7063d9398f3c7a1129596701e29f498166"
+        },
+        "public_completion_contract": {
+          "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/public-stop-recorded-v128/PUBLIC_COMPLETION_CONTRACT.json",
+          "sha256": "d1f734d1d1a5a23d48e8b8616b3e7330ba3bc6449c8f5b326b4943c25d0a9247"
+        },
+        "primary_xy_tolerance_m": 1e-05,
+        "secondary_xy_tolerance_m": 5e-06,
+        "epoch": 1793677707.3992722
+      },
+      "development_video_enabled": true,
+      "formal_video_capture_disabled_for_latency": true,
+      "actual_success_still_pending": true,
+      "old_two_zero_control_bootstrap_failures_preserved": true,
+      "A100_training_untouched": true
+    },
+    "error": null,
+    "activation_log": "d_public_stop_v128.py\", line 61, in main\n    base=rebind(read(OLD/'BASE_PLAN.json'));base.update(package=package,development_source=package)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/public-stop-recorded-v128/activate_recorded_public_stop_v128.py\", line 27, in rebind\n    return {k:rebind(v) for k,v in value.items()}\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/public-stop-recorded-v128/activate_recorded_public_stop_v128.py\", line 27, in <dictcomp>\n    return {k:rebind(v) for k,v in value.items()}\n              ^^^^^^^^^\n  File \"/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/public-stop-recorded-v128/activate_recorded_public_stop_v128.py\", line 24, in rebind\n    path=Path(value['path']);new=Path(str(path).replace(str(OLD),str(F)).replace(str(S/'package-public-stop-v126'),str(P)))\n         ^^^^^^^^^^^^^^^^^^^\n  File \"/opt/data/private/qawm_assembly/envs/glibc235/python/lib/python3.11/pathlib.py\", line 871, in __new__\n    self = cls._from_parts(args)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/data/private/qawm_assembly/envs/glibc235/python/lib/python3.11/pathlib.py\", line 509, in _from_parts\n    drv, root, parts = self._parse_args(args)\n                       ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/data/private/qawm_assembly/envs/glibc235/python/lib/python3.11/pathlib.py\", line 493, in _parse_args\n    a = os.fspath(a)\n        ^^^^^^^^^^^^\nTypeError: expected str, bytes or os.PathLike object, not NoneType\n{\"epoch\": 1793677707.407362, \"publisher_pid\": 20217, \"native_owner_pid\": 20222, \"quant_followup_pid\": 20218, \"active_family\": {\"schema\": \"qawm-active-immutable-evaluation-family-control-v93\", \"path\": \"/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/public-stop-recorded-v128\", \"package\": {\"path\": \"/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-public-stop-recorded-v128\", \"sha256\": \"66273566b23fe6e61511e224c026a1902f132d0cc3135fdeef7b6cc2d38a35ab\"}, \"static_constraint\": {\"path\": \"/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/public-stop-v126/CONSTRAINT_CONTRACT.json\", \"sha256\": \"8b40625f447136f0c95bf1611a700d48a47475ace138adb32a1d69f52baa1327\"}, \"development_job\": \"M0-public-stop-recorded-v128-development-H10\", \"formal_job_names\": {\"M0\": \"M0-public-stop-xy10-v128-H10\", \"A1\": \"A1-public-stop-xy10-v128-H10\", \"A2\": \"A2-public-stop-xy10-v128-H10\", \"A3\": \"A3-public-stop-xy10-v128-H10\"}, \"endpoint_metric_contract\": {\"path\": \"/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/public-stop-recorded-v128/EVALUATION_ENDPOINT_CONTRACT.json\", \"sha256\": \"2f5a09f980147638ae0d451aedefcb7063d9398f3c7a1129596701e29f498166\"}, \"public_completion_contract\": {\"path\": \"/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/public-stop-recorded-v128/PUBLIC_COMPLETION_CONTRACT.json\", \"sha256\": \"d1f734d1d1a5a23d48e8b8616b3e7330ba3bc6449c8f5b326b4943c25d0a9247\"}, \"primary_xy_tolerance_m\": 1e-05, \"secondary_xy_tolerance_m\": 5e-06, \"epoch\": 1793677707.3992722}, \"development_video_enabled\": true, \"formal_video_capture_disabled_for_latency\": true, \"actual_success_still_pending\": true, \"old_two_zero_control_bootstrap_failures_preserved\": true, \"A100_training_untouched\": true}\n",
+    "publisher": {
+      "schema": "qawm-public-completion-xy10um-publisher-v126",
+      "pid": 20217,
+      "epoch": 1793681219.3650205,
+      "primary_xy_tolerance_m": 1e-05,
+      "secondary_xy_tolerance_m": 5e-06,
+      "development_complete": 0,
+      "development_required": 2,
+      "published": [],
+      "formal_SR": null,
+      "phase": "waiting_prespecified_full_development_trials"
+    },
+    "evaluation": {
+      "pid": 20222,
+      "phase": "learned_model_closed_loop_running",
+      "job": "M0-public-stop-recorded-v128-development-H10",
+      "seed": 2026112101,
+      "worker_pid": 20263,
+      "current": {
+        "scope": "fixed10_paired_development",
+        "phase": "full_learned_policy_running",
+        "PID": 20263,
+        "SDK_started": true,
+        "executed_controls": 62,
+        "formal_SR": null,
+        "formal_qualification": false,
+        "optimizer_updates": 0,
+        "plan_sha256": "d8eccebe4d5295973e62327e3c0171e502a20f77e241b404855a7b0939fd76d1",
+        "episode_seed": 2026112101,
+        "updated_epoch": 1793681181.184175,
+        "SDK_start_requested": true,
+        "started_policy_call": 62,
+        "policy_call_started_epoch": 1793681181.1841714,
+        "started_control": 62
+      }
+    },
+    "worker_log": "ni.isaac.dynamic_control is deprecated as of Isaac Sim 4.5. No action is needed from end-users.\n2026-11-03T03:48:44Z [8,775ms] [Warning] [pxr.Semantics] pxr.Semantics is deprecated - please use Semantics instead\n2026-11-03T03:48:44Z [9,236ms] [Warning] [omni.graph.core.plugin] Found duplicate of category 'Replicator' - was 'Annotators', adding 'Fabric Reader'\n2026-11-03T03:48:44Z [9,236ms] [Warning] [omni.graph.core.plugin] Category 'Replicator' not accepted on node type 'omni.replicator.core.FabricReader' in extension 'omni.replicator.core'\n2026-11-03T03:48:44Z [9,238ms] [Warning] [omni.replicator.core.scripts.extension] No material configuration file, adding configuration to material settings directly.\n2026-11-03T03:49:40Z [65,182ms] [Warning] [omni.fabric.plugin] Warning: attribute viewportHandle not found for bucket id 7\n\n2026-11-03T03:50:37Z [121,921ms] [Warning] [isaaclab.actuators.actuator_pd] The <ImplicitActuatorCfg> object has a value for 'velocity_limit'. Previously, although this value was specified, it was not getting used by implicit actuators. Since this parameter affects the simulation behavior, we continue to not use it. This parameter will be removed in the future. To set the velocity limit, please use 'velocity_limit_sim' instead.\n2026-11-03T03:50:37Z [121,970ms] [Warning] [isaaclab.actuators.actuator_pd] The <ImplicitActuatorCfg> object has a value for 'velocity_limit'. Previously, although this value was specified, it was not getting used by implicit actuators. Since this parameter affects the simulation behavior, we continue to not use it. This parameter will be removed in the future. To set the velocity limit, please use 'velocity_limit_sim' instead.\n2026-11-03T03:50:42Z [127,627ms] [Warning] [rtx.postprocessing.plugin] DLSS increasing input dimensions: Render resolution of (297, 297) is below minimal input resolution of 300.\n2026-11-03T03:52:08Z [213,461ms] [Warning] [isaaclab.assets.rigid_object.rigid_object] The external wrench frame has been changed from False to True. This may lead to unexpected behavior.\n2026-11-03T03:52:08Z [213,462ms] [Warning] [isaaclab.assets.articulation.articulation] The external wrench frame has been changed from False to True. This may lead to unexpected behavior.\n2026-11-03T04:27:41Z [2,346,672ms] [Warning] [carb] Client gpu.foundation.plugin has acquired [gpu::unstable::IMemoryBudgetManagerFactory v0.1] 100 times. Consider accessing this interface with carb::getCachedInterface() (Performance warning)\n",
+    "trace_files": 62,
+    "RGB_frames": 63,
+    "monitor": "ed\": false, \"estimated_object_position_m\": [0.003918263970266414, 2.552516910831833e-06, 0.0003551424925532888], \"RGB_target_position_m\": [0.003987460213938551, -1.332498742030009e-07, 0.0003552771074231714], \"estimated_xy_error_m\": 6.924834641749457e-05, \"estimated_bottom_gap_m\": -2.7501738100693026e-06, \"conservative_tool_clearance_m\": 7.097281323626832e-06, \"peak_observed_public_lift_m\": 1.914387742410985e-05, \"consecutive_public_confirmations\": 0, \"RGB_fit\": {\"measured\": true, \"box_RMS_px\": 0.6091505555729912, \"triangulation\": {\"ray_angle_deg\": 54.31654616323421, \"ray_condition\": 4.79969285187376}}, \"monitor_ms\": 29.59086198825389}\n{\"control\": 62, \"valid\": true, \"eligible\": false, \"trigger\": false, \"input\": \"Same-frame dualRGB, optical calibration, declared support/CAD and robot telemetry only\", \"private_diagnostics_or_policy_prediction_used\": false, \"estimated_object_position_m\": [0.003917950847291507, 3.547649263894133e-06, 0.0003546544782721305], \"RGB_target_position_m\": [0.003987460213938551, -1.332498742030009e-07, 0.0003552771074231714], \"estimated_xy_error_m\": 6.960676023302653e-05, \"estimated_bottom_gap_m\": -2.7622248978732617e-06, \"conservative_tool_clearance_m\": 3.291939834854546e-06, \"peak_observed_public_lift_m\": 1.914387742410985e-05, \"consecutive_public_confirmations\": 0, \"RGB_fit\": {\"measured\": true, \"box_RMS_px\": 0.7353071390169655, \"triangulation\": {\"ray_angle_deg\": 54.62791795797774, \"ray_condition\": 4.749284377568825}}, \"monitor_ms\": 38.58901801868342}\n",
+    "GPU": "2555, 14062 MiB\n"
+  },
+  "a100_GPU": "667703, 69370 MiB\n647571, 3020 MiB\n",
+  "QAT": {
+    "phase": "full_task_or_candidate_backward",
+    "pid": 632371,
+    "actual_qat_optimizer_updates": {
+      "ordinary": 68,
+      "contact": 68
+    },
+    "profile_updates": {
+      "ordinary": {
+        "FP16": 68,
+        "W8A8": 68
+      },
+      "contact": {
+        "FP16": 68,
+        "W8A8": 68
+      }
+    },
+    "rank_support": {
+      "ordinary": {
+        "optimizer_updates_with_rank_pairs": 0,
+        "trained_pairs_seen": 0,
+        "optimizer_updates_with_nonzero_rank_gradient": 0
+      },
+      "contact": {
+        "optimizer_updates_with_rank_pairs": 68,
+        "trained_pairs_seen": 2667,
+        "optimizer_updates_with_nonzero_rank_gradient": 68
+      }
+    },
+    "current_component": {
+      "recipe": "contact",
+      "profile": "FP16",
+      "kind": "ranking",
+      "start": 1,
+      "end": 2
+    }
+  }
+}

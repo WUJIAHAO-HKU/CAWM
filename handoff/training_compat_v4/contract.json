@@ -1,0 +1,4278 @@
+{
+  "data_origin": "synthetic",
+  "version": 4,
+  "float_resume_keys": [
+    "attempts",
+    "cuda_rng",
+    "cursor",
+    "epoch",
+    "optimizer",
+    "order",
+    "pending",
+    "pending_gradients",
+    "pending_rows",
+    "phase_key",
+    "phase_updates",
+    "sampler_rng",
+    "torch_rng"
+  ],
+  "qat_resume_keys": [
+    "actual",
+    "attempts",
+    "candidate_rng",
+    "committed",
+    "cuda_rng",
+    "cursors",
+    "epochs",
+    "loss_scale",
+    "loss_scale_backoffs",
+    "mechanism_counts",
+    "orders",
+    "pending",
+    "profile_counts",
+    "rank_support",
+    "sampler_rng",
+    "torch_rng"
+  ],
+  "float_parameter_groups": [
+    "vision",
+    "other"
+  ],
+  "qat_parameter_groups": [
+    "other",
+    "vision"
+  ],
+  "native_sources": {
+    "/root/blockdata/qawm-paper-results/training-compat-v4-20261106/sources/train_task_qat_reference.py": "fe79fec9842010b869ed4cbb0d93f865b035b33f43b70154f184c026d90c5a4a",
+    "/root/blockdata/qawm-paper-results/training-compat-v4-20261106/sources/train_full_joint.py": "fc239065e1a40663591449052a5ec26ebef6b0804235265daad0d26400b44214",
+    "/root/blockdata/qawm-paper-results/training-compat-v4-20261106/sources/training_recipe.py": "fd9dab2ef867c8cc16400e98471ab710bd1b756191b5a4868c0342d37556b15b",
+    "/root/blockdata/qawm-paper-results/training-compat-v4-20261106/sources/export_training_curves_v198.py": "0a9ca6192c1c0010068c6be24c5fb7ccff72453a61d8b08c93eba8d007ecad0f"
+  },
+  "runtime_bindings": {
+    "model_source": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-transfer-v18/source",
+      "sha256": "7bd396b268362556aa4ee292730128de95715b1e2e9a8f60cf77ca8e1cc56021"
+    },
+    "runtime": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-transfer-v18/runtime",
+      "sha256": "794f46c9485326fcd61e96a3075dbafc6ddafd028435dbef9316431001393624"
+    },
+    "framework": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/runtime/source-v4-kernel5",
+      "sha256": "04d27c930862ed2ba3d47913a73226f874794951131502cc0868b658c087bb78"
+    },
+    "package": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-bounded-graph-v213",
+      "sha256": "e83709821974e70ad33a5d37f72bd5a0cf5b31e771f3d55d9f0d1a501c2eb183"
+    }
+  },
+  "abi": {
+    "float_model_state": {
+      "optimizer_steps": {
+        "shape": [],
+        "dtype": "torch.int64"
+      },
+      "perception_optimizer_steps": {
+        "shape": [],
+        "dtype": "torch.int64"
+      },
+      "world_optimizer_steps": {
+        "shape": [],
+        "dtype": "torch.int64"
+      },
+      "scene_qualified": {
+        "shape": [],
+        "dtype": "torch.bool"
+      },
+      "target_marker_qualified": {
+        "shape": [],
+        "dtype": "torch.bool"
+      },
+      "orientation_qualified": {
+        "shape": [],
+        "dtype": "torch.bool"
+      },
+      "vision.features.0.weight": {
+        "shape": [
+          32,
+          3,
+          5,
+          5
+        ],
+        "dtype": "torch.float32"
+      },
+      "vision.features.0.bias": {
+        "shape": [
+          32
+        ],
+        "dtype": "torch.float32"
+      },
+      "vision.features.2.weight": {
+        "shape": [
+          64,
+          32,
+          3,
+          3
+        ],
+        "dtype": "torch.float32"
+      },
+      "vision.features.2.bias": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "vision.features.4.weight": {
+        "shape": [
+          64,
+          64,
+          3,
+          3
+        ],
+        "dtype": "torch.float32"
+      },
+      "vision.features.4.bias": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "vision.project.weight": {
+        "shape": [
+          512,
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "vision.project.bias": {
+        "shape": [
+          512
+        ],
+        "dtype": "torch.float32"
+      },
+      "vision.keypoints.weight": {
+        "shape": [
+          2,
+          64,
+          5,
+          5
+        ],
+        "dtype": "torch.float32"
+      },
+      "vision.keypoints.bias": {
+        "shape": [
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      "vision.context.0.weight": {
+        "shape": [
+          64,
+          1,
+          5,
+          5
+        ],
+        "dtype": "torch.float32"
+      },
+      "vision.context.0.bias": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "vision.context.2.weight": {
+        "shape": [
+          64,
+          64,
+          1,
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "vision.context.2.bias": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.node_input.0.weight": {
+        "shape": [
+          64,
+          12
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.node_input.0.bias": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.node_input.2.weight": {
+        "shape": [
+          64,
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.node_input.2.bias": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_input.0.weight": {
+        "shape": [
+          32,
+          12
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_input.0.bias": {
+        "shape": [
+          32
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_input.2.weight": {
+        "shape": [
+          32,
+          32
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_input.2.bias": {
+        "shape": [
+          32
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.node_condition.weight": {
+        "shape": [
+          64,
+          192
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.node_condition.bias": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_condition.weight": {
+        "shape": [
+          32,
+          160
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_condition.bias": {
+        "shape": [
+          32
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_updates.0.0.weight": {
+        "shape": [
+          96,
+          332
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_updates.0.0.bias": {
+        "shape": [
+          96
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_updates.0.2.weight": {
+        "shape": [
+          32,
+          96
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_updates.0.2.bias": {
+        "shape": [
+          32
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_updates.1.0.weight": {
+        "shape": [
+          96,
+          332
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_updates.1.0.bias": {
+        "shape": [
+          96
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_updates.1.2.weight": {
+        "shape": [
+          32,
+          96
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_updates.1.2.bias": {
+        "shape": [
+          32
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.messages.0.0.weight": {
+        "shape": [
+          64,
+          160
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.messages.0.0.bias": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.messages.0.2.weight": {
+        "shape": [
+          64,
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.messages.0.2.bias": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.messages.1.0.weight": {
+        "shape": [
+          64,
+          160
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.messages.1.0.bias": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.messages.1.2.weight": {
+        "shape": [
+          64,
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.messages.1.2.bias": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.updates.0.weight_ih": {
+        "shape": [
+          192,
+          192
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.updates.0.weight_hh": {
+        "shape": [
+          192,
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.updates.0.bias_ih": {
+        "shape": [
+          192
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.updates.0.bias_hh": {
+        "shape": [
+          192
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.updates.1.weight_ih": {
+        "shape": [
+          192,
+          192
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.updates.1.weight_hh": {
+        "shape": [
+          192,
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.updates.1.bias_ih": {
+        "shape": [
+          192
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.updates.1.bias_hh": {
+        "shape": [
+          192
+        ],
+        "dtype": "torch.float32"
+      },
+      "fusion.0.weight": {
+        "shape": [
+          256,
+          1122
+        ],
+        "dtype": "torch.float32"
+      },
+      "fusion.0.bias": {
+        "shape": [
+          256
+        ],
+        "dtype": "torch.float32"
+      },
+      "fusion.2.weight": {
+        "shape": [
+          256,
+          256
+        ],
+        "dtype": "torch.float32"
+      },
+      "fusion.2.bias": {
+        "shape": [
+          256
+        ],
+        "dtype": "torch.float32"
+      },
+      "posterior.weight_ih": {
+        "shape": [
+          384,
+          261
+        ],
+        "dtype": "torch.float32"
+      },
+      "posterior.weight_hh": {
+        "shape": [
+          384,
+          128
+        ],
+        "dtype": "torch.float32"
+      },
+      "posterior.bias_ih": {
+        "shape": [
+          384
+        ],
+        "dtype": "torch.float32"
+      },
+      "posterior.bias_hh": {
+        "shape": [
+          384
+        ],
+        "dtype": "torch.float32"
+      },
+      "imagination.weight_ih": {
+        "shape": [
+          384,
+          197
+        ],
+        "dtype": "torch.float32"
+      },
+      "imagination.weight_hh": {
+        "shape": [
+          384,
+          128
+        ],
+        "dtype": "torch.float32"
+      },
+      "imagination.bias_ih": {
+        "shape": [
+          384
+        ],
+        "dtype": "torch.float32"
+      },
+      "imagination.bias_hh": {
+        "shape": [
+          384
+        ],
+        "dtype": "torch.float32"
+      },
+      "contact_head.weight": {
+        "shape": [
+          3,
+          192
+        ],
+        "dtype": "torch.float32"
+      },
+      "contact_head.bias": {
+        "shape": [
+          3
+        ],
+        "dtype": "torch.float32"
+      },
+      "event_head.0.weight": {
+        "shape": [
+          96,
+          288
+        ],
+        "dtype": "torch.float32"
+      },
+      "event_head.0.bias": {
+        "shape": [
+          96
+        ],
+        "dtype": "torch.float32"
+      },
+      "event_head.2.weight": {
+        "shape": [
+          3,
+          96
+        ],
+        "dtype": "torch.float32"
+      },
+      "event_head.2.bias": {
+        "shape": [
+          3
+        ],
+        "dtype": "torch.float32"
+      },
+      "reward_head.0.weight": {
+        "shape": [
+          64,
+          195
+        ],
+        "dtype": "torch.float32"
+      },
+      "reward_head.0.bias": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "reward_head.2.weight": {
+        "shape": [
+          1,
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "reward_head.2.bias": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "uncertainty_head.weight": {
+        "shape": [
+          3,
+          192
+        ],
+        "dtype": "torch.float32"
+      },
+      "uncertainty_head.bias": {
+        "shape": [
+          3
+        ],
+        "dtype": "torch.float32"
+      },
+      "residual_head.0.weight": {
+        "shape": [
+          64,
+          197
+        ],
+        "dtype": "torch.float32"
+      },
+      "residual_head.0.bias": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "residual_head.2.weight": {
+        "shape": [
+          9,
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "residual_head.2.bias": {
+        "shape": [
+          9
+        ],
+        "dtype": "torch.float32"
+      },
+      "orientation_head.0.weight": {
+        "shape": [
+          64,
+          384
+        ],
+        "dtype": "torch.float32"
+      },
+      "orientation_head.0.bias": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "orientation_head.2.weight": {
+        "shape": [
+          6,
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "orientation_head.2.bias": {
+        "shape": [
+          6
+        ],
+        "dtype": "torch.float32"
+      },
+      "visibility_head.weight": {
+        "shape": [
+          2,
+          512
+        ],
+        "dtype": "torch.float32"
+      },
+      "visibility_head.bias": {
+        "shape": [
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      "node_roi_project.weight": {
+        "shape": [
+          64,
+          66
+        ],
+        "dtype": "torch.float32"
+      },
+      "node_roi_project.bias": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "edge_roi_project.weight": {
+        "shape": [
+          32,
+          66
+        ],
+        "dtype": "torch.float32"
+      },
+      "edge_roi_project.bias": {
+        "shape": [
+          32
+        ],
+        "dtype": "torch.float32"
+      },
+      "node_prior.weight_ih": {
+        "shape": [
+          192,
+          145
+        ],
+        "dtype": "torch.float32"
+      },
+      "node_prior.weight_hh": {
+        "shape": [
+          192,
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "node_prior.bias_ih": {
+        "shape": [
+          192
+        ],
+        "dtype": "torch.float32"
+      },
+      "node_prior.bias_hh": {
+        "shape": [
+          192
+        ],
+        "dtype": "torch.float32"
+      },
+      "edge_prior.weight_ih": {
+        "shape": [
+          96,
+          145
+        ],
+        "dtype": "torch.float32"
+      },
+      "edge_prior.weight_hh": {
+        "shape": [
+          96,
+          32
+        ],
+        "dtype": "torch.float32"
+      },
+      "edge_prior.bias_ih": {
+        "shape": [
+          96
+        ],
+        "dtype": "torch.float32"
+      },
+      "edge_prior.bias_hh": {
+        "shape": [
+          96
+        ],
+        "dtype": "torch.float32"
+      },
+      "measurement_visibility_head.weight": {
+        "shape": [
+          2,
+          192
+        ],
+        "dtype": "torch.float32"
+      },
+      "measurement_visibility_head.bias": {
+        "shape": [
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      "residual_load_adapter.0.weight": {
+        "shape": [
+          64,
+          21
+        ],
+        "dtype": "torch.float32"
+      },
+      "residual_load_adapter.0.bias": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "residual_load_adapter.2.weight": {
+        "shape": [
+          9,
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "residual_load_adapter.2.bias": {
+        "shape": [
+          9
+        ],
+        "dtype": "torch.float32"
+      }
+    },
+    "qat_model_state": {
+      "optimizer_steps": {
+        "shape": [],
+        "dtype": "torch.int64"
+      },
+      "perception_optimizer_steps": {
+        "shape": [],
+        "dtype": "torch.int64"
+      },
+      "world_optimizer_steps": {
+        "shape": [],
+        "dtype": "torch.int64"
+      },
+      "scene_qualified": {
+        "shape": [],
+        "dtype": "torch.bool"
+      },
+      "target_marker_qualified": {
+        "shape": [],
+        "dtype": "torch.bool"
+      },
+      "orientation_qualified": {
+        "shape": [],
+        "dtype": "torch.bool"
+      },
+      "qat_optimizer_steps": {
+        "shape": [],
+        "dtype": "torch.int64"
+      },
+      "vision.features.0.weight": {
+        "shape": [
+          32,
+          3,
+          5,
+          5
+        ],
+        "dtype": "torch.float32"
+      },
+      "vision.features.0.bias": {
+        "shape": [
+          32
+        ],
+        "dtype": "torch.float32"
+      },
+      "vision.features.2.weight": {
+        "shape": [
+          64,
+          32,
+          3,
+          3
+        ],
+        "dtype": "torch.float32"
+      },
+      "vision.features.2.bias": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "vision.features.4.weight": {
+        "shape": [
+          64,
+          64,
+          3,
+          3
+        ],
+        "dtype": "torch.float32"
+      },
+      "vision.features.4.bias": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "vision.project.weight": {
+        "shape": [
+          512,
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "vision.project.bias": {
+        "shape": [
+          512
+        ],
+        "dtype": "torch.float32"
+      },
+      "vision.keypoints.weight": {
+        "shape": [
+          2,
+          64,
+          5,
+          5
+        ],
+        "dtype": "torch.float32"
+      },
+      "vision.keypoints.bias": {
+        "shape": [
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      "vision.context.0.weight": {
+        "shape": [
+          64,
+          1,
+          5,
+          5
+        ],
+        "dtype": "torch.float32"
+      },
+      "vision.context.0.bias": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "vision.context.2.weight": {
+        "shape": [
+          64,
+          64,
+          1,
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "vision.context.2.bias": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.node_input.0.weight": {
+        "shape": [
+          64,
+          12
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.node_input.0.bias": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.node_input.0.weight_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.node_input.0.weight_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.node_input.0.weight_fake_quant.scale": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.node_input.0.weight_fake_quant.zero_point": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.int32"
+      },
+      "graph.node_input.0.weight_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.node_input.0.weight_fake_quant.activation_post_process.min_val": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.node_input.0.weight_fake_quant.activation_post_process.max_val": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.node_input.0.activation_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.node_input.0.activation_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.node_input.0.activation_fake_quant.scale": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.node_input.0.activation_fake_quant.zero_point": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.int32"
+      },
+      "graph.node_input.0.activation_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.node_input.0.activation_fake_quant.activation_post_process.min_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "graph.node_input.0.activation_fake_quant.activation_post_process.max_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "graph.node_input.2.weight": {
+        "shape": [
+          64,
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.node_input.2.bias": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.node_input.2.weight_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.node_input.2.weight_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.node_input.2.weight_fake_quant.scale": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.node_input.2.weight_fake_quant.zero_point": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.int32"
+      },
+      "graph.node_input.2.weight_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.node_input.2.weight_fake_quant.activation_post_process.min_val": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.node_input.2.weight_fake_quant.activation_post_process.max_val": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.node_input.2.activation_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.node_input.2.activation_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.node_input.2.activation_fake_quant.scale": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.node_input.2.activation_fake_quant.zero_point": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.int32"
+      },
+      "graph.node_input.2.activation_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.node_input.2.activation_fake_quant.activation_post_process.min_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "graph.node_input.2.activation_fake_quant.activation_post_process.max_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_input.0.weight": {
+        "shape": [
+          32,
+          12
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_input.0.bias": {
+        "shape": [
+          32
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_input.0.weight_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.edge_input.0.weight_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.edge_input.0.weight_fake_quant.scale": {
+        "shape": [
+          32
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_input.0.weight_fake_quant.zero_point": {
+        "shape": [
+          32
+        ],
+        "dtype": "torch.int32"
+      },
+      "graph.edge_input.0.weight_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_input.0.weight_fake_quant.activation_post_process.min_val": {
+        "shape": [
+          32
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_input.0.weight_fake_quant.activation_post_process.max_val": {
+        "shape": [
+          32
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_input.0.activation_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.edge_input.0.activation_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.edge_input.0.activation_fake_quant.scale": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_input.0.activation_fake_quant.zero_point": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.int32"
+      },
+      "graph.edge_input.0.activation_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_input.0.activation_fake_quant.activation_post_process.min_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_input.0.activation_fake_quant.activation_post_process.max_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_input.2.weight": {
+        "shape": [
+          32,
+          32
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_input.2.bias": {
+        "shape": [
+          32
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_input.2.weight_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.edge_input.2.weight_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.edge_input.2.weight_fake_quant.scale": {
+        "shape": [
+          32
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_input.2.weight_fake_quant.zero_point": {
+        "shape": [
+          32
+        ],
+        "dtype": "torch.int32"
+      },
+      "graph.edge_input.2.weight_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_input.2.weight_fake_quant.activation_post_process.min_val": {
+        "shape": [
+          32
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_input.2.weight_fake_quant.activation_post_process.max_val": {
+        "shape": [
+          32
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_input.2.activation_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.edge_input.2.activation_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.edge_input.2.activation_fake_quant.scale": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_input.2.activation_fake_quant.zero_point": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.int32"
+      },
+      "graph.edge_input.2.activation_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_input.2.activation_fake_quant.activation_post_process.min_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_input.2.activation_fake_quant.activation_post_process.max_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "graph.node_condition.weight": {
+        "shape": [
+          64,
+          192
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.node_condition.bias": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.node_condition.weight_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.node_condition.weight_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.node_condition.weight_fake_quant.scale": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.node_condition.weight_fake_quant.zero_point": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.int32"
+      },
+      "graph.node_condition.weight_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.node_condition.weight_fake_quant.activation_post_process.min_val": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.node_condition.weight_fake_quant.activation_post_process.max_val": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.node_condition.activation_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.node_condition.activation_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.node_condition.activation_fake_quant.scale": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.node_condition.activation_fake_quant.zero_point": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.int32"
+      },
+      "graph.node_condition.activation_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.node_condition.activation_fake_quant.activation_post_process.min_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "graph.node_condition.activation_fake_quant.activation_post_process.max_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_condition.weight": {
+        "shape": [
+          32,
+          160
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_condition.bias": {
+        "shape": [
+          32
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_condition.weight_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.edge_condition.weight_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.edge_condition.weight_fake_quant.scale": {
+        "shape": [
+          32
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_condition.weight_fake_quant.zero_point": {
+        "shape": [
+          32
+        ],
+        "dtype": "torch.int32"
+      },
+      "graph.edge_condition.weight_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_condition.weight_fake_quant.activation_post_process.min_val": {
+        "shape": [
+          32
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_condition.weight_fake_quant.activation_post_process.max_val": {
+        "shape": [
+          32
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_condition.activation_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.edge_condition.activation_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.edge_condition.activation_fake_quant.scale": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_condition.activation_fake_quant.zero_point": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.int32"
+      },
+      "graph.edge_condition.activation_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_condition.activation_fake_quant.activation_post_process.min_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_condition.activation_fake_quant.activation_post_process.max_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_updates.0.0.weight": {
+        "shape": [
+          96,
+          332
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_updates.0.0.bias": {
+        "shape": [
+          96
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_updates.0.0.weight_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.edge_updates.0.0.weight_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.edge_updates.0.0.weight_fake_quant.scale": {
+        "shape": [
+          96
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_updates.0.0.weight_fake_quant.zero_point": {
+        "shape": [
+          96
+        ],
+        "dtype": "torch.int32"
+      },
+      "graph.edge_updates.0.0.weight_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_updates.0.0.weight_fake_quant.activation_post_process.min_val": {
+        "shape": [
+          96
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_updates.0.0.weight_fake_quant.activation_post_process.max_val": {
+        "shape": [
+          96
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_updates.0.0.activation_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.edge_updates.0.0.activation_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.edge_updates.0.0.activation_fake_quant.scale": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_updates.0.0.activation_fake_quant.zero_point": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.int32"
+      },
+      "graph.edge_updates.0.0.activation_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_updates.0.0.activation_fake_quant.activation_post_process.min_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_updates.0.0.activation_fake_quant.activation_post_process.max_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_updates.0.2.weight": {
+        "shape": [
+          32,
+          96
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_updates.0.2.bias": {
+        "shape": [
+          32
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_updates.0.2.weight_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.edge_updates.0.2.weight_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.edge_updates.0.2.weight_fake_quant.scale": {
+        "shape": [
+          32
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_updates.0.2.weight_fake_quant.zero_point": {
+        "shape": [
+          32
+        ],
+        "dtype": "torch.int32"
+      },
+      "graph.edge_updates.0.2.weight_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_updates.0.2.weight_fake_quant.activation_post_process.min_val": {
+        "shape": [
+          32
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_updates.0.2.weight_fake_quant.activation_post_process.max_val": {
+        "shape": [
+          32
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_updates.0.2.activation_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.edge_updates.0.2.activation_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.edge_updates.0.2.activation_fake_quant.scale": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_updates.0.2.activation_fake_quant.zero_point": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.int32"
+      },
+      "graph.edge_updates.0.2.activation_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_updates.0.2.activation_fake_quant.activation_post_process.min_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_updates.0.2.activation_fake_quant.activation_post_process.max_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_updates.1.0.weight": {
+        "shape": [
+          96,
+          332
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_updates.1.0.bias": {
+        "shape": [
+          96
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_updates.1.0.weight_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.edge_updates.1.0.weight_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.edge_updates.1.0.weight_fake_quant.scale": {
+        "shape": [
+          96
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_updates.1.0.weight_fake_quant.zero_point": {
+        "shape": [
+          96
+        ],
+        "dtype": "torch.int32"
+      },
+      "graph.edge_updates.1.0.weight_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_updates.1.0.weight_fake_quant.activation_post_process.min_val": {
+        "shape": [
+          96
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_updates.1.0.weight_fake_quant.activation_post_process.max_val": {
+        "shape": [
+          96
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_updates.1.0.activation_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.edge_updates.1.0.activation_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.edge_updates.1.0.activation_fake_quant.scale": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_updates.1.0.activation_fake_quant.zero_point": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.int32"
+      },
+      "graph.edge_updates.1.0.activation_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_updates.1.0.activation_fake_quant.activation_post_process.min_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_updates.1.0.activation_fake_quant.activation_post_process.max_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_updates.1.2.weight": {
+        "shape": [
+          32,
+          96
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_updates.1.2.bias": {
+        "shape": [
+          32
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_updates.1.2.weight_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.edge_updates.1.2.weight_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.edge_updates.1.2.weight_fake_quant.scale": {
+        "shape": [
+          32
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_updates.1.2.weight_fake_quant.zero_point": {
+        "shape": [
+          32
+        ],
+        "dtype": "torch.int32"
+      },
+      "graph.edge_updates.1.2.weight_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_updates.1.2.weight_fake_quant.activation_post_process.min_val": {
+        "shape": [
+          32
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_updates.1.2.weight_fake_quant.activation_post_process.max_val": {
+        "shape": [
+          32
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_updates.1.2.activation_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.edge_updates.1.2.activation_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.edge_updates.1.2.activation_fake_quant.scale": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_updates.1.2.activation_fake_quant.zero_point": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.int32"
+      },
+      "graph.edge_updates.1.2.activation_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_updates.1.2.activation_fake_quant.activation_post_process.min_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "graph.edge_updates.1.2.activation_fake_quant.activation_post_process.max_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "graph.messages.0.0.weight": {
+        "shape": [
+          64,
+          160
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.messages.0.0.bias": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.messages.0.0.weight_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.messages.0.0.weight_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.messages.0.0.weight_fake_quant.scale": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.messages.0.0.weight_fake_quant.zero_point": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.int32"
+      },
+      "graph.messages.0.0.weight_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.messages.0.0.weight_fake_quant.activation_post_process.min_val": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.messages.0.0.weight_fake_quant.activation_post_process.max_val": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.messages.0.0.activation_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.messages.0.0.activation_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.messages.0.0.activation_fake_quant.scale": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.messages.0.0.activation_fake_quant.zero_point": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.int32"
+      },
+      "graph.messages.0.0.activation_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.messages.0.0.activation_fake_quant.activation_post_process.min_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "graph.messages.0.0.activation_fake_quant.activation_post_process.max_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "graph.messages.0.2.weight": {
+        "shape": [
+          64,
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.messages.0.2.bias": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.messages.0.2.weight_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.messages.0.2.weight_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.messages.0.2.weight_fake_quant.scale": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.messages.0.2.weight_fake_quant.zero_point": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.int32"
+      },
+      "graph.messages.0.2.weight_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.messages.0.2.weight_fake_quant.activation_post_process.min_val": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.messages.0.2.weight_fake_quant.activation_post_process.max_val": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.messages.0.2.activation_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.messages.0.2.activation_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.messages.0.2.activation_fake_quant.scale": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.messages.0.2.activation_fake_quant.zero_point": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.int32"
+      },
+      "graph.messages.0.2.activation_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.messages.0.2.activation_fake_quant.activation_post_process.min_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "graph.messages.0.2.activation_fake_quant.activation_post_process.max_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "graph.messages.1.0.weight": {
+        "shape": [
+          64,
+          160
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.messages.1.0.bias": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.messages.1.0.weight_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.messages.1.0.weight_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.messages.1.0.weight_fake_quant.scale": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.messages.1.0.weight_fake_quant.zero_point": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.int32"
+      },
+      "graph.messages.1.0.weight_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.messages.1.0.weight_fake_quant.activation_post_process.min_val": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.messages.1.0.weight_fake_quant.activation_post_process.max_val": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.messages.1.0.activation_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.messages.1.0.activation_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.messages.1.0.activation_fake_quant.scale": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.messages.1.0.activation_fake_quant.zero_point": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.int32"
+      },
+      "graph.messages.1.0.activation_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.messages.1.0.activation_fake_quant.activation_post_process.min_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "graph.messages.1.0.activation_fake_quant.activation_post_process.max_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "graph.messages.1.2.weight": {
+        "shape": [
+          64,
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.messages.1.2.bias": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.messages.1.2.weight_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.messages.1.2.weight_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.messages.1.2.weight_fake_quant.scale": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.messages.1.2.weight_fake_quant.zero_point": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.int32"
+      },
+      "graph.messages.1.2.weight_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.messages.1.2.weight_fake_quant.activation_post_process.min_val": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.messages.1.2.weight_fake_quant.activation_post_process.max_val": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.messages.1.2.activation_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.messages.1.2.activation_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.messages.1.2.activation_fake_quant.scale": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.messages.1.2.activation_fake_quant.zero_point": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.int32"
+      },
+      "graph.messages.1.2.activation_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.messages.1.2.activation_fake_quant.activation_post_process.min_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "graph.messages.1.2.activation_fake_quant.activation_post_process.max_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "graph.updates.0.input_linear.weight": {
+        "shape": [
+          192,
+          192
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.updates.0.input_linear.bias": {
+        "shape": [
+          192
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.updates.0.input_linear.weight_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.updates.0.input_linear.weight_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.updates.0.input_linear.weight_fake_quant.scale": {
+        "shape": [
+          192
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.updates.0.input_linear.weight_fake_quant.zero_point": {
+        "shape": [
+          192
+        ],
+        "dtype": "torch.int32"
+      },
+      "graph.updates.0.input_linear.weight_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.updates.0.input_linear.weight_fake_quant.activation_post_process.min_val": {
+        "shape": [
+          192
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.updates.0.input_linear.weight_fake_quant.activation_post_process.max_val": {
+        "shape": [
+          192
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.updates.0.input_linear.activation_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.updates.0.input_linear.activation_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.updates.0.input_linear.activation_fake_quant.scale": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.updates.0.input_linear.activation_fake_quant.zero_point": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.int32"
+      },
+      "graph.updates.0.input_linear.activation_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.updates.0.input_linear.activation_fake_quant.activation_post_process.min_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "graph.updates.0.input_linear.activation_fake_quant.activation_post_process.max_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "graph.updates.0.hidden_linear.weight": {
+        "shape": [
+          192,
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.updates.0.hidden_linear.bias": {
+        "shape": [
+          192
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.updates.0.hidden_linear.weight_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.updates.0.hidden_linear.weight_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.updates.0.hidden_linear.weight_fake_quant.scale": {
+        "shape": [
+          192
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.updates.0.hidden_linear.weight_fake_quant.zero_point": {
+        "shape": [
+          192
+        ],
+        "dtype": "torch.int32"
+      },
+      "graph.updates.0.hidden_linear.weight_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.updates.0.hidden_linear.weight_fake_quant.activation_post_process.min_val": {
+        "shape": [
+          192
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.updates.0.hidden_linear.weight_fake_quant.activation_post_process.max_val": {
+        "shape": [
+          192
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.updates.0.hidden_linear.activation_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.updates.0.hidden_linear.activation_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.updates.0.hidden_linear.activation_fake_quant.scale": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.updates.0.hidden_linear.activation_fake_quant.zero_point": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.int32"
+      },
+      "graph.updates.0.hidden_linear.activation_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.updates.0.hidden_linear.activation_fake_quant.activation_post_process.min_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "graph.updates.0.hidden_linear.activation_fake_quant.activation_post_process.max_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "graph.updates.1.input_linear.weight": {
+        "shape": [
+          192,
+          192
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.updates.1.input_linear.bias": {
+        "shape": [
+          192
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.updates.1.input_linear.weight_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.updates.1.input_linear.weight_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.updates.1.input_linear.weight_fake_quant.scale": {
+        "shape": [
+          192
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.updates.1.input_linear.weight_fake_quant.zero_point": {
+        "shape": [
+          192
+        ],
+        "dtype": "torch.int32"
+      },
+      "graph.updates.1.input_linear.weight_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.updates.1.input_linear.weight_fake_quant.activation_post_process.min_val": {
+        "shape": [
+          192
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.updates.1.input_linear.weight_fake_quant.activation_post_process.max_val": {
+        "shape": [
+          192
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.updates.1.input_linear.activation_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.updates.1.input_linear.activation_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.updates.1.input_linear.activation_fake_quant.scale": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.updates.1.input_linear.activation_fake_quant.zero_point": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.int32"
+      },
+      "graph.updates.1.input_linear.activation_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.updates.1.input_linear.activation_fake_quant.activation_post_process.min_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "graph.updates.1.input_linear.activation_fake_quant.activation_post_process.max_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "graph.updates.1.hidden_linear.weight": {
+        "shape": [
+          192,
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.updates.1.hidden_linear.bias": {
+        "shape": [
+          192
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.updates.1.hidden_linear.weight_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.updates.1.hidden_linear.weight_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.updates.1.hidden_linear.weight_fake_quant.scale": {
+        "shape": [
+          192
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.updates.1.hidden_linear.weight_fake_quant.zero_point": {
+        "shape": [
+          192
+        ],
+        "dtype": "torch.int32"
+      },
+      "graph.updates.1.hidden_linear.weight_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.updates.1.hidden_linear.weight_fake_quant.activation_post_process.min_val": {
+        "shape": [
+          192
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.updates.1.hidden_linear.weight_fake_quant.activation_post_process.max_val": {
+        "shape": [
+          192
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.updates.1.hidden_linear.activation_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.updates.1.hidden_linear.activation_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "graph.updates.1.hidden_linear.activation_fake_quant.scale": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.updates.1.hidden_linear.activation_fake_quant.zero_point": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.int32"
+      },
+      "graph.updates.1.hidden_linear.activation_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "graph.updates.1.hidden_linear.activation_fake_quant.activation_post_process.min_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "graph.updates.1.hidden_linear.activation_fake_quant.activation_post_process.max_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "fusion.0.weight": {
+        "shape": [
+          256,
+          1122
+        ],
+        "dtype": "torch.float32"
+      },
+      "fusion.0.bias": {
+        "shape": [
+          256
+        ],
+        "dtype": "torch.float32"
+      },
+      "fusion.2.weight": {
+        "shape": [
+          256,
+          256
+        ],
+        "dtype": "torch.float32"
+      },
+      "fusion.2.bias": {
+        "shape": [
+          256
+        ],
+        "dtype": "torch.float32"
+      },
+      "posterior.weight_ih": {
+        "shape": [
+          384,
+          261
+        ],
+        "dtype": "torch.float32"
+      },
+      "posterior.weight_hh": {
+        "shape": [
+          384,
+          128
+        ],
+        "dtype": "torch.float32"
+      },
+      "posterior.bias_ih": {
+        "shape": [
+          384
+        ],
+        "dtype": "torch.float32"
+      },
+      "posterior.bias_hh": {
+        "shape": [
+          384
+        ],
+        "dtype": "torch.float32"
+      },
+      "imagination.input_linear.weight": {
+        "shape": [
+          384,
+          197
+        ],
+        "dtype": "torch.float32"
+      },
+      "imagination.input_linear.bias": {
+        "shape": [
+          384
+        ],
+        "dtype": "torch.float32"
+      },
+      "imagination.input_linear.weight_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "imagination.input_linear.weight_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "imagination.input_linear.weight_fake_quant.scale": {
+        "shape": [
+          384
+        ],
+        "dtype": "torch.float32"
+      },
+      "imagination.input_linear.weight_fake_quant.zero_point": {
+        "shape": [
+          384
+        ],
+        "dtype": "torch.int32"
+      },
+      "imagination.input_linear.weight_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "imagination.input_linear.weight_fake_quant.activation_post_process.min_val": {
+        "shape": [
+          384
+        ],
+        "dtype": "torch.float32"
+      },
+      "imagination.input_linear.weight_fake_quant.activation_post_process.max_val": {
+        "shape": [
+          384
+        ],
+        "dtype": "torch.float32"
+      },
+      "imagination.input_linear.activation_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "imagination.input_linear.activation_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "imagination.input_linear.activation_fake_quant.scale": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "imagination.input_linear.activation_fake_quant.zero_point": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.int32"
+      },
+      "imagination.input_linear.activation_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "imagination.input_linear.activation_fake_quant.activation_post_process.min_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "imagination.input_linear.activation_fake_quant.activation_post_process.max_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "imagination.hidden_linear.weight": {
+        "shape": [
+          384,
+          128
+        ],
+        "dtype": "torch.float32"
+      },
+      "imagination.hidden_linear.bias": {
+        "shape": [
+          384
+        ],
+        "dtype": "torch.float32"
+      },
+      "imagination.hidden_linear.weight_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "imagination.hidden_linear.weight_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "imagination.hidden_linear.weight_fake_quant.scale": {
+        "shape": [
+          384
+        ],
+        "dtype": "torch.float32"
+      },
+      "imagination.hidden_linear.weight_fake_quant.zero_point": {
+        "shape": [
+          384
+        ],
+        "dtype": "torch.int32"
+      },
+      "imagination.hidden_linear.weight_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "imagination.hidden_linear.weight_fake_quant.activation_post_process.min_val": {
+        "shape": [
+          384
+        ],
+        "dtype": "torch.float32"
+      },
+      "imagination.hidden_linear.weight_fake_quant.activation_post_process.max_val": {
+        "shape": [
+          384
+        ],
+        "dtype": "torch.float32"
+      },
+      "imagination.hidden_linear.activation_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "imagination.hidden_linear.activation_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "imagination.hidden_linear.activation_fake_quant.scale": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "imagination.hidden_linear.activation_fake_quant.zero_point": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.int32"
+      },
+      "imagination.hidden_linear.activation_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "imagination.hidden_linear.activation_fake_quant.activation_post_process.min_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "imagination.hidden_linear.activation_fake_quant.activation_post_process.max_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "contact_head.weight": {
+        "shape": [
+          3,
+          192
+        ],
+        "dtype": "torch.float32"
+      },
+      "contact_head.bias": {
+        "shape": [
+          3
+        ],
+        "dtype": "torch.float32"
+      },
+      "contact_head.weight_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "contact_head.weight_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "contact_head.weight_fake_quant.scale": {
+        "shape": [
+          3
+        ],
+        "dtype": "torch.float32"
+      },
+      "contact_head.weight_fake_quant.zero_point": {
+        "shape": [
+          3
+        ],
+        "dtype": "torch.int32"
+      },
+      "contact_head.weight_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "contact_head.weight_fake_quant.activation_post_process.min_val": {
+        "shape": [
+          3
+        ],
+        "dtype": "torch.float32"
+      },
+      "contact_head.weight_fake_quant.activation_post_process.max_val": {
+        "shape": [
+          3
+        ],
+        "dtype": "torch.float32"
+      },
+      "contact_head.activation_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "contact_head.activation_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "contact_head.activation_fake_quant.scale": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "contact_head.activation_fake_quant.zero_point": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.int32"
+      },
+      "contact_head.activation_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "contact_head.activation_fake_quant.activation_post_process.min_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "contact_head.activation_fake_quant.activation_post_process.max_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "event_head.0.weight": {
+        "shape": [
+          96,
+          288
+        ],
+        "dtype": "torch.float32"
+      },
+      "event_head.0.bias": {
+        "shape": [
+          96
+        ],
+        "dtype": "torch.float32"
+      },
+      "event_head.0.weight_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "event_head.0.weight_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "event_head.0.weight_fake_quant.scale": {
+        "shape": [
+          96
+        ],
+        "dtype": "torch.float32"
+      },
+      "event_head.0.weight_fake_quant.zero_point": {
+        "shape": [
+          96
+        ],
+        "dtype": "torch.int32"
+      },
+      "event_head.0.weight_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "event_head.0.weight_fake_quant.activation_post_process.min_val": {
+        "shape": [
+          96
+        ],
+        "dtype": "torch.float32"
+      },
+      "event_head.0.weight_fake_quant.activation_post_process.max_val": {
+        "shape": [
+          96
+        ],
+        "dtype": "torch.float32"
+      },
+      "event_head.0.activation_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "event_head.0.activation_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "event_head.0.activation_fake_quant.scale": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "event_head.0.activation_fake_quant.zero_point": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.int32"
+      },
+      "event_head.0.activation_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "event_head.0.activation_fake_quant.activation_post_process.min_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "event_head.0.activation_fake_quant.activation_post_process.max_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "event_head.2.weight": {
+        "shape": [
+          3,
+          96
+        ],
+        "dtype": "torch.float32"
+      },
+      "event_head.2.bias": {
+        "shape": [
+          3
+        ],
+        "dtype": "torch.float32"
+      },
+      "event_head.2.weight_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "event_head.2.weight_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "event_head.2.weight_fake_quant.scale": {
+        "shape": [
+          3
+        ],
+        "dtype": "torch.float32"
+      },
+      "event_head.2.weight_fake_quant.zero_point": {
+        "shape": [
+          3
+        ],
+        "dtype": "torch.int32"
+      },
+      "event_head.2.weight_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "event_head.2.weight_fake_quant.activation_post_process.min_val": {
+        "shape": [
+          3
+        ],
+        "dtype": "torch.float32"
+      },
+      "event_head.2.weight_fake_quant.activation_post_process.max_val": {
+        "shape": [
+          3
+        ],
+        "dtype": "torch.float32"
+      },
+      "event_head.2.activation_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "event_head.2.activation_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "event_head.2.activation_fake_quant.scale": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "event_head.2.activation_fake_quant.zero_point": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.int32"
+      },
+      "event_head.2.activation_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "event_head.2.activation_fake_quant.activation_post_process.min_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "event_head.2.activation_fake_quant.activation_post_process.max_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "reward_head.0.weight": {
+        "shape": [
+          64,
+          195
+        ],
+        "dtype": "torch.float32"
+      },
+      "reward_head.0.bias": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "reward_head.0.weight_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "reward_head.0.weight_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "reward_head.0.weight_fake_quant.scale": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "reward_head.0.weight_fake_quant.zero_point": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.int32"
+      },
+      "reward_head.0.weight_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "reward_head.0.weight_fake_quant.activation_post_process.min_val": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "reward_head.0.weight_fake_quant.activation_post_process.max_val": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "reward_head.0.activation_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "reward_head.0.activation_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "reward_head.0.activation_fake_quant.scale": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "reward_head.0.activation_fake_quant.zero_point": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.int32"
+      },
+      "reward_head.0.activation_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "reward_head.0.activation_fake_quant.activation_post_process.min_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "reward_head.0.activation_fake_quant.activation_post_process.max_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "reward_head.2.weight": {
+        "shape": [
+          1,
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "reward_head.2.bias": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "reward_head.2.weight_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "reward_head.2.weight_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "reward_head.2.weight_fake_quant.scale": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "reward_head.2.weight_fake_quant.zero_point": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.int32"
+      },
+      "reward_head.2.weight_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "reward_head.2.weight_fake_quant.activation_post_process.min_val": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "reward_head.2.weight_fake_quant.activation_post_process.max_val": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "reward_head.2.activation_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "reward_head.2.activation_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "reward_head.2.activation_fake_quant.scale": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "reward_head.2.activation_fake_quant.zero_point": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.int32"
+      },
+      "reward_head.2.activation_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "reward_head.2.activation_fake_quant.activation_post_process.min_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "reward_head.2.activation_fake_quant.activation_post_process.max_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "uncertainty_head.weight": {
+        "shape": [
+          3,
+          192
+        ],
+        "dtype": "torch.float32"
+      },
+      "uncertainty_head.bias": {
+        "shape": [
+          3
+        ],
+        "dtype": "torch.float32"
+      },
+      "uncertainty_head.weight_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "uncertainty_head.weight_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "uncertainty_head.weight_fake_quant.scale": {
+        "shape": [
+          3
+        ],
+        "dtype": "torch.float32"
+      },
+      "uncertainty_head.weight_fake_quant.zero_point": {
+        "shape": [
+          3
+        ],
+        "dtype": "torch.int32"
+      },
+      "uncertainty_head.weight_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "uncertainty_head.weight_fake_quant.activation_post_process.min_val": {
+        "shape": [
+          3
+        ],
+        "dtype": "torch.float32"
+      },
+      "uncertainty_head.weight_fake_quant.activation_post_process.max_val": {
+        "shape": [
+          3
+        ],
+        "dtype": "torch.float32"
+      },
+      "uncertainty_head.activation_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "uncertainty_head.activation_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "uncertainty_head.activation_fake_quant.scale": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "uncertainty_head.activation_fake_quant.zero_point": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.int32"
+      },
+      "uncertainty_head.activation_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "uncertainty_head.activation_fake_quant.activation_post_process.min_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "uncertainty_head.activation_fake_quant.activation_post_process.max_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "residual_head.0.weight": {
+        "shape": [
+          64,
+          197
+        ],
+        "dtype": "torch.float32"
+      },
+      "residual_head.0.bias": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "residual_head.0.weight_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "residual_head.0.weight_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "residual_head.0.weight_fake_quant.scale": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "residual_head.0.weight_fake_quant.zero_point": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.int32"
+      },
+      "residual_head.0.weight_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "residual_head.0.weight_fake_quant.activation_post_process.min_val": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "residual_head.0.weight_fake_quant.activation_post_process.max_val": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "residual_head.0.activation_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "residual_head.0.activation_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "residual_head.0.activation_fake_quant.scale": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "residual_head.0.activation_fake_quant.zero_point": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.int32"
+      },
+      "residual_head.0.activation_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "residual_head.0.activation_fake_quant.activation_post_process.min_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "residual_head.0.activation_fake_quant.activation_post_process.max_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "residual_head.2.weight": {
+        "shape": [
+          9,
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "residual_head.2.bias": {
+        "shape": [
+          9
+        ],
+        "dtype": "torch.float32"
+      },
+      "residual_head.2.weight_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "residual_head.2.weight_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "residual_head.2.weight_fake_quant.scale": {
+        "shape": [
+          9
+        ],
+        "dtype": "torch.float32"
+      },
+      "residual_head.2.weight_fake_quant.zero_point": {
+        "shape": [
+          9
+        ],
+        "dtype": "torch.int32"
+      },
+      "residual_head.2.weight_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "residual_head.2.weight_fake_quant.activation_post_process.min_val": {
+        "shape": [
+          9
+        ],
+        "dtype": "torch.float32"
+      },
+      "residual_head.2.weight_fake_quant.activation_post_process.max_val": {
+        "shape": [
+          9
+        ],
+        "dtype": "torch.float32"
+      },
+      "residual_head.2.activation_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "residual_head.2.activation_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "residual_head.2.activation_fake_quant.scale": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "residual_head.2.activation_fake_quant.zero_point": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.int32"
+      },
+      "residual_head.2.activation_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "residual_head.2.activation_fake_quant.activation_post_process.min_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "residual_head.2.activation_fake_quant.activation_post_process.max_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "orientation_head.0.weight": {
+        "shape": [
+          64,
+          384
+        ],
+        "dtype": "torch.float32"
+      },
+      "orientation_head.0.bias": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "orientation_head.2.weight": {
+        "shape": [
+          6,
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "orientation_head.2.bias": {
+        "shape": [
+          6
+        ],
+        "dtype": "torch.float32"
+      },
+      "visibility_head.weight": {
+        "shape": [
+          2,
+          512
+        ],
+        "dtype": "torch.float32"
+      },
+      "visibility_head.bias": {
+        "shape": [
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      "node_roi_project.weight": {
+        "shape": [
+          64,
+          66
+        ],
+        "dtype": "torch.float32"
+      },
+      "node_roi_project.bias": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "edge_roi_project.weight": {
+        "shape": [
+          32,
+          66
+        ],
+        "dtype": "torch.float32"
+      },
+      "edge_roi_project.bias": {
+        "shape": [
+          32
+        ],
+        "dtype": "torch.float32"
+      },
+      "node_prior.input_linear.weight": {
+        "shape": [
+          192,
+          145
+        ],
+        "dtype": "torch.float32"
+      },
+      "node_prior.input_linear.bias": {
+        "shape": [
+          192
+        ],
+        "dtype": "torch.float32"
+      },
+      "node_prior.input_linear.weight_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "node_prior.input_linear.weight_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "node_prior.input_linear.weight_fake_quant.scale": {
+        "shape": [
+          192
+        ],
+        "dtype": "torch.float32"
+      },
+      "node_prior.input_linear.weight_fake_quant.zero_point": {
+        "shape": [
+          192
+        ],
+        "dtype": "torch.int32"
+      },
+      "node_prior.input_linear.weight_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "node_prior.input_linear.weight_fake_quant.activation_post_process.min_val": {
+        "shape": [
+          192
+        ],
+        "dtype": "torch.float32"
+      },
+      "node_prior.input_linear.weight_fake_quant.activation_post_process.max_val": {
+        "shape": [
+          192
+        ],
+        "dtype": "torch.float32"
+      },
+      "node_prior.input_linear.activation_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "node_prior.input_linear.activation_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "node_prior.input_linear.activation_fake_quant.scale": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "node_prior.input_linear.activation_fake_quant.zero_point": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.int32"
+      },
+      "node_prior.input_linear.activation_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "node_prior.input_linear.activation_fake_quant.activation_post_process.min_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "node_prior.input_linear.activation_fake_quant.activation_post_process.max_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "node_prior.hidden_linear.weight": {
+        "shape": [
+          192,
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "node_prior.hidden_linear.bias": {
+        "shape": [
+          192
+        ],
+        "dtype": "torch.float32"
+      },
+      "node_prior.hidden_linear.weight_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "node_prior.hidden_linear.weight_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "node_prior.hidden_linear.weight_fake_quant.scale": {
+        "shape": [
+          192
+        ],
+        "dtype": "torch.float32"
+      },
+      "node_prior.hidden_linear.weight_fake_quant.zero_point": {
+        "shape": [
+          192
+        ],
+        "dtype": "torch.int32"
+      },
+      "node_prior.hidden_linear.weight_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "node_prior.hidden_linear.weight_fake_quant.activation_post_process.min_val": {
+        "shape": [
+          192
+        ],
+        "dtype": "torch.float32"
+      },
+      "node_prior.hidden_linear.weight_fake_quant.activation_post_process.max_val": {
+        "shape": [
+          192
+        ],
+        "dtype": "torch.float32"
+      },
+      "node_prior.hidden_linear.activation_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "node_prior.hidden_linear.activation_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "node_prior.hidden_linear.activation_fake_quant.scale": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "node_prior.hidden_linear.activation_fake_quant.zero_point": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.int32"
+      },
+      "node_prior.hidden_linear.activation_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "node_prior.hidden_linear.activation_fake_quant.activation_post_process.min_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "node_prior.hidden_linear.activation_fake_quant.activation_post_process.max_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "edge_prior.input_linear.weight": {
+        "shape": [
+          96,
+          145
+        ],
+        "dtype": "torch.float32"
+      },
+      "edge_prior.input_linear.bias": {
+        "shape": [
+          96
+        ],
+        "dtype": "torch.float32"
+      },
+      "edge_prior.input_linear.weight_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "edge_prior.input_linear.weight_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "edge_prior.input_linear.weight_fake_quant.scale": {
+        "shape": [
+          96
+        ],
+        "dtype": "torch.float32"
+      },
+      "edge_prior.input_linear.weight_fake_quant.zero_point": {
+        "shape": [
+          96
+        ],
+        "dtype": "torch.int32"
+      },
+      "edge_prior.input_linear.weight_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "edge_prior.input_linear.weight_fake_quant.activation_post_process.min_val": {
+        "shape": [
+          96
+        ],
+        "dtype": "torch.float32"
+      },
+      "edge_prior.input_linear.weight_fake_quant.activation_post_process.max_val": {
+        "shape": [
+          96
+        ],
+        "dtype": "torch.float32"
+      },
+      "edge_prior.input_linear.activation_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "edge_prior.input_linear.activation_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "edge_prior.input_linear.activation_fake_quant.scale": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "edge_prior.input_linear.activation_fake_quant.zero_point": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.int32"
+      },
+      "edge_prior.input_linear.activation_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "edge_prior.input_linear.activation_fake_quant.activation_post_process.min_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "edge_prior.input_linear.activation_fake_quant.activation_post_process.max_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "edge_prior.hidden_linear.weight": {
+        "shape": [
+          96,
+          32
+        ],
+        "dtype": "torch.float32"
+      },
+      "edge_prior.hidden_linear.bias": {
+        "shape": [
+          96
+        ],
+        "dtype": "torch.float32"
+      },
+      "edge_prior.hidden_linear.weight_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "edge_prior.hidden_linear.weight_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "edge_prior.hidden_linear.weight_fake_quant.scale": {
+        "shape": [
+          96
+        ],
+        "dtype": "torch.float32"
+      },
+      "edge_prior.hidden_linear.weight_fake_quant.zero_point": {
+        "shape": [
+          96
+        ],
+        "dtype": "torch.int32"
+      },
+      "edge_prior.hidden_linear.weight_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "edge_prior.hidden_linear.weight_fake_quant.activation_post_process.min_val": {
+        "shape": [
+          96
+        ],
+        "dtype": "torch.float32"
+      },
+      "edge_prior.hidden_linear.weight_fake_quant.activation_post_process.max_val": {
+        "shape": [
+          96
+        ],
+        "dtype": "torch.float32"
+      },
+      "edge_prior.hidden_linear.activation_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "edge_prior.hidden_linear.activation_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "edge_prior.hidden_linear.activation_fake_quant.scale": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "edge_prior.hidden_linear.activation_fake_quant.zero_point": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.int32"
+      },
+      "edge_prior.hidden_linear.activation_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "edge_prior.hidden_linear.activation_fake_quant.activation_post_process.min_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "edge_prior.hidden_linear.activation_fake_quant.activation_post_process.max_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "measurement_visibility_head.weight": {
+        "shape": [
+          2,
+          192
+        ],
+        "dtype": "torch.float32"
+      },
+      "measurement_visibility_head.bias": {
+        "shape": [
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      "measurement_visibility_head.weight_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "measurement_visibility_head.weight_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "measurement_visibility_head.weight_fake_quant.scale": {
+        "shape": [
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      "measurement_visibility_head.weight_fake_quant.zero_point": {
+        "shape": [
+          2
+        ],
+        "dtype": "torch.int32"
+      },
+      "measurement_visibility_head.weight_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "measurement_visibility_head.weight_fake_quant.activation_post_process.min_val": {
+        "shape": [
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      "measurement_visibility_head.weight_fake_quant.activation_post_process.max_val": {
+        "shape": [
+          2
+        ],
+        "dtype": "torch.float32"
+      },
+      "measurement_visibility_head.activation_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "measurement_visibility_head.activation_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "measurement_visibility_head.activation_fake_quant.scale": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "measurement_visibility_head.activation_fake_quant.zero_point": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.int32"
+      },
+      "measurement_visibility_head.activation_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "measurement_visibility_head.activation_fake_quant.activation_post_process.min_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "measurement_visibility_head.activation_fake_quant.activation_post_process.max_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "residual_load_adapter.0.weight": {
+        "shape": [
+          64,
+          21
+        ],
+        "dtype": "torch.float32"
+      },
+      "residual_load_adapter.0.bias": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "residual_load_adapter.0.weight_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "residual_load_adapter.0.weight_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "residual_load_adapter.0.weight_fake_quant.scale": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "residual_load_adapter.0.weight_fake_quant.zero_point": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.int32"
+      },
+      "residual_load_adapter.0.weight_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "residual_load_adapter.0.weight_fake_quant.activation_post_process.min_val": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "residual_load_adapter.0.weight_fake_quant.activation_post_process.max_val": {
+        "shape": [
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "residual_load_adapter.0.activation_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "residual_load_adapter.0.activation_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "residual_load_adapter.0.activation_fake_quant.scale": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "residual_load_adapter.0.activation_fake_quant.zero_point": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.int32"
+      },
+      "residual_load_adapter.0.activation_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "residual_load_adapter.0.activation_fake_quant.activation_post_process.min_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "residual_load_adapter.0.activation_fake_quant.activation_post_process.max_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "residual_load_adapter.2.weight": {
+        "shape": [
+          9,
+          64
+        ],
+        "dtype": "torch.float32"
+      },
+      "residual_load_adapter.2.bias": {
+        "shape": [
+          9
+        ],
+        "dtype": "torch.float32"
+      },
+      "residual_load_adapter.2.weight_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "residual_load_adapter.2.weight_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "residual_load_adapter.2.weight_fake_quant.scale": {
+        "shape": [
+          9
+        ],
+        "dtype": "torch.float32"
+      },
+      "residual_load_adapter.2.weight_fake_quant.zero_point": {
+        "shape": [
+          9
+        ],
+        "dtype": "torch.int32"
+      },
+      "residual_load_adapter.2.weight_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "residual_load_adapter.2.weight_fake_quant.activation_post_process.min_val": {
+        "shape": [
+          9
+        ],
+        "dtype": "torch.float32"
+      },
+      "residual_load_adapter.2.weight_fake_quant.activation_post_process.max_val": {
+        "shape": [
+          9
+        ],
+        "dtype": "torch.float32"
+      },
+      "residual_load_adapter.2.activation_fake_quant.fake_quant_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "residual_load_adapter.2.activation_fake_quant.observer_enabled": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.uint8"
+      },
+      "residual_load_adapter.2.activation_fake_quant.scale": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "residual_load_adapter.2.activation_fake_quant.zero_point": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.int32"
+      },
+      "residual_load_adapter.2.activation_fake_quant.activation_post_process.eps": {
+        "shape": [
+          1
+        ],
+        "dtype": "torch.float32"
+      },
+      "residual_load_adapter.2.activation_fake_quant.activation_post_process.min_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      },
+      "residual_load_adapter.2.activation_fake_quant.activation_post_process.max_val": {
+        "shape": [],
+        "dtype": "torch.float32"
+      }
+    }
+  },
+  "report": "validation.json"
+}

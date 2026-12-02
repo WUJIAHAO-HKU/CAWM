@@ -1,0 +1,229 @@
+{
+  "recorded_at": "2026-11-02T09:40:05.437680+08:00",
+  "user_protocol": {
+    "schema": "qawm-Task2-endpoint-priority-operational-binding-v1",
+    "user_instruction": "Do not stop solely on penetration; prioritize main-model task success",
+    "protocol": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/M0-H5-success-priority-native-v1/SUCCESS_PRIORITY_PROTOCOL.json",
+      "sha256": "39ac5141dd5a115ca113071a6d15123ffd08b5fc91ac81498080ea5891bc8ca9"
+    },
+    "complete_teacher_handoff": {
+      "pid": 9488,
+      "previous_waiting_watcher": 7700,
+      "source_sha256": "1bd251c320ba15c027a8ffe10671a8ae586faa5e9a77269d8302b76b07a0f0b5",
+      "formal_teacher_budget_unchanged": true,
+      "actual_float_QAT_and_native_workers_restarted": false,
+      "native_QA_diagnostic_only": true,
+      "actual_failed_QA_flags_preserved": true,
+      "complete_task_endpoint_unchanged": true,
+      "protocol": {
+        "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/M0-H5-success-priority-native-v1/SUCCESS_PRIORITY_PROTOCOL.json",
+        "sha256": "39ac5141dd5a115ca113071a6d15123ffd08b5fc91ac81498080ea5891bc8ca9"
+      },
+      "formal_Task2_SR": null,
+      "epoch": 1793583547.160415
+    },
+    "native_development": {
+      "pid": 41627,
+      "root": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/M0-H5-success-priority-native-v1",
+      "plan_sha256": "7c4e1c74987976e497a5b850f7e9f93a784b7b914581e42d0dabbe5332686ac8",
+      "protocol_sha256": "39ac5141dd5a115ca113071a6d15123ffd08b5fc91ac81498080ea5891bc8ca9",
+      "original_actual_QA_flags_preserved": true,
+      "formal_Task2_SR": null,
+      "actual_checkpoint_world_updates": 200,
+      "epoch": 1793583456.8562443
+    },
+    "scope": "All future Task2 model/baseline/ablation/precision comparisons; Task1 unchanged",
+    "prior_attempts_not_reclassified": true,
+    "complete_endpoint_unchanged": true,
+    "actual_native_QA_flags_retained": true
+  },
+  "actual_float_counts": {
+    "M0": {
+      "grounding": 5000,
+      "H1": 100,
+      "H5": 100,
+      "H10": 42
+    },
+    "A2": {
+      "grounding": 5000,
+      "H1": 100,
+      "H5": 100,
+      "H10": 48
+    }
+  },
+  "QAT": {
+    "phase": "awaiting_matched_full_M0",
+    "formal_QAT_updates": 0,
+    "epoch": 1793583594.9621031
+  },
+  "formal_QAT_updates": {
+    "ordinary": 0,
+    "contact": 0
+  },
+  "QAT_entry_source_repair": {
+    "phase": "actual_H10_entry_binding_verified_and_incomplete_budget_refused",
+    "entry": {
+      "path": "/opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference/phase-H10/entry",
+      "sha256": "8bb92476a7c91537785f7aa78935e9e59af2bd5ae45f6f06c27b94f86bd6cd32",
+      "files": {
+        "h10_resume_amendment.py": "ebf388fd725d003d97d367e5462c08665fa79c860a11bf2b2988fa6a8a854b62",
+        "train_full_joint.py": "b03186178219abb0d24460f11154773e0e52ab1b80cacd6f0fcc75fb2a651f47"
+      },
+      "scope": "Actual checkpoint trainer provenance only; not completed-budget admission"
+    },
+    "actual_teacher_counts": {
+      "grounding": 5000,
+      "H1": 100,
+      "H5": 100,
+      "H10": 40
+    },
+    "wrong_neural_source_root_rejected": true,
+    "incomplete_teacher_budget_rejected": true,
+    "checkpoint_sha256_read": "5efb14e356f9166b21d95cd7c7635fe4488e1fa0661961da0100df8d5e2f254b",
+    "checkpoint_still_same_at_postcheck": true,
+    "checkpoint_writes_performed": 0,
+    "GPU_jobs_started": 0,
+    "formal_QAT_updates": 0
+  },
+  "additional_seed_joint_queues": {
+    "0": {
+      "phase": "waiting_actual_primary_completion_and_own_seed_resources",
+      "GPU": 0,
+      "variant": "M0",
+      "seed": 1,
+      "stage": "H1",
+      "primary_status_complete": false,
+      "actual_grounding_return_receipt_exists": false,
+      "counts_in_this_queue_are_not_training_results": true,
+      "pid": 528598,
+      "epoch": 1793583585.2568629
+    },
+    "1": {
+      "phase": "waiting_actual_primary_completion_and_own_seed_resources",
+      "GPU": 1,
+      "variant": "A2",
+      "seed": 1,
+      "stage": "H1",
+      "primary_status_complete": false,
+      "actual_grounding_return_receipt_exists": false,
+      "counts_in_this_queue_are_not_training_results": true,
+      "pid": 528599,
+      "epoch": 1793583585.2565117
+    }
+  },
+  "previous_native_terminal": {
+    "scope": "development_diagnostic_execution",
+    "phase": "complete_diagnostic_attempt",
+    "PID": 28232,
+    "SDK_started": true,
+    "executed_controls": 58,
+    "formal_SR": null,
+    "formal_qualification": false,
+    "optimizer_updates": 0,
+    "plan_sha256": "2fd25f22ed857c19b0fbf7f693856616603ebb34d19fc6f78216448f28b09d1f",
+    "episode_seed": 202610902,
+    "updated_epoch": 1793582961.9634907,
+    "SDK_start_requested": true,
+    "started_policy_call": 57,
+    "policy_call_started_epoch": 1793582830.6832294,
+    "started_control": 58,
+    "success": false,
+    "outcome": "native_QA_failure"
+  },
+  "current_native": {
+    "scope": "development_diagnostic_execution",
+    "phase": "full_learned_policy_running",
+    "PID": 41656,
+    "SDK_started": true,
+    "executed_controls": 0,
+    "formal_SR": null,
+    "formal_qualification": false,
+    "optimizer_updates": 0,
+    "plan_sha256": "7c4e1c74987976e497a5b850f7e9f93a784b7b914581e42d0dabbe5332686ac8",
+    "episode_seed": 202610902,
+    "updated_epoch": 1793583581.948703,
+    "SDK_start_requested": true,
+    "started_policy_call": 0,
+    "policy_call_started_epoch": 1793583581.9487004
+  },
+  "actual_native_processes": {
+    "owner": {
+      "pid": 41627,
+      "live": true,
+      "command": [
+        "/opt/data/private/qawm_assembly/envs/isaac-glibc235/bin/python",
+        "-u",
+        "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/M0-H5-success-priority-native-v1/run_H5_native_development_owner.py"
+      ]
+    },
+    "worker": {
+      "pid": 41656,
+      "live": true,
+      "command": [
+        "/opt/data/private/qawm_assembly/envs/isaac-glibc235/bin/python",
+        "-u",
+        "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/M0-H5-success-priority-native-v1/package/run_diagnostic_native.py",
+        "--plan",
+        "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/M0-H5-success-priority-native-v1/plan.json",
+        "--output",
+        "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/M0-H5-success-priority-native-v1/seed202610902",
+        "--seed",
+        "202610902",
+        "--execute"
+      ]
+    }
+  },
+  "extra_seed_grounding": {
+    "M0-seed1": {
+      "phase": "failed",
+      "pid": 32904,
+      "phase_updates": {
+        "grounding": 2540,
+        "H1": 0,
+        "H5": 0,
+        "H10": 0
+      },
+      "complete": false,
+      "error": "KeyboardInterrupt()"
+    },
+    "M0-seed2": {
+      "phase": "failed",
+      "pid": 32906,
+      "phase_updates": {
+        "grounding": 2541,
+        "H1": 0,
+        "H5": 0,
+        "H10": 0
+      },
+      "complete": false,
+      "error": "KeyboardInterrupt()"
+    },
+    "A2-seed1": {
+      "phase": "failed",
+      "pid": 32905,
+      "phase_updates": {
+        "grounding": 2614,
+        "H1": 0,
+        "H5": 0,
+        "H10": 0
+      },
+      "complete": false,
+      "error": "KeyboardInterrupt()"
+    },
+    "A2-seed2": {
+      "phase": "failed",
+      "pid": 32907,
+      "phase_updates": {
+        "grounding": 2609,
+        "H1": 0,
+        "H5": 0,
+        "H10": 0
+      },
+      "complete": false,
+      "error": "KeyboardInterrupt()"
+    }
+  },
+  "formal_Task2_SR": null,
+  "complete_Task2_success_not_yet_established": true
+}

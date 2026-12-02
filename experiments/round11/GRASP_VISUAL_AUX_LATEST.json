@@ -1,0 +1,775 @@
+{
+  "scope": "Auxiliary current-RGB TRAIN fitting repair, full NN retained; not world/joint training or SR",
+  "updates": [
+    {
+      "step": 1,
+      "frame": 12,
+      "loss": 105.04090881347656,
+      "gradient_norm_before_clip": 5383.50390625,
+      "current_terms": {
+        "heatmap": 2.8729734420776367,
+        "coordinate": 2.4401113986968994,
+        "visibility": 0.024442635476589203,
+        "current_corners": 0.04130994528532028,
+        "current_uncertainty_nll": 7.238518238067627,
+        "raw_neural_CAD_nonpenetration": 15.612167358398438
+      },
+      "world_optimizer_steps_unchanged": 320
+    },
+    {
+      "step": 2,
+      "frame": 14,
+      "loss": 68.822021484375,
+      "gradient_norm_before_clip": 3099.682861328125,
+      "current_terms": {
+        "heatmap": 2.8652708530426025,
+        "coordinate": 3.5590367317199707,
+        "visibility": 0.02406858094036579,
+        "current_corners": 0.023757329210639,
+        "current_uncertainty_nll": 6.844105243682861,
+        "raw_neural_CAD_nonpenetration": 6.447803497314453
+      },
+      "world_optimizer_steps_unchanged": 320
+    },
+    {
+      "step": 3,
+      "frame": 16,
+      "loss": 37.93458557128906,
+      "gradient_norm_before_clip": 1932.095458984375,
+      "current_terms": {
+        "heatmap": 2.8621408939361572,
+        "coordinate": 3.5125927925109863,
+        "visibility": 0.018058467656373978,
+        "current_corners": 0.011646348051726818,
+        "current_uncertainty_nll": 6.543392181396484,
+        "raw_neural_CAD_nonpenetration": 1.271252989768982
+      },
+      "world_optimizer_steps_unchanged": 320
+    },
+    {
+      "step": 4,
+      "frame": 18,
+      "loss": 17.84880828857422,
+      "gradient_norm_before_clip": 1081.6746826171875,
+      "current_terms": {
+        "heatmap": 2.8621184825897217,
+        "coordinate": 3.5193631649017334,
+        "visibility": 0.011052742600440979,
+        "current_corners": 0.004351705778390169,
+        "current_uncertainty_nll": 5.879552364349365,
+        "raw_neural_CAD_nonpenetration": 0.6254097819328308
+      },
+      "world_optimizer_steps_unchanged": 320
+    },
+    {
+      "step": 5,
+      "frame": 20,
+      "loss": 10.26589584350586,
+      "gradient_norm_before_clip": 385.15423583984375,
+      "current_terms": {
+        "heatmap": 2.8667855262756348,
+        "coordinate": 3.6479475498199463,
+        "visibility": 0.008534212596714497,
+        "current_corners": 0.0014163864543661475,
+        "current_uncertainty_nll": 4.742000579833984,
+        "raw_neural_CAD_nonpenetration": 0.3989219665527344
+      },
+      "world_optimizer_steps_unchanged": 320
+    },
+    {
+      "step": 6,
+      "frame": 22,
+      "loss": 9.837382316589355,
+      "gradient_norm_before_clip": 312.93548583984375,
+      "current_terms": {
+        "heatmap": 2.863236904144287,
+        "coordinate": 2.7036497592926025,
+        "visibility": 0.008207117207348347,
+        "current_corners": 0.0014428530121222138,
+        "current_uncertainty_nll": 3.5395030975341797,
+        "raw_neural_CAD_nonpenetration": 0.3123479187488556
+      },
+      "world_optimizer_steps_unchanged": 320
+    },
+    {
+      "step": 7,
+      "frame": 24,
+      "loss": 8.973249435424805,
+      "gradient_norm_before_clip": 243.15768432617188,
+      "current_terms": {
+        "heatmap": 2.8606324195861816,
+        "coordinate": 2.184185266494751,
+        "visibility": 0.007089913822710514,
+        "current_corners": 0.0013336129486560822,
+        "current_uncertainty_nll": 3.1517176628112793,
+        "raw_neural_CAD_nonpenetration": 0.2829156816005707
+      },
+      "world_optimizer_steps_unchanged": 320
+    },
+    {
+      "step": 8,
+      "frame": 10,
+      "loss": 8.6638822555542,
+      "gradient_norm_before_clip": 495.5221252441406,
+      "current_terms": {
+        "heatmap": 2.8583967685699463,
+        "coordinate": 2.7963039875030518,
+        "visibility": 0.0045404089614748955,
+        "current_corners": 0.0011982080759480596,
+        "current_uncertainty_nll": 3.5852837562561035,
+        "raw_neural_CAD_nonpenetration": 0.0
+      },
+      "world_optimizer_steps_unchanged": 320
+    },
+    {
+      "step": 9,
+      "frame": 12,
+      "loss": 7.197473526000977,
+      "gradient_norm_before_clip": 422.0523376464844,
+      "current_terms": {
+        "heatmap": 2.8566973209381104,
+        "coordinate": 1.1449103355407715,
+        "visibility": 0.004855885170400143,
+        "current_corners": 0.0007915198802947998,
+        "current_uncertainty_nll": 2.9714527130126953,
+        "raw_neural_CAD_nonpenetration": 0.0
+      },
+      "world_optimizer_steps_unchanged": 320
+    },
+    {
+      "step": 10,
+      "frame": 14,
+      "loss": 5.753300189971924,
+      "gradient_norm_before_clip": 222.7852783203125,
+      "current_terms": {
+        "heatmap": 2.8556456565856934,
+        "coordinate": 0.5473414659500122,
+        "visibility": 0.0046867066994309425,
+        "current_corners": 0.0006716604111716151,
+        "current_uncertainty_nll": 2.715667486190796,
+        "raw_neural_CAD_nonpenetration": 0.32375195622444153
+      },
+      "world_optimizer_steps_unchanged": 320
+    },
+    {
+      "step": 11,
+      "frame": 16,
+      "loss": 6.109314918518066,
+      "gradient_norm_before_clip": 205.2032928466797,
+      "current_terms": {
+        "heatmap": 2.8563859462738037,
+        "coordinate": 0.801466166973114,
+        "visibility": 0.004656974226236343,
+        "current_corners": 0.0007827033405192196,
+        "current_uncertainty_nll": 2.713069438934326,
+        "raw_neural_CAD_nonpenetration": 0.2718149423599243
+      },
+      "world_optimizer_steps_unchanged": 320
+    },
+    {
+      "step": 12,
+      "frame": 18,
+      "loss": 6.636447429656982,
+      "gradient_norm_before_clip": 230.54901123046875,
+      "current_terms": {
+        "heatmap": 2.860352039337158,
+        "coordinate": 1.1608800888061523,
+        "visibility": 0.004801283124834299,
+        "current_corners": 0.0009167513344436884,
+        "current_uncertainty_nll": 2.7137277126312256,
+        "raw_neural_CAD_nonpenetration": 0.24704547226428986
+      },
+      "world_optimizer_steps_unchanged": 320
+    },
+    {
+      "step": 13,
+      "frame": 20,
+      "loss": 6.825323581695557,
+      "gradient_norm_before_clip": 310.49267578125,
+      "current_terms": {
+        "heatmap": 2.862555980682373,
+        "coordinate": 1.9727729558944702,
+        "visibility": 0.004922942724078894,
+        "current_corners": 0.0007387491059489548,
+        "current_uncertainty_nll": 2.82279634475708,
+        "raw_neural_CAD_nonpenetration": 0.2305886149406433
+      },
+      "world_optimizer_steps_unchanged": 320
+    },
+    {
+      "step": 14,
+      "frame": 22,
+      "loss": 5.939512252807617,
+      "gradient_norm_before_clip": 285.77593994140625,
+      "current_terms": {
+        "heatmap": 2.860104560852051,
+        "coordinate": 0.947588324546814,
+        "visibility": 0.005349275190383196,
+        "current_corners": 0.0004399812314659357,
+        "current_uncertainty_nll": 2.2542343139648438,
+        "raw_neural_CAD_nonpenetration": 0.25498121976852417
+      },
+      "world_optimizer_steps_unchanged": 320
+    },
+    {
+      "step": 15,
+      "frame": 24,
+      "loss": 5.192507743835449,
+      "gradient_norm_before_clip": 180.29396057128906,
+      "current_terms": {
+        "heatmap": 2.859830856323242,
+        "coordinate": 0.8573693633079529,
+        "visibility": 0.005029937252402306,
+        "current_corners": 0.00040853218524716794,
+        "current_uncertainty_nll": 2.1653928756713867,
+        "raw_neural_CAD_nonpenetration": 0.2665851414203644
+      },
+      "world_optimizer_steps_unchanged": 320
+    },
+    {
+      "step": 16,
+      "frame": 10,
+      "loss": 7.181125640869141,
+      "gradient_norm_before_clip": 317.32769775390625,
+      "current_terms": {
+        "heatmap": 2.858891487121582,
+        "coordinate": 2.173501968383789,
+        "visibility": 0.0034431724343448877,
+        "current_corners": 0.000988221145235002,
+        "current_uncertainty_nll": 3.4281651973724365,
+        "raw_neural_CAD_nonpenetration": 0.0
+      },
+      "world_optimizer_steps_unchanged": 320
+    },
+    {
+      "step": 17,
+      "frame": 12,
+      "loss": 6.273968696594238,
+      "gradient_norm_before_clip": 255.59693908691406,
+      "current_terms": {
+        "heatmap": 2.8587863445281982,
+        "coordinate": 0.9522806406021118,
+        "visibility": 0.0036219353787600994,
+        "current_corners": 0.0004622462729457766,
+        "current_uncertainty_nll": 2.297389268875122,
+        "raw_neural_CAD_nonpenetration": 0.0
+      },
+      "world_optimizer_steps_unchanged": 320
+    },
+    {
+      "step": 18,
+      "frame": 14,
+      "loss": 5.261594772338867,
+      "gradient_norm_before_clip": 288.94049072265625,
+      "current_terms": {
+        "heatmap": 2.8571746349334717,
+        "coordinate": 0.5476749539375305,
+        "visibility": 0.0035987957380712032,
+        "current_corners": 0.0002804191899485886,
+        "current_uncertainty_nll": 2.0407793521881104,
+        "raw_neural_CAD_nonpenetration": 0.41844233870506287
+      },
+      "world_optimizer_steps_unchanged": 320
+    },
+    {
+      "step": 19,
+      "frame": 16,
+      "loss": 4.997519493103027,
+      "gradient_norm_before_clip": 188.2465362548828,
+      "current_terms": {
+        "heatmap": 2.8569040298461914,
+        "coordinate": 0.5037118196487427,
+        "visibility": 0.003645512042567134,
+        "current_corners": 0.0003537273732945323,
+        "current_uncertainty_nll": 2.010779619216919,
+        "raw_neural_CAD_nonpenetration": 0.3735707998275757
+      },
+      "world_optimizer_steps_unchanged": 320
+    },
+    {
+      "step": 20,
+      "frame": 18,
+      "loss": 4.861956596374512,
+      "gradient_norm_before_clip": 127.29390716552734,
+      "current_terms": {
+        "heatmap": 2.85939884185791,
+        "coordinate": 0.49118348956108093,
+        "visibility": 0.0037996582686901093,
+        "current_corners": 0.0004813720879610628,
+        "current_uncertainty_nll": 1.9712886810302734,
+        "raw_neural_CAD_nonpenetration": 0.34899601340293884
+      },
+      "world_optimizer_steps_unchanged": 320
+    },
+    {
+      "step": 21,
+      "frame": 20,
+      "loss": 4.860470771789551,
+      "gradient_norm_before_clip": 162.45986938476562,
+      "current_terms": {
+        "heatmap": 2.862807512283325,
+        "coordinate": 1.0219453573226929,
+        "visibility": 0.0038705882616341114,
+        "current_corners": 0.00046663309331052005,
+        "current_uncertainty_nll": 2.1158385276794434,
+        "raw_neural_CAD_nonpenetration": 0.3468077480792999
+      },
+      "world_optimizer_steps_unchanged": 320
+    },
+    {
+      "step": 22,
+      "frame": 22,
+      "loss": 4.929605960845947,
+      "gradient_norm_before_clip": 231.72235107421875,
+      "current_terms": {
+        "heatmap": 2.859600067138672,
+        "coordinate": 0.6835468411445618,
+        "visibility": 0.00414456520229578,
+        "current_corners": 0.00027920701541006565,
+        "current_uncertainty_nll": 1.8958475589752197,
+        "raw_neural_CAD_nonpenetration": 0.36871621012687683
+      },
+      "world_optimizer_steps_unchanged": 320
+    },
+    {
+      "step": 23,
+      "frame": 24,
+      "loss": 5.046398162841797,
+      "gradient_norm_before_clip": 224.34869384765625,
+      "current_terms": {
+        "heatmap": 2.859098196029663,
+        "coordinate": 0.942310631275177,
+        "visibility": 0.003816994372755289,
+        "current_corners": 0.0003074208798352629,
+        "current_uncertainty_nll": 1.9144010543823242,
+        "raw_neural_CAD_nonpenetration": 0.36426541209220886
+      },
+      "world_optimizer_steps_unchanged": 320
+    },
+    {
+      "step": 24,
+      "frame": 10,
+      "loss": 5.754499912261963,
+      "gradient_norm_before_clip": 207.67372131347656,
+      "current_terms": {
+        "heatmap": 2.8576266765594482,
+        "coordinate": 1.2565407752990723,
+        "visibility": 0.0025709569454193115,
+        "current_corners": 0.0005744185182265937,
+        "current_uncertainty_nll": 2.9179649353027344,
+        "raw_neural_CAD_nonpenetration": 0.0
+      },
+      "world_optimizer_steps_unchanged": 320
+    },
+    {
+      "step": 25,
+      "frame": 12,
+      "loss": 4.905585289001465,
+      "gradient_norm_before_clip": 215.52426147460938,
+      "current_terms": {
+        "heatmap": 2.857234239578247,
+        "coordinate": 0.7632386684417725,
+        "visibility": 0.0026187216863036156,
+        "current_corners": 0.00042198263690806925,
+        "current_uncertainty_nll": 2.339867353439331,
+        "raw_neural_CAD_nonpenetration": 0.0
+      },
+      "world_optimizer_steps_unchanged": 320
+    },
+    {
+      "step": 26,
+      "frame": 14,
+      "loss": 4.331932067871094,
+      "gradient_norm_before_clip": 175.01466369628906,
+      "current_terms": {
+        "heatmap": 2.8558664321899414,
+        "coordinate": 0.2039216160774231,
+        "visibility": 0.002530651865527034,
+        "current_corners": 0.00027901833527721465,
+        "current_uncertainty_nll": 1.8881194591522217,
+        "raw_neural_CAD_nonpenetration": 0.443185955286026
+      },
+      "world_optimizer_steps_unchanged": 320
+    },
+    {
+      "step": 27,
+      "frame": 16,
+      "loss": 4.639832496643066,
+      "gradient_norm_before_clip": 135.5897674560547,
+      "current_terms": {
+        "heatmap": 2.8558576107025146,
+        "coordinate": 0.13413774967193604,
+        "visibility": 0.0025271340273320675,
+        "current_corners": 0.0003210596623830497,
+        "current_uncertainty_nll": 1.8875558376312256,
+        "raw_neural_CAD_nonpenetration": 0.36512279510498047
+      },
+      "world_optimizer_steps_unchanged": 320
+    },
+    {
+      "step": 28,
+      "frame": 18,
+      "loss": 4.7255353927612305,
+      "gradient_norm_before_clip": 115.40583038330078,
+      "current_terms": {
+        "heatmap": 2.8592417240142822,
+        "coordinate": 0.2775910794734955,
+        "visibility": 0.0026125856675207615,
+        "current_corners": 0.0005091437487863004,
+        "current_uncertainty_nll": 2.020526647567749,
+        "raw_neural_CAD_nonpenetration": 0.31431815028190613
+      },
+      "world_optimizer_steps_unchanged": 320
+    },
+    {
+      "step": 29,
+      "frame": 20,
+      "loss": 4.941562175750732,
+      "gradient_norm_before_clip": 143.52777099609375,
+      "current_terms": {
+        "heatmap": 2.8620972633361816,
+        "coordinate": 0.8863434791564941,
+        "visibility": 0.00266097579151392,
+        "current_corners": 0.0004234500229358673,
+        "current_uncertainty_nll": 2.1322274208068848,
+        "raw_neural_CAD_nonpenetration": 0.28288915753364563
+      },
+      "world_optimizer_steps_unchanged": 320
+    },
+    {
+      "step": 30,
+      "frame": 22,
+      "loss": 4.715658664703369,
+      "gradient_norm_before_clip": 134.31532287597656,
+      "current_terms": {
+        "heatmap": 2.8591747283935547,
+        "coordinate": 0.3715663552284241,
+        "visibility": 0.0029040854424238205,
+        "current_corners": 0.0002521139685995877,
+        "current_uncertainty_nll": 1.8758399486541748,
+        "raw_neural_CAD_nonpenetration": 0.28754711151123047
+      },
+      "world_optimizer_steps_unchanged": 320
+    },
+    {
+      "step": 31,
+      "frame": 24,
+      "loss": 4.567377090454102,
+      "gradient_norm_before_clip": 98.50077819824219,
+      "current_terms": {
+        "heatmap": 2.8594858646392822,
+        "coordinate": 0.5847904086112976,
+        "visibility": 0.0027603174094110727,
+        "current_corners": 0.0002792480809148401,
+        "current_uncertainty_nll": 1.8824899196624756,
+        "raw_neural_CAD_nonpenetration": 0.2815190851688385
+      },
+      "world_optimizer_steps_unchanged": 320
+    },
+    {
+      "step": 32,
+      "frame": 10,
+      "loss": 5.314305782318115,
+      "gradient_norm_before_clip": 204.00576782226562,
+      "current_terms": {
+        "heatmap": 2.858140468597412,
+        "coordinate": 0.6702207326889038,
+        "visibility": 0.001946943812072277,
+        "current_corners": 0.0002994677342940122,
+        "current_uncertainty_nll": 2.2729320526123047,
+        "raw_neural_CAD_nonpenetration": 0.0
+      },
+      "world_optimizer_steps_unchanged": 320
+    },
+    {
+      "step": 33,
+      "frame": 12,
+      "loss": 4.931931495666504,
+      "gradient_norm_before_clip": 128.4516143798828,
+      "current_terms": {
+        "heatmap": 2.858402967453003,
+        "coordinate": 1.0688172578811646,
+        "visibility": 0.00207358505576849,
+        "current_corners": 0.0006001614383421838,
+        "current_uncertainty_nll": 2.687411069869995,
+        "raw_neural_CAD_nonpenetration": 0.0
+      },
+      "world_optimizer_steps_unchanged": 320
+    },
+    {
+      "step": 34,
+      "frame": 14,
+      "loss": 3.986116409301758,
+      "gradient_norm_before_clip": 117.67230224609375,
+      "current_terms": {
+        "heatmap": 2.857605457305908,
+        "coordinate": 0.157636821269989,
+        "visibility": 0.00206802343018353,
+        "current_corners": 0.0001832698762882501,
+        "current_uncertainty_nll": 1.8885397911071777,
+        "raw_neural_CAD_nonpenetration": 0.3945021629333496
+      },
+      "world_optimizer_steps_unchanged": 320
+    },
+    {
+      "step": 35,
+      "frame": 16,
+      "loss": 4.330883502960205,
+      "gradient_norm_before_clip": 108.51217651367188,
+      "current_terms": {
+        "heatmap": 2.857389450073242,
+        "coordinate": 0.13369493186473846,
+        "visibility": 0.002103278413414955,
+        "current_corners": 0.0002476452209521085,
+        "current_uncertainty_nll": 1.9006562232971191,
+        "raw_neural_CAD_nonpenetration": 0.36214539408683777
+      },
+      "world_optimizer_steps_unchanged": 320
+    },
+    {
+      "step": 36,
+      "frame": 18,
+      "loss": 4.3315582275390625,
+      "gradient_norm_before_clip": 103.3532485961914,
+      "current_terms": {
+        "heatmap": 2.860104560852051,
+        "coordinate": 0.24419738352298737,
+        "visibility": 0.0021634981967508793,
+        "current_corners": 0.00035353293060325086,
+        "current_uncertainty_nll": 1.9022364616394043,
+        "raw_neural_CAD_nonpenetration": 0.34645262360572815
+      },
+      "world_optimizer_steps_unchanged": 320
+    },
+    {
+      "step": 37,
+      "frame": 20,
+      "loss": 4.535751819610596,
+      "gradient_norm_before_clip": 139.21351623535156,
+      "current_terms": {
+        "heatmap": 2.862884998321533,
+        "coordinate": 0.9142454862594604,
+        "visibility": 0.0021743455436080694,
+        "current_corners": 0.00030660221818834543,
+        "current_uncertainty_nll": 2.0106146335601807,
+        "raw_neural_CAD_nonpenetration": 0.3511978089809418
+      },
+      "world_optimizer_steps_unchanged": 320
+    },
+    {
+      "step": 38,
+      "frame": 22,
+      "loss": 4.52099609375,
+      "gradient_norm_before_clip": 152.9308624267578,
+      "current_terms": {
+        "heatmap": 2.860072612762451,
+        "coordinate": 0.603276252746582,
+        "visibility": 0.002351374365389347,
+        "current_corners": 0.00016395066631957889,
+        "current_uncertainty_nll": 1.8814053535461426,
+        "raw_neural_CAD_nonpenetration": 0.37424442172050476
+      },
+      "world_optimizer_steps_unchanged": 320
+    },
+    {
+      "step": 39,
+      "frame": 24,
+      "loss": 4.502105712890625,
+      "gradient_norm_before_clip": 129.83038330078125,
+      "current_terms": {
+        "heatmap": 2.8601434230804443,
+        "coordinate": 0.8340550661087036,
+        "visibility": 0.0022316111717373133,
+        "current_corners": 0.0001758431171765551,
+        "current_uncertainty_nll": 1.8766474723815918,
+        "raw_neural_CAD_nonpenetration": 0.3670429289340973
+      },
+      "world_optimizer_steps_unchanged": 320
+    },
+    {
+      "step": 40,
+      "frame": 10,
+      "loss": 4.633898735046387,
+      "gradient_norm_before_clip": 150.70501708984375,
+      "current_terms": {
+        "heatmap": 2.858250141143799,
+        "coordinate": 0.46002060174942017,
+        "visibility": 0.001589740626513958,
+        "current_corners": 0.0002540844143368304,
+        "current_uncertainty_nll": 2.2096753120422363,
+        "raw_neural_CAD_nonpenetration": 0.0
+      },
+      "world_optimizer_steps_unchanged": 320
+    },
+    {
+      "step": 41,
+      "frame": 12,
+      "loss": 4.543195724487305,
+      "gradient_norm_before_clip": 96.81343841552734,
+      "current_terms": {
+        "heatmap": 2.85853910446167,
+        "coordinate": 0.9260401725769043,
+        "visibility": 0.0017370611894875765,
+        "current_corners": 0.0004838877357542515,
+        "current_uncertainty_nll": 2.6132941246032715,
+        "raw_neural_CAD_nonpenetration": 0.0
+      },
+      "world_optimizer_steps_unchanged": 320
+    },
+    {
+      "step": 42,
+      "frame": 14,
+      "loss": 3.7599315643310547,
+      "gradient_norm_before_clip": 129.23574829101562,
+      "current_terms": {
+        "heatmap": 2.857835054397583,
+        "coordinate": 0.15159326791763306,
+        "visibility": 0.0017548142932355404,
+        "current_corners": 0.00016021623741835356,
+        "current_uncertainty_nll": 1.9280506372451782,
+        "raw_neural_CAD_nonpenetration": 0.44922757148742676
+      },
+      "world_optimizer_steps_unchanged": 320
+    },
+    {
+      "step": 43,
+      "frame": 16,
+      "loss": 4.113291263580322,
+      "gradient_norm_before_clip": 117.45581817626953,
+      "current_terms": {
+        "heatmap": 2.85776948928833,
+        "coordinate": 0.026510505005717278,
+        "visibility": 0.0017946669831871986,
+        "current_corners": 0.00018027167243417352,
+        "current_uncertainty_nll": 1.8583426475524902,
+        "raw_neural_CAD_nonpenetration": 0.3824671506881714
+      },
+      "world_optimizer_steps_unchanged": 320
+    },
+    {
+      "step": 44,
+      "frame": 18,
+      "loss": 4.125401020050049,
+      "gradient_norm_before_clip": 100.48259735107422,
+      "current_terms": {
+        "heatmap": 2.860877513885498,
+        "coordinate": 0.15494875609874725,
+        "visibility": 0.0018278720090165734,
+        "current_corners": 0.00029464918770827353,
+        "current_uncertainty_nll": 1.8962105512619019,
+        "raw_neural_CAD_nonpenetration": 0.3365265429019928
+      },
+      "world_optimizer_steps_unchanged": 320
+    },
+    {
+      "step": 45,
+      "frame": 20,
+      "loss": 4.232026100158691,
+      "gradient_norm_before_clip": 111.75262451171875,
+      "current_terms": {
+        "heatmap": 2.863602638244629,
+        "coordinate": 0.6236444115638733,
+        "visibility": 0.0018324870616197586,
+        "current_corners": 0.00024347554426640272,
+        "current_uncertainty_nll": 1.9803075790405273,
+        "raw_neural_CAD_nonpenetration": 0.3111679255962372
+      },
+      "world_optimizer_steps_unchanged": 320
+    },
+    {
+      "step": 46,
+      "frame": 22,
+      "loss": 4.09445333480835,
+      "gradient_norm_before_clip": 112.18413543701172,
+      "current_terms": {
+        "heatmap": 2.8602049350738525,
+        "coordinate": 0.2353677749633789,
+        "visibility": 0.001984119415283203,
+        "current_corners": 0.00012487376807257533,
+        "current_uncertainty_nll": 1.8510841131210327,
+        "raw_neural_CAD_nonpenetration": 0.3200077712535858
+      },
+      "world_optimizer_steps_unchanged": 320
+    },
+    {
+      "step": 47,
+      "frame": 24,
+      "loss": 4.142930507659912,
+      "gradient_norm_before_clip": 110.8211441040039,
+      "current_terms": {
+        "heatmap": 2.861194610595703,
+        "coordinate": 0.7428097724914551,
+        "visibility": 0.0018895388348028064,
+        "current_corners": 0.00013808197400067002,
+        "current_uncertainty_nll": 1.859900951385498,
+        "raw_neural_CAD_nonpenetration": 0.30862846970558167
+      },
+      "world_optimizer_steps_unchanged": 320
+    },
+    {
+      "step": 48,
+      "frame": 10,
+      "loss": 4.312145233154297,
+      "gradient_norm_before_clip": 139.22384643554688,
+      "current_terms": {
+        "heatmap": 2.858922004699707,
+        "coordinate": 0.2537245452404022,
+        "visibility": 0.001367042539641261,
+        "current_corners": 0.00016337877605110407,
+        "current_uncertainty_nll": 1.9894390106201172,
+        "raw_neural_CAD_nonpenetration": 0.0
+      },
+      "world_optimizer_steps_unchanged": 320
+    }
+  ],
+  "actual_visual_optimizer_updates": 48,
+  "extra_collection": 0,
+  "episode": 202611030002,
+  "protected_test_used": false,
+  "parent_checkpoint": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-H10-contact-v6-U10/checkpoint.pt",
+    "sha256": "705162c079d26e2fb3b5b57cc48ed2701e112597da685eb8c2a842a9a26b2059"
+  },
+  "parameters": 1098888,
+  "recipe": {
+    "updates": 48,
+    "causal_history": 4,
+    "frames": [
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      10
+    ],
+    "learning_rate": 0.0001,
+    "corner_weight": 2621.44,
+    "role": "Current-image correction for rejected contact windows; original full joint training continues separately"
+  },
+  "changed_parameter_tensors": {
+    "vision": 14,
+    "graph": 36,
+    "fusion": 4,
+    "posterior": 4,
+    "imagination": 0,
+    "contact_head": 2,
+    "event_head": 4,
+    "reward_head": 0,
+    "uncertainty_head": 2,
+    "residual_head": 0,
+    "orientation_head": 4,
+    "visibility_head": 2,
+    "node_roi_project": 2,
+    "edge_roi_project": 2,
+    "node_prior": 0,
+    "edge_prior": 0,
+    "measurement_visibility_head": 0,
+    "residual_load_adapter": 0
+  },
+  "checkpoint": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/grasp-root-cause-v1/visual-pose-repair-v1/checkpoint.pt",
+    "sha256": "4e0ff7eafae368bf56dd713f1e3e867dd2268d7cd73ca641e3f8c4fe63dc27a2"
+  }
+}

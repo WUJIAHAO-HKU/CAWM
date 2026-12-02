@@ -1,0 +1,118 @@
+{
+  "A100_waiting_queues": {
+    "reason": "User prioritizes collecting complete successful grasp/place trajectories before further old-data fitting/QAT",
+    "parked_owned_waiting_processes": [
+      {
+        "pid": 505242,
+        "argv": [
+          "/opt/qawm-contact/envs/train/bin/python",
+          "-u",
+          "/opt/qawm-contact/round11/remaining-ablations-shared-pretraining-v1/queue-source/remaining_ablation_owner.py"
+        ]
+      },
+      {
+        "pid": 528403,
+        "argv": [
+          "/opt/qawm-contact/envs/train/bin/python",
+          "-u",
+          "/opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference/qat_owner_v12_float_entry_binding.py",
+          "QAT"
+        ]
+      },
+      {
+        "pid": 528598,
+        "argv": [
+          "/opt/qawm-contact/envs/train/bin/python",
+          "-u",
+          "/opt/qawm-contact/round11/additional-seeds-joint-handoff-v1/additional_seed_joint_owner.py",
+          "--gpu",
+          "0"
+        ]
+      },
+      {
+        "pid": 528599,
+        "argv": [
+          "/opt/qawm-contact/envs/train/bin/python",
+          "-u",
+          "/opt/qawm-contact/round11/additional-seeds-joint-handoff-v1/additional_seed_joint_owner.py",
+          "--gpu",
+          "1"
+        ]
+      }
+    ],
+    "primary_M0_A2_trainers_interrupted": false,
+    "any_formal_QAT_updates": 0,
+    "epoch": 1793586251.301305
+  },
+  "native": {
+    "deployment": {
+      "pid": 54163,
+      "root": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/full-task-RGB-servo-data-v1",
+      "source_manifest_sha256": "1c7773765a1b40f666ce4ccea76074efd115e9e239d6b737997f6f1500fca034",
+      "protocol_sha256": "428fb4851bfc6e72d47c55bc4bcb282cefa4eb5e7497eac39fbb9b2c690675c6",
+      "actual_successful_complete_task_episodes_at_launch": 0,
+      "mode": "RGB_visual_servo_training_data_teacher_not_model_SR",
+      "primary_A100_trainers_interrupted": false,
+      "epoch": 1793586253.0593753
+    },
+    "resource_handoff": {
+      "reason": "Owned development inference yields GPU to high-priority complete-task TRAIN-data collection",
+      "interrupted_owned_processes": [
+        {
+          "pid": 48166,
+          "argv": [
+            "/opt/data/private/qawm_assembly/envs/isaac-glibc235/bin/python",
+            "-u",
+            "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/M0-H5-full-task-recording-native-v1/run_full_task_recording_owner.py"
+          ]
+        },
+        {
+          "pid": 32896,
+          "argv": [
+            "/opt/data/private/qawm_assembly/envs/isaac-glibc235/bin/python",
+            "-u",
+            "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/native-CPU-grounding-offload-v1/native_CPU_grounding_owner.py"
+          ]
+        },
+        {
+          "pid": 41627,
+          "argv": [
+            "/opt/data/private/qawm_assembly/envs/isaac-glibc235/bin/python",
+            "-u",
+            "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/M0-H5-success-priority-native-v1/run_H5_native_development_owner.py"
+          ]
+        }
+      ],
+      "actual_prior_development_state": {
+        "scope": "development_diagnostic_execution",
+        "phase": "executing_actual_model_action",
+        "PID": 41656,
+        "SDK_started": true,
+        "executed_controls": 102,
+        "formal_SR": null,
+        "formal_qualification": false,
+        "optimizer_updates": 0,
+        "plan_sha256": "7c4e1c74987976e497a5b850f7e9f93a784b7b914581e42d0dabbe5332686ac8",
+        "episode_seed": 202610902,
+        "updated_epoch": 1793586242.7090244,
+        "SDK_start_requested": true,
+        "started_policy_call": 102,
+        "policy_call_started_epoch": 1793586203.9095376,
+        "started_control": 103
+      },
+      "old_data_and_checkpoints_preserved": true,
+      "formal_SR": null,
+      "epoch": 1793586253.0545585
+    }
+  },
+  "parked_native_complete_teacher_watcher": {
+    "phase": "awaiting_complete_contact_rich_M0",
+    "formal_SR": null,
+    "epoch": 1793586245.5230556,
+    "pid": 18300,
+    "watcher_source_sha256": "8fb28bdf20406f2f13bea1d9b9210834288e7f1c6d7b5a63684c7ffb53536be3",
+    "base_watcher_sha256": "43f6ccb899927f94dbe8759e3108f2039d57ffb20498970cb8fbc27f8c0e0dc5"
+  },
+  "user_priority": "Complete successful full-task data first",
+  "primary_M0_A2_training_kept": true
+}

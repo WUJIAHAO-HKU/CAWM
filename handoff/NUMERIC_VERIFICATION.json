@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "compared_to": "latest v12 source",
+  "csv_checks": [
+    {
+      "path": "data/two_task_comparison_design/episodes.csv",
+      "rows": 1792,
+      "unchanged": true
+    },
+    {
+      "path": "data/two_task_comparison_design/summary.csv",
+      "rows": 14,
+      "unchanged": true
+    },
+    {
+      "path": "synthetic-ablation-design-20261107/single-column-128/episodes.csv",
+      "rows": 1152,
+      "unchanged": true
+    },
+    {
+      "path": "synthetic-ablation-design-20261107/single-column-128/summary.csv",
+      "rows": 9,
+      "unchanged": true
+    },
+    {
+      "path": "synthetic-budget-grid-20261107/episodes.csv",
+      "rows": 4608,
+      "unchanged": true
+    },
+    {
+      "path": "synthetic-budget-grid-20261107/summary.csv",
+      "rows": 36,
+      "unchanged": true
+    },
+    {
+      "path": "data/SYNTHETIC_ONLY_release_pairs_lines.csv",
+      "rows": 40,
+      "unchanged": true
+    }
+  ],
+  "paired_counts_unchanged": true,
+  "figure8_asset_unchanged": true
+}

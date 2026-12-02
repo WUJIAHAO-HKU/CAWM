@@ -1,0 +1,47 @@
+{
+  "schema": "qawm-paper-results-goal-registration-v39",
+  "user_objective": "Complete matched full-model and ablation results; main-model independent SR strictly above80percent",
+  "required_variants": [
+    "M0",
+    "A1",
+    "A2",
+    "A3"
+  ],
+  "training_episodes": 10,
+  "new_training_updates_per_horizon": {
+    "H1": 100,
+    "H5": 100,
+    "H10": 100
+  },
+  "training_backend": "canonical-runtime-v23-synchronous-grasp",
+  "search_budget": {
+    "horizon": 5,
+    "candidates": 16,
+    "iterations": 1,
+    "profile": "FP32"
+  },
+  "test_episodes_per_model": 32,
+  "main_success_rate_requirement": {
+    "comparison": ">",
+    "threshold": 0.8,
+    "minimum_successes_of_32": 26
+  },
+  "registered_evaluation_family": "release-aligned-v39",
+  "selected_formal_job_names": {
+    "M0": "M0-release-aligned-v39-H10",
+    "A1": "A1-release-aligned-v39-H10",
+    "A2": "A2-release-aligned-v39-H10",
+    "A3": "A3-release-aligned-v39-H10"
+  },
+  "score_revision_status": "prospective_development_validation_required_before_new_final_test",
+  "existing_trials_and_success_endpoint_preserved": true,
+  "full_architecture_retained": true,
+  "new_test_seed_or_score_selection_from_test_outcomes_forbidden": true,
+  "app_goal_state_at_registration": "paused; create_goal rejected because unfinished goal exists",
+  "app_goal_resume_requires_user_interface": true,
+  "monitoring_scope": "Read-only process/counter/receipt/seed-result monitoring; does not itself launch an AI turn",
+  "interval_seconds": 60,
+  "watchdog_wall_bound_days": 7,
+  "human_notification_policy": "Only meaningful progress, failure, completion, or required user action; no repeated unchanged reports",
+  "registered_epoch": 1793632343.6284425
+}

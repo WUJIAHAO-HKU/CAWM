@@ -1,0 +1,74 @@
+{
+  "schema": "qawm-explicit-A1-A3-shared-pretraining-queue-progress-v1",
+  "recorded_at": "2026-11-02T03:49:55.320478+08:00",
+  "initialization": {
+    "phase": "shared_grounding_equivalence_passed_and_initialization_parents_frozen",
+    "parents": {
+      "A1": {
+        "path": "/opt/qawm-contact/round11/remaining-ablations-shared-pretraining-v1/parents/A1/checkpoint.pt",
+        "sha256": "31f1439e844adb9876f3443ca3dee90b08105c676ab37bedd77441cb9d9dd7ab",
+        "lineage_path": "/opt/qawm-contact/round11/remaining-ablations-shared-pretraining-v1/parents/A1/LINEAGE.json",
+        "lineage_sha256": "47987193bb3b20dfd99a6b3ee605957b8111a04c684cfa6d1a2c2d8ca5267428",
+        "inherited_grounding_updates": 5000,
+        "actual_own_new_optimizer_updates": 0
+      },
+      "A3": {
+        "path": "/opt/qawm-contact/round11/remaining-ablations-shared-pretraining-v1/parents/A3/checkpoint.pt",
+        "sha256": "5696744076fe3a4e7b24fd16f36e406c117082244ae785b9e4879450c8e01c80",
+        "lineage_path": "/opt/qawm-contact/round11/remaining-ablations-shared-pretraining-v1/parents/A3/LINEAGE.json",
+        "lineage_sha256": "c0d5b7382b73c2b14742d4bfff3b25105e0bd5b3c7e08becb02106bc00a036c0",
+        "inherited_grounding_updates": 5000,
+        "actual_own_new_optimizer_updates": 0
+      }
+    },
+    "source_manifest_sha256": "7bd396b268362556aa4ee292730128de95715b1e2e9a8f60cf77ca8e1cc56021",
+    "runtime_manifest_sha256": "794f46c9485326fcd61e96a3075dbafc6ddafd028435dbef9316431001393624",
+    "variant_helper_path": "/opt/qawm-contact/round6/formal-main-campaign-v1/ablation_variants.py",
+    "variant_helper_sha256": "8f8b3f0aac880178d3e1d8387c9babb322502df051ea3725b2a7bc9a1975070f",
+    "qualification": [
+      {
+        "role": "A1",
+        "loss_bitwise_equal": true,
+        "common_gradients_bitwise_equal": true,
+        "compared_parameter_tensors": 102,
+        "logical_parameters": 1098888,
+        "active_parameters": 951432
+      },
+      {
+        "role": "A3",
+        "loss_bitwise_equal": true,
+        "common_gradients_bitwise_equal": true,
+        "compared_parameter_tensors": 94,
+        "logical_parameters": 1083638,
+        "active_parameters": 1083638
+      }
+    ],
+    "actual_new_optimizer_updates": 0,
+    "formal_training_results_created": false
+  },
+  "queue": {
+    "phase": "waiting_actual_A2_completion_and_GPU1_teardown",
+    "roles": [
+      "A1",
+      "A3"
+    ],
+    "actual_new_ablation_updates": 0,
+    "existing_M0_A2_QAT_interrupted": false,
+    "pid": 505242,
+    "epoch": 1793562575.0327017
+  },
+  "deployment": {
+    "phase": "remaining_A1_A3_queue_owner_live",
+    "pid": 505242,
+    "source_manifest_sha256": "96746407ca57a5d6508739bd20cac7dc26a77bfacd67b9a2e44217a86d337f54",
+    "preempt_existing_jobs": false,
+    "manifest_exact_saved_bytes_verified": true
+  },
+  "own_new_training_updates": {
+    "A1": 0,
+    "A3": 0
+  },
+  "shared_grounding_is_not_new_training": true,
+  "M0_A2_QAT_and_native_execution_unmodified": true,
+  "formal_ablation_results_complete": false
+}

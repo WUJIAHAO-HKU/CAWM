@@ -1,0 +1,21 @@
+{
+  "schema": "qawm-exact-inference-executor-admission-v1",
+  "source": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/normal-projection-graph-candidate-v4/source",
+    "manifest_sha256": "282ab3584b7615c7d837285114304b289944b5b7da232bbe43d38286242bf746"
+  },
+  "full_MPPI_proof": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-native-v19-exact-projection/FIRST_EXECUTOR_AGREEMENT.json",
+    "sha256": "2fb76308e6bf296dcf3757a581d51ebec8e57db53f87b7caa1f7c2d81aa1436d"
+  },
+  "observed_checkpoint_scope": "fixed H1-complete full architecture development; not complete H5/H10",
+  "inference_executor_only": true,
+  "training_backend_admitted": false,
+  "each_completed_teacher_requires_new_actual_input_full_MPPI_check": true,
+  "no_formal_SR_claim": true,
+  "epoch": 1793542863.0673409,
+  "normal_projection_graph_activated": false,
+  "observed_normal_graph_calls": 0,
+  "scope_correction": "v19 full-MPPI equality is valid but normal graph routing was not exercised; do not treat it as an active-normal-graph integration proof",
+  "requires_new_positive_call_and_signature_receipt": true
+}

@@ -1,0 +1,38 @@
+{
+  "schema": "qawm-video-continuation-v130",
+  "epoch": 1793678890.8007581,
+  "actual_native_status": {
+    "scope": "fixed10_paired_development",
+    "phase": "full_learned_policy_running",
+    "PID": 20263,
+    "SDK_started": true,
+    "executed_controls": 23,
+    "formal_SR": null,
+    "formal_qualification": false,
+    "optimizer_updates": 0,
+    "plan_sha256": "d8eccebe4d5295973e62327e3c0171e502a20f77e241b404855a7b0939fd76d1",
+    "episode_seed": 2026112101,
+    "updated_epoch": 1793678732.416947,
+    "SDK_start_requested": true,
+    "started_policy_call": 23,
+    "policy_call_started_epoch": 1793678732.4169438,
+    "started_control": 23
+  },
+  "actual_model_receipts": 23,
+  "QAT_worker_pid": 632371,
+  "QAT_block": 2,
+  "last_verified_QAT": {
+    "counts": {
+      "ordinary": 64,
+      "contact": 64
+    },
+    "source_event_epoch": 1793678672.2975092
+  },
+  "video_CPU_coordinator_pid": 21226,
+  "video_local_delivery_pid": 46316,
+  "formal_SR": null,
+  "actual_new_protocol_full_success": null,
+  "approved_renderer": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\render_model_visualization_v129.py",
+  "approved_output_subdirectory": "visualization-v129",
+  "no_errors_in_latest_goal_monitor": true
+}

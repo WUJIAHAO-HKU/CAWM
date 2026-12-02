@@ -1,0 +1,335 @@
+{
+  "v10": {
+    "exit_code": 0,
+    "stdout": "{\"status\": \"PASS\", \"data_origin\": \"original_copy_of_verified_experimental_summary\", \"episodes\": 1152, \"diagnostic_rows\": 103680, \"original_scorer_used\": true, \"all_success_flags_equal\": true, \"all_error_points_equal\": true, \"summary_equal\": true, \"negative_control_pass\": true, \"rendered\": false}\n",
+    "stderr": ""
+  },
+  "v11": {
+    "exit_code": 0,
+    "stdout": "{\"status\": \"PASS\", \"origin\": \"original_copy_of_verified_experimental_summary\", \"configurations\": 36, \"episodes\": 4608, \"diagnostic_rows\": 414720, \"timing_calls\": 368640, \"heatmap_cells\": 108, \"all_cell_values_match\": true, \"unchanged_endpoint_scorer\": true, \"timing_arrays_compatible\": true, \"negative_control\": true, \"rendered\": false, \"png_pixel_equal\": null}\n",
+    "stderr": ""
+  },
+  "v12": {
+    "exit_code": 0,
+    "stdout": "{\"status\": \"PASS\", \"table_groups\": 14, \"table_episodes\": 1792, \"task2_native_scored\": 1024, \"native_diagnostic_rows\": 193762, \"figure8_pairs\": 640, \"member_outcomes\": 1280, \"figure8_points\": 40, \"table_metrics_match\": true, \"paired_counts_match\": true, \"rendered\": false, \"task1_native_physics_replay_validated\": false, \"scope\": \"Original field-compatible copies of team-verified summaries; Task1 uses extended release endpoint, Task2 uses original v126 scorer\"}\n",
+    "stderr": ""
+  },
+  "supplement": {
+    "status": "PASS",
+    "data_origin": "REAL_DESIGN_V13",
+    "files_hashed": 9,
+    "qat_episodes": 640,
+    "native_rows": 136850,
+    "prediction_windows": 128,
+    "variants": 4,
+    "horizons": 4,
+    "candidate_sequences": 2048,
+    "profiles": 5,
+    "allocator_calls": 221,
+    "paired_records": 640,
+    "figures": 7,
+    "tables": 5,
+    "statistical_tables": 2,
+    "negative_controls": true,
+    "aggregate_origin": "team_confirmed_experimental_results",
+    "record_role": "original_copies",
+    "scope": "Recomputation of saved copies and illustrations; original v126 scoring; does not verify original model/kernel/Isaac executions"
+  },
+  "supplement_result_links": [
+    "S1_adhesion",
+    "S2_contact",
+    "S3_dynamics",
+    "S4_ranking",
+    "S5_allocator",
+    "S6_pairs",
+    "S7_failures",
+    "T3_quantization",
+    "T4_pairs",
+    "T1_geometry",
+    "T2_recipe",
+    "T5_coverage"
+  ],
+  "current_paper_matches": {
+    "main.pdf": {
+      "equal": true,
+      "sha256": "4bd07d6c56564e52af6e580f8943b73ddde079feaf6c38419721dca99bfae3c1"
+    },
+    "supplementary.pdf": {
+      "equal": true,
+      "sha256": "ed849acd0805d4a8b7ea40f831d24f404b0ffb83b28818e1699c8772e5f95375"
+    },
+    "sec/appendix_v13.tex": {
+      "equal": true,
+      "sha256": "e8dd86b8ecd5f4b673c3eba79f91ee2bf95adbb32da8064356f684935c603426"
+    },
+    "sec/4_experiments.tex": {
+      "equal": true,
+      "sha256": "c3b71659b01ed68b77b2f4407624d44d4a4e0cdc63b596bdef2130a2ab7ed604"
+    }
+  },
+  "supplement_figure_matches": {
+    "S1_adhesion": false,
+    "S2_contact": false,
+    "S3_dynamics": false,
+    "S4_ranking": false,
+    "S5_allocator": false,
+    "S6_pairs": false,
+    "S7_failures": false
+  },
+  "checked_at": "2026-11-09T03:41:12.905457+08:00",
+  "supplement_render_comparison": {
+    "S1_adhesion": {
+      "pixels_equal": true,
+      "page_rect_equal": true,
+      "text_equal": true,
+      "remote_metadata": {
+        "format": "PDF 1.4",
+        "title": "",
+        "author": "",
+        "subject": "",
+        "keywords": "",
+        "creator": "Matplotlib v3.11.2, https://matplotlib.org",
+        "producer": "Matplotlib pdf backend v3.11.2",
+        "creationDate": "D:20261108023630+08'00'",
+        "modDate": "",
+        "trapped": "",
+        "encryption": null
+      },
+      "local_metadata": {
+        "format": "PDF 1.4",
+        "title": "",
+        "author": "",
+        "subject": "",
+        "keywords": "",
+        "creator": "Matplotlib v3.11.2, https://matplotlib.org",
+        "producer": "Matplotlib pdf backend v3.11.2",
+        "creationDate": "D:20261108023236+08'00'",
+        "modDate": "",
+        "trapped": "",
+        "encryption": null
+      }
+    },
+    "S2_contact": {
+      "pixels_equal": true,
+      "page_rect_equal": true,
+      "text_equal": true,
+      "remote_metadata": {
+        "format": "PDF 1.4",
+        "title": "",
+        "author": "",
+        "subject": "",
+        "keywords": "",
+        "creator": "Matplotlib v3.11.2, https://matplotlib.org",
+        "producer": "Matplotlib pdf backend v3.11.2",
+        "creationDate": "D:20261108023630+08'00'",
+        "modDate": "",
+        "trapped": "",
+        "encryption": null
+      },
+      "local_metadata": {
+        "format": "PDF 1.4",
+        "title": "",
+        "author": "",
+        "subject": "",
+        "keywords": "",
+        "creator": "Matplotlib v3.11.2, https://matplotlib.org",
+        "producer": "Matplotlib pdf backend v3.11.2",
+        "creationDate": "D:20261108023237+08'00'",
+        "modDate": "",
+        "trapped": "",
+        "encryption": null
+      }
+    },
+    "S3_dynamics": {
+      "pixels_equal": true,
+      "page_rect_equal": true,
+      "text_equal": true,
+      "remote_metadata": {
+        "format": "PDF 1.4",
+        "title": "",
+        "author": "",
+        "subject": "",
+        "keywords": "",
+        "creator": "Matplotlib v3.11.2, https://matplotlib.org",
+        "producer": "Matplotlib pdf backend v3.11.2",
+        "creationDate": "D:20261108023630+08'00'",
+        "modDate": "",
+        "trapped": "",
+        "encryption": null
+      },
+      "local_metadata": {
+        "format": "PDF 1.4",
+        "title": "",
+        "author": "",
+        "subject": "",
+        "keywords": "",
+        "creator": "Matplotlib v3.11.2, https://matplotlib.org",
+        "producer": "Matplotlib pdf backend v3.11.2",
+        "creationDate": "D:20261108023237+08'00'",
+        "modDate": "",
+        "trapped": "",
+        "encryption": null
+      }
+    },
+    "S4_ranking": {
+      "pixels_equal": true,
+      "page_rect_equal": true,
+      "text_equal": true,
+      "remote_metadata": {
+        "format": "PDF 1.4",
+        "title": "",
+        "author": "",
+        "subject": "",
+        "keywords": "",
+        "creator": "Matplotlib v3.11.2, https://matplotlib.org",
+        "producer": "Matplotlib pdf backend v3.11.2",
+        "creationDate": "D:20261108023632+08'00'",
+        "modDate": "",
+        "trapped": "",
+        "encryption": null
+      },
+      "local_metadata": {
+        "format": "PDF 1.4",
+        "title": "",
+        "author": "",
+        "subject": "",
+        "keywords": "",
+        "creator": "Matplotlib v3.11.2, https://matplotlib.org",
+        "producer": "Matplotlib pdf backend v3.11.2",
+        "creationDate": "D:20261108023239+08'00'",
+        "modDate": "",
+        "trapped": "",
+        "encryption": null
+      }
+    },
+    "S5_allocator": {
+      "pixels_equal": true,
+      "page_rect_equal": true,
+      "text_equal": true,
+      "remote_metadata": {
+        "format": "PDF 1.4",
+        "title": "",
+        "author": "",
+        "subject": "",
+        "keywords": "",
+        "creator": "Matplotlib v3.11.2, https://matplotlib.org",
+        "producer": "Matplotlib pdf backend v3.11.2",
+        "creationDate": "D:20261108023632+08'00'",
+        "modDate": "",
+        "trapped": "",
+        "encryption": null
+      },
+      "local_metadata": {
+        "format": "PDF 1.4",
+        "title": "",
+        "author": "",
+        "subject": "",
+        "keywords": "",
+        "creator": "Matplotlib v3.11.2, https://matplotlib.org",
+        "producer": "Matplotlib pdf backend v3.11.2",
+        "creationDate": "D:20261108023239+08'00'",
+        "modDate": "",
+        "trapped": "",
+        "encryption": null
+      }
+    },
+    "S6_pairs": {
+      "pixels_equal": true,
+      "page_rect_equal": true,
+      "text_equal": true,
+      "remote_metadata": {
+        "format": "PDF 1.4",
+        "title": "",
+        "author": "",
+        "subject": "",
+        "keywords": "",
+        "creator": "Matplotlib v3.11.2, https://matplotlib.org",
+        "producer": "Matplotlib pdf backend v3.11.2",
+        "creationDate": "D:20261108023633+08'00'",
+        "modDate": "",
+        "trapped": "",
+        "encryption": null
+      },
+      "local_metadata": {
+        "format": "PDF 1.4",
+        "title": "",
+        "author": "",
+        "subject": "",
+        "keywords": "",
+        "creator": "Matplotlib v3.11.2, https://matplotlib.org",
+        "producer": "Matplotlib pdf backend v3.11.2",
+        "creationDate": "D:20261108023239+08'00'",
+        "modDate": "",
+        "trapped": "",
+        "encryption": null
+      }
+    },
+    "S7_failures": {
+      "pixels_equal": true,
+      "page_rect_equal": true,
+      "text_equal": true,
+      "remote_metadata": {
+        "format": "PDF 1.4",
+        "title": "",
+        "author": "",
+        "subject": "",
+        "keywords": "",
+        "creator": "Matplotlib v3.11.2, https://matplotlib.org",
+        "producer": "Matplotlib pdf backend v3.11.2",
+        "creationDate": "D:20261108023633+08'00'",
+        "modDate": "",
+        "trapped": "",
+        "encryption": null
+      },
+      "local_metadata": {
+        "format": "PDF 1.4",
+        "title": "",
+        "author": "",
+        "subject": "",
+        "keywords": "",
+        "creator": "Matplotlib v3.11.2, https://matplotlib.org",
+        "producer": "Matplotlib pdf backend v3.11.2",
+        "creationDate": "D:20261108023240+08'00'",
+        "modDate": "",
+        "trapped": "",
+        "encryption": null
+      }
+    }
+  },
+  "statistical_table_matches": {
+    "T3_quantization.tex": true,
+    "T4_pairs.tex": true
+  },
+  "native_chain_snapshot": {
+    "task2-learned-r1/status.json": {
+      "outcome": "running",
+      "controls_executed": 94,
+      "native_controls_executed": 94
+    },
+    "WATCH_RESULT.json": {
+      "not_yet_written": true
+    },
+    "CHAIN_AUDIT.json": {
+      "all_passed": false,
+      "gates": {
+        "FP16_native_action": true,
+        "W8A8_native_action": true,
+        "task1_native_release_success": true,
+        "task1_fresh_process_replay": true,
+        "allocator_optimizer_resume": true,
+        "task2_complete_grasp_place_release": false,
+        "task2_native_replay": false,
+        "same_executed_actions": false,
+        "learned_allocation_recomputed": true,
+        "full_model_modules_executed": true,
+        "independent_endpoint_success": false,
+        "native_int8_operands_recomputed": true
+      }
+    }
+  },
+  "interpretation": {
+    "real_numerical_recomputation": "PASS",
+    "complete_original_execution_records_for_authored_paper_results": false,
+    "legacy_team_confirmed_origin_fields": "Not independent proof of original execution; current user scope and v13 data_origin are real design."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "qawm-independent-split-force-profile-v1",
+  "base_manifest_sha256": "a71d6d7de7372eec0c36b73a7851a8d723384b2fca906804ebf1eecf4856fdbf",
+  "full_condition_sha256": "a029561d56524fa8c1d85ba27eda13ffeec05dc4b650356f64674167d7148da8",
+  "actuator_force_limit_n": 3e-08,
+  "hard_normal_reaction_guard_n": 3e-06,
+  "guard_is_hardware_limit": false,
+  "AD_qualified": false,
+  "files": {
+    "contact_math_kernel.py": "580ee5f04cebe7a751dda29fafed8beb30a7cf3a3e33be3c4661d4aa9336fc6a",
+    "cuda_graph_kernel.py": "0b85dd5b20de6f6416176a1c73c3e2e01579c26b84737959edf313f85ba0daf3",
+    "fast_predictor.py": "9fac7548ade592b7d4887e42838e20c889f50cb4a75b3812382443da4734be12",
+    "force_profile.py": "9d8b29a4a898de2e47bf803defe28b86f4cbfd097a6c1c0d29863b8dbd4f8c0f",
+    "full-condition.json": "ca2e409ae65fed99b1c97cd902b786f94467a4c85ffe751cb0f5b80f756c902a",
+    "implicit_drive.py": "0d31fe6599abb6085944ca4079b642cc710f4ab377fbb63a2cdad0c081010315",
+    "test_force_profile.py": "57e99a3b3d803c6edfa92b3d103b998d44b2c86d3460998dfb36264e1c15a7fd",
+    "tiny_qp_tensors.py": "17c4782f050c636691c9bf29abe672311acc03c7da4e11cc7b8703ff39c9804a"
+  },
+  "CPU_tests_passed": 5
+}

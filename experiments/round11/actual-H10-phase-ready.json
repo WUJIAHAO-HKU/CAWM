@@ -1,0 +1,205 @@
+{
+  "schema": "matched-H10-expanded-RGB-phase-v1",
+  "training_entry": {
+    "path": "/opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference/phase-H10/entry/train_full_joint.py",
+    "sha256": "b03186178219abb0d24460f11154773e0e52ab1b80cacd6f0fcc75fb2a651f47"
+  },
+  "parent_binder": {
+    "path": "/opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference/phase-H10/bind_h10_phase_parent.py",
+    "sha256": "d8144fe04658fce5f7bdcbad0d66384eb1cd5d3b34e21801d8c72ac0b7d791f3"
+  },
+  "bindings": {
+    "dataset": {
+      "path": "/opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference/phase-H10/data/dataset/manifest.json",
+      "sha256": "46ff6b2e06fd291965866923117fd19b440e2ae9bab960a50f70387bdffd269c"
+    },
+    "labels": {
+      "path": "/opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference/phase-H10/data/labels/manifest.json",
+      "sha256": "a83ebc1880704df799c7688dd0443391863a9e65fc2e855c41122c47f0b1f2a3"
+    },
+    "quality": {
+      "path": "/opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference/phase-H10/data/dataset/transition-quality-mask.json",
+      "sha256": "a3d89ae74337908b111b2d0fc5dd0a5d254aa5f24b91d157b7c40c68b9b3fd0e"
+    },
+    "events": {
+      "path": "/opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference/phase-H10/data/events/manifest.json",
+      "sha256": "3aedb6b972458ca0450547e9019241ae3ffe57cadc52f51fc705d7f4c954617d"
+    },
+    "rewards": {
+      "path": "/opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference/phase-H10/data/rewards/manifest.json",
+      "sha256": "ef5e725103d7bd47badef9025b0c901b6da6a482d88b3adbae6dc0677471797d"
+    }
+  },
+  "campaign": "/opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference/phase-H10/campaign",
+  "expected_new_protocol": {
+    "full_source_sha256": "8bb92476a7c91537785f7aa78935e9e59af2bd5ae45f6f06c27b94f86bd6cd32",
+    "full_source_files": {
+      "h10_resume_amendment.py": "ebf388fd725d003d97d367e5462c08665fa79c860a11bf2b2988fa6a8a854b62",
+      "train_full_joint.py": "b03186178219abb0d24460f11154773e0e52ab1b80cacd6f0fcc75fb2a651f47"
+    },
+    "dataset_manifest_sha256": "46ff6b2e06fd291965866923117fd19b440e2ae9bab960a50f70387bdffd269c",
+    "weak_image_label_manifest_sha256": "a83ebc1880704df799c7688dd0443391863a9e65fc2e855c41122c47f0b1f2a3",
+    "quality_sha256": "a3d89ae74337908b111b2d0fc5dd0a5d254aa5f24b91d157b7c40c68b9b3fd0e",
+    "event_manifest_sha256": "3aedb6b972458ca0450547e9019241ae3ffe57cadc52f51fc705d7f4c954617d",
+    "reward_sidecar_manifest_sha256": "ef5e725103d7bd47badef9025b0c901b6da6a482d88b3adbae6dc0677471797d",
+    "campaign_manifest_hashes": {
+      "training_protocol.json": "17e39d8eae97b5e7710f3a8762776dfe01568746f0ba7e65e8da694bf068981b",
+      "architecture_contract.json": "31b96fecd11f9892ab87e083fa3e099c2258975ce68f8a8ebdd0790ceb8cbae8",
+      "world_model_matrix.json": "afe901401f498247c116863dada2cd784c3944fa426343b4b8253f20e54cdf66",
+      "protocol-amendment-v2.json": "4917a5b8476dcf78de4ea4bf6422f92f15d48b85a0f7c11ec134480a004abf93",
+      "reward_contract.json": "b52754cdd23ea3b0b8151d8b2a62604994baffa6540e50f09040b709258fe0be",
+      "protocol-amendment-v3.json": "f1665db773311aa9f466f2c81889bea18abadac673b164146fefdf4fe683baef",
+      "data-admission-contract.json": "3f0cc9c6cf251715fa3b1080930a292e66b93c45ea3f32e313038a11cc4cbaf3",
+      "protocol-amendment-v4.json": "15fa8c88a1bd2254321c5b37c1e0b907ea1eeb95fb75140d71b7c5db689a27c5",
+      "sensor-contract.json": "811451fbedd45e7bd0e49bbeeca362aa9744ab5f6a5ff65c375c5881e1a6a194",
+      "training-recipe-contract.json": "84f06554efeae2ae9f61b947cfe9a6e78921fb32c582d45e5841ef9e31010a04",
+      "rerender-lineage-contract.json": "40257fc480f3e97f7fdd4356d77d363f9596fc4a4b06dbfac4b63c8f09238e68",
+      "protocol-amendment-v5.json": "93dd02087c003a7d69edce04e7000dc1d91fb394117956db470964ad1e5b8fa3",
+      "evaluation_protocol.json": "3db07ff9784e52919f070b8c2b4f038b1419b0e2eebc79a69b86597b88206b86",
+      "evaluation-factor-contract.json": "18125d6451579b4e4808fae79c0f2da2335b724f289776185a5a3bc4fcb3e3e8",
+      "quantization_matrix.json": "8e016e1beda5a8b9347c13e94fd863a4e01c97b8674222c62db1f23a6504fc16",
+      "allocation_matrix.json": "d1280a5058e9d2882fec055874082e21dac4db43499f16bb0b87bc50950a80bc",
+      "visual-context-contract.json": "30d60cd05ef65027c56b8e6a57f3bccbb9072bd9cea92342c87e3b31ec02ca7f",
+      "motion-release-contract.json": "1e3eb722685e5d9ff403fa598ccc06066fed6270df6224393799fc6e216addbb",
+      "protocol-amendment-v6.json": "b9a4d59ac1a48e750b9294f444563fe97cc68d44ccb65a85cc8fe9168198dc9f",
+      "formal-perception-repair-recipe.json": "499cd68eaf4e6015b40b9bd59fcaeb38a82bb4694ba15155070678e964ca4e46",
+      "measurement-unit-contract.json": "06d4aedc8599a021681dccd1dda9ec1be804da6ad94d367c006b2095b6415997",
+      "source-and-repair-amendment-v7.json": "7c771ee73314bd4161672b2175a1217b93ae81a987c82b8ff034c19d2b0f6f34",
+      "contact-rich-margin2-amendment-v8.json": "b9d8563de77ec5869bae70d8650b40ec7710f7c6f99a9202e3b9ceac944cfb36",
+      "runtime-binding-v7.json": "0833dd7e0b21d90ba06ca2d24813c24383ad81f04bbde449fd6d25a66733aa28",
+      "visual-reference-curriculum-amendment-v9.json": "f8473b5b9445ebd386901e1a5ccca43e3f05d0463737b0dffd3cb5222a41b8ec",
+      "matched-expanded-H10-amendment-v10.json": "45780e1b791cc319ca21503a13f02996fc5bc08ae417d3e267b355c4f8f4aaa0"
+    }
+  },
+  "readiness": {
+    "event_sidecar_supplied": true,
+    "splits": {
+      "train": {
+        "raw_frames": 413,
+        "RGB_fit_valid": 299,
+        "event_positive": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "event_negative": [
+          [
+            70,
+            70,
+            57
+          ],
+          [
+            80,
+            80,
+            68
+          ],
+          [
+            65,
+            65,
+            58
+          ]
+        ],
+        "event_unknown": [
+          [
+            323,
+            323,
+            336
+          ],
+          [
+            313,
+            313,
+            325
+          ],
+          [
+            328,
+            328,
+            335
+          ]
+        ]
+      }
+    },
+    "positive_contact_validation": "requires positive resolved-interface support; negative/unknown-only slots do not establish contact recognition"
+  },
+  "structural_H10_windows": 158,
+  "actual_full_physical_H10_admission": "Checked on all10 predicted physical steps before each counted optimizer update",
+  "common_new_dataset_for_M0_A2": true,
+  "census": [
+    {
+      "episode_id": "2026111901",
+      "transitions": 9,
+      "RGB_fit_frames": 9,
+      "weak_visual_attachment_windows": 0,
+      "source_collection_outcome": "QA_stopped",
+      "nominal_success_not_inferred": true
+    },
+    {
+      "episode_id": "2026111902",
+      "transitions": 32,
+      "RGB_fit_frames": 19,
+      "weak_visual_attachment_windows": 0,
+      "source_collection_outcome": "complete",
+      "nominal_success_not_inferred": true
+    },
+    {
+      "episode_id": "2026111903",
+      "transitions": 32,
+      "RGB_fit_frames": 23,
+      "weak_visual_attachment_windows": 0,
+      "source_collection_outcome": "complete",
+      "nominal_success_not_inferred": true
+    },
+    {
+      "episode_id": "2026111904",
+      "transitions": 32,
+      "RGB_fit_frames": 14,
+      "weak_visual_attachment_windows": 0,
+      "source_collection_outcome": "complete",
+      "nominal_success_not_inferred": true
+    },
+    {
+      "episode_id": "2026111906",
+      "transitions": 32,
+      "RGB_fit_frames": 27,
+      "weak_visual_attachment_windows": 0,
+      "source_collection_outcome": "complete",
+      "nominal_success_not_inferred": true
+    },
+    {
+      "episode_id": "2026111907",
+      "transitions": 10,
+      "RGB_fit_frames": 7,
+      "weak_visual_attachment_windows": 0,
+      "source_collection_outcome": "QA_stopped",
+      "nominal_success_not_inferred": true
+    },
+    {
+      "episode_id": "2026112001",
+      "transitions": 22,
+      "RGB_fit_frames": 14,
+      "weak_visual_attachment_windows": 2,
+      "source_collection_outcome": "error",
+      "nominal_success_not_inferred": true
+    },
+    {
+      "episode_id": "2026112004",
+      "transitions": 32,
+      "RGB_fit_frames": 25,
+      "weak_visual_attachment_windows": 0,
+      "source_collection_outcome": "complete",
+      "nominal_success_not_inferred": true
+    }
+  ],
+  "epoch": 1793555484.9963846
+}

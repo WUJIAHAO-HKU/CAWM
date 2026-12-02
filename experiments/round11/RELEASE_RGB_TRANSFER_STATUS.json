@@ -1,0 +1,262 @@
+{
+  "phase": "bounded_transfer_wait_expired",
+  "pending": [
+    2026111911,
+    2026111912
+  ],
+  "transferred": [
+    {
+      "phase": "public_RGB_TRAIN_shard_transferred",
+      "episode_id": "2026111901",
+      "hashes": {
+        "dataset/manifest.json": "47cdf06f2a3ff30a57ecc3a022d1f742fb7643996423149a56b34fa3c318c915",
+        "dataset/episode-2026111901.pt": "ba913f205bd2e302810a5af5033748611f679d990e97fa63eb956f1b4f55d12f",
+        "targets/manifest.json": "e95d4a0140ad1e4ae1a0ddf71944224d56537ae54bcc9ed723a38c869b7565c2",
+        "targets/episode-2026111901-labels.pt": "46942eac42082c1995a773315a84f5acfe12c79a99fa2f4634dcbe3577216232",
+        "targets/episode-2026111901-sensor.json": "619bd1839b8737a227b430aebed8a343bb2a69aeb7ecd5818a4226941a4ef5ba",
+        "targets/episode-2026111901-fit-report.json": "42e0a3dd563e77696a9bf737837bba5a69b1b3f742ca49c2ec5bcec44ea72b53",
+        "targets/visual-attachment.pt": "3d3ffaebdc74808686a3f44e04d2e1078f625e193acdf72f846a04c57c7df64e",
+        "targets/scalar-rewards.pt": "d3144be262e302fc6b07faac9178ff7aca33ab7531d5643b33b7e14592407b3d",
+        "targets/TARGETS_READY.json": "03f9020214bcfadf5a69e66881871577a7bbb88d5b5b93bfde52387001c2957b"
+      },
+      "safe_transitions": 9,
+      "fitted_frames": 9,
+      "visual_attachment": {
+        "positive_windows": 0,
+        "semantics": "weak temporal visual co-motion with ANY finger; no physical contact/adhesion coefficient truth",
+        "uncertainty_rule": "four causal RGB fits; displacement>6sigma, relative drift<=3sigma; ambiguous finger identity retained"
+      },
+      "source": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/contact-wide-aperture-train-v1",
+      "allowed": "Separate world-model dynamics staging; not a successful-action demonstration",
+      "private_data_copied": false,
+      "current_training_dataset_modified": false,
+      "epoch": 1793548954.8537111
+    },
+    {
+      "phase": "public_RGB_TRAIN_shard_transferred",
+      "episode_id": "2026111902",
+      "hashes": {
+        "dataset/manifest.json": "114d9b653291ffbdb668df627547c5b30dff17c8c49ce44343415d56b4bb11b9",
+        "dataset/episode-2026111902.pt": "52c1dee55006f69c2d864e674e077f1ad442eab986fc15f99868dd24662f06e8",
+        "targets/manifest.json": "886dbfc5e1cb74b0a31ce80810feed739ae1ba10e87bbcda71327fd50b01cad7",
+        "targets/episode-2026111902-labels.pt": "2909280c2913b67a7644f38f3c8256ee6ff5971bdf9bc17e79806f5d7356ddbc",
+        "targets/episode-2026111902-sensor.json": "ae2a9c39129d104d74dd9ee153be559d0c6971be49cdaf6d92920b14aa158b8e",
+        "targets/episode-2026111902-fit-report.json": "86fcbb6cb6debf3726af5ea82a8aaaf2e9d520fa4248b7fc023d9d0f78b56ea7",
+        "targets/visual-attachment.pt": "ffaf50339d7dfc5d279fccf4bedea5c8e18929d9db232f14c458effeeb2187df",
+        "targets/scalar-rewards.pt": "0eeda93c50af06ae1f5ae9808bf9c6e5d3978355c9d6f57e9bb42c225d033fe3",
+        "targets/TARGETS_READY.json": "bcec81d0450123577fe110fcfbd319ec8305524a18abd7626ab6160b85c9bca3"
+      },
+      "safe_transitions": 32,
+      "fitted_frames": 19,
+      "visual_attachment": {
+        "positive_windows": 0,
+        "semantics": "weak temporal visual co-motion with ANY finger; no physical contact/adhesion coefficient truth",
+        "uncertainty_rule": "four causal RGB fits; displacement>6sigma, relative drift<=3sigma; ambiguous finger identity retained"
+      },
+      "source": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/contact-wide-aperture-train-v1",
+      "allowed": "Separate world-model dynamics staging; not a successful-action demonstration",
+      "private_data_copied": false,
+      "current_training_dataset_modified": false,
+      "epoch": 1793549738.0027378
+    },
+    {
+      "phase": "public_RGB_TRAIN_shard_transferred",
+      "episode_id": "2026111903",
+      "hashes": {
+        "dataset/manifest.json": "d4acec039bee73b35298084071b98e0bc2387039e50ae94daf8653da6ac49e6c",
+        "dataset/episode-2026111903.pt": "01bc7f8525b41962c2431b0515322007051bf6b242db26ec3f0748c81e32eac1",
+        "targets/manifest.json": "d6a9604e7d7ff4cfa7b74028e08c56df9dce19360ec36a657132f5e5ff54c054",
+        "targets/episode-2026111903-labels.pt": "b356477bfcaa813e6bcd182c82a04892df75c09fbbacdb05053a889ea2a09d90",
+        "targets/episode-2026111903-sensor.json": "964e72cf56e2cca3c47397bf1c3f08d1fc04b85ef0a40b24fa032ea67fe89d1f",
+        "targets/episode-2026111903-fit-report.json": "b2d778164fc118ce16cb1e75ab562f249713bf9fe318487da188962ce34260c6",
+        "targets/visual-attachment.pt": "ffaf50339d7dfc5d279fccf4bedea5c8e18929d9db232f14c458effeeb2187df",
+        "targets/scalar-rewards.pt": "cba0491372d0cbf89746fe1f98fc938f8696662faac43db1068b1952c0a8464e",
+        "targets/TARGETS_READY.json": "0677805acc106835a7b9b14b4c61ad2a9ac7defda9a4f4bab206e7d02911d5b3"
+      },
+      "safe_transitions": 32,
+      "fitted_frames": 23,
+      "visual_attachment": {
+        "positive_windows": 0,
+        "semantics": "weak temporal visual co-motion with ANY finger; no physical contact/adhesion coefficient truth",
+        "uncertainty_rule": "four causal RGB fits; displacement>6sigma, relative drift<=3sigma; ambiguous finger identity retained"
+      },
+      "source": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/contact-wide-aperture-train-v1",
+      "allowed": "Separate world-model dynamics staging; not a successful-action demonstration",
+      "private_data_copied": false,
+      "current_training_dataset_modified": false,
+      "epoch": 1793550432.9263506
+    },
+    {
+      "phase": "public_RGB_TRAIN_shard_transferred",
+      "episode_id": "2026111904",
+      "hashes": {
+        "dataset/manifest.json": "6ab6d5dd4a4ae1cb7c36860e7506488120ce0170ed0b7afe21d576d324781718",
+        "dataset/episode-2026111904.pt": "88004abfecaf92b95cc9c5625ac2a0f97ba886bdc9a78b167748bbe5ab29d83f",
+        "targets/manifest.json": "87a2b04507389e7fbc5ff887d0273c74a5150a9ee275a8ad04ebd29254f86806",
+        "targets/episode-2026111904-labels.pt": "5080d8e03238e916c09f31d2db879b082651b012a84de5766f0d403f34f476ca",
+        "targets/episode-2026111904-sensor.json": "f6146abdc08c0e67375bc905a85e350bd8861650ffd559b06493c5759f203e30",
+        "targets/episode-2026111904-fit-report.json": "b334b8f90c88950bead6f832463594b3f168cb8d9ab9b18f406c00e661782434",
+        "targets/visual-attachment.pt": "ffaf50339d7dfc5d279fccf4bedea5c8e18929d9db232f14c458effeeb2187df",
+        "targets/scalar-rewards.pt": "06f57f7d9bfca5918cda23c5eff5dc7bad9a2355501bc57e56d8c2f3b3558bf2",
+        "targets/TARGETS_READY.json": "0d23190397f3851258b2d912b58d4e0248de6f20a54f4750bee9fc74d4759f89"
+      },
+      "safe_transitions": 32,
+      "fitted_frames": 14,
+      "visual_attachment": {
+        "positive_windows": 0,
+        "semantics": "weak temporal visual co-motion with ANY finger; no physical contact/adhesion coefficient truth",
+        "uncertainty_rule": "four causal RGB fits; displacement>6sigma, relative drift<=3sigma; ambiguous finger identity retained"
+      },
+      "source": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/contact-wide-aperture-train-v1",
+      "allowed": "Separate world-model dynamics staging; not a successful-action demonstration",
+      "private_data_copied": false,
+      "current_training_dataset_modified": false,
+      "epoch": 1793551191.4598527
+    },
+    {
+      "phase": "public_RGB_TRAIN_shard_transferred",
+      "episode_id": "2026111906",
+      "hashes": {
+        "dataset/manifest.json": "fab011ebfb3f1713dd06a1fcbe14a7329919fccb76d2428ae6b10480265ea4e2",
+        "dataset/episode-2026111906.pt": "3d0e5e24d81ba097631a0945474d1ea7988926c0f2ce51f0a6c48f31a7254039",
+        "targets/manifest.json": "0f1fd9e4a1e7803b35556b0fb8713a792411975ad8e22b21a8a93b1d84d7d710",
+        "targets/episode-2026111906-labels.pt": "faf2ca2b41647134eb1b31f2b586db0b07bdbb85fa14a38001539bd2357483c9",
+        "targets/episode-2026111906-sensor.json": "b012302317c04c13b3258f69ed81a7898ee264ef9e8741000edffb26a478b56e",
+        "targets/episode-2026111906-fit-report.json": "44949561aac9ea449223447516aa81d098793ab568e9a646fbf22218734c41a3",
+        "targets/visual-attachment.pt": "ffaf50339d7dfc5d279fccf4bedea5c8e18929d9db232f14c458effeeb2187df",
+        "targets/scalar-rewards.pt": "982ac5a316461a1df5fe0a98c2ee2cc2356b9e8459449a4e8e0e2ae340cbbc6c",
+        "targets/TARGETS_READY.json": "1fd6d50e24660f54d3eeb08073e53dc73eddba7be7271b4053e3f8f0b86055d7"
+      },
+      "safe_transitions": 32,
+      "fitted_frames": 27,
+      "visual_attachment": {
+        "positive_windows": 0,
+        "semantics": "weak temporal visual co-motion with ANY finger; no physical contact/adhesion coefficient truth",
+        "uncertainty_rule": "four causal RGB fits; displacement>6sigma, relative drift<=3sigma; ambiguous finger identity retained"
+      },
+      "source": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/contact-wide-aperture-train-v1",
+      "allowed": "Separate world-model dynamics staging; not a successful-action demonstration",
+      "private_data_copied": false,
+      "current_training_dataset_modified": false,
+      "epoch": 1793554673.8219278
+    },
+    {
+      "phase": "public_RGB_TRAIN_shard_transferred",
+      "episode_id": "2026111907",
+      "hashes": {
+        "dataset/manifest.json": "2c57f63a4b1b9f1ef97755bc8023f910aa884a320e6018bbb640e026cb5c0aba",
+        "dataset/episode-2026111907.pt": "31cfefd083aacbbf510ad66bf4d6e0c694b6a383cb8cdd57d65b8f89dce95741",
+        "targets/manifest.json": "4ff00ae6d43fc9303d305d5238ff2d2e1209def70631bb9d8c74baf88c41af97",
+        "targets/episode-2026111907-labels.pt": "3f26700f07a9a4c8f354bcd9d84e0e5db7e128763ce234d164640ae2a96ade7d",
+        "targets/episode-2026111907-sensor.json": "ae0a523ec7132c757ad3acdd2daf13e4c5d4b91f745934d89d24b5c0bfee8b5d",
+        "targets/episode-2026111907-fit-report.json": "ff6f3448aa9ff2c4c93cf853fac64c82ce8599a5f9e039ebff6f100074707517",
+        "targets/visual-attachment.pt": "471d14a8f4e6e8be3933962f380c29b8553006ebdfedf84bdb5bbc5010b8dda9",
+        "targets/scalar-rewards.pt": "ed6315dd82d5e1315ad56c1a3703f11d4c3d17a66c15a729acd01ee9759b9f83",
+        "targets/TARGETS_READY.json": "876d2bf9b3c7ae96a0761b36829dbcd94dc001c1cf99c7a7449af5d80a3d5fc1"
+      },
+      "safe_transitions": 10,
+      "fitted_frames": 7,
+      "visual_attachment": {
+        "positive_windows": 0,
+        "semantics": "weak temporal visual co-motion with ANY finger; no physical contact/adhesion coefficient truth",
+        "uncertainty_rule": "four causal RGB fits; displacement>6sigma, relative drift<=3sigma; ambiguous finger identity retained"
+      },
+      "source": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/contact-wide-aperture-train-v1",
+      "allowed": "Separate world-model dynamics staging; not a successful-action demonstration",
+      "private_data_copied": false,
+      "current_training_dataset_modified": false,
+      "epoch": 1793554955.02782
+    },
+    {
+      "phase": "public_RGB_TRAIN_shard_transferred",
+      "episode_id": "2026111908",
+      "hashes": {
+        "dataset/manifest.json": "3e654eac82373c7416b6e637a42b0a4215e09f98cc43631d0b28d4da81c20de7",
+        "dataset/episode-2026111908.pt": "0caecdf1a880eae87903175ff7969e1358c84e9744f629f86b78370d7af57550",
+        "targets/manifest.json": "51a342b8e42a291fc2fe8aabf0f4a9df94d583be5c8366efbd5043622df84a31",
+        "targets/episode-2026111908-labels.pt": "e76662ce1dafe59e9cc4511d17c3afebd8f380c40ef00b47a37d925f8beab409",
+        "targets/episode-2026111908-sensor.json": "fc35aa66eb4f4f591c11c84ce781bfa8827a19188f685f16250758eb8960bc04",
+        "targets/episode-2026111908-fit-report.json": "e23430ecfedafd3dc89af81da4f56c1478a49bd4967783528da8ebf8274afbc0",
+        "targets/visual-attachment.pt": "ffaf50339d7dfc5d279fccf4bedea5c8e18929d9db232f14c458effeeb2187df",
+        "targets/scalar-rewards.pt": "e2eade9187bb4d0e733501b9acf4894a8d9458ccebd1921b429f4b64bfabaa6e",
+        "targets/TARGETS_READY.json": "205adc5268e5b832bf9a33a41a520ca83d8cf24288a04a32487454a225c947ac"
+      },
+      "safe_transitions": 32,
+      "fitted_frames": 24,
+      "visual_attachment": {
+        "positive_windows": 0,
+        "semantics": "weak temporal visual co-motion with ANY finger; no physical contact/adhesion coefficient truth",
+        "uncertainty_rule": "four causal RGB fits; displacement>6sigma, relative drift<=3sigma; ambiguous finger identity retained"
+      },
+      "source": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/contact-wide-aperture-train-v1",
+      "allowed": "Separate world-model dynamics staging; not a successful-action demonstration",
+      "private_data_copied": false,
+      "current_training_dataset_modified": false,
+      "epoch": 1793557134.864544
+    },
+    {
+      "phase": "public_RGB_TRAIN_shard_transferred",
+      "episode_id": "2026111909",
+      "hashes": {
+        "dataset/manifest.json": "75248b42440d3203e723af7e46e5fd729073ba816ffb891534b6a3ca8ab422bc",
+        "dataset/episode-2026111909.pt": "7ff1ba56b2328b5d0da81e62d12126f501b665eb49b97ae605611aef937d3477",
+        "targets/manifest.json": "0f8c5e30d033217161bae5cafb524c52e8334780be838799de60eae483fe094d",
+        "targets/episode-2026111909-labels.pt": "d0fd9e4c8d09d6b2f0f77c20a85adb7f27de4b15e591babd12cd4df8b68279a5",
+        "targets/episode-2026111909-sensor.json": "6da82789cef066e706d730265a5e6fc9d3d91576965cb8c352d082b7bb205c03",
+        "targets/episode-2026111909-fit-report.json": "7c1d7e5d63618a7974dd0fcd79935969f6262c2fe905334d6a4a7cfe38cf8499",
+        "targets/visual-attachment.pt": "e24f910a19074e618e78564aec0aa728bfaa0209aefb828a173db21ae9d9c47b",
+        "targets/scalar-rewards.pt": "a235f04a7a2bed447bdbe115e23be10b3b7a067c18cf8ba84c4602b3d8c3021e",
+        "targets/TARGETS_READY.json": "e850d5d708173bd18c497eda5dea221f851f21a333a0c4dcd65c76cc140b3a23"
+      },
+      "safe_transitions": 12,
+      "fitted_frames": 10,
+      "visual_attachment": {
+        "positive_windows": 0,
+        "semantics": "weak temporal visual co-motion with ANY finger; no physical contact/adhesion coefficient truth",
+        "uncertainty_rule": "four causal RGB fits; displacement>6sigma, relative drift<=3sigma; ambiguous finger identity retained"
+      },
+      "source": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/contact-wide-aperture-train-v1",
+      "allowed": "Separate world-model dynamics staging; not a successful-action demonstration",
+      "private_data_copied": false,
+      "current_training_dataset_modified": false,
+      "epoch": 1793557418.9457703
+    },
+    {
+      "phase": "public_RGB_TRAIN_shard_transferred",
+      "episode_id": "2026111910",
+      "hashes": {
+        "dataset/manifest.json": "1188d44351533254e923123501f68865177a0fac8e2c1e0db7238f001a2126a9",
+        "dataset/episode-2026111910.pt": "6576e449427252c08bd846d8fbad6dec324fe02132867fce7853d777c7230ad1",
+        "targets/manifest.json": "e5805e9bfc384321a01c4b3d1e10da9dcd71168b1bd352cb1916fa6d4b97b71e",
+        "targets/episode-2026111910-labels.pt": "bd656bcf28c6e4566d5b3295417de846732c37c8e1f7c13c038a843369a06e65",
+        "targets/episode-2026111910-sensor.json": "175c58128b4524684a72a5e8170869101278772ef422137fe1e6424567fa0ee6",
+        "targets/episode-2026111910-fit-report.json": "7f4a8696dbd6fe4447deac517df73225cb4ee622b64ca4e1e81b220d7d235eb6",
+        "targets/visual-attachment.pt": "d920b5c5e433844d8a935e70d3a24b143cf93340252b12496606d830d1e643c0",
+        "targets/scalar-rewards.pt": "5f44141a3f9255552e716abb87eab2022ebe0b3054c07d26e57f3e04ad4317b5",
+        "targets/TARGETS_READY.json": "b77f07a12c9083ea645dd0e23dd7aa9a5d1d7ac18be5456cd1c5d2b985814196"
+      },
+      "safe_transitions": 8,
+      "fitted_frames": 6,
+      "visual_attachment": {
+        "positive_windows": 0,
+        "semantics": "weak temporal visual co-motion with ANY finger; no physical contact/adhesion coefficient truth",
+        "uncertainty_rule": "four causal RGB fits; displacement>6sigma, relative drift<=3sigma; ambiguous finger identity retained"
+      },
+      "source": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/contact-wide-aperture-train-v1",
+      "allowed": "Separate world-model dynamics staging; not a successful-action demonstration",
+      "private_data_copied": false,
+      "current_training_dataset_modified": false,
+      "epoch": 1793557729.6655114
+    }
+  ],
+  "preserved_failures": [
+    {
+      "seed": 2026111905,
+      "phase": "collection_failed_preserved"
+    }
+  ],
+  "epoch": 1793612152.985631,
+  "pid": 33648,
+  "current_training_dataset_modified": false,
+  "private_simulator_data_copied": false
+}

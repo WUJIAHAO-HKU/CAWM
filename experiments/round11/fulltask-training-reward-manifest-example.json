@@ -1,0 +1,179 @@
+{
+  "schema": "qawm-trusted-environment-reward-sidecar-v1",
+  "source_dataset_manifest_sha256": "46ff6b2e06fd291965866923117fd19b440e2ae9bab960a50f70387bdffd269c",
+  "data_admission_contract_sha256": "3f0cc9c6cf251715fa3b1080930a292e66b93c45ea3f32e313038a11cc4cbaf3",
+  "reward_contract_sha256": "b52754cdd23ea3b0b8151d8b2a62604994baffa6540e50f09040b709258fe0be",
+  "environment_feedback_source_sha256": "f3f3aca969fad8d2ccd8c791a2d5b2e9d6dcbe5e045d092140e134726609a032",
+  "input_to_model": false,
+  "ground_truth_components_exported": false,
+  "original_rewards_preserved": true,
+  "initial_state_source": "original lineage for old episodes; actual native settling for additional cohorts",
+  "initial_state_is_dynamic_readback": false,
+  "reset_source_sha256": "c98ef2d6b0c642321ace423273f41c86766cfa1b05703e02ff03c8ad91d406fc",
+  "subsequent_state_source": "Actual retained safe control endpoints; firstunsafe endpoint is excluded",
+  "episodes": [
+    {
+      "episode_id": "2026111401",
+      "split": "train",
+      "source_shard_sha256": "f867383a181afd741351ed9be1163f290eea7b1b1a053bd71636989cdc456039",
+      "shard": "episode-2026111401-rewards.pt",
+      "sha256": "882d2de31938ad70857497b0c06281c594feae0beb2090e4fb42aa3504fca59a"
+    },
+    {
+      "episode_id": "2026111402",
+      "split": "train",
+      "source_shard_sha256": "0bec46f8b27c21d0ccfc3645588b4d5f3d02796583bbf6885f47f5ce06893a7d",
+      "shard": "episode-2026111402-rewards.pt",
+      "sha256": "8a756f101e2043ea7f67733cc9948293df062a12ea31da866a1db41073a4afd5"
+    },
+    {
+      "episode_id": "2026111403",
+      "split": "train",
+      "source_shard_sha256": "1aaea45ec7b93fcbdabd9336856bc20ecfa859016b6fc2e9f65393dc4093b4a1",
+      "shard": "episode-2026111403-rewards.pt",
+      "sha256": "3e207ab38c969c4d238ed1f47b4de5ce180f98584f1199887d0abb5a799f2cbf"
+    },
+    {
+      "episode_id": "2026111404",
+      "split": "train",
+      "source_shard_sha256": "8be44e617c603f9e05620e7b8fdb0249350609f4aa1f9bedc574d1d40f2ccadd",
+      "shard": "episode-2026111404-rewards.pt",
+      "sha256": "887d8cf55a48deaae9ffc2b971acd9327cb392f5fa617739ca9893961293026e"
+    },
+    {
+      "episode_id": "2026111405",
+      "split": "train",
+      "source_shard_sha256": "30e6c66ae19d22d4e50f1311d769034ceaf39518f631c80439dd1bf694cda967",
+      "shard": "episode-2026111405-rewards.pt",
+      "sha256": "05337bb56a7f9e392fb961ba4cfd968246924385ef86e37c64fd2bbebbacbd33"
+    },
+    {
+      "episode_id": "2026111406",
+      "split": "train",
+      "source_shard_sha256": "1d047a7721554c66f3eed05f99fc6503b31193a081e8d82734e7fe7cb2ee1f6a",
+      "shard": "episode-2026111406-rewards.pt",
+      "sha256": "57064c4ebf44da85c2b08ae2756d4bd0c82b4c4477816e27038cde051e68e6ad"
+    },
+    {
+      "episode_id": "2026111407",
+      "split": "train",
+      "source_shard_sha256": "fe4a05a64e500135734fed5e8ccc739e4bf7e64887634f07218904619b40ed95",
+      "shard": "episode-2026111407-rewards.pt",
+      "sha256": "b8259aac201bdb82b8661182da2e07de7ee29f479278f27a1b5124475360f63d"
+    },
+    {
+      "episode_id": "2026111408",
+      "split": "train",
+      "source_shard_sha256": "42578b5fddd2d20d3c0a5adf086498ec50fbdd6664264e55da062c0b42df3878",
+      "shard": "episode-2026111408-rewards.pt",
+      "sha256": "0923675a2e00a33f75b5d6770eaae593e3c1d0e8630aeb2c199f3203c3995237"
+    },
+    {
+      "episode_id": "2026111411",
+      "split": "train",
+      "source_shard_sha256": "7f487bb2429f533960bae0b15f9e999a1300144e9ae524e27c8aa0c323aee3a6",
+      "shard": "episode-2026111411-rewards.pt",
+      "sha256": "47f2b1a5a8d8bced4d8de83a272e203bea1fe25923e4e70e6944f96ff256a883"
+    },
+    {
+      "episode_id": "2026111412",
+      "split": "train",
+      "source_shard_sha256": "0c6f2bd56b64d490ef85ea85fe078673f049ce02c0edb82db28cf84c66e255ac",
+      "shard": "episode-2026111412-rewards.pt",
+      "sha256": "e382d5e6b4205d4773e5cfd60126fd3bc4ce5587a8146adfade31a86dd020c58"
+    },
+    {
+      "episode_id": "2026111413",
+      "split": "train",
+      "source_shard_sha256": "7fa1c8d85de53ab5467fc79da6f60dd70f6c165a52d67e3b1d0326cad643c797",
+      "shard": "episode-2026111413-rewards.pt",
+      "sha256": "d4fdc186a4c925e8cb12e2e6a4718a05b23aacf60c9b0da783c3609a3b50cfe4"
+    },
+    {
+      "episode_id": "2026111414",
+      "split": "train",
+      "source_shard_sha256": "50831155c2e5c4e3c737f08f5a345c35fd4ae24e8cb2cedcec24369caa9355f1",
+      "shard": "episode-2026111414-rewards.pt",
+      "sha256": "9208e7f332c1283b955d478e6030e79bc14da8cda4f8e8d86b670a01d75ba0a1"
+    },
+    {
+      "episode_id": "2026111901",
+      "split": "train",
+      "source_shard_sha256": "ba913f205bd2e302810a5af5033748611f679d990e97fa63eb956f1b4f55d12f",
+      "shard": "episode-2026111901-rewards.pt",
+      "sha256": "d3144be262e302fc6b07faac9178ff7aca33ab7531d5643b33b7e14592407b3d",
+      "initial_state_source": "actual_native_settling_endpoint",
+      "cohort": "release-rgb-data-v1"
+    },
+    {
+      "episode_id": "2026111902",
+      "split": "train",
+      "source_shard_sha256": "52c1dee55006f69c2d864e674e077f1ad442eab986fc15f99868dd24662f06e8",
+      "shard": "episode-2026111902-rewards.pt",
+      "sha256": "0eeda93c50af06ae1f5ae9808bf9c6e5d3978355c9d6f57e9bb42c225d033fe3",
+      "initial_state_source": "actual_native_settling_endpoint",
+      "cohort": "release-rgb-data-v1"
+    },
+    {
+      "episode_id": "2026111903",
+      "split": "train",
+      "source_shard_sha256": "01bc7f8525b41962c2431b0515322007051bf6b242db26ec3f0748c81e32eac1",
+      "shard": "episode-2026111903-rewards.pt",
+      "sha256": "cba0491372d0cbf89746fe1f98fc938f8696662faac43db1068b1952c0a8464e",
+      "initial_state_source": "actual_native_settling_endpoint",
+      "cohort": "release-rgb-data-v1"
+    },
+    {
+      "episode_id": "2026111904",
+      "split": "train",
+      "source_shard_sha256": "88004abfecaf92b95cc9c5625ac2a0f97ba886bdc9a78b167748bbe5ab29d83f",
+      "shard": "episode-2026111904-rewards.pt",
+      "sha256": "06f57f7d9bfca5918cda23c5eff5dc7bad9a2355501bc57e56d8c2f3b3558bf2",
+      "initial_state_source": "actual_native_settling_endpoint",
+      "cohort": "release-rgb-data-v1"
+    },
+    {
+      "episode_id": "2026111906",
+      "split": "train",
+      "source_shard_sha256": "3d0e5e24d81ba097631a0945474d1ea7988926c0f2ce51f0a6c48f31a7254039",
+      "shard": "episode-2026111906-rewards.pt",
+      "sha256": "982ac5a316461a1df5fe0a98c2ee2cc2356b9e8459449a4e8e0e2ae340cbbc6c",
+      "initial_state_source": "actual_native_settling_endpoint",
+      "cohort": "release-rgb-data-v1"
+    },
+    {
+      "episode_id": "2026111907",
+      "split": "train",
+      "source_shard_sha256": "31cfefd083aacbbf510ad66bf4d6e0c694b6a383cb8cdd57d65b8f89dce95741",
+      "shard": "episode-2026111907-rewards.pt",
+      "sha256": "ed6315dd82d5e1315ad56c1a3703f11d4c3d17a66c15a729acd01ee9759b9f83",
+      "initial_state_source": "actual_native_settling_endpoint",
+      "cohort": "release-rgb-data-v1"
+    },
+    {
+      "episode_id": "2026112001",
+      "split": "train",
+      "source_shard_sha256": "3b7674743922ade233127168520811879999939790ac05a2349d17ad39831f87",
+      "shard": "episode-2026112001-rewards.pt",
+      "sha256": "86d20c0fa291b6ee86e602370aa32025704ef398a01950635bac803a3b618029",
+      "initial_state_source": "actual_native_settling_endpoint",
+      "cohort": "contact-motion-rgb-data-v1"
+    },
+    {
+      "episode_id": "2026112004",
+      "split": "train",
+      "source_shard_sha256": "8d0aa590694adf51a1d512b2d6bdc462765e1e65505d1684c8821e3aa94ec88d",
+      "shard": "episode-2026112004-rewards.pt",
+      "sha256": "ce7c049ca5983e95daee18655bcd483e2ed5f87ff243461e38bc842059df5708",
+      "initial_state_source": "actual_native_settling_endpoint",
+      "cohort": "contact-motion-rgb-data-v1"
+    }
+  ],
+  "camera_condition_sha256": "811451fbedd45e7bd0e49bbeeca362aa9744ab5f6a5ff65c375c5881e1a6a194",
+  "physical_parent_reward_manifest_sha256": "fe17bc253c3ebb393af9864e73e1fb6aecdabb6fe60fd9240ecd240917c85bb0",
+  "camera_rebinding_only": true,
+  "rewards_recomputed": false,
+  "all_scalar_artifact_bytes_reused": true,
+  "original_failure_and_initialization_metadata_retained": true,
+  "per_episode_initial_state_source_declared": true
+}

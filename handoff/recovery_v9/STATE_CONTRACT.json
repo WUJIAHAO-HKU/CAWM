@@ -1,0 +1,209 @@
+{
+  "schema": "qawm-synthetic-recovery-v9",
+  "data_origin": "synthetic",
+  "formal": false,
+  "training": {
+    "branches": [
+      "M0",
+      "A1",
+      "A2",
+      "A3",
+      "ordinary",
+      "contact",
+      "allocator"
+    ],
+    "checkpoints": 21,
+    "new_updates": 14,
+    "fresh_process_replayed_updates": 14,
+    "fields": [
+      "state_dict",
+      "AdamW state and parameter groups",
+      "committed step and sampler cursor",
+      "Python/NumPy/Torch/CUDA RNG where used",
+      "GradScaler where used",
+      "pending gradients (empty at commit boundary)",
+      "constant LR scheduler declaration"
+    ],
+    "format": "native torch state dictionaries with explicit v9 resume metadata; original v7 inference exports remain separate",
+    "original_historical_missing_optimizer_states_reconstructed": false
+  },
+  "simulation": {
+    "baseline": "baseline-r2",
+    "restored_runs": [
+      "restore-1200-r2",
+      "restore-3000-r2",
+      "restore-3480-r2"
+    ],
+    "snapshots": [
+      0,
+      1200,
+      3000,
+      3480
+    ],
+    "native_sample_rate_Hz": 120,
+    "solver_substeps_per_sample": 32000,
+    "backend_fields": [
+      {
+        "name": "twist_history",
+        "offset": 0,
+        "count": 2,
+        "unit": "rad"
+      },
+      {
+        "name": "patch_radius",
+        "offset": 2,
+        "count": 1,
+        "unit": "um"
+      },
+      {
+        "name": "cube_position",
+        "offset": 3,
+        "count": 3,
+        "unit": "um"
+      },
+      {
+        "name": "cube_velocity",
+        "offset": 6,
+        "count": 3,
+        "unit": "um/s"
+      },
+      {
+        "name": "cube_angular_velocity",
+        "offset": 9,
+        "count": 3,
+        "unit": "rad/s"
+      },
+      {
+        "name": "cube_quaternion_wxyz",
+        "offset": 12,
+        "count": 4,
+        "unit": "unitless"
+      },
+      {
+        "name": "ten_contact_slip_histories",
+        "offset": 16,
+        "count": 30,
+        "unit": "um"
+      },
+      {
+        "name": "tracked_surface_point_local",
+        "offset": 46,
+        "count": 3,
+        "unit": "um"
+      },
+      {
+        "name": "point_tracked",
+        "offset": 49,
+        "count": 1,
+        "unit": "bool"
+      },
+      {
+        "name": "two_compliant_pad_positions",
+        "offset": 50,
+        "count": 6,
+        "unit": "um"
+      },
+      {
+        "name": "two_compliant_pad_velocities",
+        "offset": 56,
+        "count": 6,
+        "unit": "um/s"
+      },
+      {
+        "name": "sim_initialized",
+        "offset": 62,
+        "count": 1,
+        "unit": "bool"
+      },
+      {
+        "name": "peak_attraction",
+        "offset": 63,
+        "count": 1,
+        "unit": "nN"
+      },
+      {
+        "name": "vdw_offset",
+        "offset": 64,
+        "count": 1,
+        "unit": "um"
+      },
+      {
+        "name": "previous_jaw_targets",
+        "offset": 65,
+        "count": 6,
+        "unit": "um"
+      },
+      {
+        "name": "scene_tick",
+        "offset": 71,
+        "count": 1,
+        "unit": "integer"
+      },
+      {
+        "name": "live_initialized",
+        "offset": 72,
+        "count": 1,
+        "unit": "bool"
+      },
+      {
+        "name": "previous_attraction_active",
+        "offset": 73,
+        "count": 1,
+        "unit": "bool"
+      },
+      {
+        "name": "last_release_time",
+        "offset": 74,
+        "count": 1,
+        "unit": "s"
+      }
+    ],
+    "native_arrays": [
+      "robot_root",
+      "joint_pos",
+      "joint_vel",
+      "body_state",
+      "cube_root"
+    ],
+    "native_read_api": "Isaac Lab Articulation.data and RigidObject.data",
+    "snapshot_fields": [
+      "native root and joint states",
+      "joint target buffers",
+      "controller q and command progress",
+      "environment counters and bond state",
+      "complete external backend",
+      "camera intrinsics and ROS optical poses",
+      "RNG",
+      "source/config/asset bindings"
+    ],
+    "complete_continuation_scope": "original v225 hybrid Isaac scene",
+    "arbitrary_physx_internal_solver_cache_export": false,
+    "render_cache_serialized": false,
+    "renderer_validation": "Predeclared MAE <= 2 / 255; not met by all images; original threshold retained"
+  },
+  "verified": {
+    "native_frames": 4662,
+    "fresh_simulator_processes": 3,
+    "continued_frames": 1709,
+    "native_and_contact_trace_exact": true,
+    "negative_contact_history_test": "PASS",
+    "rgb_mae_limit_passed": false,
+    "max_rgb_mae_255": 2.8393033345540366
+  },
+  "resolved_issues": [
+    {
+      "attempt": "baseline",
+      "issue": "SurfaceBond is a regular class, serialized via its attribute dictionary"
+    },
+    {
+      "attempt": "restore-1200/3000/3480",
+      "issue": "Writing fixed-base pose readback introduced float transform drift",
+      "fix": "Verify reconstructed fixed anchor exactly; restore movable state only"
+    },
+    {
+      "attempt": "smoke",
+      "issue": "GPU occupancy guard counted its own import-time context",
+      "fix": "Ignore only own PID; retain checks for other processes"
+    }
+  ]
+}

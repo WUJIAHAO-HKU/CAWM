@@ -1,0 +1,88 @@
+{
+  "date": "2026-11-04T14:03:20.633793+08:00",
+  "first_trial": {
+    "episode_seed": 2026114601,
+    "success": false,
+    "outcome": "planning_or_perception_failure",
+    "executed_controls": 40,
+    "actual_status": {
+      "scope": "fixed10_paired_final_test",
+      "phase": "complete_diagnostic_attempt",
+      "PID": 29905,
+      "SDK_started": true,
+      "executed_controls": 40,
+      "formal_SR": null,
+      "formal_qualification": false,
+      "optimizer_updates": 0,
+      "plan_sha256": "4c6f2143145f60a7deb096713ae9ac4c1b5f3380aa85d5a3fe6e09b3ccb737d9",
+      "episode_seed": 2026114601,
+      "updated_epoch": 1793771085.2540743,
+      "SDK_start_requested": true,
+      "started_policy_call": 40,
+      "policy_call_started_epoch": 1793771018.671204,
+      "started_control": 40,
+      "success": false,
+      "outcome": "planning_or_perception_failure",
+      "termination_protocol": "public-completion-fixed1s-v126",
+      "task_controls": 40,
+      "observation_controls": 0,
+      "trigger_control": null
+    },
+    "worker_pid": 29905,
+    "worker_exit_code": 0,
+    "started_epoch": 1793769297.855108,
+    "ended_epoch": 1793771088.2723303,
+    "checkpoint_sha256": "e7cf453c8c478422b209a03980f067874726da18105f4a13ad90217a110ec6f8",
+    "maximum_controls": 300,
+    "termination_protocol": "public-completion-fixed1s-v126",
+    "task_controls": 40,
+    "observation_controls": 0,
+    "trigger_control": null,
+    "hidden_truth_used_by_policy": false,
+    "teacher_actions_used": false
+  },
+  "actual_error": "RuntimeError('CUDA error: out of memory\\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\\nCompile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.\\n')",
+  "public_completion": {
+    "control": 40,
+    "valid": true,
+    "eligible": false,
+    "trigger": false,
+    "input": "Same-frame dualRGB, optical calibration, declared support/CAD and robot telemetry only",
+    "private_diagnostics_or_policy_prediction_used": false,
+    "estimated_object_position_m": [
+      0.0038869279326146406,
+      -7.413028827195845e-06,
+      0.0003548513454211859
+    ],
+    "RGB_target_position_m": [
+      0.0039876201023916575,
+      -1.0991033692915861e-08,
+      0.0003552771074231714
+    ],
+    "estimated_xy_error_m": 0.00010096387085438066,
+    "estimated_bottom_gap_m": -1.2692459900315713e-06,
+    "conservative_tool_clearance_m": 7.517912875028312e-06,
+    "peak_observed_public_lift_m": 3.2597235548243494e-06,
+    "consecutive_public_confirmations": 0,
+    "RGB_fit": {
+      "measured": true,
+      "box_RMS_px": 0.9234698434353059,
+      "triangulation": {
+        "ray_angle_deg": 55.097890062176496,
+        "ray_condition": 4.6748203763759
+      }
+    },
+    "monitor_ms": 41.4735859958455
+  },
+  "interpretation": "No completed pick/place success. CUDA OOM stopped planning after40 executed controls; raw outcome planning_or_perception_failure is retained. Distinguish runtime failure from evidence about learned strategy; do not silently exclude or alter its failed raw result.",
+  "cohort_complete": false,
+  "cohort_SR": null,
+  "current_trial": {
+    "phase": "learned_model_closed_loop_running",
+    "job": "M0-frozen-current-v211-final_test-H10",
+    "seed": 2026114602,
+    "worker_pid": 33225
+  },
+  "current_controls": 23,
+  "training_QAT_still_paused": true
+}

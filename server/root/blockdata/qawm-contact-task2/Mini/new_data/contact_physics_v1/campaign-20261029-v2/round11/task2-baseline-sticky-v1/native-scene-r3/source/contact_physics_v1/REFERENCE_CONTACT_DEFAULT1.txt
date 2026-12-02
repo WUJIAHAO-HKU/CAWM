@@ -1,0 +1,11 @@
+Contact reference release v5 (tested2026-10-29; deployed2026-10-30, Asia/Shanghai)
+
+Changed: ArmSceneConfig and arm_review velocity defaults8 ->1. Generic physics_hz stays1000. New scene manifests include read-only effective_physics from config, resolved USD and exposed tensor getters; unavailable tensor fields are null with reasons. effective_settings_sha256 excludes capture times and unavailable-error text.
+
+Tested: One matched seed31 diagnostic at2000Hz with TGS velocity1, cube position32, robot/articulation position192, scene bounds position[1,192]/velocity[0,1]. Same actions, geometry, mass, real adhesion and servo as retained velocity32. Lift19.99986um then release; held x peak-to-peak0.001431um and relative rotation0.001632deg. Retained velocity32 was0.14901um/0.32882deg. Worst overlap remains about0.07203um. This is an engineering probe, not learned success-rate data or a scene qualification.
+
+Not tested: The generic1000Hz default combination, broad reset/geometry variation and material-calibrated adhesion. No qualification, training or planner-readiness flag is promoted. Old8/32 runs, freeze-v4 and checkpoints are retained.
+
+Reference: reference_contact_default1.json and run_reference_contact_default1.sh explicitly select2000Hz/velocity1. The canonical runner keeps its renderer/recording behavior. The retained trace-only source at campaign-20261029-v1/diagnostic-source-v5-tgs-default1 remains the exact recording-instrumented reproduction. Writing this launcher did not execute a scene, training or collection.
+
+Evidence: campaign-20261029-v1/diagnostics/contact-window-v5-tgs-default1/{final-diagnosis.json,effective-physics.json,physics-tick-trace.jsonl}. Stable-fingerprint replay labels TGS32/PGS32 as source-derived metadata; only TGS1 has a captured runtime USD audit.

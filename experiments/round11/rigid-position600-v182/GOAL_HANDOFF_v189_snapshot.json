@@ -1,0 +1,212 @@
+{
+  "schema": "qawm-active-paper-goal-handoff-v189",
+  "date": "2026-11-04 Asia/Shanghai",
+  "goal_status": "active",
+  "performance_target": "Main Task2 success rate above80percent on a frozen common-condition independent cohort; report all outcomes and uncertainty",
+  "qualification": {
+    "repaired_full_H10_GPU_updates": 1,
+    "actual_B4": true,
+    "elapsed_s": 63.56511354446411,
+    "QAT_old_teacher_updates": {
+      "ordinary": 178,
+      "contact": 178
+    }
+  },
+  "training": {
+    "owner_pid": 681930,
+    "owner": "/opt/qawm-contact/round11/rigid-position600-v182/owner.py",
+    "status": "/opt/qawm-contact/round11/rigid-position600-v182/OWNER_STATUS.json",
+    "phase": "running_A1_H1_after_M0_and_A2_H1_complete",
+    "old_owner": "/opt/qawm-contact/round11/continuation600-v175/owner.py",
+    "old_branch_preserved": true,
+    "checkpoint_parents": "Each immutable300-update variant, full optimizer/RNG resume",
+    "target": {
+      "H1": 200,
+      "H5": 200,
+      "H10": 200
+    },
+    "protocol_sha256": "b338ec7d7b5b11beb440942b08793ded9bd07d3c7db09578bbe2096cc60b8316",
+    "variants": [
+      "M0",
+      "A2",
+      "A1",
+      "A3"
+    ],
+    "QAT_next": "/opt/qawm-contact/round11/rigid-position600-v182/FORMAL_QAT_READY.json",
+    "latest_verified_counts": {
+      "protocol_sha256": "b338ec7d7b5b11beb440942b08793ded9bd07d3c7db09578bbe2096cc60b8316",
+      "M0_actual": {
+        "H1": 200,
+        "H5": 100,
+        "H10": 100,
+        "total": 400
+      },
+      "M0_checkpoint": {
+        "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-rigid-position-v186-development-H1/checkpoint.pt",
+        "sha256": "a36d890acbca91f2aff195046cf5457ecffdd4376a9019c70b5362d306f589c1"
+      },
+      "A2_actual": {
+        "H1": 200,
+        "H5": 100,
+        "H10": 100,
+        "total": 400
+      },
+      "A1_latest": {
+        "H1": 105,
+        "H5": 100,
+        "H10": 100,
+        "total": 305
+      },
+      "A3_latest": {
+        "H1": 100,
+        "H5": 100,
+        "H10": 100,
+        "total": 300
+      },
+      "owner_pid": 681930,
+      "A1_worker_pid": 684026,
+      "initial300_preserved": true,
+      "full_M0_architecture_preserved": true,
+      "shared_data_episodes": 10,
+      "batch": 4,
+      "target_per_variant": 600,
+      "counts_are_time_stamped": true
+    }
+  },
+  "native_package": {
+    "owner_pid": 48517,
+    "worker_pid": 16276,
+    "job": "M0-rigid-position-v186-development-H1",
+    "checkpoint": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-rigid-position-v186-development-H1/checkpoint.pt",
+      "sha256": "a36d890acbca91f2aff195046cf5457ecffdd4376a9019c70b5362d306f589c1"
+    },
+    "source": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-rigid-position-v186",
+      "sha256": "7f4e5d038dab94c4b77264bda22e9ce95ed083a33af429aa810013c14a4feeea"
+    },
+    "plan_sha256": "185943ccec5bfbe88e0d5a03d54293c3eee1cfa2b6a16c835eba0b5aaf677bf6",
+    "authoritative_remote_plan_sha256": "11183ddb29358e057aa2412d9757ceeab037ededfc546bfa1df4eac10c71dd9f",
+    "plan_local_serialized_SHA_is_not_remote_file_SHA": true,
+    "split": "development",
+    "seed": 2026112101,
+    "observed_controls": 19,
+    "completed_episode": false,
+    "task_success": null,
+    "real_GRU_graph_rollout_tensors_recorded": true,
+    "first_plan": {
+      "accepted": true,
+      "reference_seconds": 44.55611170097836,
+      "accelerated_seconds": 33.76768815799733,
+      "maximum_action_difference": 0.0,
+      "candidate_and_mean_feasibility_equal": true,
+      "timing_scope": "One paired first native planning input; this is not standalone latency or a general speedup estimate"
+    },
+    "last_observed_control18_planning_seconds": 64.243988823,
+    "old_original300_cohort_retired_for_entire_version": true,
+    "all_old_results_retained": true,
+    "A2_seed2026112501_interrupted_at103": {
+      "reason": "Numerical source/checkpoint version handoff",
+      "task_success": null,
+      "SR_eligible": false
+    },
+    "final32_fresh_seeds_started": false
+  },
+  "monitor_actions": [
+    "Continue uniform600 training and relay completed stages without changing model modules.",
+    "Finish repaired native development episodes and inspect any failures from unchanged public observations.",
+    "Let repaired600 M0 trigger fresh QAT calibration and both paired recipes.",
+    "Freeze runtime and all600 checkpoints before the fresh32 common-condition test; retain all failures and Wilson intervals.",
+    "Finish QAT/PTQ/float deployment and budget-selector evidence; neither fake quantization nor development timing substitutes for true deployed latency.",
+    "Do not deploy v189 active cache; current admitted inference version is v186.",
+    "Watch local12h relay and off-campus tunnel lifetimes; renew owned processes before expiry.",
+    "New candidate v189 is not admitted. Native v186 first-plan equality passed; do not copy candidate cache into the live package."
+  ],
+  "notifications": "Report meaningful completion, failure or needed user action; no repetitive unchanged status",
+  "goal_complete": false,
+  "latest_verified_success": {
+    "model": "original frozen300 full M0",
+    "seed": 2026112502,
+    "completed_episode_subset": "1 success /2 completed; final32 incomplete",
+    "task_controls": 196,
+    "stable_controls": 10,
+    "final_XY_error_um": 1.9455591047896383,
+    "video": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\first-M0-success-v183\\M0_Task2_complete_dual_RGB_h264.mp4"
+  },
+  "QAT_new_queue": {
+    "pid": 682454,
+    "owner": "/opt/qawm-contact/round11/qat-rigid600-v184/owner.py",
+    "status": "/opt/qawm-contact/round11/qat-rigid600-v184/OWNER_STATUS.json",
+    "phase": "waiting_repaired_M0_all600",
+    "new_teacher_actual_updates": 0,
+    "target_updates_per_recipe": 600,
+    "profiles": [
+      "FP16",
+      "W8A8"
+    ]
+  },
+  "speed_candidate": {
+    "path": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\qp-active-cache-v189",
+    "CPU_kernel": {
+      "schema": "qawm-certified-active-cache-CPU-v189",
+      "cases": 131,
+      "passed": true,
+      "gradient_equal": true,
+      "cache_statistics": {
+        "calls": 131,
+        "rows": 467,
+        "zero_rows": 228,
+        "certified_rows": 98,
+        "fallback_rows": 141,
+        "gradient_calls": 1
+      },
+      "reference_s": 7.018881611526012,
+      "early_KKT_s": 1.7782872319221497,
+      "cached_s": 0.8266226947307587,
+      "native_admitted": false
+    },
+    "GPU_kernel": {
+      "schema": "qawm-exclusive-active-cache-GPU-v189",
+      "cases": 131,
+      "passed": true,
+      "gradient_equal": true,
+      "cache_statistics": {
+        "calls": 132,
+        "rows": 471,
+        "zero_rows": 229,
+        "certified_rows": 98,
+        "fallback_rows": 144,
+        "gradient_calls": 1
+      },
+      "reference_s": 0.9987641796469688,
+      "early_KKT_s": 0.5084805265069008,
+      "cached_s": 0.681189738214016,
+      "native_admitted": false,
+      "device": "NVIDIA A100-SXM4-80GB",
+      "GPU_uuid": "GPU-bd40624f-4248-fb1b-e9b1-000ca511251b",
+      "peak_allocated_bytes": 64320512
+    },
+    "H10": {
+      "loss": 228.37933349609375,
+      "early_KKT_loss": 228.37930297851562,
+      "validity_equal": true,
+      "saved_physical_states_bitwise_equal": false,
+      "elapsed_s": 121.01409822702408,
+      "early_KKT_elapsed_s": 121.64908269792795,
+      "shared_CPU_timing": true
+    },
+    "admitted": false,
+    "decision": "Do not deploy: slower than current early-KKT solver on GPU; no full-H10 speed gain; keep proof and candidate separately"
+  },
+  "latest_update": "2026-11-04T05:10:56.598793+08:00",
+  "latest_record": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\progress-v189\\EXPERIMENT_RECORD.json",
+  "relay": {
+    "local_pid": 33256,
+    "entry": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\repaired-native-relay-v187\\relay_v188.py",
+    "status": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-contact-paper-cvpr2026\\round11\\repaired-native-relay-v187\\RELAY_STATUS.json",
+    "scope": "Hash-verified checkpoint/receipt streaming; completed stages into native development queue",
+    "bounded_hours": 12,
+    "streaming_verified_checkpoint_bytes": 13348643,
+    "streaming_seconds": 64.107
+  }
+}

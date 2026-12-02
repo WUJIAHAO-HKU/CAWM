@@ -1,0 +1,40 @@
+{
+  "epoch": 1793637463.712938,
+  "PUBLISHER_STATUS.json": {
+    "schema": "qawm-release-score-test-publisher-v41",
+    "pid": 31095,
+    "epoch": 1793637449.1125927,
+    "development_complete": 0,
+    "development_required": 2,
+    "published": [],
+    "formal_SR": null,
+    "phase": "waiting_prespecified_full_development_trials"
+  },
+  "START.json": {
+    "publisher_pid": 31095,
+    "epoch": 1793632731.8682604,
+    "phase": "development_pilot_queued_after_current_frozen_episode",
+    "source_package": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-release-aligned-v39",
+      "sha256": "4955bd90ba8206d11c5c66dca63e17965598b5c1df107231148408987688a5bf"
+    },
+    "development_job": "M0-release-aligned-v39-development-H10",
+    "protocol": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/release-aligned-v39/PROTOCOL.json",
+      "sha256": "fcba8bafd13a8e6d1e6a717b4f3229ccd356f4517d46a2eee2f224fbe90f2251"
+    },
+    "pending_final_tests_only_after_registered_development_acceptance": true,
+    "formal_SR": null
+  },
+  "new_score_development": {},
+  "repair_required": {},
+  "status": {
+    "seed2026112101": {
+      "phase": "executing_actual_model_action",
+      "executed_controls": 76,
+      "success": null,
+      "outcome": null,
+      "error": null
+    }
+  }
+}

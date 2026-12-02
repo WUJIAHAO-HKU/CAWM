@@ -1,0 +1,23 @@
+{
+  "origin": "RECONSTRUCTED_AUTHORED_EXAMPLE",
+  "formal_result": false,
+  "variants": 9,
+  "episodes": 180,
+  "success_definition": "error<=10um AND release AND withdrawal AND stable for 1s",
+  "full_definition": "Full model with learned joint H/K/precision allocator",
+  "common_condition": "persistent adhesion; same illustrative 20 scenario IDs",
+  "axis_mapping": "Left success 0..100%; right error 50..0 um. Shared for every variant; no per-variant scaling.",
+  "interpretation": "Integrated-system ablation, not isolated fixed-budget representation attribution.",
+  "fixed_precision": "FP16; same illustrative budget constraint; other knobs may adapt",
+  "excluded_claims": [
+    "No measured latency or executed allocator decisions supplied by this endpoint-only fixture.",
+    "No evidence that these reconstructed outcomes forecast actual performance."
+  ],
+  "input_sha256": "ef4c01c18240f226dc816bd78a00015518b8f79abf70ca77d07a5d15d28689af",
+  "verification": {
+    "episodes": 180,
+    "success_counts_match": true,
+    "error_coordinates_match": true,
+    "all_failures_included": true
+  }
+}

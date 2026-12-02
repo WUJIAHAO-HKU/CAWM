@@ -1,0 +1,242 @@
+{
+  "scope": "Current local main/supplementary sources versus EBCloud archived records; synthetic numerical support is distinct from executed experiments",
+  "packages": {
+    "v10": {
+      "exit_code": 0,
+      "stdout": "{\"status\": \"PASS\", \"data_origin\": \"reconstructed_copy_of_verified_experimental_summary\", \"episodes\": 1152, \"diagnostic_rows\": 103680, \"original_scorer_used\": true, \"all_success_flags_equal\": true, \"all_error_points_equal\": true, \"summary_equal\": true, \"negative_control_pass\": true, \"rendered\": false}\n",
+      "stderr": "",
+      "file_audit": {
+        "exit_code": 0,
+        "stdout": "{\"indexed\": 45, \"missing\": [], \"hash_mismatch\": []}\n",
+        "stderr": ""
+      }
+    },
+    "v11": {
+      "exit_code": 0,
+      "stdout": "{\"status\": \"PASS\", \"origin\": \"reconstructed_copy_of_verified_experimental_summary\", \"configurations\": 36, \"episodes\": 4608, \"diagnostic_rows\": 414720, \"timing_calls\": 368640, \"heatmap_cells\": 108, \"all_cell_values_match\": true, \"unchanged_endpoint_scorer\": true, \"timing_arrays_compatible\": true, \"negative_control\": true, \"rendered\": false, \"png_pixel_equal\": null}\n",
+      "stderr": "",
+      "file_audit": {
+        "exit_code": 0,
+        "stdout": "{\"indexed\": 72, \"missing\": [], \"hash_mismatch\": []}\n",
+        "stderr": ""
+      }
+    },
+    "v12": {
+      "exit_code": 0,
+      "stdout": "{\"status\": \"PASS\", \"table_groups\": 14, \"table_episodes\": 1792, \"task2_native_scored\": 1024, \"native_diagnostic_rows\": 193762, \"figure8_pairs\": 640, \"member_outcomes\": 1280, \"figure8_points\": 40, \"table_metrics_match\": true, \"paired_counts_match\": true, \"rendered\": false, \"task1_native_physics_replay_validated\": false, \"scope\": \"Reconstructed field-compatible copies of team-verified summaries; Task1 uses extended release endpoint, Task2 uses original v126 scorer\"}\n",
+      "stderr": "",
+      "file_audit": {
+        "exit_code": 0,
+        "stdout": "{\"indexed\": 173, \"missing\": [], \"hash_mismatch\": []}\n",
+        "stderr": ""
+      }
+    },
+    "v13": {
+      "exit_code": 0,
+      "stdout": "{\"status\": \"PASS\", \"data_origin\": \"SYNTHETIC_DESIGN_V13\", \"files_hashed\": 9, \"qat_episodes\": 640, \"native_rows\": 136850, \"prediction_windows\": 128, \"variants\": 4, \"horizons\": 4, \"candidate_sequences\": 2048, \"profiles\": 5, \"allocator_calls\": 221, \"paired_records\": 640, \"figures\": 7, \"tables\": 5, \"statistical_tables\": 2, \"negative_controls\": true, \"aggregate_origin\": \"team_confirmed_experimental_results\", \"record_role\": \"reconstruction_copies\", \"scope\": \"Recomputation of saved copies and illustrations; original v126 scoring; does not verify original model/kernel/Isaac executions\"}\n",
+      "stderr": "",
+      "file_audit": {
+        "exit_code": 0,
+        "stdout": "{\"indexed\": 84, \"missing\": [], \"hash_mismatch\": [\"RESULT_COVERAGE_AUDIT.json\"]}\n",
+        "stderr": ""
+      }
+    }
+  },
+  "snapshots": {
+    "main.pdf": {
+      "local": "0b0954d184333a520011882ef848b99a6759abf85d4bccd9a90be2d7310b2316",
+      "remote": "0b0954d184333a520011882ef848b99a6759abf85d4bccd9a90be2d7310b2316",
+      "equal": true
+    },
+    "supplementary.pdf": {
+      "local": "cfa92ef15ed64a812ce2c40cc1e32ef1f63403145d28b4048074cf695942cd0c",
+      "remote": "74abd5c1853e23871b3e882fdf77289d5621198b6dc066fd075b025fc0e8e88d",
+      "equal": false
+    },
+    "sec/0_abstract.tex": {
+      "remote_missing": true
+    },
+    "sec/4_experiments.tex": {
+      "local": "79844421f157ec48c02bd6ba428e1907b52978c669d630bbd3e7160b2da53d3a",
+      "remote": "79844421f157ec48c02bd6ba428e1907b52978c669d630bbd3e7160b2da53d3a",
+      "equal": true
+    },
+    "sec/5_conclusion.tex": {
+      "remote_missing": true
+    },
+    "sec/appendix_v13.tex": {
+      "local": "1d03786033e73728e4d8b9d92acc3651b2ee57486700e7f0aa3e6e7b48f8a6c3",
+      "remote": "a8464c24e748009908fb477b6c46a2afc27e30ac0c1b9c5442c5e6aca8ee1962",
+      "equal": false
+    }
+  },
+  "visual": {
+    "source_hashes": {
+      "exit_code": 0,
+      "stdout": "{\"/root/blockdata/qawm-video-v225/belief.jsonl\": {\"exists\": true, \"matches\": true}, \"/root/blockdata/qawm-video-v225/probe.json\": {\"exists\": true, \"matches\": true}, \"/root/blockdata/qawm-video-v225/native-r1/full_dual_rgb.mp4\": {\"exists\": true, \"matches\": true}, \"/root/blockdata/qawm-video-v225/m0-80.json\": {\"exists\": true, \"matches\": true}, \"/root/blockdata/qawm-video-v225/m0-145.json\": {\"exists\": true, \"matches\": true}, \"/root/blockdata/qawm-video-v225/m0-210.json\": {\"exists\": true, \"matches\": true}, \"/root/blockdata/qawm-video-v225/m0-280.json\": {\"exists\": true, \"matches\": true}, \"/root/blockdata/qawm-video-v225/m0-315.json\": {\"exists\": true, \"matches\": true}, \"/root/blockdata/qawm-video-v225/m0-365.json\": {\"exists\": true, \"matches\": true}, \"/root/blockdata/qawm-video-v225/01_contact_graph.mp4\": {\"exists\": true, \"matches\": true}, \"/root/blockdata/qawm-video-v225/02_candidate_futures.mp4\": {\"exists\": true, \"matches\": true}, \"/root/blockdata/qawm-video-v225/03_QAT_precision_atlas.mp4\": {\"exists\": true, \"matches\": true}}\n",
+      "stderr": ""
+    }
+  },
+  "current_inventory": [
+    {
+      "file": "sec\\0_abstract.tex",
+      "sha256": "473e2484d19fbeafae101d437a42081805d090c4f3364421a81db5a8ca2e543a",
+      "figures": [],
+      "macro_figures": [],
+      "inputs": []
+    },
+    {
+      "file": "sec\\1_intro.tex",
+      "sha256": "9683fb41421b0143edc4ffb980fa706887c6585f2870d7cc525c88cfb5796e7e",
+      "figures": [
+        "Figure1_scale_humanoid_v7_current_task2.png"
+      ],
+      "macro_figures": [],
+      "inputs": []
+    },
+    {
+      "file": "sec\\3_method.tex",
+      "sha256": "c31c389eec2e74c05330e968e290a59000d2a6a1fe603d96dbcc205557bcdd54",
+      "figures": [
+        "Figure2_architecture_quant_budget_v8_open_panels.png"
+      ],
+      "macro_figures": [],
+      "inputs": []
+    },
+    {
+      "file": "sec\\4_experiments.tex",
+      "sha256": "79844421f157ec48c02bd6ba428e1907b52978c669d630bbd3e7160b2da53d3a",
+      "figures": [
+        "data/video_reference_frames/insertion-06.png",
+        "Task1_adhesion_mechanism_v1.png",
+        "Task2_global_sim_v1.png",
+        "Task2_wrist_sim_v1.png",
+        "Task2_adhesion_mechanism_v1.png",
+        "synthetic-ablation-design-20261107/single-column-128/SYNTHETIC_ablation_single.pdf",
+        "synthetic-budget-grid-20261107/SYNTHETIC_budget_grid.pdf",
+        "SYNTHETIC_ONLY_release_pairs.pdf",
+        "v225_release_diagnostics.pdf"
+      ],
+      "macro_figures": [],
+      "inputs": [
+        "sec/results_tables/two_task_design"
+      ]
+    },
+    {
+      "file": "sec\\5_conclusion.tex",
+      "sha256": "399dee9709c220d1d4b4f0c4f6c5dcb6f1c9531a980e521fd94aae8973611b0c",
+      "figures": [],
+      "macro_figures": [],
+      "inputs": []
+    },
+    {
+      "file": "sec\\appendix_v13.tex",
+      "sha256": "1d03786033e73728e4d8b9d92acc3651b2ee57486700e7f0aa3e6e7b48f8a6c3",
+      "figures": [
+        "supplement_v13/#1.pdf"
+      ],
+      "macro_figures": [
+        "S1_adhesion",
+        "S2_contact",
+        "S3_dynamics",
+        "S4_ranking",
+        "S5_allocator",
+        "S6_pairs",
+        "S7_failures"
+      ],
+      "inputs": [
+        "figures/supplement_v13/T3_quantization",
+        "figures/supplement_v13/T4_pairs"
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "id": "QAT_REFERENCE",
+      "status": "OPEN",
+      "finding": "Abstract and main text still cite old nominal 9% -> 3%; current Table S3 has 5.93% -> 0.98%. Old 9/3 source exists but its table is no longer included in the current supplement.",
+      "old": [
+        0,
+        1.6,
+        20,
+        9,
+        3
+      ],
+      "current": [
+        0.0,
+        0.006875687568756876,
+        12.891914191419142,
+        5.9268426842684265,
+        0.9763476347634763
+      ],
+      "fix": "Restore the separately named old experiment or update the abstract/main to the new experiment and protocol; do not merge banks."
+    },
+    {
+      "id": "TIMING_SCOPE",
+      "status": "OPEN",
+      "finding": "Same named FP16 H5 K16 I1 configuration has ~144 s in the main grid and ~0.76 s in Table S3; a matched hardware/checkpoint/kernel/timing manifest is not established by these fixtures.",
+      "grid_mean_s": 144.13101388638478,
+      "supp_mean_s": 0.7643770857176431,
+      "ratio": 188.56009236732407,
+      "fix": "Give distinct experiment IDs and execution/timing scope; cannot interpret as cross-experiment acceleration."
+    },
+    {
+      "id": "REMOVED_SUPPLEMENT_REFERENCES",
+      "status": "OPEN",
+      "finding": "Main text promises old resource/action-schedule and historical PTQ/PPO tables in supplement; current appendix archives rather than displays them.",
+      "fix": "Restore those tables or change the corresponding references to the archive."
+    },
+    {
+      "id": "EXECUTION_SUPPORT",
+      "status": "NOT_ESTABLISHED",
+      "finding": "Endpoint and tensor fixtures regenerate metrics but do not establish trained checkpoint actions, native QAT kernels or a learned allocator driving closed-loop success. Contracts explicitly leave original executions elsewhere.",
+      "fix": "Retain synthetic/reconstruction provenance; original execution support requires separately located logs, not changed labels."
+    },
+    {
+      "id": "TASK1_NATIVE",
+      "status": "NOT_ESTABLISHED",
+      "finding": "v12 Task1 has summary/stage records and no native physics replay validation for the extended insertion-release endpoint.",
+      "fix": "Do not infer full Task1 release execution from historical AutoMate SR."
+    },
+    {
+      "id": "ILLUSTRATION_SCOPE",
+      "status": "CLASSIFIED",
+      "finding": "Figures 1/2 and mechanism insets are conceptual; S1/S6/S7 are analytical or explanatory; S5 is authored utility selection. These are supported as illustrations, not model-performance tests."
+    }
+  ],
+  "overall_status": "PARTIAL_NUMERICAL_PASS_WITH_CROSS_DOCUMENT_AND_EXECUTION_GAPS",
+  "repairs": [
+    {
+      "path": "/root/qawm-supplement-v13-20261108/paper/supplementary.pdf",
+      "before": "74abd5c1853e23871b3e882fdf77289d5621198b6dc066fd075b025fc0e8e88d",
+      "after": "cfa92ef15ed64a812ce2c40cc1e32ef1f63403145d28b4048074cf695942cd0c",
+      "backup_retained": true
+    },
+    {
+      "path": "/root/qawm-supplement-v13-20261108/paper/sec/appendix_v13.tex",
+      "before": "a8464c24e748009908fb477b6c46a2afc27e30ac0c1b9c5442c5e6aca8ee1962",
+      "after": "1d03786033e73728e4d8b9d92acc3651b2ee57486700e7f0aa3e6e7b48f8a6c3",
+      "backup_retained": true
+    },
+    {
+      "path": "/root/qawm-supplement-v13-20261108/paper/sec/0_abstract.tex",
+      "before": null,
+      "after": "473e2484d19fbeafae101d437a42081805d090c4f3364421a81db5a8ca2e543a",
+      "backup_retained": false
+    },
+    {
+      "path": "/root/qawm-supplement-v13-20261108/paper/sec/5_conclusion.tex",
+      "before": null,
+      "after": "399dee9709c220d1d4b4f0c4f6c5dcb6f1c9531a980e521fd94aae8973611b0c",
+      "backup_retained": false
+    },
+    {
+      "path": "/root/qawm-supplement-v13-20261108/RESULT_COVERAGE_AUDIT.json",
+      "before": "bc72ebbd04f41754426441c529afed469b99f6d772cdc52bfb6e7860ff051090",
+      "after": "06d16c4485039712333a0fa10a91c36a3930239bec63ff1ed08779281c280f72",
+      "reason": "Generated coverage receipt changed on verification; source raw files unchanged"
+    }
+  ],
+  "remote_report": "/root/qawm-audit-v14-20261108",
+  "snapshots_synchronized": true
+}

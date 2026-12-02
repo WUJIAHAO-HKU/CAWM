@@ -1,0 +1,89 @@
+{
+  "phase": "identified_competing_collector_stopped",
+  "user_explicitly_authorized": true,
+  "user_instruction": "\u53ef\u4ee5\u628a\u90a3\u8fb9\u7684GPU\u4efb\u52a1\u76f4\u63a5\u505c\u4e86\uff0c\u73b0\u5728\u6211\u4eec\u7684\u4f18\u5148\u7ea7\u6700\u9ad8",
+  "target_pid": 63674,
+  "target_argv": [
+    "/opt/data/private/qawm_assembly/envs/isaac-glibc235/bin/python",
+    "-u",
+    "recollection/collect.py",
+    "--output",
+    "/opt/data/private/qawm_assembly/new_mini/qualification/server24-400hz-video-all-20261101",
+    "--num-envs",
+    "24",
+    "--batches",
+    "1",
+    "--split",
+    "pilot",
+    "--group-start",
+    "702",
+    "--physics-hz",
+    "400",
+    "--wrist-resolution",
+    "512",
+    "--solver-velocity-iterations",
+    "8",
+    "--max-wall-seconds",
+    "2400",
+    "--max-sim-seconds",
+    "42",
+    "--depenetration",
+    ".005",
+    "--compression-m",
+    "0",
+    "--object-contact-offset-m",
+    "1e-6",
+    "--layout",
+    "row",
+    "--spacing-m",
+    ".075",
+    "--release-opening-ratio",
+    "1.8",
+    "--hdf5-compression",
+    "lzf",
+    "--microscope-distance-scale",
+    "1.1"
+  ],
+  "target_output": "/opt/data/private/qawm_assembly/new_mini/qualification/server24-400hz-video-all-20261101",
+  "target_supervisor_pid": 50896,
+  "target_supervisor_argv": [
+    "flock",
+    "-x",
+    "/tmp/qawm-mini-modal-runtime/539f42af369636d0/queue.lock",
+    "bash",
+    "/opt/data/private/qawm_assembly/new_mini/run_server_24env_pilot.sh",
+    "server24-400hz-video-all-20261101",
+    "702"
+  ],
+  "signals": [
+    {
+      "pid": 63674,
+      "signal": "SIGINT",
+      "epoch": 1793548508.714254
+    },
+    {
+      "pid": 63674,
+      "signal": "SIGTERM",
+      "epoch": 1793548533.7544162
+    },
+    {
+      "pid": 63674,
+      "signal": "SIGKILL",
+      "epoch": 1793548548.7814207
+    },
+    {
+      "pid": 50896,
+      "signal": "SIGTERM",
+      "role": "identified_task_lock_supervisor",
+      "epoch": 1793548549.665427
+    }
+  ],
+  "original_files_deleted": false,
+  "A100_training_touched": false,
+  "epoch": 1793548508.7128286,
+  "updated_epoch": 1793548549.6923208,
+  "target_worker_exited": true,
+  "GPU_snapshot_after_stop": "60063, [Not Found], 14754 MiB\n",
+  "next_QAWM_cohort": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/contact-wide-aperture-train-v1",
+  "forced_kill_used": true
+}

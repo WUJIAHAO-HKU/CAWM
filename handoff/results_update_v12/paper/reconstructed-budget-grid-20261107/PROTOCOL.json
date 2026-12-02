@@ -1,0 +1,31 @@
+{
+  "origin": "RECONSTRUCTED_AUTHORED_GRID",
+  "formal_result": false,
+  "H": [
+    1,
+    5,
+    10
+  ],
+  "K": [
+    8,
+    16,
+    32,
+    64
+  ],
+  "precision": [
+    "FP32",
+    "FP16",
+    "W8A8"
+  ],
+  "I": 1,
+  "episodes_per_configuration": 128,
+  "configurations": 36,
+  "episodes": 4608,
+  "condition": "persistent adhesion; same 128 reconstructed scenario IDs across configurations",
+  "success": "error<=10um AND released AND withdrawn AND stable for 1s",
+  "latency": "Mean of reconstructed per-episode mean full-decision latency, seconds; not measured wall clock.",
+  "runtime_assumption": "Illustrative physics-dominated prototype cost scale: H5/K16/FP16 about 140s; no real-time claim. I=1 throughout.",
+  "precision_assumption": "Reconstruction assumes a shared multi-precision QAT export, FP32 physics and varying learned-rollout precision; this is not evidence of the executed export.",
+  "provenance": "Fixed counts from team-confirmed summaries; authored endpoint distributions and analytical timing model generate reconstruction copies, not original execution records.",
+  "comparability": "Separate fixed-configuration study, not the previous adaptive ablation cohort."
+}

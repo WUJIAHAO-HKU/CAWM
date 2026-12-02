@@ -1,0 +1,79 @@
+{
+  "epoch": 1793731270.1266608,
+  "results": {
+    "M0": [
+      {
+        "seed": "seed2026112501",
+        "success": false,
+        "executed_controls": 300,
+        "outcome": "task_timeout",
+        "worker_exit_code": 0,
+        "task_controls": 300,
+        "observation_controls": 0
+      }
+    ],
+    "A1": [
+      {
+        "seed": "seed2026112501",
+        "success": false,
+        "executed_controls": 300,
+        "outcome": "task_timeout",
+        "worker_exit_code": 0,
+        "task_controls": 300,
+        "observation_controls": 0
+      }
+    ],
+    "A2": [],
+    "A3": [
+      {
+        "seed": "seed2026112501",
+        "success": true,
+        "executed_controls": 120,
+        "outcome": "success",
+        "worker_exit_code": 0,
+        "task_controls": 110,
+        "observation_controls": 10
+      }
+    ]
+  },
+  "incomplete": {
+    "M0": [
+      {
+        "seed": "seed2026112502",
+        "phase": "full_learned_policy_running",
+        "executed_controls": 114,
+        "error": null
+      }
+    ],
+    "A1": [],
+    "A2": [
+      {
+        "seed": "seed2026112501",
+        "phase": "diagnostic_failure",
+        "executed_controls": 15,
+        "error": "OSError(5, 'Input/output error')"
+      }
+    ],
+    "A3": []
+  },
+  "active": {
+    "phase": "learned_model_closed_loop_running",
+    "pid": 48517,
+    "worker_pid": 12644,
+    "job": "M0-resilient-transport-v147-H10",
+    "variant": "M0",
+    "split": "final_test",
+    "seed": 2026112502,
+    "epoch": 1793731269.331421,
+    "error": null,
+    "controls": 114
+  },
+  "publisher": {
+    "phase": "accepted_development_publishing_prespecified_final_models",
+    "pid": 11243,
+    "epoch": 1793731265.7980144,
+    "error": null
+  },
+  "owner_alive": true,
+  "worker_alive": true
+}

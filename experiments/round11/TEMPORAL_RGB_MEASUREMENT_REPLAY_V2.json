@@ -1,0 +1,1843 @@
+{
+  "phase": "complete",
+  "rows": [
+    {
+      "frame": 0,
+      "source_sha256": "f5d9eda0acdb8a96e3d62dbfa083b7e09edc145d04ad6a4228ff9479e428b8f6",
+      "tracking": {
+        "raw_stereo_valid": true,
+        "views": [],
+        "both_current_RGB_tracks_accepted": false,
+        "confidence_or_geometry_flags_overridden": false,
+        "current_RGB_tracks_accepted": 0,
+        "new_neural_stereo_anchor": true,
+        "tracked_stereo_valid": true
+      },
+      "refined_pixels": [
+        [
+          [
+            [
+              217.43490600585938,
+              194.2354278564453
+            ],
+            [
+              288.7612609863281,
+              226.36880493164062
+            ]
+          ],
+          [
+            [
+              161.6263427734375,
+              262.64080810546875
+            ],
+            [
+              463.600830078125,
+              234.3065643310547
+            ]
+          ]
+        ]
+      ],
+      "original_pixels": [
+        [
+          [
+            [
+              217.43490600585938,
+              194.2354278564453
+            ],
+            [
+              288.7612609863281,
+              226.36880493164062
+            ]
+          ],
+          [
+            [
+              161.6263427734375,
+              262.64080810546875
+            ],
+            [
+              463.600830078125,
+              234.3065643310547
+            ]
+          ]
+        ]
+      ],
+      "object_fresh_valid": true,
+      "reprojection_px": [
+        [
+          2.531831979751587,
+          0.718976616859436
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.003830636851489544,
+          -1.423551748302998e-05,
+          0.0003558778844308108
+        ]
+      ]
+    },
+    {
+      "frame": 1,
+      "source_sha256": "08fa1557378b38b3bb7861c5b3e0c35a52b522cc799b76bd81521f17ef5775fc",
+      "tracking": {
+        "raw_stereo_valid": true,
+        "views": [
+          {
+            "view": 0,
+            "accepted": true,
+            "features": 11,
+            "bidirectional_features": 11,
+            "inliers": 11,
+            "inlier_fraction": 1.0,
+            "affine_scale": 0.9957344912151396,
+            "neural_difference_px": 0.2634962922789497,
+            "patch_correlation": 0.997790420101448,
+            "reason": "current_bidirectional_RGB_measurement",
+            "pixel": [
+              217.55412093411093,
+              194.1087386912358
+            ]
+          },
+          {
+            "view": 1,
+            "accepted": true,
+            "features": 60,
+            "bidirectional_features": 58,
+            "inliers": 48,
+            "inlier_fraction": 0.8275862068965517,
+            "affine_scale": 0.9984528304484755,
+            "neural_difference_px": 0.8182315948721437,
+            "patch_correlation": 0.9842869878804614,
+            "reason": "current_bidirectional_RGB_measurement",
+            "pixel": [
+              164.1770217284207,
+              262.7349674926198
+            ]
+          }
+        ],
+        "both_current_RGB_tracks_accepted": true,
+        "confidence_or_geometry_flags_overridden": false,
+        "current_RGB_tracks_accepted": 2,
+        "tracked_stereo_valid": true
+      },
+      "refined_pixels": [
+        [
+          [
+            [
+              217.5541229248047,
+              194.10873413085938
+            ],
+            [
+              289.01165771484375,
+              226.4774627685547
+            ]
+          ],
+          [
+            [
+              164.17701721191406,
+              262.7349548339844
+            ],
+            [
+              467.3052978515625,
+              233.1470947265625
+            ]
+          ]
+        ]
+      ],
+      "original_pixels": [
+        [
+          [
+            [
+              217.48268127441406,
+              194.36236572265625
+            ],
+            [
+              289.01165771484375,
+              226.4774627685547
+            ]
+          ],
+          [
+            [
+              164.86444091796875,
+              262.2911682128906
+            ],
+            [
+              467.3052978515625,
+              233.1470947265625
+            ]
+          ]
+        ]
+      ],
+      "object_fresh_valid": true,
+      "reprojection_px": [
+        [
+          2.565800428390503,
+          0.7305058836936951
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.0038307425566017628,
+          -1.4106190064921975e-05,
+          0.0003561283810995519
+        ]
+      ]
+    },
+    {
+      "frame": 2,
+      "source_sha256": "c6a3d4f067110b0484ffe44039e96d55f9cf62992b150b1852a345159bea0b2c",
+      "tracking": {
+        "raw_stereo_valid": true,
+        "views": [
+          {
+            "view": 0,
+            "accepted": true,
+            "features": 11,
+            "bidirectional_features": 11,
+            "inliers": 11,
+            "inlier_fraction": 1.0,
+            "affine_scale": 1.0015986445554548,
+            "neural_difference_px": 0.15004511836793777,
+            "patch_correlation": 0.9963965864993464,
+            "reason": "current_bidirectional_RGB_measurement",
+            "pixel": [
+              217.3272956619931,
+              194.1429284216277
+            ]
+          },
+          {
+            "view": 1,
+            "accepted": false,
+            "features": 60,
+            "bidirectional_features": 49,
+            "inliers": 35,
+            "inlier_fraction": 0.7142857142857143,
+            "affine_scale": 0.9989703139597093,
+            "neural_difference_px": 0.7728899853822045,
+            "reason": "motion_or_neural_ROI_check_failed"
+          }
+        ],
+        "both_current_RGB_tracks_accepted": false,
+        "confidence_or_geometry_flags_overridden": false,
+        "current_RGB_tracks_accepted": 1,
+        "new_neural_stereo_anchor": true,
+        "tracked_stereo_valid": true
+      },
+      "refined_pixels": [
+        [
+          [
+            [
+              217.32730102539062,
+              194.14292907714844
+            ],
+            [
+              289.2608947753906,
+              226.60545349121094
+            ]
+          ],
+          [
+            [
+              170.4669952392578,
+              261.41326904296875
+            ],
+            [
+              472.91534423828125,
+              231.2449951171875
+            ]
+          ]
+        ]
+      ],
+      "original_pixels": [
+        [
+          [
+            [
+              217.28501892089844,
+              193.99896240234375
+            ],
+            [
+              289.2608947753906,
+              226.60545349121094
+            ]
+          ],
+          [
+            [
+              170.4669952392578,
+              261.41326904296875
+            ],
+            [
+              472.91534423828125,
+              231.2449951171875
+            ]
+          ]
+        ]
+      ],
+      "object_fresh_valid": true,
+      "reprojection_px": [
+        [
+          2.1777842044830322,
+          0.6205115914344788
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.003831021022051573,
+          -1.4035885214980226e-05,
+          0.0003558858879841864
+        ]
+      ]
+    },
+    {
+      "frame": 3,
+      "source_sha256": "c35eeb3256112175958fd3da0a94e07a1006ccaccc6eef0239d51b57f20f6cd6",
+      "tracking": {
+        "raw_stereo_valid": true,
+        "views": [
+          {
+            "view": 0,
+            "accepted": false,
+            "features": 11,
+            "bidirectional_features": 9,
+            "inliers": 6,
+            "inlier_fraction": 0.6666666666666666,
+            "affine_scale": 1.0602044206529133,
+            "neural_difference_px": 0.8848323733371473,
+            "reason": "motion_or_neural_ROI_check_failed"
+          },
+          {
+            "view": 1,
+            "accepted": false,
+            "features": 60,
+            "bidirectional_features": 52,
+            "inliers": 37,
+            "inlier_fraction": 0.7115384615384616,
+            "affine_scale": 1.0011143647039507,
+            "neural_difference_px": 1.1486819672238775,
+            "reason": "motion_or_neural_ROI_check_failed"
+          }
+        ],
+        "both_current_RGB_tracks_accepted": false,
+        "confidence_or_geometry_flags_overridden": false,
+        "current_RGB_tracks_accepted": 0,
+        "new_neural_stereo_anchor": true,
+        "tracked_stereo_valid": true
+      },
+      "refined_pixels": [
+        [
+          [
+            [
+              216.31275939941406,
+              193.68777465820312
+            ],
+            [
+              288.2612609863281,
+              226.688232421875
+            ]
+          ],
+          [
+            [
+              166.55422973632812,
+              237.1852264404297
+            ],
+            [
+              469.2059326171875,
+              208.91114807128906
+            ]
+          ]
+        ]
+      ],
+      "original_pixels": [
+        [
+          [
+            [
+              216.31275939941406,
+              193.68777465820312
+            ],
+            [
+              288.2612609863281,
+              226.688232421875
+            ]
+          ],
+          [
+            [
+              166.55422973632812,
+              237.1852264404297
+            ],
+            [
+              469.2059326171875,
+              208.91114807128906
+            ]
+          ]
+        ]
+      ],
+      "object_fresh_valid": true,
+      "reprojection_px": [
+        [
+          1.1196156740188599,
+          0.3184622526168823
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.0038308068178594112,
+          -1.3709065569855738e-05,
+          0.000356059055775404
+        ]
+      ]
+    },
+    {
+      "frame": 4,
+      "source_sha256": "2ac9dd6f1100680074fb81e0c557fc94bec6c41f8d7dcd4f08657a2950df9eca",
+      "tracking": {
+        "raw_stereo_valid": true,
+        "views": [
+          {
+            "view": 0,
+            "accepted": true,
+            "features": 19,
+            "bidirectional_features": 19,
+            "inliers": 15,
+            "inlier_fraction": 0.7894736842105263,
+            "affine_scale": 0.9625279973644716,
+            "neural_difference_px": 0.6278490098433904,
+            "patch_correlation": 0.9856005244336115,
+            "reason": "current_bidirectional_RGB_measurement",
+            "pixel": [
+              216.41991082272247,
+              193.10140260725694
+            ]
+          },
+          {
+            "view": 1,
+            "accepted": false,
+            "features": 13,
+            "bidirectional_features": 13,
+            "inliers": 9,
+            "inlier_fraction": 0.6923076923076923,
+            "affine_scale": 0.9992392664737634,
+            "neural_difference_px": 0.9187606358497267,
+            "reason": "motion_or_neural_ROI_check_failed"
+          }
+        ],
+        "both_current_RGB_tracks_accepted": false,
+        "confidence_or_geometry_flags_overridden": false,
+        "current_RGB_tracks_accepted": 1,
+        "new_neural_stereo_anchor": true,
+        "tracked_stereo_valid": true
+      },
+      "refined_pixels": [
+        [
+          [
+            [
+              216.41990661621094,
+              193.10140991210938
+            ],
+            [
+              288.8299560546875,
+              226.8558349609375
+            ]
+          ],
+          [
+            [
+              172.75357055664062,
+              250.8153533935547
+            ],
+            [
+              476.4931640625,
+              222.1143035888672
+            ]
+          ]
+        ]
+      ],
+      "original_pixels": [
+        [
+          [
+            [
+              216.59378051757812,
+              193.70469665527344
+            ],
+            [
+              288.8299560546875,
+              226.8558349609375
+            ]
+          ],
+          [
+            [
+              172.75357055664062,
+              250.8153533935547
+            ],
+            [
+              476.4931640625,
+              222.1143035888672
+            ]
+          ]
+        ]
+      ],
+      "object_fresh_valid": true,
+      "reprojection_px": [
+        [
+          1.2632522583007812,
+          0.3588988184928894
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.003831034293398261,
+          -1.4096683116804343e-05,
+          0.0003575835726223886
+        ]
+      ]
+    },
+    {
+      "frame": 5,
+      "source_sha256": "2aff9427ee74e7eeaf1c3920e10af6b3f81d940fb78b0bcb6cbb94d5e0f41e07",
+      "tracking": {
+        "raw_stereo_valid": true,
+        "views": [
+          {
+            "view": 0,
+            "accepted": true,
+            "features": 19,
+            "bidirectional_features": 10,
+            "inliers": 9,
+            "inlier_fraction": 0.9,
+            "affine_scale": 0.9960632949059505,
+            "neural_difference_px": 0.8298944976235979,
+            "patch_correlation": 0.9907496510351596,
+            "reason": "current_bidirectional_RGB_measurement",
+            "pixel": [
+              216.4568971498499,
+              193.64581759766583
+            ]
+          },
+          {
+            "view": 1,
+            "accepted": false,
+            "features": 60,
+            "bidirectional_features": 42,
+            "inliers": 27,
+            "inlier_fraction": 0.6428571428571429,
+            "affine_scale": 0.9971285588280138,
+            "neural_difference_px": 0.9832367103355032,
+            "reason": "motion_or_neural_ROI_check_failed"
+          }
+        ],
+        "both_current_RGB_tracks_accepted": false,
+        "confidence_or_geometry_flags_overridden": false,
+        "current_RGB_tracks_accepted": 1,
+        "new_neural_stereo_anchor": true,
+        "tracked_stereo_valid": true
+      },
+      "refined_pixels": [
+        [
+          [
+            [
+              216.45689392089844,
+              193.64581298828125
+            ],
+            [
+              289.15618896484375,
+              226.34156799316406
+            ]
+          ],
+          [
+            [
+              169.47103881835938,
+              286.74395751953125
+            ],
+            [
+              473.4783630371094,
+              255.3473358154297
+            ]
+          ]
+        ]
+      ],
+      "original_pixels": [
+        [
+          [
+            [
+              217.25967407226562,
+              193.85623168945312
+            ],
+            [
+              289.15618896484375,
+              226.34156799316406
+            ]
+          ],
+          [
+            [
+              169.47103881835938,
+              286.74395751953125
+            ],
+            [
+              473.4783630371094,
+              255.3473358154297
+            ]
+          ]
+        ]
+      ],
+      "object_fresh_valid": true,
+      "reprojection_px": [
+        [
+          1.5248503684997559,
+          0.4349285960197449
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.0038307281211018562,
+          -1.4364766684593633e-05,
+          0.00035664159804582596
+        ]
+      ]
+    },
+    {
+      "frame": 6,
+      "source_sha256": "ac8b747d2badae462551f0bc498c5decb897f73043b507f55fd6c0507f5f846c",
+      "tracking": {
+        "raw_stereo_valid": true,
+        "views": [
+          {
+            "view": 0,
+            "accepted": false,
+            "features": 19,
+            "bidirectional_features": 14,
+            "inliers": 10,
+            "inlier_fraction": 0.7142857142857143,
+            "affine_scale": 0.9896200208231136,
+            "neural_difference_px": 0.8746352785194232,
+            "reason": "motion_or_neural_ROI_check_failed"
+          },
+          {
+            "view": 1,
+            "accepted": false,
+            "features": 30,
+            "bidirectional_features": 28,
+            "inliers": 19,
+            "inlier_fraction": 0.6785714285714286,
+            "affine_scale": 0.9939649161753316,
+            "neural_difference_px": 0.4038233542478116,
+            "reason": "motion_or_neural_ROI_check_failed"
+          }
+        ],
+        "both_current_RGB_tracks_accepted": false,
+        "confidence_or_geometry_flags_overridden": false,
+        "current_RGB_tracks_accepted": 0,
+        "new_neural_stereo_anchor": true,
+        "tracked_stereo_valid": true
+      },
+      "refined_pixels": [
+        [
+          [
+            [
+              217.46888732910156,
+              193.8370361328125
+            ],
+            [
+              289.55596923828125,
+              226.67376708984375
+            ]
+          ],
+          [
+            [
+              178.66476440429688,
+              275.9131164550781
+            ],
+            [
+              482.67596435546875,
+              242.85108947753906
+            ]
+          ]
+        ]
+      ],
+      "original_pixels": [
+        [
+          [
+            [
+              217.46888732910156,
+              193.8370361328125
+            ],
+            [
+              289.55596923828125,
+              226.67376708984375
+            ]
+          ],
+          [
+            [
+              178.66476440429688,
+              275.9131164550781
+            ],
+            [
+              482.67596435546875,
+              242.85108947753906
+            ]
+          ]
+        ]
+      ],
+      "object_fresh_valid": true,
+      "reprojection_px": [
+        [
+          2.465364933013916,
+          0.7069845795631409
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.003830776084214449,
+          -1.4115007616055664e-05,
+          0.00035662794834934175
+        ]
+      ]
+    },
+    {
+      "frame": 7,
+      "source_sha256": "61dac3e9d1f0c553b0ef4cf4ca260a435ae3485100fdd229fe578be3faf9a17e",
+      "tracking": {
+        "raw_stereo_valid": true,
+        "views": [
+          {
+            "view": 0,
+            "accepted": true,
+            "features": 17,
+            "bidirectional_features": 11,
+            "inliers": 10,
+            "inlier_fraction": 0.9090909090909091,
+            "affine_scale": 1.0015131159571886,
+            "neural_difference_px": 0.6899038028049242,
+            "patch_correlation": 0.9997207319703094,
+            "reason": "current_bidirectional_RGB_measurement",
+            "pixel": [
+              217.43312921422634,
+              193.87917846292248
+            ]
+          },
+          {
+            "view": 1,
+            "accepted": false,
+            "features": 60,
+            "bidirectional_features": 56,
+            "inliers": 48,
+            "inlier_fraction": 0.8571428571428571,
+            "affine_scale": 1.0017501093484973,
+            "neural_difference_px": 1.4676369904574988,
+            "patch_correlation": 0.7485667966126676,
+            "reason": "current_RGB_appearance_check_failed"
+          }
+        ],
+        "both_current_RGB_tracks_accepted": false,
+        "confidence_or_geometry_flags_overridden": false,
+        "current_RGB_tracks_accepted": 1,
+        "new_neural_stereo_anchor": true,
+        "tracked_stereo_valid": true
+      },
+      "refined_pixels": [
+        [
+          [
+            [
+              217.43313598632812,
+              193.87918090820312
+            ],
+            [
+              288.6016845703125,
+              226.69863891601562
+            ]
+          ],
+          [
+            [
+              187.42063903808594,
+              259.7294921875
+            ],
+            [
+              488.74951171875,
+              225.0355224609375
+            ]
+          ]
+        ]
+      ],
+      "original_pixels": [
+        [
+          [
+            [
+              216.87734985351562,
+              193.47042846679688
+            ],
+            [
+              288.6016845703125,
+              226.69863891601562
+            ]
+          ],
+          [
+            [
+              187.42063903808594,
+              259.7294921875
+            ],
+            [
+              488.74951171875,
+              225.0355224609375
+            ]
+          ]
+        ]
+      ],
+      "object_fresh_valid": true,
+      "reprojection_px": [
+        [
+          2.2250449657440186,
+          0.6384435892105103
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.003831389592960477,
+          -1.4360826753545552e-05,
+          0.0003566622908692807
+        ]
+      ]
+    },
+    {
+      "frame": 8,
+      "source_sha256": "58dbed33a383b027f0b3ae7babc6cd0ba04da54d7b0b24ff8a51333279561d99",
+      "tracking": {
+        "raw_stereo_valid": true,
+        "views": [
+          {
+            "view": 0,
+            "accepted": true,
+            "features": 17,
+            "bidirectional_features": 12,
+            "inliers": 10,
+            "inlier_fraction": 0.8333333333333334,
+            "affine_scale": 1.00254919877088,
+            "neural_difference_px": 0.5552445435034622,
+            "patch_correlation": 0.9993756168788159,
+            "reason": "current_bidirectional_RGB_measurement",
+            "pixel": [
+              217.4319504703115,
+              193.90271681786186
+            ]
+          },
+          {
+            "view": 1,
+            "accepted": false,
+            "features": 60,
+            "bidirectional_features": 60,
+            "inliers": 54,
+            "inlier_fraction": 0.9,
+            "affine_scale": 0.992705911410617,
+            "neural_difference_px": 0.8683848481344371,
+            "patch_correlation": 0.6969925606804359,
+            "reason": "current_RGB_appearance_check_failed"
+          }
+        ],
+        "both_current_RGB_tracks_accepted": false,
+        "confidence_or_geometry_flags_overridden": false,
+        "current_RGB_tracks_accepted": 1,
+        "new_neural_stereo_anchor": true,
+        "tracked_stereo_valid": true
+      },
+      "refined_pixels": [
+        [
+          [
+            [
+              217.43194580078125,
+              193.9027099609375
+            ],
+            [
+              288.7908020019531,
+              226.76356506347656
+            ]
+          ],
+          [
+            [
+              182.64154052734375,
+              249.40798950195312
+            ],
+            [
+              483.81231689453125,
+              215.52880859375
+            ]
+          ]
+        ]
+      ],
+      "original_pixels": [
+        [
+          [
+            [
+              217.23403930664062,
+              193.38394165039062
+            ],
+            [
+              288.7908020019531,
+              226.76356506347656
+            ]
+          ],
+          [
+            [
+              182.64154052734375,
+              249.40798950195312
+            ],
+            [
+              483.81231689453125,
+              215.52880859375
+            ]
+          ]
+        ]
+      ],
+      "object_fresh_valid": true,
+      "reprojection_px": [
+        [
+          2.1035165786743164,
+          0.6076982617378235
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.003831380046904087,
+          -1.3983960343466606e-05,
+          0.0003563842619769275
+        ]
+      ]
+    },
+    {
+      "frame": 9,
+      "source_sha256": "f70b2a6f1b03b9ba4b590be16ff0fe01153993d5306dde69634a0d392ec278ed",
+      "tracking": {
+        "raw_stereo_valid": true,
+        "views": [
+          {
+            "view": 0,
+            "accepted": true,
+            "features": 17,
+            "bidirectional_features": 12,
+            "inliers": 10,
+            "inlier_fraction": 0.8333333333333334,
+            "affine_scale": 1.0036270407284276,
+            "neural_difference_px": 0.8850833739693521,
+            "patch_correlation": 0.9989769677899454,
+            "reason": "current_bidirectional_RGB_measurement",
+            "pixel": [
+              217.462271521695,
+              193.92963729962176
+            ]
+          },
+          {
+            "view": 1,
+            "accepted": true,
+            "features": 60,
+            "bidirectional_features": 60,
+            "inliers": 60,
+            "inlier_fraction": 1.0,
+            "affine_scale": 1.002153276997335,
+            "neural_difference_px": 0.2339572064482168,
+            "patch_correlation": 0.8820654953295164,
+            "reason": "current_bidirectional_RGB_measurement",
+            "pixel": [
+              183.66233407616937,
+              249.02149255941612
+            ]
+          }
+        ],
+        "both_current_RGB_tracks_accepted": true,
+        "confidence_or_geometry_flags_overridden": false,
+        "current_RGB_tracks_accepted": 2,
+        "tracked_stereo_valid": true
+      },
+      "refined_pixels": [
+        [
+          [
+            [
+              217.46226501464844,
+              193.9296417236328
+            ],
+            [
+              288.7336730957031,
+              226.8466796875
+            ]
+          ],
+          [
+            [
+              183.66233825683594,
+              249.02149963378906
+            ],
+            [
+              487.0213623046875,
+              213.61740112304688
+            ]
+          ]
+        ]
+      ],
+      "original_pixels": [
+        [
+          [
+            [
+              216.87911987304688,
+              193.26382446289062
+            ],
+            [
+              288.7336730957031,
+              226.8466796875
+            ]
+          ],
+          [
+            [
+              183.5582733154297,
+              249.2310333251953
+            ],
+            [
+              487.0213623046875,
+              213.61740112304688
+            ]
+          ]
+        ]
+      ],
+      "object_fresh_valid": true,
+      "reprojection_px": [
+        [
+          2.1457090377807617,
+          0.6165561079978943
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.0038313372060656548,
+          -1.3959824173070956e-05,
+          0.00035632491926662624
+        ]
+      ]
+    },
+    {
+      "frame": 10,
+      "source_sha256": "e817e222e8b91c16cc71d66c5f2eead663af46e3ebbf2b8ac1cf1cec1ead1408",
+      "tracking": {
+        "raw_stereo_valid": true,
+        "views": [
+          {
+            "view": 0,
+            "accepted": true,
+            "features": 17,
+            "bidirectional_features": 10,
+            "inliers": 10,
+            "inlier_fraction": 1.0,
+            "affine_scale": 1.0047286476556336,
+            "neural_difference_px": 1.182697796614392,
+            "patch_correlation": 0.996853940750807,
+            "reason": "current_bidirectional_RGB_measurement",
+            "pixel": [
+              217.45491261941697,
+              193.94403599710228
+            ]
+          },
+          {
+            "view": 1,
+            "accepted": false,
+            "features": 60,
+            "bidirectional_features": 59,
+            "inliers": 46,
+            "inlier_fraction": 0.7796610169491526,
+            "affine_scale": 0.997222556102913,
+            "neural_difference_px": 1.1147375407608673,
+            "patch_correlation": 0.7774150833399268,
+            "reason": "current_RGB_appearance_check_failed"
+          }
+        ],
+        "both_current_RGB_tracks_accepted": false,
+        "confidence_or_geometry_flags_overridden": false,
+        "current_RGB_tracks_accepted": 1,
+        "new_neural_stereo_anchor": true,
+        "tracked_stereo_valid": true
+      },
+      "refined_pixels": [
+        [
+          [
+            [
+              217.4549102783203,
+              193.94403076171875
+            ],
+            [
+              288.4814147949219,
+              227.0746307373047
+            ]
+          ],
+          [
+            [
+              201.78439331054688,
+              257.18670654296875
+            ],
+            [
+              494.21502685546875,
+              221.14791870117188
+            ]
+          ]
+        ]
+      ],
+      "original_pixels": [
+        [
+          [
+            [
+              216.49313354492188,
+              193.2557373046875
+            ],
+            [
+              288.4814147949219,
+              227.0746307373047
+            ]
+          ],
+          [
+            [
+              201.78439331054688,
+              257.18670654296875
+            ],
+            [
+              494.21502685546875,
+              221.14791870117188
+            ]
+          ]
+        ]
+      ],
+      "object_fresh_valid": true,
+      "reprojection_px": [
+        [
+          2.3075175285339355,
+          0.667364776134491
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.0038313372060656548,
+          -1.4487075532088056e-05,
+          0.00035657535772770643
+        ]
+      ]
+    },
+    {
+      "frame": 11,
+      "source_sha256": "f771e427f44c262a0390fbca9748822d973f725327d10661a0ef8e2ed9842810",
+      "tracking": {
+        "raw_stereo_valid": true,
+        "views": [
+          {
+            "view": 0,
+            "accepted": true,
+            "features": 17,
+            "bidirectional_features": 10,
+            "inliers": 10,
+            "inlier_fraction": 1.0,
+            "affine_scale": 1.0035082836654408,
+            "neural_difference_px": 0.9363583303958426,
+            "patch_correlation": 0.994993392607895,
+            "reason": "current_bidirectional_RGB_measurement",
+            "pixel": [
+              217.46338039547823,
+              193.97196258833728
+            ]
+          },
+          {
+            "view": 1,
+            "accepted": false,
+            "features": 60,
+            "bidirectional_features": 60,
+            "inliers": 51,
+            "inlier_fraction": 0.85,
+            "affine_scale": 0.9923334384596296,
+            "neural_difference_px": 0.8707851793968686,
+            "patch_correlation": 0.7479604515799824,
+            "reason": "current_RGB_appearance_check_failed"
+          }
+        ],
+        "both_current_RGB_tracks_accepted": false,
+        "confidence_or_geometry_flags_overridden": false,
+        "current_RGB_tracks_accepted": 1,
+        "new_neural_stereo_anchor": true,
+        "tracked_stereo_valid": true
+      },
+      "refined_pixels": [
+        [
+          [
+            [
+              217.46337890625,
+              193.9719696044922
+            ],
+            [
+              288.8110046386719,
+              227.13095092773438
+            ]
+          ],
+          [
+            [
+              208.65574645996094,
+              251.85614013671875
+            ],
+            [
+              494.4964599609375,
+              220.66696166992188
+            ]
+          ]
+        ]
+      ],
+      "original_pixels": [
+        [
+          [
+            [
+              216.677734375,
+              193.4625244140625
+            ],
+            [
+              288.8110046386719,
+              227.13095092773438
+            ]
+          ],
+          [
+            [
+              208.65574645996094,
+              251.85614013671875
+            ],
+            [
+              494.4964599609375,
+              220.66696166992188
+            ]
+          ]
+        ]
+      ],
+      "object_fresh_valid": true,
+      "reprojection_px": [
+        [
+          2.2890095710754395,
+          0.6668490767478943
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.0038310536183416843,
+          -1.4020083654031623e-05,
+          0.00035620969720184803
+        ]
+      ]
+    },
+    {
+      "frame": 12,
+      "source_sha256": "760f25ec33676a1751a94e9c93b4f84cb3f3069de3baff58da9a8902eac78f8a",
+      "tracking": {
+        "raw_stereo_valid": true,
+        "views": [
+          {
+            "view": 0,
+            "accepted": true,
+            "features": 17,
+            "bidirectional_features": 10,
+            "inliers": 10,
+            "inlier_fraction": 1.0,
+            "affine_scale": 1.0033732427870197,
+            "neural_difference_px": 0.24208800782380485,
+            "patch_correlation": 0.994937186149414,
+            "reason": "current_bidirectional_RGB_measurement",
+            "pixel": [
+              217.48912430032115,
+              193.99981033340865
+            ]
+          },
+          {
+            "view": 1,
+            "accepted": false,
+            "features": 60,
+            "bidirectional_features": 60,
+            "inliers": 50,
+            "inlier_fraction": 0.8333333333333334,
+            "affine_scale": 0.9938038895902854,
+            "neural_difference_px": 0.7287044671566193,
+            "patch_correlation": 0.588435916852956,
+            "reason": "current_RGB_appearance_check_failed"
+          }
+        ],
+        "both_current_RGB_tracks_accepted": false,
+        "confidence_or_geometry_flags_overridden": false,
+        "current_RGB_tracks_accepted": 1,
+        "new_neural_stereo_anchor": true,
+        "tracked_stereo_valid": true
+      },
+      "refined_pixels": [
+        [
+          [
+            [
+              217.48912048339844,
+              193.99981689453125
+            ],
+            [
+              289.2839660644531,
+              227.2498321533203
+            ]
+          ],
+          [
+            [
+              215.5443115234375,
+              240.48780822753906
+            ],
+            [
+              473.5509948730469,
+              211.69290161132812
+            ]
+          ]
+        ]
+      ],
+      "original_pixels": [
+        [
+          [
+            [
+              217.2923126220703,
+              194.14077758789062
+            ],
+            [
+              289.2839660644531,
+              227.2498321533203
+            ]
+          ],
+          [
+            [
+              215.5443115234375,
+              240.48780822753906
+            ],
+            [
+              473.5509948730469,
+              211.69290161132812
+            ]
+          ]
+        ]
+      ],
+      "object_fresh_valid": true,
+      "reprojection_px": [
+        [
+          2.1829540729522705,
+          0.639796793460846
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.0038313947152346373,
+          -1.4095954611548223e-05,
+          0.00035620899870991707
+        ]
+      ]
+    },
+    {
+      "frame": 13,
+      "source_sha256": "606d319050c3a9ab52d3d0663cf5cc54feacd4c77bd2eacf8ea8cbca24003102",
+      "tracking": {
+        "raw_stereo_valid": true,
+        "views": [
+          {
+            "view": 0,
+            "accepted": true,
+            "features": 17,
+            "bidirectional_features": 10,
+            "inliers": 10,
+            "inlier_fraction": 1.0,
+            "affine_scale": 1.0019820700665933,
+            "neural_difference_px": 0.22184037730116932,
+            "patch_correlation": 0.9951702451759078,
+            "reason": "current_bidirectional_RGB_measurement",
+            "pixel": [
+              217.49227112022106,
+              194.0235196691222
+            ]
+          },
+          {
+            "view": 1,
+            "accepted": false,
+            "features": 60,
+            "bidirectional_features": 54,
+            "inliers": 48,
+            "inlier_fraction": 0.8888888888888888,
+            "affine_scale": 1.0095639683443414,
+            "neural_difference_px": 0.6669157408850507,
+            "patch_correlation": 0.7089216708469156,
+            "reason": "current_RGB_appearance_check_failed"
+          }
+        ],
+        "both_current_RGB_tracks_accepted": false,
+        "confidence_or_geometry_flags_overridden": false,
+        "current_RGB_tracks_accepted": 1,
+        "new_neural_stereo_anchor": true,
+        "tracked_stereo_valid": true
+      },
+      "refined_pixels": [
+        [
+          [
+            [
+              217.4922637939453,
+              194.0235137939453
+            ],
+            [
+              289.20513916015625,
+              226.91929626464844
+            ]
+          ],
+          [
+            [
+              226.232421875,
+              251.49168395996094
+            ],
+            [
+              458.7615966796875,
+              227.45486450195312
+            ]
+          ]
+        ]
+      ],
+      "original_pixels": [
+        [
+          [
+            [
+              217.50601196289062,
+              194.24493408203125
+            ],
+            [
+              289.20513916015625,
+              226.91929626464844
+            ]
+          ],
+          [
+            [
+              226.232421875,
+              251.49168395996094
+            ],
+            [
+              458.7615966796875,
+              227.45486450195312
+            ]
+          ]
+        ]
+      ],
+      "object_fresh_valid": true,
+      "reprojection_px": [
+        [
+          2.3414676189422607,
+          0.6780162453651428
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.0038308794610202312,
+          -1.3863997082808055e-05,
+          0.00035597747773863375
+        ]
+      ]
+    },
+    {
+      "frame": 14,
+      "source_sha256": "c3066459f437792c60ca6f8aee523213d0cc18c74c69d396ea0f9a3cf1949d7c",
+      "tracking": {
+        "raw_stereo_valid": false,
+        "views": [
+          {
+            "view": 0,
+            "accepted": true,
+            "features": 17,
+            "bidirectional_features": 10,
+            "inliers": 10,
+            "inlier_fraction": 1.0,
+            "affine_scale": 1.000878752070995,
+            "neural_difference_px": 1.1767388717526104,
+            "patch_correlation": 0.9943173140547238,
+            "reason": "current_bidirectional_RGB_measurement",
+            "pixel": [
+              217.5289678476182,
+              194.03582074819542
+            ]
+          },
+          {
+            "view": 1,
+            "accepted": false,
+            "features": 60,
+            "bidirectional_features": 56,
+            "inliers": 44,
+            "inlier_fraction": 0.7857142857142857,
+            "affine_scale": 0.995994484770358,
+            "neural_difference_px": 1.2378908082779847,
+            "patch_correlation": 0.692774648488924,
+            "reason": "current_RGB_appearance_check_failed"
+          }
+        ],
+        "both_current_RGB_tracks_accepted": false,
+        "confidence_or_geometry_flags_overridden": false,
+        "current_RGB_tracks_accepted": 1,
+        "tracked_stereo_valid": true
+      },
+      "refined_pixels": [
+        [
+          [
+            [
+              217.52896118164062,
+              194.03582763671875
+            ],
+            [
+              289.82379150390625,
+              227.0298614501953
+            ]
+          ],
+          [
+            [
+              248.32550048828125,
+              268.0372314453125
+            ],
+            [
+              337.65411376953125,
+              253.50425720214844
+            ]
+          ]
+        ]
+      ],
+      "original_pixels": [
+        [
+          [
+            [
+              218.54376220703125,
+              194.63156127929688
+            ],
+            [
+              289.82379150390625,
+              227.0298614501953
+            ]
+          ],
+          [
+            [
+              248.32550048828125,
+              268.0372314453125
+            ],
+            [
+              337.65411376953125,
+              253.50425720214844
+            ]
+          ]
+        ]
+      ],
+      "object_fresh_valid": true,
+      "reprojection_px": [
+        [
+          2.0912954807281494,
+          0.6056832075119019
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.0038315271958708763,
+          -1.3886194210499525e-05,
+          0.0003560087352525443
+        ]
+      ]
+    },
+    {
+      "frame": 15,
+      "source_sha256": "c68294cf150df71872d6b9eac37b5e1e71d4d7f1e0bc698bb502d23a2acd0622",
+      "tracking": {
+        "raw_stereo_valid": false,
+        "views": [
+          {
+            "view": 0,
+            "accepted": true,
+            "features": 17,
+            "bidirectional_features": 10,
+            "inliers": 10,
+            "inlier_fraction": 1.0,
+            "affine_scale": 0.9998765097476179,
+            "neural_difference_px": 2.718462457521475,
+            "patch_correlation": 0.9942743594110275,
+            "reason": "current_bidirectional_RGB_measurement",
+            "pixel": [
+              217.52811159537052,
+              194.04148274637924
+            ]
+          },
+          {
+            "view": 1,
+            "accepted": false,
+            "features": 60,
+            "bidirectional_features": 57,
+            "inliers": 41,
+            "inlier_fraction": 0.7192982456140351,
+            "affine_scale": 0.9864049968215036,
+            "neural_difference_px": 1.4065856534303265,
+            "reason": "motion_or_neural_ROI_check_failed"
+          }
+        ],
+        "both_current_RGB_tracks_accepted": false,
+        "confidence_or_geometry_flags_overridden": false,
+        "current_RGB_tracks_accepted": 1,
+        "tracked_stereo_valid": true
+      },
+      "refined_pixels": [
+        [
+          [
+            [
+              217.52810668945312,
+              194.04148864746094
+            ],
+            [
+              291.73175048828125,
+              227.8441162109375
+            ]
+          ],
+          [
+            [
+              266.0851745605469,
+              268.603515625
+            ],
+            [
+              303.8941345214844,
+              258.9797668457031
+            ]
+          ]
+        ]
+      ],
+      "original_pixels": [
+        [
+          [
+            [
+              220.0539093017578,
+              195.04666137695312
+            ],
+            [
+              291.73175048828125,
+              227.8441162109375
+            ]
+          ],
+          [
+            [
+              266.0851745605469,
+              268.603515625
+            ],
+            [
+              303.8941345214844,
+              258.9797668457031
+            ]
+          ]
+        ]
+      ],
+      "object_fresh_valid": true,
+      "reprojection_px": [
+        [
+          2.06494140625,
+          0.601514458656311
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.003831586567685008,
+          -1.3901399142923765e-05,
+          0.00035597835085354745
+        ]
+      ]
+    },
+    {
+      "frame": 16,
+      "source_sha256": "e7c863cf95803f73c9c025de4e340f34802b3c9ea941e1ffa1b6c2399c07db02",
+      "tracking": {
+        "raw_stereo_valid": false,
+        "views": [
+          {
+            "view": 0,
+            "accepted": true,
+            "features": 17,
+            "bidirectional_features": 10,
+            "inliers": 10,
+            "inlier_fraction": 1.0,
+            "affine_scale": 0.9992288923317225,
+            "neural_difference_px": 1.8580439922342809,
+            "patch_correlation": 0.9935124981264797,
+            "reason": "current_bidirectional_RGB_measurement",
+            "pixel": [
+              217.5418076537984,
+              194.0601664926147
+            ]
+          },
+          {
+            "view": 1,
+            "accepted": false,
+            "features": 60,
+            "bidirectional_features": 56,
+            "inliers": 36,
+            "inlier_fraction": 0.6428571428571429,
+            "affine_scale": 0.9938532722999512,
+            "neural_difference_px": 1.20068062795024,
+            "reason": "motion_or_neural_ROI_check_failed"
+          }
+        ],
+        "both_current_RGB_tracks_accepted": false,
+        "confidence_or_geometry_flags_overridden": false,
+        "current_RGB_tracks_accepted": 1,
+        "tracked_stereo_valid": true
+      },
+      "refined_pixels": [
+        [
+          [
+            [
+              217.54180908203125,
+              194.06016540527344
+            ],
+            [
+              291.7987365722656,
+              227.89463806152344
+            ]
+          ],
+          [
+            [
+              264.792724609375,
+              267.54608154296875
+            ],
+            [
+              304.4190673828125,
+              257.6124572753906
+            ]
+          ]
+        ]
+      ],
+      "original_pixels": [
+        [
+          [
+            [
+              219.29437255859375,
+              194.6772918701172
+            ],
+            [
+              291.7987365722656,
+              227.89463806152344
+            ]
+          ],
+          [
+            [
+              264.792724609375,
+              267.54608154296875
+            ],
+            [
+              304.4190673828125,
+              257.6124572753906
+            ]
+          ]
+        ]
+      ],
+      "object_fresh_valid": true,
+      "reprojection_px": [
+        [
+          2.183373212814331,
+          0.6327008605003357
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.0038314242847263813,
+          -1.3997690984979272e-05,
+          0.00035598824615590274
+        ]
+      ]
+    },
+    {
+      "frame": 17,
+      "source_sha256": "d4c38759c41fae76901145bb3f508fcd3f5a13e719eef86e17d198189dbc42f5",
+      "tracking": {
+        "raw_stereo_valid": false,
+        "views": [
+          {
+            "view": 0,
+            "accepted": true,
+            "features": 17,
+            "bidirectional_features": 10,
+            "inliers": 10,
+            "inlier_fraction": 1.0,
+            "affine_scale": 0.9993357006251773,
+            "neural_difference_px": 2.001506133437466,
+            "patch_correlation": 0.9915295997476341,
+            "reason": "current_bidirectional_RGB_measurement",
+            "pixel": [
+              217.53430671665262,
+              194.08840077272453
+            ]
+          },
+          {
+            "view": 1,
+            "accepted": false,
+            "features": 60,
+            "bidirectional_features": 57,
+            "inliers": 38,
+            "inlier_fraction": 0.6666666666666666,
+            "affine_scale": 0.9879211419094004,
+            "neural_difference_px": 0.5848018275085503,
+            "reason": "motion_or_neural_ROI_check_failed"
+          }
+        ],
+        "both_current_RGB_tracks_accepted": false,
+        "confidence_or_geometry_flags_overridden": false,
+        "current_RGB_tracks_accepted": 1,
+        "tracked_stereo_valid": true
+      },
+      "refined_pixels": [
+        [
+          [
+            [
+              217.5343017578125,
+              194.08839416503906
+            ],
+            [
+              292.1076965332031,
+              228.04953002929688
+            ]
+          ],
+          [
+            [
+              269.6927490234375,
+              266.90301513671875
+            ],
+            [
+              304.7801208496094,
+              258.3498229980469
+            ]
+          ]
+        ]
+      ],
+      "original_pixels": [
+        [
+          [
+            [
+              219.4043731689453,
+              194.8017578125
+            ],
+            [
+              292.1076965332031,
+              228.04953002929688
+            ]
+          ],
+          [
+            [
+              269.6927490234375,
+              266.90301513671875
+            ],
+            [
+              304.7801208496094,
+              258.3498229980469
+            ]
+          ]
+        ]
+      ],
+      "object_fresh_valid": true,
+      "reprojection_px": [
+        [
+          2.4497625827789307,
+          0.7126531600952148
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.003830806352198124,
+          -1.3991662854095921e-05,
+          0.00035585308796726167
+        ]
+      ]
+    }
+  ],
+  "optimizer_updates": 0,
+  "current_RGB_only": true,
+  "simulator_pose_or_contact_used": false,
+  "original_geometry_gates_retained": true,
+  "checkpoint_sha256": "58056e61b327ba4cab3ccd857dbd6d50a4ccfe1a296ada07d3ea717c163ec2a8",
+  "source_sha256": "76b81914115849cb4f6907842daf54630563a75d5f4644a7cfd4d9e2dfd2392d",
+  "formal_admitted": false,
+  "full_architecture_parameters": 1098888,
+  "frames": 18,
+  "fresh_valid_frames": 18,
+  "active_current_RGB_tracks": 2
+}

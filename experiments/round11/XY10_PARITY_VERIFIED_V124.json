@@ -1,0 +1,59 @@
+{
+  "epoch": 1793674757.5358226,
+  "base_xy": 1e-05,
+  "base_other_protocol": {
+    "control_hz": 10,
+    "decisions": 300,
+    "stable_steps": 10,
+    "max_window_drift_m": 2e-06,
+    "support_gap_tolerance_m": 5e-07,
+    "penetration_tolerance_m": 1e-07,
+    "speed_tolerance_m_s": 2e-06,
+    "angular_speed_tolerance_rad_s": 0.05,
+    "tool_clearance_m": 2e-05,
+    "lift_threshold_m": 2e-05,
+    "require_lift": true
+  },
+  "quantized_plans": {
+    "M0-PTQ-FP16-H10": {
+      "xy": 1e-05,
+      "contract": {
+        "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/xy10um-v124/EVALUATION_ENDPOINT_CONTRACT.json",
+        "sha256": "c5dde325e15c0be3d4576454231340e59fbb0bfb0e3b3703db098843b86b7b7a"
+      },
+      "assigned": 0
+    },
+    "M0-PTQ-W8A8-H10": {
+      "xy": 1e-05,
+      "contract": {
+        "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/xy10um-v124/EVALUATION_ENDPOINT_CONTRACT.json",
+        "sha256": "c5dde325e15c0be3d4576454231340e59fbb0bfb0e3b3703db098843b86b7b7a"
+      },
+      "assigned": 0
+    }
+  },
+  "publisher": {
+    "schema": "qawm-common-xy10um-publisher-v124",
+    "pid": 16678,
+    "epoch": 1793674753.4789739,
+    "primary_xy_tolerance_m": 1e-05,
+    "secondary_xy_tolerance_m": 5e-06,
+    "development_complete": 0,
+    "development_required": 2,
+    "published": [],
+    "formal_SR": null,
+    "phase": "waiting_prespecified_full_development_trials"
+  },
+  "running": {
+    "job": "M0-memory-safe-executor-v114-development-H10",
+    "seed": 2026112101,
+    "worker_pid": 11769,
+    "phase": "learned_model_closed_loop_running"
+  },
+  "active_formal_tags": {
+    "M0": "M0-xy10um-v124-H10",
+    "A1": "A1-xy10um-v124-H10",
+    "A2": "A2-xy10um-v124-H10",
+    "A3": "A3-xy10um-v124-H10"
+  }
+}

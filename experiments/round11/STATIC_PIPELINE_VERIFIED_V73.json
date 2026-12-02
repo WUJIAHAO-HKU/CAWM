@@ -1,0 +1,43 @@
+{
+  "publisher": {
+    "schema": "qawm-static-collision-test-publisher-v69",
+    "pid": 52868,
+    "epoch": 1793650874.524881,
+    "development_complete": 0,
+    "development_required": 2,
+    "published": [],
+    "formal_SR": null,
+    "phase": "waiting_prespecified_full_development_trials"
+  },
+  "precision_followup": {
+    "phase": "waiting_registered_float_and_ablation_comparison",
+    "completed_float_jobs": [],
+    "main_success_rate_requirement_not_waived": true,
+    "formal_QAT_SR": null,
+    "pid": 53569,
+    "epoch": 1793650863.7123685
+  },
+  "gates": [
+    {
+      "job": "M0-PTQ-FP16-H10",
+      "gate": {
+        "schema": "qawm-quantized-deployment-waiting-float-cohort-v73",
+        "phase": "queued_until_completed_registered_float_cohort",
+        "not_an_experiment_discard": true,
+        "epoch": 1793650773.264037
+      }
+    },
+    {
+      "job": "M0-PTQ-W8A8-H10",
+      "gate": {
+        "schema": "qawm-quantized-deployment-waiting-float-cohort-v73",
+        "phase": "queued_until_completed_registered_float_cohort",
+        "not_an_experiment_discard": true,
+        "epoch": 1793650773.2653837
+      }
+    }
+  ],
+  "formal_assignments": [],
+  "active_job": "M0-release-pruning-v42-development-H10",
+  "controls": 141
+}

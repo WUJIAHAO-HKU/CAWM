@@ -1,0 +1,52 @@
+{
+  "epoch": 1793713681.3222713,
+  "last_public_monitor": {
+    "control": 299,
+    "valid": true,
+    "eligible": false,
+    "trigger": false,
+    "input": "Same-frame dualRGB, optical calibration, declared support/CAD and robot telemetry only",
+    "private_diagnostics_or_policy_prediction_used": false,
+    "estimated_object_position_m": [
+      0.003998054633088158,
+      8.34557887200464e-06,
+      0.0003541329615665265
+    ],
+    "RGB_target_position_m": [
+      0.003987633617799704,
+      7.471216449108638e-08,
+      0.0003552771074231714
+    ],
+    "estimated_xy_error_m": 1.3304314929212252e-05,
+    "estimated_bottom_gap_m": -2.3029636088255682e-06,
+    "conservative_tool_clearance_m": 7.995151323695566e-06,
+    "peak_observed_public_lift_m": 4.8210609476442176e-05,
+    "consecutive_public_confirmations": 0,
+    "RGB_fit": {
+      "measured": true,
+      "box_RMS_px": 0.8769167589658716,
+      "triangulation": {
+        "ray_angle_deg": 53.56955475780026,
+        "ray_condition": 4.924246608878525
+      }
+    },
+    "monitor_ms": 31.976126978406683
+  },
+  "offline_scoring_only": {
+    "control": 300,
+    "xy_error_um": 13.152960171254078,
+    "support_gap_um": -0.00010578208049631145,
+    "tool_minimum_surface_gap_um": 8.705431398789665
+  },
+  "qualifiers": {
+    "pressure-contractions-v155": {
+      "phase": "complete",
+      "pid": 59788,
+      "epoch": 1793713604.792375,
+      "error": null,
+      "frame": 48,
+      "horizon": 5,
+      "cases_completed": 10
+    }
+  }
+}

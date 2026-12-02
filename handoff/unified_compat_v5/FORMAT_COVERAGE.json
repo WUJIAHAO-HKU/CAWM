@@ -1,0 +1,66 @@
+{
+  "version": 5,
+  "interfaces": [
+    {
+      "name": "paper numerical results",
+      "format": "original aggregate/count schemas + plotting inputs",
+      "status": "verified existing consumers",
+      "source": "/root/blockdata/qawm-paper-results/synthetic-v2-20261106/synthetic"
+    },
+    {
+      "name": "public observations and training dataset",
+      "format": "native torch shard and bound JSON manifests",
+      "status": "loaded by PublicJointEpisodes and batch_windows",
+      "source": "native_dataset"
+    },
+    {
+      "name": "belief and candidate outputs",
+      "format": "v225 JSONL/JSON",
+      "status": "all three episodes/all controls converted",
+      "source": "native_visual"
+    },
+    {
+      "name": "current video overlays and physical traces",
+      "format": "original v225 native records",
+      "status": "all-row checks and per-frame data index",
+      "source": "video"
+    },
+    {
+      "name": "training checkpoints/QAT exports",
+      "format": "native full model / paired resume / inference export",
+      "status": "27 v4 loading checks passed",
+      "source": "/root/blockdata/qawm-paper-results/training-compat-v4-20261106"
+    },
+    {
+      "name": "historical synthetic training curves",
+      "format": "native-shaped scalar log with explicit toy loss name",
+      "status": "3600 records exported; original values preserved",
+      "source": "training_log_exports"
+    },
+    {
+      "name": "conceptual diagrams",
+      "format": "image and design/scene specifications",
+      "status": "source indexed; no experiment table required",
+      "source": "PAPER_COVERAGE.json"
+    },
+    {
+      "name": "budget requests",
+      "format": "native MPPIBudget and features",
+      "status": "303 records validated",
+      "source": "native_visual/*/budget.jsonl"
+    },
+    {
+      "name": "full-model precision probes",
+      "format": "v225 probe JSON and tensor bundle",
+      "status": "six probes with heatmaps recomputed from tensors",
+      "source": "precision"
+    }
+  ],
+  "unverified_execution": [
+    "full simulator state restoration",
+    "CUDA RNG resume and all integer CUDA kernels",
+    "ablation-specific checkpoint loading"
+  ],
+  "collection_policy": "synthetic_generator preserved; PublicJointEpisodes accepts fixture manifest. NativeEpisodeDataset collection-policy admission is not bypassed.",
+  "masked_labels": "unknown weak labels kept masked; format acceptance does not assert motion-supervised training windows"
+}

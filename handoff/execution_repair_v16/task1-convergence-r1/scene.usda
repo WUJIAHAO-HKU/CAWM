@@ -1,0 +1,310 @@
+#usda 1.0
+(
+    endTimeCode = 1000000
+    metersPerUnit = 1
+    startTimeCode = 0
+    timeCodesPerSecond = 60
+    upAxis = "Z"
+)
+
+def "Render" (
+    hide_in_stage_window = true
+    no_delete = true
+)
+{
+    def "OmniverseKit"
+    {
+        def "HydraTextures" (
+            hide_in_stage_window = true
+            no_delete = true
+        )
+        {
+            def RenderProduct "omni_kit_widget_viewport_ViewportTexture_0" (
+                prepend apiSchemas = ["OmniRtxSettingsCommonAdvancedAPI_1", "OmniRtxSettingsRtAdvancedAPI_1", "OmniRtxSettingsPtAdvancedAPI_1", "OmniRtxPostColorGradingAPI_1", "OmniRtxPostChromaticAberrationAPI_1", "OmniRtxPostBloomPhysicalAPI_1", "OmniRtxPostMatteObjectAPI_1", "OmniRtxPostCompositingAPI_1", "OmniRtxPostDofAPI_1", "OmniRtxPostMotionBlurAPI_1", "OmniRtxPostTvNoiseAPI_1", "OmniRtxPostTonemapIrayReinhardAPI_1", "OmniRtxPostDebugSettingsAPI_1", "OmniRtxDebugSettingsAPI_1"]
+                hide_in_stage_window = true
+                no_delete = true
+            )
+            {
+                rel camera = </OmniverseKit_Persp>
+                token omni:rtx:background:source:texture:textureMode = "repeatMirrored"
+                token omni:rtx:background:source:type = "domeLight"
+                bool omni:rtx:dlss:frameGeneration = 0
+                string[] omni:rtx:material:db:flattener:ior_constant = ["ior_constant", "glass_ior"]
+                string[] omni:rtx:material:db:flattener:reflection_roughness_constant = ["reflection_roughness_constant", "frosting_roughness"]
+                string[] omni:rtx:material:db:flattener:transmittance_color = ["transmittance_color", "glass_color"]
+                bool omni:rtx:material:db:nonVisualMaterialCSV:enabled = 0
+                bool omni:rtx:material:db:syncLoads = 1
+                token omni:rtx:post:aa:op = "dlss"
+                token omni:rtx:post:dlss:execMode = "performance"
+                bool omni:rtx:post:registeredCompositing:invertColorCorrection = 1
+                bool omni:rtx:post:registeredCompositing:invertToneMap = 1
+                int omni:rtx:pt:clampSpp = 64
+                bool omni:rtx:pt:denoising:enabled = 1
+                bool omni:rtx:pt:lightcache:cached:dontResolveConflicts = 1
+                int omni:rtx:pt:limits:maxBounces = 4
+                int omni:rtx:pt:limits:maxGlossyBounces = 6
+                int omni:rtx:pt:maxSamplesPerLaunch = 2073600
+                int omni:rtx:pt:maxVolumeBounces = 4
+                int omni:rtx:pt:mgpu:maxPixelsPerRegionExponent = 12
+                int omni:rtx:pt:samplesPerIteration = 64
+                int omni:rtx:pt:samplesPerPixel = 64
+                bool omni:rtx:raytracing:picking:occluded:enabled = 0
+                token omni:rtx:rendermode
+                color3f omni:rtx:rt:ambientLight:color = (0.1, 0.1, 0.1)
+                bool omni:rtx:rt:demoire = 0
+                bool omni:rtx:rt:ecoMode:enabled = 0
+                int omni:rtx:rt:iesTextureRes = 1024
+                bool omni:rtx:rt:lightcache:spatialCache:dontResolveConflicts = 1
+                bool omni:rtx:scene:hydra:materialSyncLoads = 1
+                bool omni:rtx:scene:hydra:mdlMaterialWarmup = 1
+                int omni:rtx:scene:hydra:subdivision:refinementLevel = 0
+                uint omni:rtx:viewTile:limit = 4294967295
+                rel orderedVars = </Render/Vars/LdrColor>
+                custom bool overrideClipRange = 0
+                uniform int2 resolution = (320, 240)
+            }
+        }
+    }
+
+    def RenderSettings "OmniverseGlobalRenderSettings" (
+        prepend apiSchemas = ["OmniRtxSettingsGlobalRtAdvancedAPI_1", "OmniRtxSettingsGlobalPtAdvancedAPI_1"]
+        no_delete = true
+    )
+    {
+        rel products = </Render/OmniverseKit/HydraTextures/omni_kit_widget_viewport_ViewportTexture_0>
+    }
+
+    def "Vars"
+    {
+        def RenderVar "LdrColor" (
+            hide_in_stage_window = true
+            no_delete = true
+        )
+        {
+            uniform string sourceName = "LdrColor"
+        }
+    }
+}
+
+def PhysicsScene "physicsScene" (
+    prepend apiSchemas = ["PhysxSceneAPI"]
+)
+{
+    vector3f physics:gravityDirection = (0, 0, -1)
+    float physics:gravityMagnitude = 9810
+    uniform token physxScene:broadphaseType = "MBP"
+    bool physxScene:enableCCD = 1
+    bool physxScene:enableGPUDynamics = 0
+    bool physxScene:enableStabilization = 0
+    uniform token physxScene:solverType = "TGS"
+    uint physxScene:timeStepsPerSecond = 48000
+}
+
+def "World"
+{
+    def Mesh "Receiver" (
+        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+    )
+    {
+        int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+        int[] faceVertexIndices = [0, 1, 65, 0, 65, 64, 128, 192, 193, 128, 193, 129, 0, 128, 129, 0, 129, 1, 64, 65, 193, 64, 193, 192, 1, 2, 66, 1, 66, 65, 129, 193, 194, 129, 194, 130, 1, 129, 130, 1, 130, 2, 65, 66, 194, 65, 194, 193, 2, 3, 67, 2, 67, 66, 130, 194, 195, 130, 195, 131, 2, 130, 131, 2, 131, 3, 66, 67, 195, 66, 195, 194, 3, 4, 68, 3, 68, 67, 131, 195, 196, 131, 196, 132, 3, 131, 132, 3, 132, 4, 67, 68, 196, 67, 196, 195, 4, 5, 69, 4, 69, 68, 132, 196, 197, 132, 197, 133, 4, 132, 133, 4, 133, 5, 68, 69, 197, 68, 197, 196, 5, 6, 70, 5, 70, 69, 133, 197, 198, 133, 198, 134, 5, 133, 134, 5, 134, 6, 69, 70, 198, 69, 198, 197, 6, 7, 71, 6, 71, 70, 134, 198, 199, 134, 199, 135, 6, 134, 135, 6, 135, 7, 70, 71, 199, 70, 199, 198, 7, 8, 72, 7, 72, 71, 135, 199, 200, 135, 200, 136, 7, 135, 136, 7, 136, 8, 71, 72, 200, 71, 200, 199, 8, 9, 73, 8, 73, 72, 136, 200, 201, 136, 201, 137, 8, 136, 137, 8, 137, 9, 72, 73, 201, 72, 201, 200, 9, 10, 74, 9, 74, 73, 137, 201, 202, 137, 202, 138, 9, 137, 138, 9, 138, 10, 73, 74, 202, 73, 202, 201, 10, 11, 75, 10, 75, 74, 138, 202, 203, 138, 203, 139, 10, 138, 139, 10, 139, 11, 74, 75, 203, 74, 203, 202, 11, 12, 76, 11, 76, 75, 139, 203, 204, 139, 204, 140, 11, 139, 140, 11, 140, 12, 75, 76, 204, 75, 204, 203, 12, 13, 77, 12, 77, 76, 140, 204, 205, 140, 205, 141, 12, 140, 141, 12, 141, 13, 76, 77, 205, 76, 205, 204, 13, 14, 78, 13, 78, 77, 141, 205, 206, 141, 206, 142, 13, 141, 142, 13, 142, 14, 77, 78, 206, 77, 206, 205, 14, 15, 79, 14, 79, 78, 142, 206, 207, 142, 207, 143, 14, 142, 143, 14, 143, 15, 78, 79, 207, 78, 207, 206, 15, 16, 80, 15, 80, 79, 143, 207, 208, 143, 208, 144, 15, 143, 144, 15, 144, 16, 79, 80, 208, 79, 208, 207, 16, 17, 81, 16, 81, 80, 144, 208, 209, 144, 209, 145, 16, 144, 145, 16, 145, 17, 80, 81, 209, 80, 209, 208, 17, 18, 82, 17, 82, 81, 145, 209, 210, 145, 210, 146, 17, 145, 146, 17, 146, 18, 81, 82, 210, 81, 210, 209, 18, 19, 83, 18, 83, 82, 146, 210, 211, 146, 211, 147, 18, 146, 147, 18, 147, 19, 82, 83, 211, 82, 211, 210, 19, 20, 84, 19, 84, 83, 147, 211, 212, 147, 212, 148, 19, 147, 148, 19, 148, 20, 83, 84, 212, 83, 212, 211, 20, 21, 85, 20, 85, 84, 148, 212, 213, 148, 213, 149, 20, 148, 149, 20, 149, 21, 84, 85, 213, 84, 213, 212, 21, 22, 86, 21, 86, 85, 149, 213, 214, 149, 214, 150, 21, 149, 150, 21, 150, 22, 85, 86, 214, 85, 214, 213, 22, 23, 87, 22, 87, 86, 150, 214, 215, 150, 215, 151, 22, 150, 151, 22, 151, 23, 86, 87, 215, 86, 215, 214, 23, 24, 88, 23, 88, 87, 151, 215, 216, 151, 216, 152, 23, 151, 152, 23, 152, 24, 87, 88, 216, 87, 216, 215, 24, 25, 89, 24, 89, 88, 152, 216, 217, 152, 217, 153, 24, 152, 153, 24, 153, 25, 88, 89, 217, 88, 217, 216, 25, 26, 90, 25, 90, 89, 153, 217, 218, 153, 218, 154, 25, 153, 154, 25, 154, 26, 89, 90, 218, 89, 218, 217, 26, 27, 91, 26, 91, 90, 154, 218, 219, 154, 219, 155, 26, 154, 155, 26, 155, 27, 90, 91, 219, 90, 219, 218, 27, 28, 92, 27, 92, 91, 155, 219, 220, 155, 220, 156, 27, 155, 156, 27, 156, 28, 91, 92, 220, 91, 220, 219, 28, 29, 93, 28, 93, 92, 156, 220, 221, 156, 221, 157, 28, 156, 157, 28, 157, 29, 92, 93, 221, 92, 221, 220, 29, 30, 94, 29, 94, 93, 157, 221, 222, 157, 222, 158, 29, 157, 158, 29, 158, 30, 93, 94, 222, 93, 222, 221, 30, 31, 95, 30, 95, 94, 158, 222, 223, 158, 223, 159, 30, 158, 159, 30, 159, 31, 94, 95, 223, 94, 223, 222, 31, 32, 96, 31, 96, 95, 159, 223, 224, 159, 224, 160, 31, 159, 160, 31, 160, 32, 95, 96, 224, 95, 224, 223, 32, 33, 97, 32, 97, 96, 160, 224, 225, 160, 225, 161, 32, 160, 161, 32, 161, 33, 96, 97, 225, 96, 225, 224, 33, 34, 98, 33, 98, 97, 161, 225, 226, 161, 226, 162, 33, 161, 162, 33, 162, 34, 97, 98, 226, 97, 226, 225, 34, 35, 99, 34, 99, 98, 162, 226, 227, 162, 227, 163, 34, 162, 163, 34, 163, 35, 98, 99, 227, 98, 227, 226, 35, 36, 100, 35, 100, 99, 163, 227, 228, 163, 228, 164, 35, 163, 164, 35, 164, 36, 99, 100, 228, 99, 228, 227, 36, 37, 101, 36, 101, 100, 164, 228, 229, 164, 229, 165, 36, 164, 165, 36, 165, 37, 100, 101, 229, 100, 229, 228, 37, 38, 102, 37, 102, 101, 165, 229, 230, 165, 230, 166, 37, 165, 166, 37, 166, 38, 101, 102, 230, 101, 230, 229, 38, 39, 103, 38, 103, 102, 166, 230, 231, 166, 231, 167, 38, 166, 167, 38, 167, 39, 102, 103, 231, 102, 231, 230, 39, 40, 104, 39, 104, 103, 167, 231, 232, 167, 232, 168, 39, 167, 168, 39, 168, 40, 103, 104, 232, 103, 232, 231, 40, 41, 105, 40, 105, 104, 168, 232, 233, 168, 233, 169, 40, 168, 169, 40, 169, 41, 104, 105, 233, 104, 233, 232, 41, 42, 106, 41, 106, 105, 169, 233, 234, 169, 234, 170, 41, 169, 170, 41, 170, 42, 105, 106, 234, 105, 234, 233, 42, 43, 107, 42, 107, 106, 170, 234, 235, 170, 235, 171, 42, 170, 171, 42, 171, 43, 106, 107, 235, 106, 235, 234, 43, 44, 108, 43, 108, 107, 171, 235, 236, 171, 236, 172, 43, 171, 172, 43, 172, 44, 107, 108, 236, 107, 236, 235, 44, 45, 109, 44, 109, 108, 172, 236, 237, 172, 237, 173, 44, 172, 173, 44, 173, 45, 108, 109, 237, 108, 237, 236, 45, 46, 110, 45, 110, 109, 173, 237, 238, 173, 238, 174, 45, 173, 174, 45, 174, 46, 109, 110, 238, 109, 238, 237, 46, 47, 111, 46, 111, 110, 174, 238, 239, 174, 239, 175, 46, 174, 175, 46, 175, 47, 110, 111, 239, 110, 239, 238, 47, 48, 112, 47, 112, 111, 175, 239, 240, 175, 240, 176, 47, 175, 176, 47, 176, 48, 111, 112, 240, 111, 240, 239, 48, 49, 113, 48, 113, 112, 176, 240, 241, 176, 241, 177, 48, 176, 177, 48, 177, 49, 112, 113, 241, 112, 241, 240, 49, 50, 114, 49, 114, 113, 177, 241, 242, 177, 242, 178, 49, 177, 178, 49, 178, 50, 113, 114, 242, 113, 242, 241, 50, 51, 115, 50, 115, 114, 178, 242, 243, 178, 243, 179, 50, 178, 179, 50, 179, 51, 114, 115, 243, 114, 243, 242, 51, 52, 116, 51, 116, 115, 179, 243, 244, 179, 244, 180, 51, 179, 180, 51, 180, 52, 115, 116, 244, 115, 244, 243, 52, 53, 117, 52, 117, 116, 180, 244, 245, 180, 245, 181, 52, 180, 181, 52, 181, 53, 116, 117, 245, 116, 245, 244, 53, 54, 118, 53, 118, 117, 181, 245, 246, 181, 246, 182, 53, 181, 182, 53, 182, 54, 117, 118, 246, 117, 246, 245, 54, 55, 119, 54, 119, 118, 182, 246, 247, 182, 247, 183, 54, 182, 183, 54, 183, 55, 118, 119, 247, 118, 247, 246, 55, 56, 120, 55, 120, 119, 183, 247, 248, 183, 248, 184, 55, 183, 184, 55, 184, 56, 119, 120, 248, 119, 248, 247, 56, 57, 121, 56, 121, 120, 184, 248, 249, 184, 249, 185, 56, 184, 185, 56, 185, 57, 120, 121, 249, 120, 249, 248, 57, 58, 122, 57, 122, 121, 185, 249, 250, 185, 250, 186, 57, 185, 186, 57, 186, 58, 121, 122, 250, 121, 250, 249, 58, 59, 123, 58, 123, 122, 186, 250, 251, 186, 251, 187, 58, 186, 187, 58, 187, 59, 122, 123, 251, 122, 251, 250, 59, 60, 124, 59, 124, 123, 187, 251, 252, 187, 252, 188, 59, 187, 188, 59, 188, 60, 123, 124, 252, 123, 252, 251, 60, 61, 125, 60, 125, 124, 188, 252, 253, 188, 253, 189, 60, 188, 189, 60, 189, 61, 124, 125, 253, 124, 253, 252, 61, 62, 126, 61, 126, 125, 189, 253, 254, 189, 254, 190, 61, 189, 190, 61, 190, 62, 125, 126, 254, 125, 254, 253, 62, 63, 127, 62, 127, 126, 190, 254, 255, 190, 255, 191, 62, 190, 191, 62, 191, 63, 126, 127, 255, 126, 255, 254, 63, 0, 64, 63, 64, 127, 191, 255, 192, 191, 192, 128, 63, 191, 128, 63, 128, 0, 127, 64, 192, 127, 192, 255]
+        uniform token physics:approximation = "none"
+        float physxCollision:contactOffset = 0.00001
+        float physxCollision:restOffset = 0
+        point3f[] points = [(0.012315835, 0, 0), (0.012256531, 0.001207163, 0), (0.0120791895, 0.0024027003, 0), (0.011785519, 0.0035750982, 0), (0.011378348, 0.004713066, 0), (0.010861597, 0.005805644, 0), (0.010240243, 0.0068423115, 0), (0.009520269, 0.007813083, 0), (0.00870861, 0.00870861, 0), (0.007813083, 0.009520269, 0), (0.0068423115, 0.010240243, 0), (0.005805644, 0.010861597, 0), (0.004713066, 0.011378348, 0), (0.0035750982, 0.011785519, 0), (0.0024027003, 0.0120791895, 0), (0.001207163, 0.012256531, 0), (7.541274e-19, 0.012315835, 0), (-0.001207163, 0.012256531, 0), (-0.0024027003, 0.0120791895, 0), (-0.0035750982, 0.011785519, 0), (-0.004713066, 0.011378348, 0), (-0.005805644, 0.010861597, 0), (-0.0068423115, 0.010240243, 0), (-0.007813083, 0.009520269, 0), (-0.00870861, 0.00870861, 0), (-0.009520269, 0.007813083, 0), (-0.010240243, 0.0068423115, 0), (-0.010861597, 0.005805644, 0), (-0.011378348, 0.004713066, 0), (-0.011785519, 0.0035750982, 0), (-0.0120791895, 0.0024027003, 0), (-0.012256531, 0.001207163, 0), (-0.012315835, 1.5082548e-18, 0), (-0.012256531, -0.001207163, 0), (-0.0120791895, -0.0024027003, 0), (-0.011785519, -0.0035750982, 0), (-0.011378348, -0.004713066, 0), (-0.010861597, -0.005805644, 0), (-0.010240243, -0.0068423115, 0), (-0.009520269, -0.007813083, 0), (-0.00870861, -0.00870861, 0), (-0.007813083, -0.009520269, 0), (-0.0068423115, -0.010240243, 0), (-0.005805644, -0.010861597, 0), (-0.004713066, -0.011378348, 0), (-0.0035750982, -0.011785519, 0), (-0.0024027003, -0.0120791895, 0), (-0.001207163, -0.012256531, 0), (-2.2623822e-18, -0.012315835, 0), (0.001207163, -0.012256531, 0), (0.0024027003, -0.0120791895, 0), (0.0035750982, -0.011785519, 0), (0.004713066, -0.011378348, 0), (0.005805644, -0.010861597, 0), (0.0068423115, -0.010240243, 0), (0.007813083, -0.009520269, 0), (0.00870861, -0.00870861, 0), (0.009520269, -0.007813083, 0), (0.010240243, -0.0068423115, 0), (0.010861597, -0.005805644, 0), (0.011378348, -0.004713066, 0), (0.011785519, -0.0035750982, 0), (0.0120791895, -0.0024027003, 0), (0.012256531, -0.001207163, 0), (0.12, 0, 0), (0.11942217, 0.0117620565, 0), (0.11769424, 0.023410838, 0), (0.11483284, 0.03483416, 0), (0.11086554, 0.04592201, 0), (0.10583055, 0.05656761, 0), (0.09977635, 0.06666843, 0), (0.092761256, 0.076127194, 0), (0.084852815, 0.084852815, 0), (0.076127194, 0.092761256, 0), (0.06666843, 0.09977635, 0), (0.05656761, 0.10583055, 0), (0.04592201, 0.11086554, 0), (0.03483416, 0.11483284, 0), (0.023410838, 0.11769424, 0), (0.0117620565, 0.11942217, 0), (7.347881e-18, 0.12, 0), (-0.0117620565, 0.11942217, 0), (-0.023410838, 0.11769424, 0), (-0.03483416, 0.11483284, 0), (-0.04592201, 0.11086554, 0), (-0.05656761, 0.10583055, 0), (-0.06666843, 0.09977635, 0), (-0.076127194, 0.092761256, 0), (-0.084852815, 0.084852815, 0), (-0.092761256, 0.076127194, 0), (-0.09977635, 0.06666843, 0), (-0.10583055, 0.05656761, 0), (-0.11086554, 0.04592201, 0), (-0.11483284, 0.03483416, 0), (-0.11769424, 0.023410838, 0), (-0.11942217, 0.0117620565, 0), (-0.12, 1.4695762e-17, 0), (-0.11942217, -0.0117620565, 0), (-0.11769424, -0.023410838, 0), (-0.11483284, -0.03483416, 0), (-0.11086554, -0.04592201, 0), (-0.10583055, -0.05656761, 0), (-0.09977635, -0.06666843, 0), (-0.092761256, -0.076127194, 0), (-0.084852815, -0.084852815, 0), (-0.076127194, -0.092761256, 0), (-0.06666843, -0.09977635, 0), (-0.05656761, -0.10583055, 0), (-0.04592201, -0.11086554, 0), (-0.03483416, -0.11483284, 0), (-0.023410838, -0.11769424, 0), (-0.0117620565, -0.11942217, 0), (-2.2043642e-17, -0.12, 0), (0.0117620565, -0.11942217, 0), (0.023410838, -0.11769424, 0), (0.03483416, -0.11483284, 0), (0.04592201, -0.11086554, 0), (0.05656761, -0.10583055, 0), (0.06666843, -0.09977635, 0), (0.076127194, -0.092761256, 0), (0.084852815, -0.084852815, 0), (0.092761256, -0.076127194, 0), (0.09977635, -0.06666843, 0), (0.10583055, -0.05656761, 0), (0.11086554, -0.04592201, 0), (0.11483284, -0.03483416, 0), (0.11769424, -0.023410838, 0), (0.11942217, -0.0117620565, 0), (0.012315835, 0, 0.06), (0.012256531, 0.001207163, 0.06), (0.0120791895, 0.0024027003, 0.06), (0.011785519, 0.0035750982, 0.06), (0.011378348, 0.004713066, 0.06), (0.010861597, 0.005805644, 0.06), (0.010240243, 0.0068423115, 0.06), (0.009520269, 0.007813083, 0.06), (0.00870861, 0.00870861, 0.06), (0.007813083, 0.009520269, 0.06), (0.0068423115, 0.010240243, 0.06), (0.005805644, 0.010861597, 0.06), (0.004713066, 0.011378348, 0.06), (0.0035750982, 0.011785519, 0.06), (0.0024027003, 0.0120791895, 0.06), (0.001207163, 0.012256531, 0.06), (7.541274e-19, 0.012315835, 0.06), (-0.001207163, 0.012256531, 0.06), (-0.0024027003, 0.0120791895, 0.06), (-0.0035750982, 0.011785519, 0.06), (-0.004713066, 0.011378348, 0.06), (-0.005805644, 0.010861597, 0.06), (-0.0068423115, 0.010240243, 0.06), (-0.007813083, 0.009520269, 0.06), (-0.00870861, 0.00870861, 0.06), (-0.009520269, 0.007813083, 0.06), (-0.010240243, 0.0068423115, 0.06), (-0.010861597, 0.005805644, 0.06), (-0.011378348, 0.004713066, 0.06), (-0.011785519, 0.0035750982, 0.06), (-0.0120791895, 0.0024027003, 0.06), (-0.012256531, 0.001207163, 0.06), (-0.012315835, 1.5082548e-18, 0.06), (-0.012256531, -0.001207163, 0.06), (-0.0120791895, -0.0024027003, 0.06), (-0.011785519, -0.0035750982, 0.06), (-0.011378348, -0.004713066, 0.06), (-0.010861597, -0.005805644, 0.06), (-0.010240243, -0.0068423115, 0.06), (-0.009520269, -0.007813083, 0.06), (-0.00870861, -0.00870861, 0.06), (-0.007813083, -0.009520269, 0.06), (-0.0068423115, -0.010240243, 0.06), (-0.005805644, -0.010861597, 0.06), (-0.004713066, -0.011378348, 0.06), (-0.0035750982, -0.011785519, 0.06), (-0.0024027003, -0.0120791895, 0.06), (-0.001207163, -0.012256531, 0.06), (-2.2623822e-18, -0.012315835, 0.06), (0.001207163, -0.012256531, 0.06), (0.0024027003, -0.0120791895, 0.06), (0.0035750982, -0.011785519, 0.06), (0.004713066, -0.011378348, 0.06), (0.005805644, -0.010861597, 0.06), (0.0068423115, -0.010240243, 0.06), (0.007813083, -0.009520269, 0.06), (0.00870861, -0.00870861, 0.06), (0.009520269, -0.007813083, 0.06), (0.010240243, -0.0068423115, 0.06), (0.010861597, -0.005805644, 0.06), (0.011378348, -0.004713066, 0.06), (0.011785519, -0.0035750982, 0.06), (0.0120791895, -0.0024027003, 0.06), (0.012256531, -0.001207163, 0.06), (0.12, 0, 0.06), (0.11942217, 0.0117620565, 0.06), (0.11769424, 0.023410838, 0.06), (0.11483284, 0.03483416, 0.06), (0.11086554, 0.04592201, 0.06), (0.10583055, 0.05656761, 0.06), (0.09977635, 0.06666843, 0.06), (0.092761256, 0.076127194, 0.06), (0.084852815, 0.084852815, 0.06), (0.076127194, 0.092761256, 0.06), (0.06666843, 0.09977635, 0.06), (0.05656761, 0.10583055, 0.06), (0.04592201, 0.11086554, 0.06), (0.03483416, 0.11483284, 0.06), (0.023410838, 0.11769424, 0.06), (0.0117620565, 0.11942217, 0.06), (7.347881e-18, 0.12, 0.06), (-0.0117620565, 0.11942217, 0.06), (-0.023410838, 0.11769424, 0.06), (-0.03483416, 0.11483284, 0.06), (-0.04592201, 0.11086554, 0.06), (-0.05656761, 0.10583055, 0.06), (-0.06666843, 0.09977635, 0.06), (-0.076127194, 0.092761256, 0.06), (-0.084852815, 0.084852815, 0.06), (-0.092761256, 0.076127194, 0.06), (-0.09977635, 0.06666843, 0.06), (-0.10583055, 0.05656761, 0.06), (-0.11086554, 0.04592201, 0.06), (-0.11483284, 0.03483416, 0.06), (-0.11769424, 0.023410838, 0.06), (-0.11942217, 0.0117620565, 0.06), (-0.12, 1.4695762e-17, 0.06), (-0.11942217, -0.0117620565, 0.06), (-0.11769424, -0.023410838, 0.06), (-0.11483284, -0.03483416, 0.06), (-0.11086554, -0.04592201, 0.06), (-0.10583055, -0.05656761, 0.06), (-0.09977635, -0.06666843, 0.06), (-0.092761256, -0.076127194, 0.06), (-0.084852815, -0.084852815, 0.06), (-0.076127194, -0.092761256, 0.06), (-0.06666843, -0.09977635, 0.06), (-0.05656761, -0.10583055, 0.06), (-0.04592201, -0.11086554, 0.06), (-0.03483416, -0.11483284, 0.06), (-0.023410838, -0.11769424, 0.06), (-0.0117620565, -0.11942217, 0.06), (-2.2043642e-17, -0.12, 0.06), (0.0117620565, -0.11942217, 0.06), (0.023410838, -0.11769424, 0.06), (0.03483416, -0.11483284, 0.06), (0.04592201, -0.11086554, 0.06), (0.05656761, -0.10583055, 0.06), (0.06666843, -0.09977635, 0.06), (0.076127194, -0.092761256, 0.06), (0.084852815, -0.084852815, 0.06), (0.092761256, -0.076127194, 0.06), (0.09977635, -0.06666843, 0.06), (0.10583055, -0.05656761, 0.06), (0.11086554, -0.04592201, 0.06), (0.11483284, -0.03483416, 0.06), (0.11769424, -0.023410838, 0.06), (0.11942217, -0.0117620565, 0.06)]
+    }
+
+    def "Physics_Materials"
+    {
+        def Material "physics_material" (
+            prepend apiSchemas = ["PhysicsMaterialAPI"]
+        )
+        {
+            float physics:dynamicFriction = 1
+            float physics:restitution = 0
+            float physics:staticFriction = 0.2
+        }
+
+        def Material "physics_material_1" (
+            prepend apiSchemas = ["PhysicsMaterialAPI"]
+        )
+        {
+            float physics:dynamicFriction = 1
+            float physics:restitution = 0
+            float physics:staticFriction = 0.2
+        }
+
+        def Material "physics_material_2" (
+            prepend apiSchemas = ["PhysicsMaterialAPI"]
+        )
+        {
+            float physics:dynamicFriction = 1
+            float physics:restitution = 0
+            float physics:staticFriction = 0.2
+        }
+
+        def Material "physics_material_3" (
+            prepend apiSchemas = ["PhysicsMaterialAPI"]
+        )
+        {
+            float physics:dynamicFriction = 1
+            float physics:restitution = 0
+            float physics:staticFriction = 0.2
+        }
+    }
+
+    def Cube "Floor" (
+        prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+    )
+    {
+        float3[] extent = [(-0.12, -0.12, -0.005), (0.12, 0.12, 0.005)]
+        rel material:binding = </World/Looks/visual_material> (
+            bindMaterialAs = "strongerThanDescendants"
+        )
+        rel material:binding:physics = </World/Physics_Materials/physics_material> (
+            bindMaterialAs = "strongerThanDescendants"
+        )
+        bool physics:collisionEnabled = 1
+        float physxCollision:contactOffset = 0.1
+        float physxCollision:minTorsionalPatchRadius = 0.8
+        float physxCollision:restOffset = 0
+        float physxCollision:torsionalPatchRadius = 1
+        double size = 1
+        quatd xformOp:orient = (1, 0, 0, 0)
+        double3 xformOp:scale = (0.23999999463558197, 0.23999999463558197, 0.009999999776482582)
+        double3 xformOp:translate = (0, 0, -0.004999999888241291)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+    }
+
+    def "Looks"
+    {
+        def Material "visual_material"
+        {
+            token outputs:surface.connect = </World/Looks/visual_material/shader.outputs:surface>
+
+            def Shader "shader"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                float3 inputs:diffuseColor = (0.4, 0.5, 0.6)
+                token outputs:surface
+            }
+        }
+
+        def Material "visual_material_1"
+        {
+            token outputs:surface.connect = </World/Looks/visual_material_1/shader.outputs:surface>
+
+            def Shader "shader"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                float3 inputs:diffuseColor = (0.5, 0.5, 0.5)
+                token outputs:surface
+            }
+        }
+
+        def Material "visual_material_2"
+        {
+            token outputs:surface.connect = </World/Looks/visual_material_2/shader.outputs:surface>
+
+            def Shader "shader"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                float3 inputs:diffuseColor = (0.5, 0.5, 0.5)
+                token outputs:surface
+            }
+        }
+
+        def Material "visual_material_3"
+        {
+            token outputs:surface.connect = </World/Looks/visual_material_3/shader.outputs:surface>
+
+            def Shader "shader"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                float3 inputs:diffuseColor = (0.5, 0.5, 0.5)
+                token outputs:surface
+            }
+        }
+    }
+
+    def Cylinder "Shaft" (
+        prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI", "PhysicsMassAPI", "PhysicsRigidBodyAPI", "PhysxRigidBodyAPI", "PhysxContactReportAPI"]
+    )
+    {
+        float3[] extent = [(-0.0115745, -0.0115745, -0.125), (0.0115745, 0.0115745, 0.125)]
+        double height = 0.25
+        rel material:binding = </World/Looks/visual_material_1> (
+            bindMaterialAs = "strongerThanDescendants"
+        )
+        rel material:binding:physics = </World/Physics_Materials/physics_material_1> (
+            bindMaterialAs = "strongerThanDescendants"
+        )
+        bool physics:collisionEnabled = 1
+        bool physics:kinematicEnabled = 1
+        float physics:mass = 0.0008207086
+        float physxCollision:contactOffset = 0.00001
+        float physxCollision:restOffset = 0
+        float physxContactReport:threshold = 0
+        float physxRigidBody:sleepThreshold = 0
+        int physxRigidBody:solverPositionIterationCount = 64
+        int physxRigidBody:solverVelocityIterationCount = 64
+        double radius = 0.011574500000000001
+        quatd xformOp:orient = (1, 0, 0, 0)
+        double3 xformOp:scale = (1, 1, 1)
+        double3 xformOp:translate = (0, 0, 0.22499999403953552)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+    }
+
+    def Cube "Left" (
+        prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI", "PhysicsMassAPI", "PhysicsRigidBodyAPI", "PhysxRigidBodyAPI"]
+    )
+    {
+        float3[] extent = [(-0.005, -0.01, -0.02), (0.005, 0.01, 0.02)]
+        rel material:binding = </World/Looks/visual_material_2> (
+            bindMaterialAs = "strongerThanDescendants"
+        )
+        rel material:binding:physics = </World/Physics_Materials/physics_material_2> (
+            bindMaterialAs = "strongerThanDescendants"
+        )
+        bool physics:collisionEnabled = 1
+        bool physics:kinematicEnabled = 1
+        float physics:mass = 0.01
+        float physxCollision:contactOffset = 0.00001
+        float physxCollision:minTorsionalPatchRadius = 0.8
+        float physxCollision:restOffset = 0
+        float physxCollision:torsionalPatchRadius = 1
+        float physxRigidBody:sleepThreshold = 0
+        double size = 1
+        quatd xformOp:orient = (1, 0, 0, 0)
+        double3 xformOp:scale = (0.009999999776482582, 0.019999999552965164, 0.03999999910593033)
+        double3 xformOp:translate = (-0.016574500128626823, 0, 0.22499999403953552)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+    }
+
+    def Cube "Right" (
+        prepend apiSchemas = ["MaterialBindingAPI", "PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI", "PhysicsMassAPI", "PhysicsRigidBodyAPI", "PhysxRigidBodyAPI"]
+    )
+    {
+        float3[] extent = [(-0.005, -0.01, -0.02), (0.005, 0.01, 0.02)]
+        rel material:binding = </World/Looks/visual_material_3> (
+            bindMaterialAs = "strongerThanDescendants"
+        )
+        rel material:binding:physics = </World/Physics_Materials/physics_material_3> (
+            bindMaterialAs = "strongerThanDescendants"
+        )
+        bool physics:collisionEnabled = 1
+        bool physics:kinematicEnabled = 1
+        float physics:mass = 0.01
+        float physxCollision:contactOffset = 0.00001
+        float physxCollision:minTorsionalPatchRadius = 0.8
+        float physxCollision:restOffset = 0
+        float physxCollision:torsionalPatchRadius = 1
+        float physxRigidBody:sleepThreshold = 0
+        double size = 1
+        quatd xformOp:orient = (1, 0, 0, 0)
+        double3 xformOp:scale = (0.009999999776482582, 0.019999999552965164, 0.03999999910593033)
+        double3 xformOp:translate = (0.016574500128626823, 0, 0.22499999403953552)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+    }
+}
+

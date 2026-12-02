@@ -1,0 +1,122 @@
+{
+  "initial": {
+    "object_position_m": [
+      0.003837961470708251,
+      -8.575772881158628e-06,
+      0.0003553770948201418
+    ],
+    "reset_history": {
+      "declared_source_m": [
+        0.0038377446493935274,
+        0.0,
+        0.00035537712038537895
+      ],
+      "pre_reset_position_m": [
+        0.003837744938209653,
+        1.3126335955682134e-12,
+        0.00035527715226635337
+      ],
+      "pre_reset_velocity_m_s": [
+        -5.012593362607731e-08,
+        -3.268333514938604e-08,
+        -5.7531690522694134e-09
+      ],
+      "pre_reset_angular_velocity_rad_s": [
+        -0.0003537146549206227,
+        -0.0006610904238186777,
+        -2.4550467969675083e-06
+      ],
+      "spawn_at_declared_source": true,
+      "curriculum": {
+        "hand_offset_m": [
+          4.565683968110072e-06,
+          8.525694846325701e-07,
+          0.0002972122761692851
+        ],
+        "object_offset_xy_m": [
+          2.1684738023024358e-07,
+          -8.575772637376884e-06
+        ],
+        "aperture_m": 0.00012835367842734628,
+        "nominal": false
+      }
+    },
+    "object_size_m": [
+      4.9999999999999996e-05,
+      4.9999999999999996e-05,
+      4.9999999999999996e-05
+    ]
+  },
+  "literal": {
+    "seed": 2026112101,
+    "reset_kwargs": {
+      "object_offset_xy_m": [
+        2.1684738023024358e-07,
+        -8.575772637376884e-06
+      ],
+      "hand_offset_m": [
+        4.565683968110072e-06,
+        8.525694846325701e-07,
+        0.0002972122761692851
+      ],
+      "aperture_m": 0.00012835367842734628
+    },
+    "reset_catalogue_sha256": "8b6b48ae3c36ec53e3cc2ac5d60c39ddd657b582958c18feecb237c3d054d3ef",
+    "online_selection": false
+  },
+  "config": {
+    "target_offset_m": [
+      0.00015,
+      0.0,
+      0.0
+    ],
+    "ball_radius_m": 2.4999999999999998e-05,
+    "cube_side_m": null,
+    "object_shape": "cube",
+    "cube_size_m": null
+  },
+  "source_code": [
+    "        module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)",
+    "        self.kinematics=module.NeedleKinematics(self.robot_path,self.u)",
+    "        seed_pose,_=self.kinematics.forward(np.array([0.,-.785,0.,-2.356,0.,1.571,.785]))",
+    "        source_xy=seed_pose[:2,3] if c.source_position_m is None else np.asarray(c.source_position_m)[:2]",
+    "        self.asset_hashes={str(p.relative_to(self.root)):hashlib.sha256(p.read_bytes()).hexdigest() for p in [self.robot_path,self.table_path,self.mini/'kinematics.py']}",
+    "        original=deepcopy(AssemblyEnvCfg());sim_cfg=deepcopy(original.sim)",
+    "        sim_cfg.dt=c.dt;sim_cfg.device=device;sim_cfg.gravity=(0.,0.,-9.81*self.u)",
+    "        # the declared reset pose so that contact anchors are not created at a",
+    "        # different table location/gap before the first recorded physics tick.",
+    "        initial_source=np.array([source_xy[0],source_xy[1],self.support_top_z_m+c.ball_radius_m+c.initial_ball_gap_m])",
+    "        if c.source_position_m is not None:initial_source=np.asarray(c.source_position_m,dtype=float)",
+    "        shape_cfg=sim.CuboidCfg if c.object_shape=='cube' else sim.SphereCfg",
+    "        shape_args=dict(size=(2*c.ball_radius_m*self.u,)*3) if c.object_shape=='cube' else dict(radius=c.ball_radius_m*self.u)",
+    "        ball_spawn=shape_cfg(**shape_args,activate_contact_sensors=True,",
+    "        self._normalize_masses()",
+    "        seed_q=np.array([0.,-.785,0.,-2.356,0.,1.571,.785]);pose,_=self.kinematics.forward(seed_q)",
+    "        source=initial_source.copy()",
+    "        self.source_position_m=source;self.target_position_m=source+np.array(c.target_offset_m)",
+    "        self._create_target_marker()",
+    "        self.grasp_reference_offset_z_m=max(0.,self.manifest['needles']['contact_length_m']/2-c.ball_radius_m+5e-6)",
+    "        self.grasp_position_m=source+np.array([0.,0.,self.grasp_reference_offset_z_m])",
+    "",
+    "    def reset(self,seed=31,*,hand_offset_m=None,aperture_m=None,object_offset_xy_m=None):",
+    "        c=self.cfg;self.episode_id=int(seed);self.physics_ticks=0;self.step_count=0",
+    "        self.reset_history=dict(declared_source_m=self.source_position_m.tolist(),",
+    "            pre_reset_position_m=(self.ball.data.root_pos_w[0]/self.u).cpu().tolist(),",
+    "            pre_reset_velocity_m_s=(self.ball.data.root_lin_vel_w[0]/self.u).cpu().tolist(),",
+    "            pre_reset_angular_velocity_rad_s=self.ball.data.root_ang_vel_w[0].cpu().tolist(),",
+    "            if xy.shape!=(2,) or not np.isfinite(xy).all() or np.abs(xy).max()>25e-6:",
+    "                raise ValueError('Declared curriculum source offset is bounded to 25 um per axis')",
+    "            object_offset[:2]=xy",
+    "        reset_source=self.source_position_m+object_offset",
+    "        self.commanded_position_m=self.grasp_position_m+object_offset+offset",
+    "        self.commanded_yaw=0.;self.commanded_aperture_m=(min(2*c.ball_radius_m+100e-6,.95e-3)",
+    "            if aperture_m is None else float(aperture_m))",
+    "        return self.step(bounded_action(self.commanded_position_m,position_m,self.commanded_aperture_m,aperture_m,self.commanded_yaw,yaw,self.cfg))",
+    "",
+    "    def render(self):",
+    "        c=self.cfg;center=self.source_position_m if hasattr(self,'source_position_m') else np.array([.00384,0.,self.tabletop_z_m+c.ball_radius_m])",
+    "        midpoint=center+np.asarray(c.target_offset_m)*.5",
+    "        # Frame the declared 300 um lift envelope with fixed calibration.",
+    "        # This is not tracking the true ball pose."
+  ]
+}

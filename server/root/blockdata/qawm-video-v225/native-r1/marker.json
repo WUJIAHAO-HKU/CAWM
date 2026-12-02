@@ -1,0 +1,25 @@
+{
+  "center_um": [
+    0.0,
+    0.0
+  ],
+  "inner_half_span_um": 32.0,
+  "marker": {
+    "paths": [
+      "/World/TargetMarker_0_m1",
+      "/World/TargetMarker_0_1",
+      "/World/TargetMarker_1_m1",
+      "/World/TargetMarker_1_1"
+    ],
+    "center_surface_m": [
+      0.003987744649393527,
+      0.0,
+      0.0003304271203853789
+    ],
+    "span_m": 6.599999999999999e-05,
+    "line_width_m": 2e-06,
+    "collision_enabled": false,
+    "scope": "Fixed task target rendered in RGB; no object-state feedback",
+    "goal_semantics": "Marker surface center plus declared cube half-side gives desired object center"
+  }
+}

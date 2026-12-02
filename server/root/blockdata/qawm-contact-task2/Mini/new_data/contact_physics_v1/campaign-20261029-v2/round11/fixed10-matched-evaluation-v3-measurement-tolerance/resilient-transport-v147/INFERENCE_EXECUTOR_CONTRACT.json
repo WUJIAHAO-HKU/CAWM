@@ -1,0 +1,21 @@
+{
+  "schema": "qawm-common-inference-execution-contract-v90",
+  "fused_original_tiny_QP_enabled": true,
+  "native_numerical_proof": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/fused-tiny-QP-native-v94/NATIVE_NUMERICAL_PROOF.json",
+    "sha256": "bc34dcc43d6609bdf41639f6c86eab8f900bf6ac137f44c7e6a962530e4a1a86"
+  },
+  "native_engineering_speedup": 1.4338064158529373,
+  "selection": "Require10bitwise-equivalent complete predictions+scores, mean gain>=1.2 and each paired gain>=1.1; otherwise retain original complete executor",
+  "all_physical_constraints_limits_substeps_and_iteration_counts_retained": true,
+  "NN_modules_and_weights_unchanged": true,
+  "source_sha256": "cc1764e1d657421d602d7c6a1407edde619868fcdd77ccb50d466d5b583ccf61",
+  "publication_latency_claimed": false,
+  "parent": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/precision-executor-v90/INFERENCE_EXECUTOR_CONTRACT.json",
+    "sha256": "1df8169bc2fd42cccf66fbe84f6d4753ba34d13e026d7713e9d58649852511e4"
+  },
+  "reference_comparison": "Same original tensor function evaluated eagerly once per new signature; no duplicate reference CUDA-graph pool",
+  "fused_function_and_all_physical_equations_unchanged": true,
+  "native_memory_improvement_not_yet_measured": true
+}

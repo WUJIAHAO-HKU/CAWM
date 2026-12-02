@@ -1,0 +1,2335 @@
+{
+  "phase": "completed_actual_public_prefix_with_contact_gate",
+  "pid": 23125,
+  "GPU_jobs_started": 0,
+  "optimizer_updates": 0,
+  "executed_actions": 0,
+  "formal_Task2_SR": null,
+  "rows": [
+    {
+      "frame": 0,
+      "geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "velocity_valid": [
+        [
+          true
+        ]
+      ],
+      "fresh_geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "object_confidence": [
+        [
+          0.9431295394897461
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.003835511626675725,
+          6.33942954664235e-06,
+          0.00035527709405869246
+        ]
+      ],
+      "estimated_object_quaternion_wxyz": [
+        [
+          0.9999992251396179,
+          -5.836284253746271e-05,
+          -0.0011078771203756332,
+          0.0005398390349000692
+        ]
+      ],
+      "current_estimated_CAD_gaps_m": [
+        [
+          4.187934973742813e-05,
+          3.790069604292512e-05,
+          -5.829497240483761e-08
+        ]
+      ],
+      "contact_gate": {
+        "rejected_current_RGB_pose": [
+          [
+            false
+          ]
+        ],
+        "estimated_CAD_gaps_m": [
+          [
+            4.187934973742813e-05,
+            3.790069604292512e-05,
+            -5.829497240483761e-08
+          ]
+        ],
+        "previous_evidence_present": false,
+        "tracker_anchor_invalidated": false
+      },
+      "world_prior": {
+        "eligible": [
+          [
+            false
+          ]
+        ],
+        "used": [
+          [
+            false
+          ]
+        ],
+        "physical_valid": [
+          [
+            false
+          ]
+        ],
+        "extra_full_control_rollouts": 0,
+        "wall_s": 0.0,
+        "cache_reused": false,
+        "no_fabricated_measurements": true,
+        "confidence_lifetime_extended": false
+      }
+    },
+    {
+      "frame": 1,
+      "geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "velocity_valid": [
+        [
+          true
+        ]
+      ],
+      "fresh_geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "object_confidence": [
+        [
+          0.9504765868186951
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.0038355602882802486,
+          6.07844049227424e-06,
+          0.00035527709405869246
+        ]
+      ],
+      "estimated_object_quaternion_wxyz": [
+        [
+          0.9999992847442627,
+          -7.335693226195872e-05,
+          -0.001104298629797995,
+          0.00048402207903563976
+        ]
+      ],
+      "current_estimated_CAD_gaps_m": [
+        [
+          4.015730883111246e-05,
+          3.724004272953607e-05,
+          -5.884794518351555e-08
+        ]
+      ],
+      "contact_gate": {
+        "rejected_current_RGB_pose": [
+          [
+            false
+          ]
+        ],
+        "estimated_CAD_gaps_m": [
+          [
+            4.015730883111246e-05,
+            3.724004272953607e-05,
+            -5.884794518351555e-08
+          ]
+        ],
+        "previous_evidence_present": true,
+        "tracker_anchor_invalidated": false
+      },
+      "world_prior": {
+        "eligible": [
+          [
+            false
+          ]
+        ],
+        "used": [
+          [
+            false
+          ]
+        ],
+        "physical_valid": [
+          [
+            false
+          ]
+        ],
+        "extra_full_control_rollouts": 0,
+        "wall_s": 0.0,
+        "cache_reused": false,
+        "no_fabricated_measurements": true,
+        "confidence_lifetime_extended": false
+      }
+    },
+    {
+      "frame": 2,
+      "geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "velocity_valid": [
+        [
+          true
+        ]
+      ],
+      "fresh_geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "object_confidence": [
+        [
+          0.933885931968689
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.0038356406148523092,
+          5.201116891839774e-06,
+          0.00035527709405869246
+        ]
+      ],
+      "estimated_object_quaternion_wxyz": [
+        [
+          0.9999992847442627,
+          -7.196095248218626e-05,
+          -0.0011044550919905305,
+          0.0004901204374618828
+        ]
+      ],
+      "current_estimated_CAD_gaps_m": [
+        [
+          3.0100192816462368e-05,
+          4.494817403610796e-05,
+          -5.878973752260208e-08
+        ]
+      ],
+      "contact_gate": {
+        "rejected_current_RGB_pose": [
+          [
+            false
+          ]
+        ],
+        "estimated_CAD_gaps_m": [
+          [
+            3.0100192816462368e-05,
+            4.494817403610796e-05,
+            -5.878973752260208e-08
+          ]
+        ],
+        "previous_evidence_present": true,
+        "tracker_anchor_invalidated": false
+      },
+      "world_prior": {
+        "eligible": [
+          [
+            false
+          ]
+        ],
+        "used": [
+          [
+            false
+          ]
+        ],
+        "physical_valid": [
+          [
+            false
+          ]
+        ],
+        "extra_full_control_rollouts": 0,
+        "wall_s": 0.0,
+        "cache_reused": false,
+        "no_fabricated_measurements": true,
+        "confidence_lifetime_extended": false
+      }
+    },
+    {
+      "frame": 3,
+      "geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "velocity_valid": [
+        [
+          true
+        ]
+      ],
+      "fresh_geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "object_confidence": [
+        [
+          0.9111059308052063
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.0038357549346983433,
+          5.4257902775134426e-06,
+          0.00035527709405869246
+        ]
+      ],
+      "estimated_object_quaternion_wxyz": [
+        [
+          0.9999992847442627,
+          -7.14313646312803e-05,
+          -0.0011044925777241588,
+          0.0004925279645249248
+        ]
+      ],
+      "current_estimated_CAD_gaps_m": [
+        [
+          2.7239477276452817e-05,
+          4.181331678410061e-05,
+          -5.876063369214535e-08
+        ]
+      ],
+      "contact_gate": {
+        "rejected_current_RGB_pose": [
+          [
+            false
+          ]
+        ],
+        "estimated_CAD_gaps_m": [
+          [
+            2.7239477276452817e-05,
+            4.181331678410061e-05,
+            -5.876063369214535e-08
+          ]
+        ],
+        "previous_evidence_present": true,
+        "tracker_anchor_invalidated": false
+      },
+      "world_prior": {
+        "eligible": [
+          [
+            false
+          ]
+        ],
+        "used": [
+          [
+            false
+          ]
+        ],
+        "physical_valid": [
+          [
+            false
+          ]
+        ],
+        "extra_full_control_rollouts": 0,
+        "wall_s": 0.0,
+        "cache_reused": false,
+        "no_fabricated_measurements": true,
+        "confidence_lifetime_extended": false
+      }
+    },
+    {
+      "frame": 4,
+      "geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "velocity_valid": [
+        [
+          true
+        ]
+      ],
+      "fresh_geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "object_confidence": [
+        [
+          0.9015468955039978
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.003835313720628619,
+          4.828171313420171e-06,
+          0.00035527709405869246
+        ]
+      ],
+      "estimated_object_quaternion_wxyz": [
+        [
+          0.9999992847442627,
+          -6.920976738911122e-05,
+          -0.001104759401641786,
+          0.0005021065007895231
+        ]
+      ],
+      "current_estimated_CAD_gaps_m": [
+        [
+          1.3132024832884781e-05,
+          4.6426866902038455e-05,
+          -5.8673322200775146e-08
+        ]
+      ],
+      "contact_gate": {
+        "rejected_current_RGB_pose": [
+          [
+            false
+          ]
+        ],
+        "estimated_CAD_gaps_m": [
+          [
+            1.3132024832884781e-05,
+            4.6426866902038455e-05,
+            -5.8673322200775146e-08
+          ]
+        ],
+        "previous_evidence_present": true,
+        "tracker_anchor_invalidated": false
+      },
+      "world_prior": {
+        "eligible": [
+          [
+            false
+          ]
+        ],
+        "used": [
+          [
+            false
+          ]
+        ],
+        "physical_valid": [
+          [
+            false
+          ]
+        ],
+        "extra_full_control_rollouts": 0,
+        "wall_s": 0.0,
+        "cache_reused": false,
+        "no_fabricated_measurements": true,
+        "confidence_lifetime_extended": false
+      }
+    },
+    {
+      "frame": 5,
+      "geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "velocity_valid": [
+        [
+          true
+        ]
+      ],
+      "fresh_geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "object_confidence": [
+        [
+          0.8293640613555908
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.0038353577256202698,
+          5.327456619852455e-06,
+          0.00035527709405869246
+        ]
+      ],
+      "estimated_object_quaternion_wxyz": [
+        [
+          0.9999992847442627,
+          -6.773318455088884e-05,
+          -0.0011049180757254362,
+          0.000508541357703507
+        ]
+      ],
+      "current_estimated_CAD_gaps_m": [
+        [
+          9.558496458339505e-06,
+          4.03531885240227e-05,
+          -5.861511453986168e-08
+        ]
+      ],
+      "contact_gate": {
+        "rejected_current_RGB_pose": [
+          [
+            false
+          ]
+        ],
+        "estimated_CAD_gaps_m": [
+          [
+            9.558496458339505e-06,
+            4.03531885240227e-05,
+            -5.861511453986168e-08
+          ]
+        ],
+        "previous_evidence_present": true,
+        "tracker_anchor_invalidated": false
+      },
+      "world_prior": {
+        "eligible": [
+          [
+            false
+          ]
+        ],
+        "used": [
+          [
+            false
+          ]
+        ],
+        "physical_valid": [
+          [
+            false
+          ]
+        ],
+        "extra_full_control_rollouts": 0,
+        "wall_s": 0.0,
+        "cache_reused": false,
+        "no_fabricated_measurements": true,
+        "confidence_lifetime_extended": false
+      }
+    },
+    {
+      "frame": 6,
+      "geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "velocity_valid": [
+        [
+          true
+        ]
+      ],
+      "fresh_geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "object_confidence": [
+        [
+          0.7747571468353271
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.003835821757093072,
+          5.688866622222122e-06,
+          0.00035527709405869246
+        ]
+      ],
+      "estimated_object_quaternion_wxyz": [
+        [
+          0.9999992847442627,
+          -6.68830398353748e-05,
+          -0.001104990835301578,
+          0.0005123037844896317
+        ]
+      ],
+      "current_estimated_CAD_gaps_m": [
+        [
+          9.035342372953892e-06,
+          3.537382872309536e-05,
+          -5.8586010709404945e-08
+        ]
+      ],
+      "contact_gate": {
+        "rejected_current_RGB_pose": [
+          [
+            false
+          ]
+        ],
+        "estimated_CAD_gaps_m": [
+          [
+            9.035342372953892e-06,
+            3.537382872309536e-05,
+            -5.8586010709404945e-08
+          ]
+        ],
+        "previous_evidence_present": true,
+        "tracker_anchor_invalidated": false
+      },
+      "world_prior": {
+        "eligible": [
+          [
+            false
+          ]
+        ],
+        "used": [
+          [
+            false
+          ]
+        ],
+        "physical_valid": [
+          [
+            false
+          ]
+        ],
+        "extra_full_control_rollouts": 0,
+        "wall_s": 0.0,
+        "cache_reused": false,
+        "no_fabricated_measurements": true,
+        "confidence_lifetime_extended": false
+      }
+    },
+    {
+      "frame": 7,
+      "geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "velocity_valid": [
+        [
+          true
+        ]
+      ],
+      "fresh_geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "object_confidence": [
+        [
+          0.7729900479316711
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.0038356545846909285,
+          5.678219167748466e-06,
+          0.00035527709405869246
+        ]
+      ],
+      "estimated_object_quaternion_wxyz": [
+        [
+          0.9999992847442627,
+          -6.59724319120869e-05,
+          -0.0011051197070628405,
+          0.0005160915898159146
+        ]
+      ],
+      "current_estimated_CAD_gaps_m": [
+        [
+          1.683637674432248e-05,
+          4.1300525481346995e-05,
+          -5.852780304849148e-08
+        ]
+      ],
+      "contact_gate": {
+        "rejected_current_RGB_pose": [
+          [
+            false
+          ]
+        ],
+        "estimated_CAD_gaps_m": [
+          [
+            1.683637674432248e-05,
+            4.1300525481346995e-05,
+            -5.852780304849148e-08
+          ]
+        ],
+        "previous_evidence_present": true,
+        "tracker_anchor_invalidated": false
+      },
+      "world_prior": {
+        "eligible": [
+          [
+            false
+          ]
+        ],
+        "used": [
+          [
+            false
+          ]
+        ],
+        "physical_valid": [
+          [
+            false
+          ]
+        ],
+        "extra_full_control_rollouts": 0,
+        "wall_s": 0.0,
+        "cache_reused": false,
+        "no_fabricated_measurements": true,
+        "confidence_lifetime_extended": false
+      }
+    },
+    {
+      "frame": 8,
+      "geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "velocity_valid": [
+        [
+          true
+        ]
+      ],
+      "fresh_geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "object_confidence": [
+        [
+          0.78977370262146
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.0038356506265699863,
+          5.112367034598719e-06,
+          0.00035527709405869246
+        ]
+      ],
+      "estimated_object_quaternion_wxyz": [
+        [
+          0.9999992847442627,
+          -6.545534415636212e-05,
+          -0.0011051876936107874,
+          0.0005182825261726975
+        ]
+      ],
+      "current_estimated_CAD_gaps_m": [
+        [
+          1.5252511730068363e-05,
+          4.800338138011284e-05,
+          -5.8498699218034744e-08
+        ]
+      ],
+      "contact_gate": {
+        "rejected_current_RGB_pose": [
+          [
+            false
+          ]
+        ],
+        "estimated_CAD_gaps_m": [
+          [
+            1.5252511730068363e-05,
+            4.800338138011284e-05,
+            -5.8498699218034744e-08
+          ]
+        ],
+        "previous_evidence_present": true,
+        "tracker_anchor_invalidated": false
+      },
+      "world_prior": {
+        "eligible": [
+          [
+            false
+          ]
+        ],
+        "used": [
+          [
+            false
+          ]
+        ],
+        "physical_valid": [
+          [
+            false
+          ]
+        ],
+        "extra_full_control_rollouts": 0,
+        "wall_s": 0.0,
+        "cache_reused": false,
+        "no_fabricated_measurements": true,
+        "confidence_lifetime_extended": false
+      }
+    },
+    {
+      "frame": 9,
+      "geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "velocity_valid": [
+        [
+          true
+        ]
+      ],
+      "fresh_geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "object_confidence": [
+        [
+          0.8071669936180115
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.0038357283920049667,
+          5.143536327523179e-06,
+          0.00035527709405869246
+        ]
+      ],
+      "estimated_object_quaternion_wxyz": [
+        [
+          0.9999992847442627,
+          -6.719174416502938e-05,
+          -0.0011050055036321282,
+          0.000510733516421169
+        ]
+      ],
+      "current_estimated_CAD_gaps_m": [
+        [
+          3.2466214179294184e-06,
+          4.2471980123082176e-05,
+          -5.8586010709404945e-08
+        ]
+      ],
+      "contact_gate": {
+        "rejected_current_RGB_pose": [
+          [
+            false
+          ]
+        ],
+        "estimated_CAD_gaps_m": [
+          [
+            3.2466214179294184e-06,
+            4.2471980123082176e-05,
+            -5.8586010709404945e-08
+          ]
+        ],
+        "previous_evidence_present": true,
+        "tracker_anchor_invalidated": false
+      },
+      "world_prior": {
+        "eligible": [
+          [
+            false
+          ]
+        ],
+        "used": [
+          [
+            false
+          ]
+        ],
+        "physical_valid": [
+          [
+            false
+          ]
+        ],
+        "extra_full_control_rollouts": 0,
+        "wall_s": 0.0,
+        "cache_reused": false,
+        "no_fabricated_measurements": true,
+        "confidence_lifetime_extended": false
+      }
+    },
+    {
+      "frame": 10,
+      "geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "velocity_valid": [
+        [
+          true
+        ]
+      ],
+      "fresh_geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "object_confidence": [
+        [
+          0.7398905158042908
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.003835768671706319,
+          5.593846708507044e-06,
+          0.00035527709405869246
+        ]
+      ],
+      "estimated_object_quaternion_wxyz": [
+        [
+          0.9999992847442627,
+          -6.751986074959859e-05,
+          -0.0011049028253182769,
+          0.0005095937522128224
+        ]
+      ],
+      "current_estimated_CAD_gaps_m": [
+        [
+          1.1355206879670732e-05,
+          3.601761636673473e-05,
+          -5.8586010709404945e-08
+        ]
+      ],
+      "contact_gate": {
+        "rejected_current_RGB_pose": [
+          [
+            false
+          ]
+        ],
+        "estimated_CAD_gaps_m": [
+          [
+            1.1355206879670732e-05,
+            3.601761636673473e-05,
+            -5.8586010709404945e-08
+          ]
+        ],
+        "previous_evidence_present": true,
+        "tracker_anchor_invalidated": false
+      },
+      "world_prior": {
+        "eligible": [
+          [
+            false
+          ]
+        ],
+        "used": [
+          [
+            false
+          ]
+        ],
+        "physical_valid": [
+          [
+            false
+          ]
+        ],
+        "extra_full_control_rollouts": 0,
+        "wall_s": 0.0,
+        "cache_reused": false,
+        "no_fabricated_measurements": true,
+        "confidence_lifetime_extended": false
+      }
+    },
+    {
+      "frame": 11,
+      "geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "velocity_valid": [
+        [
+          true
+        ]
+      ],
+      "fresh_geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "object_confidence": [
+        [
+          0.7564083337783813
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.003835619892925024,
+          5.546455668081762e-06,
+          0.00035527709405869246
+        ]
+      ],
+      "estimated_object_quaternion_wxyz": [
+        [
+          0.9999992251396179,
+          -6.2049031839706e-05,
+          -0.0011056337971240282,
+          0.0005326318205334246
+        ]
+      ],
+      "current_estimated_CAD_gaps_m": [
+        [
+          2.0638217392843217e-05,
+          2.861834036593791e-05,
+          -5.8353180065751076e-08
+        ]
+      ],
+      "contact_gate": {
+        "rejected_current_RGB_pose": [
+          [
+            false
+          ]
+        ],
+        "estimated_CAD_gaps_m": [
+          [
+            2.0638217392843217e-05,
+            2.861834036593791e-05,
+            -5.8353180065751076e-08
+          ]
+        ],
+        "previous_evidence_present": true,
+        "tracker_anchor_invalidated": false
+      },
+      "world_prior": {
+        "eligible": [
+          [
+            false
+          ]
+        ],
+        "used": [
+          [
+            false
+          ]
+        ],
+        "physical_valid": [
+          [
+            false
+          ]
+        ],
+        "extra_full_control_rollouts": 0,
+        "wall_s": 0.0,
+        "cache_reused": false,
+        "no_fabricated_measurements": true,
+        "confidence_lifetime_extended": false
+      }
+    },
+    {
+      "frame": 12,
+      "geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "velocity_valid": [
+        [
+          true
+        ]
+      ],
+      "fresh_geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "object_confidence": [
+        [
+          0.8148066997528076
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.0038358415476977825,
+          5.613777375401696e-06,
+          0.00035527709405869246
+        ]
+      ],
+      "estimated_object_quaternion_wxyz": [
+        [
+          0.9999992251396179,
+          -5.725184382754378e-05,
+          -0.0011063407873734832,
+          0.0005525170126929879
+        ]
+      ],
+      "current_estimated_CAD_gaps_m": [
+        [
+          3.098621164099313e-05,
+          3.47513378073927e-05,
+          -5.814945325255394e-08
+        ]
+      ],
+      "contact_gate": {
+        "rejected_current_RGB_pose": [
+          [
+            false
+          ]
+        ],
+        "estimated_CAD_gaps_m": [
+          [
+            3.098621164099313e-05,
+            3.47513378073927e-05,
+            -5.814945325255394e-08
+          ]
+        ],
+        "previous_evidence_present": true,
+        "tracker_anchor_invalidated": false
+      },
+      "world_prior": {
+        "eligible": [
+          [
+            false
+          ]
+        ],
+        "used": [
+          [
+            false
+          ]
+        ],
+        "physical_valid": [
+          [
+            false
+          ]
+        ],
+        "extra_full_control_rollouts": 0,
+        "wall_s": 0.0,
+        "cache_reused": false,
+        "no_fabricated_measurements": true,
+        "confidence_lifetime_extended": false
+      }
+    },
+    {
+      "frame": 13,
+      "geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "velocity_valid": [
+        [
+          true
+        ]
+      ],
+      "fresh_geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "object_confidence": [
+        [
+          0.8480061888694763
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.0038353416603058577,
+          5.514200893230736e-06,
+          0.00035527709405869246
+        ]
+      ],
+      "estimated_object_quaternion_wxyz": [
+        [
+          0.9999992251396179,
+          -5.1626975619001314e-05,
+          -0.001107194577343762,
+          0.0005756473983637989
+        ]
+      ],
+      "current_estimated_CAD_gaps_m": [
+        [
+          4.158952651778236e-05,
+          4.410855035530403e-05,
+          -5.791662260890007e-08
+        ]
+      ],
+      "contact_gate": {
+        "rejected_current_RGB_pose": [
+          [
+            false
+          ]
+        ],
+        "estimated_CAD_gaps_m": [
+          [
+            4.158952651778236e-05,
+            4.410855035530403e-05,
+            -5.791662260890007e-08
+          ]
+        ],
+        "previous_evidence_present": true,
+        "tracker_anchor_invalidated": false
+      },
+      "world_prior": {
+        "eligible": [
+          [
+            false
+          ]
+        ],
+        "used": [
+          [
+            false
+          ]
+        ],
+        "physical_valid": [
+          [
+            false
+          ]
+        ],
+        "extra_full_control_rollouts": 0,
+        "wall_s": 0.0,
+        "cache_reused": false,
+        "no_fabricated_measurements": true,
+        "confidence_lifetime_extended": false
+      }
+    },
+    {
+      "frame": 14,
+      "geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "velocity_valid": [
+        [
+          true
+        ]
+      ],
+      "fresh_geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "object_confidence": [
+        [
+          0.8649535179138184
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.003835352836176753,
+          5.294661605148576e-06,
+          0.00035527709405869246
+        ]
+      ],
+      "estimated_object_quaternion_wxyz": [
+        [
+          0.9999992251396179,
+          -4.164555502939038e-05,
+          -0.001108636031858623,
+          0.0006170643609948456
+        ]
+      ],
+      "current_estimated_CAD_gaps_m": [
+        [
+          5.04762792843394e-05,
+          5.55009173694998e-05,
+          -5.75091689825058e-08
+        ]
+      ],
+      "contact_gate": {
+        "rejected_current_RGB_pose": [
+          [
+            false
+          ]
+        ],
+        "estimated_CAD_gaps_m": [
+          [
+            5.04762792843394e-05,
+            5.55009173694998e-05,
+            -5.75091689825058e-08
+          ]
+        ],
+        "previous_evidence_present": true,
+        "tracker_anchor_invalidated": false
+      },
+      "world_prior": {
+        "eligible": [
+          [
+            false
+          ]
+        ],
+        "used": [
+          [
+            false
+          ]
+        ],
+        "physical_valid": [
+          [
+            false
+          ]
+        ],
+        "extra_full_control_rollouts": 0,
+        "wall_s": 0.0,
+        "cache_reused": false,
+        "no_fabricated_measurements": true,
+        "confidence_lifetime_extended": false
+      }
+    },
+    {
+      "frame": 15,
+      "geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "velocity_valid": [
+        [
+          true
+        ]
+      ],
+      "fresh_geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "object_confidence": [
+        [
+          0.8639714121818542
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.003835258074104786,
+          5.613236226054141e-06,
+          0.00035527709405869246
+        ]
+      ],
+      "estimated_object_quaternion_wxyz": [
+        [
+          0.9999992251396179,
+          -4.210908809909597e-05,
+          -0.0011086639715358615,
+          0.0006147050298750401
+        ]
+      ],
+      "current_estimated_CAD_gaps_m": [
+        [
+          4.35292640759144e-05,
+          4.825663927476853e-05,
+          -5.75091689825058e-08
+        ]
+      ],
+      "contact_gate": {
+        "rejected_current_RGB_pose": [
+          [
+            false
+          ]
+        ],
+        "estimated_CAD_gaps_m": [
+          [
+            4.35292640759144e-05,
+            4.825663927476853e-05,
+            -5.75091689825058e-08
+          ]
+        ],
+        "previous_evidence_present": true,
+        "tracker_anchor_invalidated": false
+      },
+      "world_prior": {
+        "eligible": [
+          [
+            false
+          ]
+        ],
+        "used": [
+          [
+            false
+          ]
+        ],
+        "physical_valid": [
+          [
+            false
+          ]
+        ],
+        "extra_full_control_rollouts": 0,
+        "wall_s": 0.0,
+        "cache_reused": false,
+        "no_fabricated_measurements": true,
+        "confidence_lifetime_extended": false
+      }
+    },
+    {
+      "frame": 16,
+      "geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "velocity_valid": [
+        [
+          true
+        ]
+      ],
+      "fresh_geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "object_confidence": [
+        [
+          0.8437362313270569
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.0038358208257704973,
+          5.388017143559409e-06,
+          0.00035527709405869246
+        ]
+      ],
+      "estimated_object_quaternion_wxyz": [
+        [
+          0.9999992251396179,
+          -4.6824028686387464e-05,
+          -0.001107902848161757,
+          0.0005955162341706455
+        ]
+      ],
+      "current_estimated_CAD_gaps_m": [
+        [
+          3.7372607039287686e-05,
+          4.610389078152366e-05,
+          -5.7712895795702934e-08
+        ]
+      ],
+      "contact_gate": {
+        "rejected_current_RGB_pose": [
+          [
+            false
+          ]
+        ],
+        "estimated_CAD_gaps_m": [
+          [
+            3.7372607039287686e-05,
+            4.610389078152366e-05,
+            -5.7712895795702934e-08
+          ]
+        ],
+        "previous_evidence_present": true,
+        "tracker_anchor_invalidated": false
+      },
+      "world_prior": {
+        "eligible": [
+          [
+            false
+          ]
+        ],
+        "used": [
+          [
+            false
+          ]
+        ],
+        "physical_valid": [
+          [
+            false
+          ]
+        ],
+        "extra_full_control_rollouts": 0,
+        "wall_s": 0.0,
+        "cache_reused": false,
+        "no_fabricated_measurements": true,
+        "confidence_lifetime_extended": false
+      }
+    },
+    {
+      "frame": 17,
+      "geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "velocity_valid": [
+        [
+          true
+        ]
+      ],
+      "fresh_geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "object_confidence": [
+        [
+          0.8073725700378418
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.003835835726931691,
+          5.68450013815891e-06,
+          0.00035527709405869246
+        ]
+      ],
+      "estimated_object_quaternion_wxyz": [
+        [
+          0.9999992251396179,
+          -5.550258356379345e-05,
+          -0.0011065098224207759,
+          0.0005601646262221038
+        ]
+      ],
+      "current_estimated_CAD_gaps_m": [
+        [
+          2.530280835344456e-05,
+          4.512664963840507e-05,
+          -5.809124559164047e-08
+        ]
+      ],
+      "contact_gate": {
+        "rejected_current_RGB_pose": [
+          [
+            false
+          ]
+        ],
+        "estimated_CAD_gaps_m": [
+          [
+            2.530280835344456e-05,
+            4.512664963840507e-05,
+            -5.809124559164047e-08
+          ]
+        ],
+        "previous_evidence_present": true,
+        "tracker_anchor_invalidated": false
+      },
+      "world_prior": {
+        "eligible": [
+          [
+            false
+          ]
+        ],
+        "used": [
+          [
+            false
+          ]
+        ],
+        "physical_valid": [
+          [
+            false
+          ]
+        ],
+        "extra_full_control_rollouts": 0,
+        "wall_s": 0.0,
+        "cache_reused": false,
+        "no_fabricated_measurements": true,
+        "confidence_lifetime_extended": false
+      }
+    },
+    {
+      "frame": 18,
+      "geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "velocity_valid": [
+        [
+          true
+        ]
+      ],
+      "fresh_geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "object_confidence": [
+        [
+          0.793547511100769
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.0038355691358447075,
+          5.475569196278229e-06,
+          0.00035527709405869246
+        ]
+      ],
+      "estimated_object_quaternion_wxyz": [
+        [
+          0.9999992251396179,
+          -6.0093447245890275e-05,
+          -0.0011059195967391133,
+          0.0005407475982792675
+        ]
+      ],
+      "current_estimated_CAD_gaps_m": [
+        [
+          2.2557273041456938e-05,
+          3.6074372474104166e-05,
+          -5.829497240483761e-08
+        ]
+      ],
+      "contact_gate": {
+        "rejected_current_RGB_pose": [
+          [
+            false
+          ]
+        ],
+        "estimated_CAD_gaps_m": [
+          [
+            2.2557273041456938e-05,
+            3.6074372474104166e-05,
+            -5.829497240483761e-08
+          ]
+        ],
+        "previous_evidence_present": true,
+        "tracker_anchor_invalidated": false
+      },
+      "world_prior": {
+        "eligible": [
+          [
+            false
+          ]
+        ],
+        "used": [
+          [
+            false
+          ]
+        ],
+        "physical_valid": [
+          [
+            false
+          ]
+        ],
+        "extra_full_control_rollouts": 0,
+        "wall_s": 0.0,
+        "cache_reused": false,
+        "no_fabricated_measurements": true,
+        "confidence_lifetime_extended": false
+      }
+    },
+    {
+      "frame": 19,
+      "geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "velocity_valid": [
+        [
+          true
+        ]
+      ],
+      "fresh_geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "object_confidence": [
+        [
+          0.8101341724395752
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.00383538706228137,
+          6.114767074905103e-06,
+          0.00035527709405869246
+        ]
+      ],
+      "estimated_object_quaternion_wxyz": [
+        [
+          0.9999992847442627,
+          -6.560354813700542e-05,
+          -0.0011052251793444157,
+          0.0005173618556000292
+        ]
+      ],
+      "current_estimated_CAD_gaps_m": [
+        [
+          3.666295378934592e-05,
+          2.3441651137545705e-05,
+          -5.852780304849148e-08
+        ]
+      ],
+      "contact_gate": {
+        "rejected_current_RGB_pose": [
+          [
+            false
+          ]
+        ],
+        "estimated_CAD_gaps_m": [
+          [
+            3.666295378934592e-05,
+            2.3441651137545705e-05,
+            -5.852780304849148e-08
+          ]
+        ],
+        "previous_evidence_present": true,
+        "tracker_anchor_invalidated": false
+      },
+      "world_prior": {
+        "eligible": [
+          [
+            false
+          ]
+        ],
+        "used": [
+          [
+            false
+          ]
+        ],
+        "physical_valid": [
+          [
+            false
+          ]
+        ],
+        "extra_full_control_rollouts": 0,
+        "wall_s": 0.0,
+        "cache_reused": false,
+        "no_fabricated_measurements": true,
+        "confidence_lifetime_extended": false
+      }
+    },
+    {
+      "frame": 20,
+      "geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "velocity_valid": [
+        [
+          true
+        ]
+      ],
+      "fresh_geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "object_confidence": [
+        [
+          0.9540053606033325
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.003835167270153761,
+          6.3144707382889464e-06,
+          0.00035527709405869246
+        ]
+      ],
+      "estimated_object_quaternion_wxyz": [
+        [
+          0.9999992847442627,
+          -6.799456605222076e-05,
+          -0.0011050376342609525,
+          0.0005067409947514534
+        ]
+      ],
+      "current_estimated_CAD_gaps_m": [
+        [
+          5.025693099014461e-05,
+          4.788307705894113e-06,
+          -5.861511453986168e-08
+        ]
+      ],
+      "contact_gate": {
+        "rejected_current_RGB_pose": [
+          [
+            false
+          ]
+        ],
+        "estimated_CAD_gaps_m": [
+          [
+            5.025693099014461e-05,
+            4.788307705894113e-06,
+            -5.861511453986168e-08
+          ]
+        ],
+        "previous_evidence_present": true,
+        "tracker_anchor_invalidated": false
+      },
+      "world_prior": {
+        "eligible": [
+          [
+            false
+          ]
+        ],
+        "used": [
+          [
+            false
+          ]
+        ],
+        "physical_valid": [
+          [
+            false
+          ]
+        ],
+        "extra_full_control_rollouts": 0,
+        "wall_s": 0.0,
+        "cache_reused": false,
+        "no_fabricated_measurements": true,
+        "confidence_lifetime_extended": false
+      }
+    },
+    {
+      "frame": 21,
+      "geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "velocity_valid": [
+        [
+          true
+        ]
+      ],
+      "fresh_geometry_valid": [
+        [
+          false,
+          true
+        ]
+      ],
+      "object_confidence": [
+        [
+          0.7632042765617371
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.0038358033634722233,
+          -1.749324110278394e-05,
+          0.00035530433524399996
+        ]
+      ],
+      "estimated_object_quaternion_wxyz": [
+        [
+          0.9997492432594299,
+          -0.00047515821643173695,
+          -6.044446854502894e-05,
+          -0.022389737889170647
+        ]
+      ],
+      "current_estimated_CAD_gaps_m": [
+        [
+          3.235698022763245e-05,
+          1.2577373126987368e-05,
+          0.0
+        ]
+      ],
+      "contact_gate": {
+        "rejected_current_RGB_pose": [
+          [
+            true
+          ]
+        ],
+        "estimated_CAD_gaps_m": [
+          [
+            4.538194480119273e-05,
+            -5.556958058150485e-07,
+            -5.864421837031841e-08
+          ]
+        ],
+        "previous_evidence_present": true,
+        "tracker_anchor_invalidated": true,
+        "fresh_object_measurement_after_rejection": [
+          [
+            false
+          ]
+        ],
+        "object_confidence_after_original_decay": [
+          [
+            0.7632042765617371
+          ]
+        ],
+        "actual_world_prior_still_required": true
+      },
+      "world_prior": {
+        "eligible": [
+          [
+            true
+          ]
+        ],
+        "used": [
+          [
+            true
+          ]
+        ],
+        "physical_valid": [
+          [
+            true
+          ]
+        ],
+        "extra_full_control_rollouts": 1,
+        "wall_s": 10.380824427003972,
+        "cache_reused": false,
+        "no_fabricated_measurements": true,
+        "confidence_lifetime_extended": false
+      }
+    },
+    {
+      "frame": 22,
+      "geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "velocity_valid": [
+        [
+          true
+        ]
+      ],
+      "fresh_geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "object_confidence": [
+        [
+          0.9897305965423584
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.003843926126137376,
+          -1.1425639058870729e-05,
+          0.00035709302756004035
+        ]
+      ],
+      "estimated_object_quaternion_wxyz": [
+        [
+          0.9999992847442627,
+          -6.617295002797619e-05,
+          -0.001105409231968224,
+          0.000514167477376759
+        ]
+      ],
+      "current_estimated_CAD_gaps_m": [
+        [
+          3.482287866063416e-05,
+          3.7947575037833303e-07,
+          1.7573765944689512e-06
+        ]
+      ],
+      "contact_gate": {
+        "rejected_current_RGB_pose": [
+          [
+            false
+          ]
+        ],
+        "estimated_CAD_gaps_m": [
+          [
+            3.482287866063416e-05,
+            3.7947575037833303e-07,
+            1.7573765944689512e-06
+          ]
+        ],
+        "previous_evidence_present": true,
+        "tracker_anchor_invalidated": false
+      },
+      "world_prior": {
+        "eligible": [
+          [
+            false
+          ]
+        ],
+        "used": [
+          [
+            false
+          ]
+        ],
+        "physical_valid": [
+          [
+            false
+          ]
+        ],
+        "extra_full_control_rollouts": 0,
+        "wall_s": 0.0,
+        "cache_reused": false,
+        "no_fabricated_measurements": true,
+        "confidence_lifetime_extended": false
+      }
+    },
+    {
+      "frame": 23,
+      "geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "velocity_valid": [
+        [
+          true
+        ]
+      ],
+      "fresh_geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "object_confidence": [
+        [
+          0.9911839962005615
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.003847454208880663,
+          -2.190977829741314e-05,
+          0.0003604989033192396
+        ]
+      ],
+      "estimated_object_quaternion_wxyz": [
+        [
+          0.9999992251396179,
+          -6.517176370834932e-05,
+          -0.0011056017829105258,
+          0.0005182457971386611
+        ]
+      ],
+      "current_estimated_CAD_gaps_m": [
+        [
+          2.7433667128207162e-05,
+          5.768742994405329e-07,
+          5.16328145749867e-06
+        ]
+      ],
+      "contact_gate": {
+        "rejected_current_RGB_pose": [
+          [
+            false
+          ]
+        ],
+        "estimated_CAD_gaps_m": [
+          [
+            2.7433667128207162e-05,
+            5.768742994405329e-07,
+            5.16328145749867e-06
+          ]
+        ],
+        "previous_evidence_present": true,
+        "tracker_anchor_invalidated": false
+      },
+      "world_prior": {
+        "eligible": [
+          [
+            false
+          ]
+        ],
+        "used": [
+          [
+            false
+          ]
+        ],
+        "physical_valid": [
+          [
+            false
+          ]
+        ],
+        "extra_full_control_rollouts": 0,
+        "wall_s": 0.0,
+        "cache_reused": false,
+        "no_fabricated_measurements": true,
+        "confidence_lifetime_extended": false
+      }
+    },
+    {
+      "frame": 24,
+      "geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "velocity_valid": [
+        [
+          true
+        ]
+      ],
+      "fresh_geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "object_confidence": [
+        [
+          0.9913638830184937
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.00384723674505949,
+          -2.1943344108876772e-05,
+          0.00036035446100868285
+        ]
+      ],
+      "estimated_object_quaternion_wxyz": [
+        [
+          0.9999992847442627,
+          -6.5044587245211e-05,
+          -0.0011056235525757074,
+          0.0005187762435525656
+        ]
+      ],
+      "current_estimated_CAD_gaps_m": [
+        [
+          2.7102569220005535e-05,
+          6.462305464083329e-07,
+          5.018868250772357e-06
+        ]
+      ],
+      "contact_gate": {
+        "rejected_current_RGB_pose": [
+          [
+            false
+          ]
+        ],
+        "estimated_CAD_gaps_m": [
+          [
+            2.7102569220005535e-05,
+            6.462305464083329e-07,
+            5.018868250772357e-06
+          ]
+        ],
+        "previous_evidence_present": true,
+        "tracker_anchor_invalidated": false
+      },
+      "world_prior": {
+        "eligible": [
+          [
+            false
+          ]
+        ],
+        "used": [
+          [
+            false
+          ]
+        ],
+        "physical_valid": [
+          [
+            false
+          ]
+        ],
+        "extra_full_control_rollouts": 0,
+        "wall_s": 0.0,
+        "cache_reused": false,
+        "no_fabricated_measurements": true,
+        "confidence_lifetime_extended": false
+      }
+    },
+    {
+      "frame": 25,
+      "geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "velocity_valid": [
+        [
+          true
+        ]
+      ],
+      "fresh_geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "object_confidence": [
+        [
+          0.9913939833641052
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.0038473312743008137,
+          -2.0364439478726126e-05,
+          0.00036168069345876575
+        ]
+      ],
+      "estimated_object_quaternion_wxyz": [
+        [
+          0.9999992847442627,
+          -6.585646769963205e-05,
+          -0.0011054532369598746,
+          0.000515503459610045
+        ]
+      ],
+      "current_estimated_CAD_gaps_m": [
+        [
+          2.111692083417438e-05,
+          2.8039321477990597e-06,
+          6.345071597024798e-06
+        ]
+      ],
+      "contact_gate": {
+        "rejected_current_RGB_pose": [
+          [
+            false
+          ]
+        ],
+        "estimated_CAD_gaps_m": [
+          [
+            2.111692083417438e-05,
+            2.8039321477990597e-06,
+            6.345071597024798e-06
+          ]
+        ],
+        "previous_evidence_present": true,
+        "tracker_anchor_invalidated": false
+      },
+      "world_prior": {
+        "eligible": [
+          [
+            false
+          ]
+        ],
+        "used": [
+          [
+            false
+          ]
+        ],
+        "physical_valid": [
+          [
+            false
+          ]
+        ],
+        "extra_full_control_rollouts": 0,
+        "wall_s": 0.0,
+        "cache_reused": false,
+        "no_fabricated_measurements": true,
+        "confidence_lifetime_extended": false
+      }
+    },
+    {
+      "frame": 26,
+      "geometry_valid": [
+        [
+          true,
+          true
+        ]
+      ],
+      "velocity_valid": [
+        [
+          true
+        ]
+      ],
+      "fresh_geometry_valid": [
+        [
+          false,
+          true
+        ]
+      ],
+      "object_confidence": [
+        [
+          0.7931151986122131
+        ]
+      ],
+      "estimated_object_position_m": [
+        [
+          0.003848531050607562,
+          -2.6328089006710798e-05,
+          0.00035531603498384356
+        ]
+      ],
+      "estimated_object_quaternion_wxyz": [
+        [
+          0.9999630451202393,
+          -0.00023217321722768247,
+          -0.0005316995666362345,
+          -0.008579369634389877
+        ]
+      ],
+      "current_estimated_CAD_gaps_m": [
+        [
+          1.6805324776214547e-05,
+          1.4736033335793763e-06,
+          8.731149137020111e-10
+        ]
+      ],
+      "contact_gate": {
+        "rejected_current_RGB_pose": [
+          [
+            true
+          ]
+        ],
+        "estimated_CAD_gaps_m": [
+          [
+            2.04794905585004e-05,
+            -2.3433785827364773e-06,
+            7.204449502751231e-06
+          ]
+        ],
+        "previous_evidence_present": true,
+        "tracker_anchor_invalidated": true,
+        "fresh_object_measurement_after_rejection": [
+          [
+            false
+          ]
+        ],
+        "object_confidence_after_original_decay": [
+          [
+            0.7931151986122131
+          ]
+        ],
+        "actual_world_prior_still_required": true
+      },
+      "world_prior": {
+        "eligible": [
+          [
+            true
+          ]
+        ],
+        "used": [
+          [
+            true
+          ]
+        ],
+        "physical_valid": [
+          [
+            true
+          ]
+        ],
+        "extra_full_control_rollouts": 1,
+        "wall_s": 1.509853669005679,
+        "cache_reused": false,
+        "no_fabricated_measurements": true,
+        "confidence_lifetime_extended": false
+      }
+    }
+  ],
+  "deployment_admitted": false,
+  "epoch": 1793579856.6286783,
+  "started_frame": 26,
+  "frames": 27,
+  "final_geometry_and_velocity_valid": true,
+  "original_physics_and_confidence_lifetime_unchanged": true,
+  "actual_rejected_current_measurements": 2,
+  "scope": "Observer candidate development replay only; no native actions, successful grasp or independent-test result"
+}

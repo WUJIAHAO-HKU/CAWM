@@ -1,0 +1,78 @@
+{
+  "phase": "native_replay_queued_after_current_episode",
+  "start": {
+    "pid": 20224,
+    "epoch": 1793744314.5904796,
+    "entry": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/position-graph-qualification-v194/native_qualification_owner_v194.py"
+  },
+  "full_H10_proof": {
+    "schema": "qawm-position-graph-full-H10-GPU-v190-r4",
+    "validity_identical": true,
+    "loss_close": true,
+    "reference_loss": 221.3387908935547,
+    "candidate_loss": 221.3387908935547,
+    "reference_seconds": 45.09070412069559,
+    "candidate_seconds": 43.692861653864384,
+    "fields": {
+      "object_position_m": {
+        "maximum_absolute_error": 0.0,
+        "atol": 1e-10,
+        "rtol": 1e-05,
+        "passed": true,
+        "bitwise_equal": true
+      },
+      "object_velocity_m_s": {
+        "maximum_absolute_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-05,
+        "passed": true,
+        "bitwise_equal": true
+      },
+      "object_quaternion_wxyz": {
+        "maximum_absolute_error": 0.0,
+        "atol": 1e-05,
+        "rtol": 1e-05,
+        "passed": true,
+        "bitwise_equal": true
+      },
+      "object_angular_velocity_rad_s": {
+        "maximum_absolute_error": 0.0,
+        "atol": 1e-05,
+        "rtol": 1e-05,
+        "passed": true,
+        "bitwise_equal": true
+      },
+      "finger_tip_m": {
+        "maximum_absolute_error": 0.0,
+        "atol": 1e-10,
+        "rtol": 1e-05,
+        "passed": true,
+        "bitwise_equal": true
+      },
+      "finger_velocity_m_s": {
+        "maximum_absolute_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-05,
+        "passed": true,
+        "bitwise_equal": true
+      },
+      "contact_probability": {
+        "maximum_absolute_error": 0.0,
+        "atol": 1e-05,
+        "rtol": 1e-05,
+        "passed": true,
+        "bitwise_equal": true
+      }
+    },
+    "all_passed": true,
+    "native_admitted": false,
+    "optimizer_updates": 0,
+    "device_uuid": "GPU-bd40624f-4248-fb1b-e9b1-000ca511251b",
+    "scope": "Fixed training B4 H10 window; contains cold graph construction and capture; not full MPPI latency"
+  },
+  "source_manifest_sha256": "87e53b0e2f0a6e0ca4eb132707768bb2099b39b47f7daac12bc8de878b3ca2d1",
+  "native_directory": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/position-graph-qualification-v194",
+  "current_live_episode_unchanged": true,
+  "epoch": 1793744314.8303683,
+  "pid": 48932
+}

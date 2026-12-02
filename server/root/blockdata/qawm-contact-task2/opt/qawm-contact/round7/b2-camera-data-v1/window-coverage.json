@@ -1,0 +1,3500 @@
+{
+  "schema": "qawm-formal-safe-prefix-window-coverage-v2",
+  "source_dataset_manifest_sha256": "9bc1df685c62f95506f2cb798983d1ed6de58c7638c657ef1c982f0a3bf0d4c4",
+  "burn_in": 3,
+  "burn_in_observations": 4,
+  "episodes": [
+    {
+      "episode_id": "202610601",
+      "observations": 33,
+      "fit_accepted": 29,
+      "windows": {
+        "1": {
+          "raw_windows": 29,
+          "masked_motion_eligible": 22,
+          "strict_all_future": 22,
+          "terminal_H": 22,
+          "windows": [
+            {
+              "start": 0,
+              "anchor": 3,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                true
+              ]
+            },
+            {
+              "start": 1,
+              "anchor": 4,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                true
+              ]
+            },
+            {
+              "start": 2,
+              "anchor": 5,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false
+              ]
+            },
+            {
+              "start": 3,
+              "anchor": 6,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false
+              ]
+            },
+            {
+              "start": 4,
+              "anchor": 7,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false
+              ]
+            },
+            {
+              "start": 5,
+              "anchor": 8,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                true
+              ]
+            },
+            {
+              "start": 6,
+              "anchor": 9,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                true
+              ]
+            },
+            {
+              "start": 7,
+              "anchor": 10,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true
+              ]
+            },
+            {
+              "start": 8,
+              "anchor": 11,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true
+              ]
+            },
+            {
+              "start": 9,
+              "anchor": 12,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true
+              ]
+            },
+            {
+              "start": 10,
+              "anchor": 13,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true
+              ]
+            },
+            {
+              "start": 11,
+              "anchor": 14,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true
+              ]
+            },
+            {
+              "start": 12,
+              "anchor": 15,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true
+              ]
+            },
+            {
+              "start": 13,
+              "anchor": 16,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true
+              ]
+            },
+            {
+              "start": 14,
+              "anchor": 17,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true
+              ]
+            },
+            {
+              "start": 15,
+              "anchor": 18,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true
+              ]
+            },
+            {
+              "start": 16,
+              "anchor": 19,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true
+              ]
+            },
+            {
+              "start": 17,
+              "anchor": 20,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true
+              ]
+            },
+            {
+              "start": 18,
+              "anchor": 21,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true
+              ]
+            },
+            {
+              "start": 19,
+              "anchor": 22,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true
+              ]
+            },
+            {
+              "start": 20,
+              "anchor": 23,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true
+              ]
+            },
+            {
+              "start": 21,
+              "anchor": 24,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true
+              ]
+            },
+            {
+              "start": 22,
+              "anchor": 25,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true
+              ]
+            },
+            {
+              "start": 23,
+              "anchor": 26,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true
+              ]
+            },
+            {
+              "start": 24,
+              "anchor": 27,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true
+              ]
+            },
+            {
+              "start": 25,
+              "anchor": 28,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true
+              ]
+            },
+            {
+              "start": 26,
+              "anchor": 29,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true
+              ]
+            },
+            {
+              "start": 27,
+              "anchor": 30,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true
+              ]
+            },
+            {
+              "start": 28,
+              "anchor": 31,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true
+              ]
+            }
+          ]
+        },
+        "5": {
+          "raw_windows": 25,
+          "masked_motion_eligible": 19,
+          "strict_all_future": 18,
+          "terminal_H": 19,
+          "windows": [
+            {
+              "start": 0,
+              "anchor": 3,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                true,
+                true,
+                false,
+                false,
+                false
+              ]
+            },
+            {
+              "start": 1,
+              "anchor": 4,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                true,
+                false,
+                false,
+                false,
+                true
+              ]
+            },
+            {
+              "start": 2,
+              "anchor": 5,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": false,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                false,
+                false,
+                false,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 3,
+              "anchor": 6,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                false,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 4,
+              "anchor": 7,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 5,
+              "anchor": 8,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 6,
+              "anchor": 9,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 7,
+              "anchor": 10,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 8,
+              "anchor": 11,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 9,
+              "anchor": 12,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 10,
+              "anchor": 13,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 11,
+              "anchor": 14,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 12,
+              "anchor": 15,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 13,
+              "anchor": 16,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 14,
+              "anchor": 17,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 15,
+              "anchor": 18,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 16,
+              "anchor": 19,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 17,
+              "anchor": 20,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 18,
+              "anchor": 21,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 19,
+              "anchor": 22,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 20,
+              "anchor": 23,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 21,
+              "anchor": 24,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 22,
+              "anchor": 25,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 23,
+              "anchor": 26,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 24,
+              "anchor": 27,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            }
+          ]
+        },
+        "10": {
+          "raw_windows": 20,
+          "masked_motion_eligible": 14,
+          "strict_all_future": 13,
+          "terminal_H": 14,
+          "windows": [
+            {
+              "start": 0,
+              "anchor": 3,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                true,
+                true,
+                false,
+                false,
+                false,
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 1,
+              "anchor": 4,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                true,
+                false,
+                false,
+                false,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 2,
+              "anchor": 5,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": false,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                false,
+                false,
+                false,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 3,
+              "anchor": 6,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                false,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 4,
+              "anchor": 7,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 5,
+              "anchor": 8,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 6,
+              "anchor": 9,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 7,
+              "anchor": 10,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 8,
+              "anchor": 11,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 9,
+              "anchor": 12,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 10,
+              "anchor": 13,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 11,
+              "anchor": 14,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 12,
+              "anchor": 15,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 13,
+              "anchor": 16,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 14,
+              "anchor": 17,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 15,
+              "anchor": 18,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 16,
+              "anchor": 19,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 17,
+              "anchor": 20,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 18,
+              "anchor": 21,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 19,
+              "anchor": 22,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            }
+          ]
+        }
+      },
+      "event_counts": [
+        [
+          [
+            0,
+            26,
+            6
+          ],
+          [
+            0,
+            26,
+            6
+          ],
+          [
+            0,
+            24,
+            8
+          ]
+        ],
+        [
+          [
+            0,
+            17,
+            15
+          ],
+          [
+            0,
+            17,
+            15
+          ],
+          [
+            0,
+            16,
+            16
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            32
+          ],
+          [
+            0,
+            0,
+            32
+          ],
+          [
+            0,
+            0,
+            32
+          ]
+        ]
+      ]
+    },
+    {
+      "episode_id": "202610602",
+      "observations": 20,
+      "fit_accepted": 5,
+      "windows": {
+        "1": {
+          "raw_windows": 16,
+          "masked_motion_eligible": 0,
+          "strict_all_future": 0,
+          "terminal_H": 0,
+          "windows": [
+            {
+              "start": 0,
+              "anchor": 3,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false
+              ]
+            },
+            {
+              "start": 1,
+              "anchor": 4,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false
+              ]
+            },
+            {
+              "start": 2,
+              "anchor": 5,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false
+              ]
+            },
+            {
+              "start": 3,
+              "anchor": 6,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false
+              ]
+            },
+            {
+              "start": 4,
+              "anchor": 7,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false
+              ]
+            },
+            {
+              "start": 5,
+              "anchor": 8,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false
+              ]
+            },
+            {
+              "start": 6,
+              "anchor": 9,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false
+              ]
+            },
+            {
+              "start": 7,
+              "anchor": 10,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                true
+              ]
+            },
+            {
+              "start": 8,
+              "anchor": 11,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                true
+              ]
+            },
+            {
+              "start": 9,
+              "anchor": 12,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false
+              ]
+            },
+            {
+              "start": 10,
+              "anchor": 13,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false
+              ]
+            },
+            {
+              "start": 11,
+              "anchor": 14,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false
+              ]
+            },
+            {
+              "start": 12,
+              "anchor": 15,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                true
+              ]
+            },
+            {
+              "start": 13,
+              "anchor": 16,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false
+              ]
+            },
+            {
+              "start": 14,
+              "anchor": 17,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                true
+              ]
+            },
+            {
+              "start": 15,
+              "anchor": 18,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                true
+              ]
+            }
+          ]
+        },
+        "5": {
+          "raw_windows": 12,
+          "masked_motion_eligible": 1,
+          "strict_all_future": 0,
+          "terminal_H": 0,
+          "windows": [
+            {
+              "start": 0,
+              "anchor": 3,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                false,
+                false,
+                false,
+                false
+              ]
+            },
+            {
+              "start": 1,
+              "anchor": 4,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                false,
+                false,
+                false,
+                false
+              ]
+            },
+            {
+              "start": 2,
+              "anchor": 5,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                false,
+                false,
+                false,
+                false
+              ]
+            },
+            {
+              "start": 3,
+              "anchor": 6,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                false,
+                false,
+                false,
+                true
+              ]
+            },
+            {
+              "start": 4,
+              "anchor": 7,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                false,
+                false,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 5,
+              "anchor": 8,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                false,
+                true,
+                true,
+                false
+              ]
+            },
+            {
+              "start": 6,
+              "anchor": 9,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "start": 7,
+              "anchor": 10,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                true,
+                true,
+                false,
+                false,
+                false
+              ]
+            },
+            {
+              "start": 8,
+              "anchor": 11,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                true,
+                false,
+                false,
+                false,
+                true
+              ]
+            },
+            {
+              "start": 9,
+              "anchor": 12,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                false,
+                false,
+                true,
+                false
+              ]
+            },
+            {
+              "start": 10,
+              "anchor": 13,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                false,
+                true,
+                false,
+                true
+              ]
+            },
+            {
+              "start": 11,
+              "anchor": 14,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                true,
+                false,
+                true,
+                true
+              ]
+            }
+          ]
+        },
+        "10": {
+          "raw_windows": 7,
+          "masked_motion_eligible": 0,
+          "strict_all_future": 0,
+          "terminal_H": 0,
+          "windows": [
+            {
+              "start": 0,
+              "anchor": 3,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                true,
+                true,
+                false
+              ]
+            },
+            {
+              "start": 1,
+              "anchor": 4,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "start": 2,
+              "anchor": 5,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                false,
+                false,
+                false,
+                false,
+                true,
+                true,
+                false,
+                false,
+                false
+              ]
+            },
+            {
+              "start": 3,
+              "anchor": 6,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                false,
+                false,
+                false,
+                true,
+                true,
+                false,
+                false,
+                false,
+                true
+              ]
+            },
+            {
+              "start": 4,
+              "anchor": 7,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                false,
+                false,
+                true,
+                true,
+                false,
+                false,
+                false,
+                true,
+                false
+              ]
+            },
+            {
+              "start": 5,
+              "anchor": 8,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                false,
+                true,
+                true,
+                false,
+                false,
+                false,
+                true,
+                false,
+                true
+              ]
+            },
+            {
+              "start": 6,
+              "anchor": 9,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                true,
+                true,
+                false,
+                false,
+                false,
+                true,
+                false,
+                true,
+                true
+              ]
+            }
+          ]
+        }
+      },
+      "event_counts": [
+        [
+          [
+            0,
+            5,
+            14
+          ],
+          [
+            0,
+            5,
+            14
+          ],
+          [
+            0,
+            2,
+            17
+          ]
+        ],
+        [
+          [
+            0,
+            3,
+            16
+          ],
+          [
+            0,
+            3,
+            16
+          ],
+          [
+            0,
+            1,
+            18
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            19
+          ],
+          [
+            0,
+            0,
+            19
+          ],
+          [
+            0,
+            0,
+            19
+          ]
+        ]
+      ]
+    },
+    {
+      "episode_id": "202610603",
+      "observations": 33,
+      "fit_accepted": 17,
+      "windows": {
+        "1": {
+          "raw_windows": 29,
+          "masked_motion_eligible": 7,
+          "strict_all_future": 7,
+          "terminal_H": 7,
+          "windows": [
+            {
+              "start": 0,
+              "anchor": 3,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true
+              ]
+            },
+            {
+              "start": 1,
+              "anchor": 4,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false
+              ]
+            },
+            {
+              "start": 2,
+              "anchor": 5,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                true
+              ]
+            },
+            {
+              "start": 3,
+              "anchor": 6,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                true
+              ]
+            },
+            {
+              "start": 4,
+              "anchor": 7,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false
+              ]
+            },
+            {
+              "start": 5,
+              "anchor": 8,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false
+              ]
+            },
+            {
+              "start": 6,
+              "anchor": 9,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false
+              ]
+            },
+            {
+              "start": 7,
+              "anchor": 10,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false
+              ]
+            },
+            {
+              "start": 8,
+              "anchor": 11,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false
+              ]
+            },
+            {
+              "start": 9,
+              "anchor": 12,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false
+              ]
+            },
+            {
+              "start": 10,
+              "anchor": 13,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false
+              ]
+            },
+            {
+              "start": 11,
+              "anchor": 14,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false
+              ]
+            },
+            {
+              "start": 12,
+              "anchor": 15,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false
+              ]
+            },
+            {
+              "start": 13,
+              "anchor": 16,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false
+              ]
+            },
+            {
+              "start": 14,
+              "anchor": 17,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false
+              ]
+            },
+            {
+              "start": 15,
+              "anchor": 18,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false
+              ]
+            },
+            {
+              "start": 16,
+              "anchor": 19,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false
+              ]
+            },
+            {
+              "start": 17,
+              "anchor": 20,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false
+              ]
+            },
+            {
+              "start": 18,
+              "anchor": 21,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                true
+              ]
+            },
+            {
+              "start": 19,
+              "anchor": 22,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                true
+              ]
+            },
+            {
+              "start": 20,
+              "anchor": 23,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false
+              ]
+            },
+            {
+              "start": 21,
+              "anchor": 24,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                true
+              ]
+            },
+            {
+              "start": 22,
+              "anchor": 25,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                true
+              ]
+            },
+            {
+              "start": 23,
+              "anchor": 26,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true
+              ]
+            },
+            {
+              "start": 24,
+              "anchor": 27,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true
+              ]
+            },
+            {
+              "start": 25,
+              "anchor": 28,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true
+              ]
+            },
+            {
+              "start": 26,
+              "anchor": 29,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true
+              ]
+            },
+            {
+              "start": 27,
+              "anchor": 30,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true
+              ]
+            },
+            {
+              "start": 28,
+              "anchor": 31,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true
+              ]
+            }
+          ]
+        },
+        "5": {
+          "raw_windows": 25,
+          "masked_motion_eligible": 5,
+          "strict_all_future": 2,
+          "terminal_H": 3,
+          "windows": [
+            {
+              "start": 0,
+              "anchor": 3,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                true,
+                false,
+                true,
+                true,
+                false
+              ]
+            },
+            {
+              "start": 1,
+              "anchor": 4,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                true,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "start": 2,
+              "anchor": 5,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                true,
+                true,
+                false,
+                false,
+                false
+              ]
+            },
+            {
+              "start": 3,
+              "anchor": 6,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                true,
+                false,
+                false,
+                false,
+                false
+              ]
+            },
+            {
+              "start": 4,
+              "anchor": 7,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                false,
+                false,
+                false,
+                false
+              ]
+            },
+            {
+              "start": 5,
+              "anchor": 8,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                false,
+                false,
+                false,
+                false
+              ]
+            },
+            {
+              "start": 6,
+              "anchor": 9,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                false,
+                false,
+                false,
+                false
+              ]
+            },
+            {
+              "start": 7,
+              "anchor": 10,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                false,
+                false,
+                false,
+                false
+              ]
+            },
+            {
+              "start": 8,
+              "anchor": 11,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                false,
+                false,
+                false,
+                false
+              ]
+            },
+            {
+              "start": 9,
+              "anchor": 12,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                false,
+                false,
+                false,
+                false
+              ]
+            },
+            {
+              "start": 10,
+              "anchor": 13,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                false,
+                false,
+                false,
+                false
+              ]
+            },
+            {
+              "start": 11,
+              "anchor": 14,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                false,
+                false,
+                false,
+                false
+              ]
+            },
+            {
+              "start": 12,
+              "anchor": 15,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                false,
+                false,
+                false,
+                false
+              ]
+            },
+            {
+              "start": 13,
+              "anchor": 16,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                false,
+                false,
+                false,
+                false
+              ]
+            },
+            {
+              "start": 14,
+              "anchor": 17,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                false,
+                false,
+                false,
+                true
+              ]
+            },
+            {
+              "start": 15,
+              "anchor": 18,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                false,
+                false,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 16,
+              "anchor": 19,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                false,
+                true,
+                true,
+                false
+              ]
+            },
+            {
+              "start": 17,
+              "anchor": 20,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                true,
+                true,
+                false,
+                true
+              ]
+            },
+            {
+              "start": 18,
+              "anchor": 21,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                true,
+                true,
+                false,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 19,
+              "anchor": 22,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                true,
+                false,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 20,
+              "anchor": 23,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": false,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                false,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 21,
+              "anchor": 24,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 22,
+              "anchor": 25,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 23,
+              "anchor": 26,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 24,
+              "anchor": 27,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            }
+          ]
+        },
+        "10": {
+          "raw_windows": 20,
+          "masked_motion_eligible": 2,
+          "strict_all_future": 0,
+          "terminal_H": 0,
+          "windows": [
+            {
+              "start": 0,
+              "anchor": 3,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                true,
+                false,
+                true,
+                true,
+                false,
+                false,
+                false,
+                false,
+                false,
+                false
+              ]
+            },
+            {
+              "start": 1,
+              "anchor": 4,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                true,
+                true,
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                false
+              ]
+            },
+            {
+              "start": 2,
+              "anchor": 5,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                true,
+                true,
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                false
+              ]
+            },
+            {
+              "start": 3,
+              "anchor": 6,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                true,
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                false
+              ]
+            },
+            {
+              "start": 4,
+              "anchor": 7,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                false
+              ]
+            },
+            {
+              "start": 5,
+              "anchor": 8,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                false
+              ]
+            },
+            {
+              "start": 6,
+              "anchor": 9,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                false
+              ]
+            },
+            {
+              "start": 7,
+              "anchor": 10,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                false
+              ]
+            },
+            {
+              "start": 8,
+              "anchor": 11,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                false
+              ]
+            },
+            {
+              "start": 9,
+              "anchor": 12,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                true
+              ]
+            },
+            {
+              "start": 10,
+              "anchor": 13,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 11,
+              "anchor": 14,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                true,
+                true,
+                false
+              ]
+            },
+            {
+              "start": 12,
+              "anchor": 15,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                true,
+                true,
+                false,
+                true
+              ]
+            },
+            {
+              "start": 13,
+              "anchor": 16,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                false,
+                false,
+                false,
+                false,
+                true,
+                true,
+                false,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 14,
+              "anchor": 17,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                false,
+                false,
+                false,
+                true,
+                true,
+                false,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 15,
+              "anchor": 18,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                false,
+                false,
+                true,
+                true,
+                false,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 16,
+              "anchor": 19,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                false,
+                true,
+                true,
+                false,
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 17,
+              "anchor": 20,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                true,
+                true,
+                false,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 18,
+              "anchor": 21,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                true,
+                true,
+                false,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 19,
+              "anchor": 22,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                true,
+                false,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ]
+            }
+          ]
+        }
+      },
+      "event_counts": [
+        [
+          [
+            0,
+            2,
+            30
+          ],
+          [
+            0,
+            2,
+            30
+          ],
+          [
+            0,
+            1,
+            31
+          ]
+        ],
+        [
+          [
+            0,
+            10,
+            22
+          ],
+          [
+            0,
+            10,
+            22
+          ],
+          [
+            0,
+            8,
+            24
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            32
+          ],
+          [
+            0,
+            0,
+            32
+          ],
+          [
+            0,
+            0,
+            32
+          ]
+        ]
+      ]
+    },
+    {
+      "episode_id": "202610604",
+      "observations": 15,
+      "fit_accepted": 7,
+      "windows": {
+        "1": {
+          "raw_windows": 11,
+          "masked_motion_eligible": 2,
+          "strict_all_future": 2,
+          "terminal_H": 2,
+          "windows": [
+            {
+              "start": 0,
+              "anchor": 3,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false
+              ]
+            },
+            {
+              "start": 1,
+              "anchor": 4,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false
+              ]
+            },
+            {
+              "start": 2,
+              "anchor": 5,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                true
+              ]
+            },
+            {
+              "start": 3,
+              "anchor": 6,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                true
+              ]
+            },
+            {
+              "start": 4,
+              "anchor": 7,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true
+              ]
+            },
+            {
+              "start": 5,
+              "anchor": 8,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": true,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                true
+              ]
+            },
+            {
+              "start": 6,
+              "anchor": 9,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false
+              ]
+            },
+            {
+              "start": 7,
+              "anchor": 10,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                true
+              ]
+            },
+            {
+              "start": 8,
+              "anchor": 11,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false
+              ]
+            },
+            {
+              "start": 9,
+              "anchor": 12,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false
+              ]
+            },
+            {
+              "start": 10,
+              "anchor": 13,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                true
+              ]
+            }
+          ]
+        },
+        "5": {
+          "raw_windows": 7,
+          "masked_motion_eligible": 3,
+          "strict_all_future": 0,
+          "terminal_H": 1,
+          "windows": [
+            {
+              "start": 0,
+              "anchor": 3,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                false,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 1,
+              "anchor": 4,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                true,
+                true,
+                true,
+                true
+              ]
+            },
+            {
+              "start": 2,
+              "anchor": 5,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                true,
+                true,
+                true,
+                true,
+                false
+              ]
+            },
+            {
+              "start": 3,
+              "anchor": 6,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                true,
+                true,
+                true,
+                false,
+                true
+              ]
+            },
+            {
+              "start": 4,
+              "anchor": 7,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                true,
+                true,
+                false,
+                true,
+                false
+              ]
+            },
+            {
+              "start": 5,
+              "anchor": 8,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                true,
+                false,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "start": 6,
+              "anchor": 9,
+              "history_current_valid": true,
+              "continuous_RGB_velocity_valid": true,
+              "masked_motion_eligible": true,
+              "strict_all_future": false,
+              "terminal_H": true,
+              "per_offset_target_valid": [
+                false,
+                true,
+                false,
+                false,
+                true
+              ]
+            }
+          ]
+        },
+        "10": {
+          "raw_windows": 2,
+          "masked_motion_eligible": 0,
+          "strict_all_future": 0,
+          "terminal_H": 0,
+          "windows": [
+            {
+              "start": 0,
+              "anchor": 3,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                false,
+                true,
+                true,
+                true,
+                true,
+                false,
+                true,
+                false,
+                false
+              ]
+            },
+            {
+              "start": 1,
+              "anchor": 4,
+              "history_current_valid": false,
+              "continuous_RGB_velocity_valid": false,
+              "masked_motion_eligible": false,
+              "strict_all_future": false,
+              "terminal_H": false,
+              "per_offset_target_valid": [
+                false,
+                true,
+                true,
+                true,
+                true,
+                false,
+                true,
+                false,
+                false,
+                true
+              ]
+            }
+          ]
+        }
+      },
+      "event_counts": [
+        [
+          [
+            0,
+            5,
+            9
+          ],
+          [
+            0,
+            5,
+            9
+          ],
+          [
+            0,
+            2,
+            12
+          ]
+        ],
+        [
+          [
+            0,
+            2,
+            12
+          ],
+          [
+            0,
+            2,
+            12
+          ],
+          [
+            0,
+            1,
+            13
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            14
+          ],
+          [
+            0,
+            0,
+            14
+          ],
+          [
+            0,
+            0,
+            14
+          ]
+        ]
+      ]
+    }
+  ],
+  "raw_windows_computed_from_actual_T": true,
+  "future_offset_masking": true,
+  "full_H10_validation_claimed": false
+}

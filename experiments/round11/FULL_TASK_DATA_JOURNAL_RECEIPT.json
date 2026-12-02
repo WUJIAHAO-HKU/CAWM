@@ -1,0 +1,43 @@
+{
+  "document": "/opt/data/private/qawm_assembly/Mini/doc/full_task_RGB_servo_data_20261102.json",
+  "journal": "/opt/data/private/qawm_assembly/Mini/doc/past_experiment.md",
+  "actual_successful_training_episodes": 0,
+  "workers": {
+    "0": {
+      "worker_pid": 1341,
+      "returncode": null,
+      "status": {
+        "phase": "collecting_actual_full_task",
+        "pid": 1341,
+        "collector_type": "RGB_visual_servo_teacher",
+        "learned_model_SR_claim": false,
+        "actual_successful_training_episodes": 0,
+        "actual_failed_training_attempts": 0,
+        "epoch": 1793589120.95912,
+        "current_episode": 202611023001,
+        "current_split": "train",
+        "actual_controls": 4,
+        "teacher_stage": "approach_above",
+        "last_physics_control_wall_s": 19.388796512008412
+      }
+    },
+    "1": {
+      "worker_pid": 1342,
+      "returncode": null,
+      "status": {
+        "phase": "collecting_actual_full_task",
+        "pid": 1342,
+        "collector_type": "RGB_visual_servo_teacher",
+        "learned_model_SR_claim": false,
+        "actual_successful_training_episodes": 0,
+        "actual_failed_training_attempts": 0,
+        "epoch": 1793589117.8553228,
+        "current_episode": 202611023002,
+        "current_split": "train",
+        "actual_controls": 14,
+        "teacher_stage": "close",
+        "last_physics_control_wall_s": 17.4576585929899
+      }
+    }
+  }
+}

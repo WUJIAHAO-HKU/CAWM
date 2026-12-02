@@ -1,0 +1,106 @@
+{
+  "schema": "qawm-native-generation-chain-v16",
+  "all_passed": false,
+  "gates": {
+    "FP16_native_action": true,
+    "W8A8_native_action": true,
+    "task1_native_release_success": true,
+    "task1_fresh_process_replay": true,
+    "allocator_optimizer_resume": true,
+    "task2_complete_grasp_place_release": false,
+    "task2_native_replay": false,
+    "same_executed_actions": false,
+    "learned_allocation_recomputed": true,
+    "full_model_modules_executed": true,
+    "independent_endpoint_success": false,
+    "native_int8_operands_recomputed": true
+  },
+  "details": {
+    "FP16": {
+      "path": "/root/qawm-execution-repair-v16-20261109/utility-first-r1",
+      "completed": true,
+      "calls": {
+        "FP16": 1028,
+        "W8A8": 0
+      }
+    },
+    "W8A8": {
+      "path": "/root/qawm-execution-repair-v16-20261109/utility-int8-r2",
+      "completed": true,
+      "calls": {
+        "FP16": 0,
+        "W8A8": 1028
+      }
+    },
+    "full_model_execution": {
+      "required_modules": [
+        "vision.features",
+        "vision.project",
+        "vision.keypoints",
+        "fusion",
+        "posterior",
+        "graph",
+        "imagination",
+        "node_prior",
+        "edge_prior",
+        "event_head",
+        "residual_head",
+        "residual_load_adapter",
+        "reward_head"
+      ],
+      "calls": {
+        "vision": 0,
+        "vision.features": 2,
+        "vision.project": 2,
+        "vision.keypoints": 2,
+        "graph": 18,
+        "fusion": 2,
+        "posterior": 2,
+        "imagination": 6,
+        "contact_head": 8,
+        "event_head": 8,
+        "reward_head": 6,
+        "uncertainty_head": 8,
+        "residual_head": 300,
+        "orientation_head": 2,
+        "visibility_head": 4,
+        "node_roi_project": 2,
+        "edge_roi_project": 2,
+        "node_prior": 6,
+        "edge_prior": 6,
+        "measurement_visibility_head": 8,
+        "residual_load_adapter": 300
+      },
+      "counters": {
+        "int8_mm_calls": 0,
+        "observe_calls": 2,
+        "imagine_calls": 6,
+        "physical_step_calls": 4
+      }
+    },
+    "policy_calls": 2,
+    "int8_closed_loop_operand_checks": 0,
+    "allocator_distinct_configurations": [
+      "FP16-H1-K8"
+    ],
+    "int8_native_trial_operand_checks": 3
+  },
+  "task1": {
+    "success": true,
+    "checks": {
+      "one_second": true,
+      "center_within_clearance": true,
+      "support": true,
+      "drift": true,
+      "slow": true,
+      "rotation_stable": true,
+      "withdrawn": true,
+      "adhesion_released": true
+    },
+    "mean_center_error_um": 0.20756228547708871
+  },
+  "task2_outcome": null,
+  "scope": "New native synthetic-environment execution chain; no retrospective attribution to authored paper aggregates",
+  "historical_paper_aggregate_native_binding": false,
+  "material_calibrated": false
+}

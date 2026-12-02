@@ -1,0 +1,176 @@
+{
+  "schema": "qawm-fixed10-repaired-grasp-campaign-progress-v24",
+  "epoch": 1793616919.6603026,
+  "local_time": "2026-11-02T18:55:19.660319+08:00",
+  "same_training_episodes": 10,
+  "new_collection": 0,
+  "complete_main_parameters": 1098888,
+  "active_variants": [
+    "M0",
+    "A2"
+  ],
+  "A2": "Pooled-relation MLP replaces graph message passing",
+  "corrected_training_root": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2",
+  "backend": {
+    "path": "/opt/qawm-contact/round11/canonical-runtime-v23-synchronous-grasp",
+    "sha256": "dcf12093517666e85bbc4b67d4bd2e8f892210c4b29799cb8e941cda7a3b389b"
+  },
+  "native_package": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-repaired-training-v24",
+    "sha256": "91d97101691b51ef866798a6cd249036bbb5be049a888dd115fe12becdb8a1f3"
+  },
+  "auxiliary_updates": 48,
+  "auxiliary_not_counted_as_joint_updates": true,
+  "training_recipe": {
+    "batch": 4,
+    "curriculum": [
+      [
+        1,
+        10
+      ],
+      [
+        5,
+        10
+      ],
+      [
+        10,
+        10
+      ],
+      [
+        1,
+        100
+      ],
+      [
+        5,
+        100
+      ],
+      [
+        10,
+        100
+      ]
+    ],
+    "all_active_modules_trainable": true,
+    "final_corrected_backend_counts": {
+      "H1": 100,
+      "H5": 100,
+      "H10": 100
+    }
+  },
+  "predictor_repairs": [
+    "Per-candidate collapsed bounds",
+    "Per-row position-projection convergence",
+    "Explicit bounded current-visual/CAD interface offsets fixed along rollout",
+    "Sticking-floor feasibility on the candidate velocities",
+    "Native-matched2umcontact activation",
+    "Synchronous object/gripper contact integration with contact joint-velocity correction"
+  ],
+  "neural_modules_deleted_from_main": false,
+  "native_scene_or_endpoint_relaxed": false,
+  "checkpoint_relay": {
+    "script": "C:\\Users\\\u5434\u5bb6\u8c6a\\Documents\\ChatGPT\\\u6b63\u5728\u8fdb\u884c\u7684\u79d1\u7814\u9879\u76ee\\outputs\\qawm-contact-paper-cvpr2026\\round11\\relay_repaired_training_v24.py",
+    "status": "C:\\Users\\\u5434\u5bb6\u8c6a\\Documents\\ChatGPT\\\u6b63\u5728\u8fdb\u884c\u7684\u79d1\u7814\u9879\u76ee\\outputs\\qawm-contact-paper-cvpr2026\\round11\\REPAIRED_TRAINING_RELAY_V24.json"
+  },
+  "protected_test_gate": "Only corrected100/100/100 exports admit the32unconsumed final seeds",
+  "verified_TRAIN_predictions": {
+    "lift_one_step_um": 3.9881560802459717,
+    "requested_one_step_um": 4.0,
+    "hold_um": -0.01641456037759781,
+    "lift_five_steps_um": 19.984232494607568,
+    "requested_five_steps_um": 20.0,
+    "singleton_vs_mixed_um": 0.0
+  },
+  "long_TRAIN_forecast": "The16-control close/hold/lift forecast is feasible but does not retain the complete lift; detailed original and adaptive traces preserved separately",
+  "native_contact_diagnostic": "At control22the running development episode has bilateral contact and nonzero simulated adhesion; not a successful lift or placement",
+  "formal_SR": null,
+  "full_native_pick_place_success_established": false,
+  "actual_training_status": {
+    "runs/M0/H5/status.json": {
+      "phase": "complete",
+      "phase_updates": {
+        "grounding": 0,
+        "H1": 10,
+        "H5": 10,
+        "H10": 0
+      },
+      "actual_optimizer_updates_this_block": 10
+    },
+    "runs/M0/H1/status.json": {
+      "phase": "complete",
+      "phase_updates": {
+        "grounding": 0,
+        "H1": 10,
+        "H5": 0,
+        "H10": 0
+      },
+      "actual_optimizer_updates_this_block": 10
+    },
+    "runs/M0/H10/status.json": {
+      "phase": "forward",
+      "phase_updates": {
+        "grounding": 0,
+        "H1": 10,
+        "H5": 10,
+        "H10": 1
+      },
+      "actual_optimizer_updates_this_block": 1
+    },
+    "runs/A2/H5/status.json": {
+      "phase": "complete",
+      "phase_updates": {
+        "grounding": 0,
+        "H1": 10,
+        "H5": 10,
+        "H10": 0
+      },
+      "actual_optimizer_updates_this_block": 10
+    },
+    "runs/A2/H1/status.json": {
+      "phase": "complete",
+      "phase_updates": {
+        "grounding": 0,
+        "H1": 10,
+        "H5": 0,
+        "H10": 0
+      },
+      "actual_optimizer_updates_this_block": 10
+    },
+    "runs/A2/H10/status.json": {
+      "phase": "backward",
+      "phase_updates": {
+        "grounding": 0,
+        "H1": 10,
+        "H5": 10,
+        "H10": 2
+      },
+      "actual_optimizer_updates_this_block": 2
+    }
+  },
+  "native_status": {
+    "pid": 11147,
+    "phase": "learned_model_closed_loop_running",
+    "SR": null,
+    "job": "M0-grasp-repaired-v22r2-U10",
+    "variant": "M0",
+    "split": "development",
+    "seed": 2026112101,
+    "worker_pid": 11163,
+    "current": {
+      "scope": "fixed10_paired_development",
+      "phase": "full_learned_policy_running",
+      "PID": 11163,
+      "SDK_started": true,
+      "executed_controls": 24,
+      "formal_SR": null,
+      "formal_qualification": false,
+      "optimizer_updates": 0,
+      "plan_sha256": "9d1b7f680480a9999e53f196170d1447632813a8c99adebaa8bf6784185e163b",
+      "episode_seed": 2026112101,
+      "updated_epoch": 1793616769.890906,
+      "SDK_start_requested": true,
+      "started_policy_call": 24,
+      "policy_call_started_epoch": 1793616769.890903,
+      "started_control": 24
+    },
+    "epoch": 1793616827.5937076
+  }
+}

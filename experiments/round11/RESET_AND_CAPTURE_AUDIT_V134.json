@@ -1,0 +1,29 @@
+{
+  "epoch": 1793682147.7054546,
+  "first_observation_differences": {
+    "rgb": {
+      "changed": 1149959,
+      "total": 1572864,
+      "maximum_absolute_difference": 52.0,
+      "mean_absolute_difference": 1.3566099802652996
+    }
+  },
+  "timings": {
+    "old": {
+      "count": 77,
+      "mean_s": 31.979080910597137,
+      "median_s": 26.702624641009606
+    },
+    "new": {
+      "count": 77,
+      "mean_s": 49.903139994414325,
+      "median_s": 48.08473831298761
+    }
+  },
+  "recorded_capture_seconds": {
+    "count": 80,
+    "mean_s": 0.0462893408988748,
+    "median_s": 0.041300924494862556,
+    "caveat": "GPU-to-CPU copies include any pending GPU synchronization; not an isolated causal benchmark"
+  }
+}

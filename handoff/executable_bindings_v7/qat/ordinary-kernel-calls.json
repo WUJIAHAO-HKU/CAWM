@@ -1,0 +1,632 @@
+[
+  {
+    "a_shape": [
+      32,
+      32
+    ],
+    "b_shape": [
+      32,
+      64
+    ],
+    "a_dtype": "torch.int8",
+    "b_dtype": "torch.int8",
+    "out_dtype": "torch.int32",
+    "device": "cuda:0",
+    "operator": "aten::_int_mm",
+    "a_sha256": "2da81fb19e768fb54fcbe2e5bf57b534061606599685b352b78a6357421bacd0",
+    "b_sha256": "45799052f1fed65566e1c49d77775b4d9434741522bbc043a1fe7cb949006c41",
+    "out_sha256": "79be5dfe9df075318858a90989893df82e4168da51e54350fe5cfc5dcada5c8f"
+  },
+  {
+    "a_shape": [
+      32,
+      64
+    ],
+    "b_shape": [
+      64,
+      64
+    ],
+    "a_dtype": "torch.int8",
+    "b_dtype": "torch.int8",
+    "out_dtype": "torch.int32",
+    "device": "cuda:0",
+    "operator": "aten::_int_mm",
+    "a_sha256": "0fcd95c921f5aa50c36ed8c652323c9bf7d9bca04cabeb9a10aa275cc55d5cb7",
+    "b_sha256": "9f4aa98fa96995dfec064ec3f09d1e72e7d62b5aa9f33ed77d4aa1e4d2e69d6c",
+    "out_sha256": "a48b2851f0860c761db422984187595d4a9e1a1589aab907ee0a488d0c46087e"
+  },
+  {
+    "a_shape": [
+      32,
+      32
+    ],
+    "b_shape": [
+      32,
+      32
+    ],
+    "a_dtype": "torch.int8",
+    "b_dtype": "torch.int8",
+    "out_dtype": "torch.int32",
+    "device": "cuda:0",
+    "operator": "aten::_int_mm",
+    "a_sha256": "f254bc3bde14754ae2b05aa7a7a3a42157254c020a31dd8b668396a426ef61fc",
+    "b_sha256": "cc0262d0132a99df8b5e1cf456abfef5bba74db1d87d72d7ae233cfb4b83234a",
+    "out_sha256": "639d3166bf2ec22bb8cd69fa0c1bd3c1ad9bbcc2d9749e93a31d1b3701da30b6"
+  },
+  {
+    "a_shape": [
+      32,
+      32
+    ],
+    "b_shape": [
+      32,
+      32
+    ],
+    "a_dtype": "torch.int8",
+    "b_dtype": "torch.int8",
+    "out_dtype": "torch.int32",
+    "device": "cuda:0",
+    "operator": "aten::_int_mm",
+    "a_sha256": "d6765c7fb92492acfaf6e5fb1a99e4c135ab3bbf5d8ec6f6837ab8246076dcb4",
+    "b_sha256": "b002dd558c86eb1500b6543352b3468ce40cdaade8ddf680667836b25e35bd15",
+    "out_sha256": "99693eb591583464331c5ba3b69ecf9d6b58e98ded8e1cd1411eeced1d7432de"
+  },
+  {
+    "a_shape": [
+      32,
+      192
+    ],
+    "b_shape": [
+      192,
+      64
+    ],
+    "a_dtype": "torch.int8",
+    "b_dtype": "torch.int8",
+    "out_dtype": "torch.int32",
+    "device": "cuda:0",
+    "operator": "aten::_int_mm",
+    "a_sha256": "9abdff91f3893132948206b0c7a10bd4ad8f9411baf65d968c236b122de903a8",
+    "b_sha256": "ea7167416353334e8f087399efe925295e505c42719f11db4268a89c1b90a21b",
+    "out_sha256": "b9c56b2f247825886290e6a5c6a7b116cef815ce8ae1a77bed4d422f4a4e86f4"
+  },
+  {
+    "a_shape": [
+      32,
+      160
+    ],
+    "b_shape": [
+      160,
+      32
+    ],
+    "a_dtype": "torch.int8",
+    "b_dtype": "torch.int8",
+    "out_dtype": "torch.int32",
+    "device": "cuda:0",
+    "operator": "aten::_int_mm",
+    "a_sha256": "92a75a138520f5656ce91e0f89d37c7c0adf8c9f8d48a9e4571da5cc1fbdc1c6",
+    "b_sha256": "5cfa6a139450118c823737137c37c405b9c38f492872b63517f009b387961a1e",
+    "out_sha256": "02fe67d232b5f48414cf164fc1f7a124353e3fb35ed0f7c277ef4b6f6c550893"
+  },
+  {
+    "a_shape": [
+      32,
+      352
+    ],
+    "b_shape": [
+      352,
+      96
+    ],
+    "a_dtype": "torch.int8",
+    "b_dtype": "torch.int8",
+    "out_dtype": "torch.int32",
+    "device": "cuda:0",
+    "operator": "aten::_int_mm",
+    "a_sha256": "64d3550fcc14db323730bdf2145c8fa906b88c40d51b8d37ab4d400adf4f796b",
+    "b_sha256": "a304826f549e6678f6100499136941d18267b12d77f5991ae4ca512cc00a5dc9",
+    "out_sha256": "7d1c9801718069c30cc5f0be1fe4efc287367ef1a42baeaf1b8dd02de2aaf244"
+  },
+  {
+    "a_shape": [
+      32,
+      96
+    ],
+    "b_shape": [
+      96,
+      32
+    ],
+    "a_dtype": "torch.int8",
+    "b_dtype": "torch.int8",
+    "out_dtype": "torch.int32",
+    "device": "cuda:0",
+    "operator": "aten::_int_mm",
+    "a_sha256": "54e78c1ec88dcf199421705a2e253fd2c1ab1288e5dac38ac6f4b179e8ea2e95",
+    "b_sha256": "8e2e638674d95c1fa07c961720eda075202f1901f5bdee51bdc8db0bb9006798",
+    "out_sha256": "1d3d9d84f24be24acb1054ba46c9b759bfbaff88d739019bb57eae231d0dd485"
+  },
+  {
+    "a_shape": [
+      32,
+      352
+    ],
+    "b_shape": [
+      352,
+      96
+    ],
+    "a_dtype": "torch.int8",
+    "b_dtype": "torch.int8",
+    "out_dtype": "torch.int32",
+    "device": "cuda:0",
+    "operator": "aten::_int_mm",
+    "a_sha256": "61e3f9708da4efea7d9b4d81500d319c6a69f9ffc74d7027912be522a3d7653a",
+    "b_sha256": "79db46785c28259f44039e5f98b29758c4b7831a95503cf18725249338a6aa12",
+    "out_sha256": "0107efc1a975c6f312caee7e92bd2cfa77972991fb2fc94ee632b36ca41fe44e"
+  },
+  {
+    "a_shape": [
+      32,
+      96
+    ],
+    "b_shape": [
+      96,
+      32
+    ],
+    "a_dtype": "torch.int8",
+    "b_dtype": "torch.int8",
+    "out_dtype": "torch.int32",
+    "device": "cuda:0",
+    "operator": "aten::_int_mm",
+    "a_sha256": "3d794dec34b9349bc5cdfa06cd7b959445c53729b458eafc15a22b860477ed68",
+    "b_sha256": "e5ba640a5f8e89436e4313a5b23dea8e2bf7c58c7a18c5eb37dd3c79cf72ed2b",
+    "out_sha256": "98e8343dec392a2ac2aaa83658e29310df4a88f07c8b2c19374a1e2f6441a7d6"
+  },
+  {
+    "a_shape": [
+      32,
+      160
+    ],
+    "b_shape": [
+      160,
+      64
+    ],
+    "a_dtype": "torch.int8",
+    "b_dtype": "torch.int8",
+    "out_dtype": "torch.int32",
+    "device": "cuda:0",
+    "operator": "aten::_int_mm",
+    "a_sha256": "a344e05db459b5682caa8d9f5ba1af099775645a5444bbccd95a96dd2a172be5",
+    "b_sha256": "ae53c4a75769ef9b1c827aba716e8158302bc84187de53833b97265139e2b66c",
+    "out_sha256": "c099ef3c1c0f8a45ef6d2a930f2e8f6107417b9f2173b945d3b9b3aeb1d25b69"
+  },
+  {
+    "a_shape": [
+      32,
+      64
+    ],
+    "b_shape": [
+      64,
+      64
+    ],
+    "a_dtype": "torch.int8",
+    "b_dtype": "torch.int8",
+    "out_dtype": "torch.int32",
+    "device": "cuda:0",
+    "operator": "aten::_int_mm",
+    "a_sha256": "3cb836180e051cc79d1597ae53a89b3a068501531fca0fc05ed17f66537b8c7f",
+    "b_sha256": "c4ceb64d5d513737b6b472813c5093f94056790dda06582ec41780c8aa1ee435",
+    "out_sha256": "3d350ae667a5c2d8556970e353f1faaae9b2d6a4b68a359636180b349090bcfa"
+  },
+  {
+    "a_shape": [
+      32,
+      160
+    ],
+    "b_shape": [
+      160,
+      64
+    ],
+    "a_dtype": "torch.int8",
+    "b_dtype": "torch.int8",
+    "out_dtype": "torch.int32",
+    "device": "cuda:0",
+    "operator": "aten::_int_mm",
+    "a_sha256": "99e0e2860e427ebe242f3dd6c407ae8e5e2e30b04ff08ba1ca69f0936b46043c",
+    "b_sha256": "9289851ca6eadfb4d3b5c6def8c95b36aa51ebf6b85aaab3323d0f7b0f0cffa2",
+    "out_sha256": "ebeaf9fa3254f859d59535a32eaa144bd148b3aa1444683d4a6ae681c201c524"
+  },
+  {
+    "a_shape": [
+      32,
+      64
+    ],
+    "b_shape": [
+      64,
+      64
+    ],
+    "a_dtype": "torch.int8",
+    "b_dtype": "torch.int8",
+    "out_dtype": "torch.int32",
+    "device": "cuda:0",
+    "operator": "aten::_int_mm",
+    "a_sha256": "dceba1f4c3c50b1d4ae34696587babb5cccb44fefe6068fadfc38d121c199f80",
+    "b_sha256": "80d5c46dac260558b53d8f8e304fec137e4eafdb963f99e3fd006a150b206469",
+    "out_sha256": "40836f842ef71d13c3a9efe44db6746306e886ecf9192b71258af4074150a3f6"
+  },
+  {
+    "a_shape": [
+      32,
+      192
+    ],
+    "b_shape": [
+      192,
+      192
+    ],
+    "a_dtype": "torch.int8",
+    "b_dtype": "torch.int8",
+    "out_dtype": "torch.int32",
+    "device": "cuda:0",
+    "operator": "aten::_int_mm",
+    "a_sha256": "4d324935d9be0b1fe08d585626f264e9ac8248d4d8deff1d3984351959e03d2e",
+    "b_sha256": "7bcdf469838ba8700a82964f6558e23ddaa5788b9d7c74b96dd8d78080171428",
+    "out_sha256": "4d228cf7fa1d5f5558f36b826e9d5d5384e6cc6561f65851aa28b772bad5bd3e"
+  },
+  {
+    "a_shape": [
+      32,
+      64
+    ],
+    "b_shape": [
+      64,
+      192
+    ],
+    "a_dtype": "torch.int8",
+    "b_dtype": "torch.int8",
+    "out_dtype": "torch.int32",
+    "device": "cuda:0",
+    "operator": "aten::_int_mm",
+    "a_sha256": "c4d9d5d409fc4d87aedbd531c0eb7fedf7d20d01ca82e1aea777e6cbe8ba53d6",
+    "b_sha256": "36334ca5f1b0b054cd2302f8a29444f3d998ad9c70f30cf0b128c8adee3833e3",
+    "out_sha256": "e3a8dc46f4bc1e3aecb581b6a7b92875c67af63c2ed8a033f2ae1c77f2135c09"
+  },
+  {
+    "a_shape": [
+      32,
+      192
+    ],
+    "b_shape": [
+      192,
+      192
+    ],
+    "a_dtype": "torch.int8",
+    "b_dtype": "torch.int8",
+    "out_dtype": "torch.int32",
+    "device": "cuda:0",
+    "operator": "aten::_int_mm",
+    "a_sha256": "018063b0c253f68dd93a2431a2f546d81ee3a64f368e1993b3fa27acef0d5cfe",
+    "b_sha256": "006f9fbc30613c2c7feadb2b0d09343e446d825db2624e680f2c9085f135d180",
+    "out_sha256": "4684b5045db6386ed400a0c115c3cb3f870896d084d90def7a6e610cc12218f7"
+  },
+  {
+    "a_shape": [
+      32,
+      64
+    ],
+    "b_shape": [
+      64,
+      192
+    ],
+    "a_dtype": "torch.int8",
+    "b_dtype": "torch.int8",
+    "out_dtype": "torch.int32",
+    "device": "cuda:0",
+    "operator": "aten::_int_mm",
+    "a_sha256": "0ed924f39e7e1344bfc912e82c6a07e2a866f06fc8c66ffac638c2448101a257",
+    "b_sha256": "624c71da438c6f260e46e694d80e21d46a47c26c7fa990eb9423897faaa8da2e",
+    "out_sha256": "a8b6c908a994cb90ab2e201fffe269f3d2cf1310dffe546f9c6d3885a6356f86"
+  },
+  {
+    "a_shape": [
+      32,
+      224
+    ],
+    "b_shape": [
+      224,
+      384
+    ],
+    "a_dtype": "torch.int8",
+    "b_dtype": "torch.int8",
+    "out_dtype": "torch.int32",
+    "device": "cuda:0",
+    "operator": "aten::_int_mm",
+    "a_sha256": "34b78e5e4b4c0106ca075c6751f3f577377fa36c528fdc4bc45410b0968f6fb3",
+    "b_sha256": "6415f3202d091d269c12be65cbc9dfa53b0cb6d4d236f24fbe3a6aa743f932bd",
+    "out_sha256": "22c2cd9136506060c207b88038e514e86ba0d21d772e6d18ad967e2e3b10bd6e"
+  },
+  {
+    "a_shape": [
+      32,
+      128
+    ],
+    "b_shape": [
+      128,
+      384
+    ],
+    "a_dtype": "torch.int8",
+    "b_dtype": "torch.int8",
+    "out_dtype": "torch.int32",
+    "device": "cuda:0",
+    "operator": "aten::_int_mm",
+    "a_sha256": "b12ef2c09bbd81c36bddd066c34f6999ad636cabb9ada494e835b116edb59b51",
+    "b_sha256": "75a0264be69b59ea6d31c97652d53ea32582ec8d416eedaca21d620d6bd018f6",
+    "out_sha256": "758e2549981de30d14cd6c719539da7264bbde5b59698a73600f34bef67ec670"
+  },
+  {
+    "a_shape": [
+      32,
+      192
+    ],
+    "b_shape": [
+      192,
+      8
+    ],
+    "a_dtype": "torch.int8",
+    "b_dtype": "torch.int8",
+    "out_dtype": "torch.int32",
+    "device": "cuda:0",
+    "operator": "aten::_int_mm",
+    "a_sha256": "75e5f0f75263acb963f398e6372af0a6cb03cfb3fd2a65b4aa069e4fb6c0705b",
+    "b_sha256": "b665a19d94bee2fd87a6b0a80022d2fc75bc2b2131407c9e0840be979d6fbde2",
+    "out_sha256": "b734f8f6725bb21157b4154763c0e4fd90acb6c26353ccb3f70f1184a83114ec"
+  },
+  {
+    "a_shape": [
+      32,
+      288
+    ],
+    "b_shape": [
+      288,
+      96
+    ],
+    "a_dtype": "torch.int8",
+    "b_dtype": "torch.int8",
+    "out_dtype": "torch.int32",
+    "device": "cuda:0",
+    "operator": "aten::_int_mm",
+    "a_sha256": "101202ee16eb052b537b5a87e2ba036082b1e8f6e0941968b96d2b0fab746fa9",
+    "b_sha256": "09b0939e7d978c09cfc6726235ff2b5430f18f7edfa56defee3c69f63e037c75",
+    "out_sha256": "5412c99e756edfc29406f8c54ce69f74406c966d3ec97ce2cd649e8bf4eb7aa7"
+  },
+  {
+    "a_shape": [
+      32,
+      96
+    ],
+    "b_shape": [
+      96,
+      8
+    ],
+    "a_dtype": "torch.int8",
+    "b_dtype": "torch.int8",
+    "out_dtype": "torch.int32",
+    "device": "cuda:0",
+    "operator": "aten::_int_mm",
+    "a_sha256": "c74a03fb85804bdf050939b87450df18a1e5dcb6c1e53fac4ee7c3c020686c27",
+    "b_sha256": "a43e49460c74a6d8d117230f0f43df3335a8eb3cbead900e7bbd6ed66142301b",
+    "out_sha256": "3ceedca0cb89993c87c623eb2f9d238a1f0ab4df7fe662f8d34e453e7fee08c6"
+  },
+  {
+    "a_shape": [
+      32,
+      224
+    ],
+    "b_shape": [
+      224,
+      64
+    ],
+    "a_dtype": "torch.int8",
+    "b_dtype": "torch.int8",
+    "out_dtype": "torch.int32",
+    "device": "cuda:0",
+    "operator": "aten::_int_mm",
+    "a_sha256": "413214e72cc069b782950e5301ff113f937abc551f0cf19ead65a010820b5838",
+    "b_sha256": "d671c8f75cf8c8a03f0ef4c67b03baf8525a5bce0263986af0ae1acae0aca5b7",
+    "out_sha256": "4e51fa03fe083c0dfc2975652d64a7cc567013a223789582f2c661f55b254469"
+  },
+  {
+    "a_shape": [
+      32,
+      64
+    ],
+    "b_shape": [
+      64,
+      8
+    ],
+    "a_dtype": "torch.int8",
+    "b_dtype": "torch.int8",
+    "out_dtype": "torch.int32",
+    "device": "cuda:0",
+    "operator": "aten::_int_mm",
+    "a_sha256": "707ab7f4653aad8fc97128cc21b59a0bc19c48eb29e489b217b94616f784138b",
+    "b_sha256": "85eef3d41292d69c888c617da5efb45eca1ad20426517eebc0215d9cfdb46a1d",
+    "out_sha256": "26330fb5da5c1ae4f77582e0972fe20e4e7954a615452d2f4ab8deb1f2b13155"
+  },
+  {
+    "a_shape": [
+      32,
+      192
+    ],
+    "b_shape": [
+      192,
+      8
+    ],
+    "a_dtype": "torch.int8",
+    "b_dtype": "torch.int8",
+    "out_dtype": "torch.int32",
+    "device": "cuda:0",
+    "operator": "aten::_int_mm",
+    "a_sha256": "59ac3999ed60344bf2952fcae733948dfc550bf0b913815ec6f42a3682088410",
+    "b_sha256": "52ec19e2195f5e536eb7b84216796b49cf3cd79069508de9883bdcbecab85c54",
+    "out_sha256": "8a5c191af478db6f5c5ba8d20cb334aa1ba4e179cd2fcfb2b20f7cfecf51e388"
+  },
+  {
+    "a_shape": [
+      32,
+      224
+    ],
+    "b_shape": [
+      224,
+      64
+    ],
+    "a_dtype": "torch.int8",
+    "b_dtype": "torch.int8",
+    "out_dtype": "torch.int32",
+    "device": "cuda:0",
+    "operator": "aten::_int_mm",
+    "a_sha256": "2728e5e9c5819b5e367ae41902110ad46920c83640570b6ba1d259fa63654dd3",
+    "b_sha256": "73db339c197a99106e7849a6ae89782327d3dc50ebe73e56ba75b1ffbf1be37e",
+    "out_sha256": "2c2a9328afb30f2929a52255f6bf4f3f4b6012f6d67ac72965381ddbf8a16af2"
+  },
+  {
+    "a_shape": [
+      32,
+      64
+    ],
+    "b_shape": [
+      64,
+      16
+    ],
+    "a_dtype": "torch.int8",
+    "b_dtype": "torch.int8",
+    "out_dtype": "torch.int32",
+    "device": "cuda:0",
+    "operator": "aten::_int_mm",
+    "a_sha256": "9fce6d2902f064666308f81ca2b291bf0df10cdfb417c806b6d98c38f42d515b",
+    "b_sha256": "18cd4dadcc478ef7521a9b7001f441758b01bcb1be62eb18c76af42c88b79111",
+    "out_sha256": "a532c713b0437cc172248bf5b4cf9ac0a109e5946a3d80cfdde5495a8d0dd9e0"
+  },
+  {
+    "a_shape": [
+      32,
+      160
+    ],
+    "b_shape": [
+      160,
+      192
+    ],
+    "a_dtype": "torch.int8",
+    "b_dtype": "torch.int8",
+    "out_dtype": "torch.int32",
+    "device": "cuda:0",
+    "operator": "aten::_int_mm",
+    "a_sha256": "6313839aefeb5a3b73a57ef88a738f15053deaabfc3d9f18519f53eae29c0fdf",
+    "b_sha256": "5f16355db9c438411156511518dda20f966935e0d0024792c219a88db76dc691",
+    "out_sha256": "781028d30b3557c14e9391e27790ad0d7b68b36bde8170dfb164482bc2c12366"
+  },
+  {
+    "a_shape": [
+      32,
+      64
+    ],
+    "b_shape": [
+      64,
+      192
+    ],
+    "a_dtype": "torch.int8",
+    "b_dtype": "torch.int8",
+    "out_dtype": "torch.int32",
+    "device": "cuda:0",
+    "operator": "aten::_int_mm",
+    "a_sha256": "17f88fcdb14944fd6bda75e93bc5eb31d43b544e49fd1890c7f08d73e219de95",
+    "b_sha256": "00dcbd2158b955e01c7495818e8b5f4d2d987855fc5422351928673885df3635",
+    "out_sha256": "d91e7b796cc081f6b60cdc3fa42e0a385b578fc3743c38d9e3893ed7a2326a9a"
+  },
+  {
+    "a_shape": [
+      32,
+      160
+    ],
+    "b_shape": [
+      160,
+      96
+    ],
+    "a_dtype": "torch.int8",
+    "b_dtype": "torch.int8",
+    "out_dtype": "torch.int32",
+    "device": "cuda:0",
+    "operator": "aten::_int_mm",
+    "a_sha256": "e5938f2a9314b979e688f5672f83cd866755b40e709358ad506cc26a0886356d",
+    "b_sha256": "2e9a6a77273c1584437da91ddcb0b3108195b2b99287a25f6136e31849419b55",
+    "out_sha256": "3063bb29a03916d01727a2a958126c8d857c58df7d325a85438cb7bbcf477943"
+  },
+  {
+    "a_shape": [
+      32,
+      32
+    ],
+    "b_shape": [
+      32,
+      96
+    ],
+    "a_dtype": "torch.int8",
+    "b_dtype": "torch.int8",
+    "out_dtype": "torch.int32",
+    "device": "cuda:0",
+    "operator": "aten::_int_mm",
+    "a_sha256": "04825920ec08d2b41d2cd3025bc6988905b773ab6d87b276a3b2e70acbdcfef1",
+    "b_sha256": "e4cfd3c5c4c9a138a479f6a49e62dd4472aeeef5f4ccf0a8e65e4c746409f742",
+    "out_sha256": "82772f41eb77171d4ff51e484ab67b9fd32ec57b3006d0cc69da0fb7935126b7"
+  },
+  {
+    "a_shape": [
+      32,
+      192
+    ],
+    "b_shape": [
+      192,
+      8
+    ],
+    "a_dtype": "torch.int8",
+    "b_dtype": "torch.int8",
+    "out_dtype": "torch.int32",
+    "device": "cuda:0",
+    "operator": "aten::_int_mm",
+    "a_sha256": "cf4d97a781036b7ef9d6ce48c5bebc3cc786d218065e03ddb02fa6a97a0d8585",
+    "b_sha256": "d3ff11c587c49f03974bd9e51d5697f0a47b57aef2d16f6d699b44649f22f02c",
+    "out_sha256": "2866c792bd7d2dd8f12ad589b82fdb824c006d8c153a593e5b09ce1be6dfe63f"
+  },
+  {
+    "a_shape": [
+      32,
+      32
+    ],
+    "b_shape": [
+      32,
+      64
+    ],
+    "a_dtype": "torch.int8",
+    "b_dtype": "torch.int8",
+    "out_dtype": "torch.int32",
+    "device": "cuda:0",
+    "operator": "aten::_int_mm",
+    "a_sha256": "ef02177530d8efc8bf6fd5fd05a30358ae76c98c7d77f5944390b2c6e1f01316",
+    "b_sha256": "54ae5fd9ceb832e8f6cf851b48b245ecac0db1613ecd15e90dd41d58012fea72",
+    "out_sha256": "b25642f2085cad980e4fef31a900652843d5b4e820aeb73d633349df10a58cbc"
+  },
+  {
+    "a_shape": [
+      32,
+      64
+    ],
+    "b_shape": [
+      64,
+      16
+    ],
+    "a_dtype": "torch.int8",
+    "b_dtype": "torch.int8",
+    "out_dtype": "torch.int32",
+    "device": "cuda:0",
+    "operator": "aten::_int_mm",
+    "a_sha256": "1c53a8c8620c7905e633715fea5e347074261478d6fe4122a2a09f1bc3058a33",
+    "b_sha256": "c8be8dee51b15d66c776a2cd252fcdfda9da74d7c3f46605e2100aaaa8101139",
+    "out_sha256": "35bb5bb23142b3428b160117d33176d7549782c8adee118368a8b8d3d3dfce58"
+  }
+]

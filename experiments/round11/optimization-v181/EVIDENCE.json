@@ -1,0 +1,110 @@
+{
+  "schema": "qawm-position-stabilization-evidence-v181",
+  "date": "2026-11-04 Asia/Shanghai",
+  "source_sha256": "827b043e78751c567ec204befedfa5a19155765ea5d21096c75e3d39076e7e42",
+  "comparison": [
+    {
+      "checkpoint": "frozen300",
+      "window": "spike196",
+      "checkpoint_sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082",
+      "baseline_motion": 0.7317784428596497,
+      "candidate_motion": 0.7639927864074707,
+      "baseline_rejection": null,
+      "candidate_rejection": null
+    },
+    {
+      "checkpoint": "frozen300",
+      "window": "spike189",
+      "checkpoint_sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082",
+      "baseline_motion": 1.1153146028518677,
+      "candidate_motion": 1.1454416513442993,
+      "baseline_rejection": null,
+      "candidate_rejection": null
+    },
+    {
+      "checkpoint": "frozen300",
+      "window": "spike190",
+      "checkpoint_sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082",
+      "baseline_motion": null,
+      "candidate_motion": null,
+      "baseline_rejection": "neural_geometry_or_consecutive_velocity_not_ready",
+      "candidate_rejection": "neural_geometry_or_consecutive_velocity_not_ready"
+    },
+    {
+      "checkpoint": "H1_200",
+      "window": "spike196",
+      "checkpoint_sha256": "2aa9484c91259f23781263b2eb5db3ec55d5dcf8381220be00faf3442169be64",
+      "baseline_motion": 114.20318603515625,
+      "candidate_motion": 113.25218200683594,
+      "baseline_rejection": null,
+      "candidate_rejection": null
+    },
+    {
+      "checkpoint": "H1_200",
+      "window": "spike189",
+      "checkpoint_sha256": "2aa9484c91259f23781263b2eb5db3ec55d5dcf8381220be00faf3442169be64",
+      "baseline_motion": 324998.34375,
+      "candidate_motion": 53.268760681152344,
+      "baseline_rejection": null,
+      "candidate_rejection": null
+    },
+    {
+      "checkpoint": "H1_200",
+      "window": "spike190",
+      "checkpoint_sha256": "2aa9484c91259f23781263b2eb5db3ec55d5dcf8381220be00faf3442169be64",
+      "baseline_motion": 91.22704315185547,
+      "candidate_motion": 103.1973648071289,
+      "baseline_rejection": null,
+      "candidate_rejection": null
+    },
+    {
+      "checkpoint": "H5_110",
+      "window": "spike196",
+      "checkpoint_sha256": "1c9776d04ba5b79bc84d2b3a55232e05c9ac15e686b049cfd58c5ebfa86de607",
+      "baseline_motion": 110.50675964355469,
+      "candidate_motion": 111.60802459716797,
+      "baseline_rejection": null,
+      "candidate_rejection": null
+    },
+    {
+      "checkpoint": "H5_110",
+      "window": "spike189",
+      "checkpoint_sha256": "1c9776d04ba5b79bc84d2b3a55232e05c9ac15e686b049cfd58c5ebfa86de607",
+      "baseline_motion": 51.66326904296875,
+      "candidate_motion": 51.912715911865234,
+      "baseline_rejection": null,
+      "candidate_rejection": null
+    },
+    {
+      "checkpoint": "H5_110",
+      "window": "spike190",
+      "checkpoint_sha256": "1c9776d04ba5b79bc84d2b3a55232e05c9ac15e686b049cfd58c5ebfa86de607",
+      "baseline_motion": 96.83523559570312,
+      "candidate_motion": 100.11357879638672,
+      "baseline_rejection": null,
+      "candidate_rejection": null
+    }
+  ],
+  "gradient_evidence": {
+    "schema": "qawm-rotational-position-pilot-admission-v181",
+    "position_source_sha256": "827b043e78751c567ec204befedfa5a19155765ea5d21096c75e3d39076e7e42",
+    "forward_records": 9,
+    "accepted_records": 8,
+    "full_model_gradient_all_finite": true,
+    "nonzero_gradient_tensors": 102,
+    "full_model_parameter_count": 1098888,
+    "effective_batch": 4,
+    "checked_horizon": 1,
+    "neural_architecture_changed": false,
+    "loss_sampler_and_thresholds_changed": false,
+    "changes": "Seven generalized DOF incremental position projection with rigid-body rotation",
+    "scope": "Authorize only a bounded full-model pilot; no final SR claim",
+    "bindings": {
+      "cpu-incremental-all-replay.json": "b2cad3779fad2143f9e51e6148f0775f33acf4518d1d8a8a97281c60f693b7dc",
+      "cpu-incremental-gradient-replay.json": "1664d913d399663d5ebdd321c21ee6842448567bbcde947428ed9da1df230362"
+    }
+  },
+  "scope": "Fixed training windows, not heldout test. Read-only CPU replay uses exact preserved checkpoint hashes. Numerical physics candidate changes position stabilization; no NN module, loss, label, or threshold removed.",
+  "next": "Bounded GPU B4 full-model pilot queued behind current A3 checkpoint; original supervisor automatically resumes.",
+  "formal_SR": null
+}

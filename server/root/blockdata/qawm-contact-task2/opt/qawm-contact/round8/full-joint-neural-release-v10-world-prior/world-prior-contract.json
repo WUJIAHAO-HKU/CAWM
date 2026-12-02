@@ -1,0 +1,27 @@
+{
+  "schema": "causal-full-world-prior-v1",
+  "trained_neural_source": "b6ee3504f78e3474a0812ab5878de661e79042cd050ab3f521e749f016e8736e",
+  "prior_model": "the same complete NN+CAD physics+load-aware residual model",
+  "action": "current PublicObservation.previous_action; one actual executed control",
+  "eligibility": "per row: current raw object not fresh, current and previous geometry valid, measured previous linear and angular velocity evidence, original .8 carry and .5 confidence gate",
+  "no_initial_or_long_lost_prediction": true,
+  "current_RGB_posterior_and_ROI_retained": true,
+  "predicted_state_fresh": false,
+  "real_measurement_metadata_unchanged": true,
+  "uncertainty": "elementwise maximum of current, previous, full prior sigma; nondecreasing across predicted-only states; not calibration proof",
+  "physical_control": {
+    "microsteps_near_contact": 200,
+    "dt_s": 0.0005,
+    "friction_iterations": 16,
+    "normal_iterations": 24
+  },
+  "physical_invalid": "retain original raw observer refusal; never turn invalid rows into valid",
+  "graph": "current robot telemetry and current RGB ROI at accepted object prior; full graph/event/contact refresh only on accepted rows",
+  "batch": "index only truly eligible rows; scatter only physically valid predictions; fresh/ineligible rows unchanged",
+  "uncached_extra_cost": "one complete H1 per missing-observation call, on eligible subbatch; no real-time claim",
+  "first_action_cache": "not yet implemented; no unverified prediction is reused",
+  "optimizer_updates": 0,
+  "learned_parameters_added": 0,
+  "training_entry": "FullVisualQAWMContact.observe and restore_full_model both use this operator; all variants using super.observe share it",
+  "single_frame_grounding": "previous=None never invokes a physical prior; numerical NN forward/loss identical to the unit-corrected training source"
+}

@@ -1,0 +1,47 @@
+{
+  "key": "M0-H1-a36d890acbca91f2aff195046cf5457ecffdd4376a9019c70b5362d306f589c1",
+  "verified": {
+    "checkpoint": {
+      "path": "/opt/qawm-contact/round11/rigid-position600-v182/exports/M0/H1/checkpoint.pt",
+      "sha256": "a36d890acbca91f2aff195046cf5457ecffdd4376a9019c70b5362d306f589c1"
+    },
+    "receipt": {
+      "path": "/opt/qawm-contact/round11/rigid-position600-v182/exports/M0/H1/NATIVE_TRAINING_RECEIPT.json",
+      "sha256": "606b9953a83694348f72d20a13cdf5eb2939f4e735803af014da75714d53b525"
+    },
+    "export": {
+      "variant": "M0",
+      "H": 1,
+      "phase_updates": {
+        "grounding": 0,
+        "H1": 200,
+        "H5": 100,
+        "H10": 100
+      },
+      "checkpoint": {
+        "path": "/opt/qawm-contact/round11/rigid-position600-v182/exports/M0/H1/checkpoint.pt",
+        "sha256": "a36d890acbca91f2aff195046cf5457ecffdd4376a9019c70b5362d306f589c1"
+      },
+      "protocol_sha256": "b338ec7d7b5b11beb440942b08793ded9bd07d3c7db09578bbe2096cc60b8316",
+      "final_all600": false,
+      "formal_SR": null,
+      "physics_source": {
+        "rotational_position.py": "827b043e78751c567ec204befedfa5a19155765ea5d21096c75e3d39076e7e42",
+        "full_support_position.py": "ac9db2360e9b6130e19f3d570b84959ace3121b5e1873040f058a122adeb4d98"
+      }
+    }
+  },
+  "bound": {
+    "phase": "frozen_stage_published",
+    "job": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-rigid-position-v186-development-H1",
+    "plan_sha256": "11183ddb29358e057aa2412d9757ceeab037ededfc546bfa1df4eac10c71dd9f",
+    "split": "development",
+    "actual_phase_updates": {
+      "grounding": 0,
+      "H1": 200,
+      "H5": 100,
+      "H10": 100
+    }
+  },
+  "epoch": 1793739424.3815777
+}

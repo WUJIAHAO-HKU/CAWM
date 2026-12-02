@@ -1,0 +1,51 @@
+{
+  "scope": "fixed10_corrected_backend_actual_trained_stage",
+  "variant_id": "M0",
+  "training_episodes": 10,
+  "trained_horizon": 10,
+  "interim_training_progress": false,
+  "snapshot_sha256": "0f8d5cb542d58be49687c50bf6c221dd1dbfbb8f83a425efb6aad284ac112b17",
+  "checkpoint_sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082",
+  "logical_parameters": 1098888,
+  "repaired_training_provenance": {
+    "source_backend": {
+      "path": "/opt/qawm-contact/round11/canonical-runtime-v23-synchronous-grasp",
+      "sha256": "dcf12093517666e85bbc4b67d4bd2e8f892210c4b29799cb8e941cda7a3b389b"
+    },
+    "actual_phase_updates": {
+      "grounding": 0,
+      "H1": 100,
+      "H5": 100,
+      "H10": 100
+    },
+    "same10_episodes": true,
+    "visual_auxiliary_updates_separate": 48,
+    "pretraining_lineage": {
+      "initial_checkpoint": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/initializers/M0/checkpoint.pt",
+      "sha256": "4e0ff7eafae368bf56dd713f1e3e867dd2268d7cd73ca641e3f8c4fe63dc27a2",
+      "variant": "M0",
+      "inherited_same_phase_counts": {
+        "grounding": 0,
+        "H1": 100,
+        "H5": 10,
+        "H10": 10
+      },
+      "same_visual_auxiliary_updates": 48,
+      "auxiliary_episode": 202611030002,
+      "auxiliary_steps_not_world_updates": true,
+      "formal_result": false
+    }
+  },
+  "actual_phase_updates": {
+    "grounding": 0,
+    "H1": 100,
+    "H5": 100,
+    "H10": 100
+  },
+  "world_optimizer_steps": 620,
+  "global_qualification_flags": {
+    "scene_qualified": false,
+    "target_marker_qualified": false,
+    "orientation_qualified": false
+  }
+}

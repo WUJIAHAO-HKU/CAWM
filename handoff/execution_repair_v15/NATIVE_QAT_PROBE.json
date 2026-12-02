@@ -1,0 +1,454 @@
+{
+  "data_origin": "synthetic_checkpoint_actual_cuda_operator_probe",
+  "receipt": {
+    "schema": "qawm-qat-export-v215",
+    "checkpoint_sha256": "afeef0bf153df77a976e2c93910a3bf081d93b357148ba6bc1264779f020c58d",
+    "teacher_sha256": "2edfb4c9cc0aff66ef34a4e9b62a2db661f204fac4b013e44c4f0ac4336ac081",
+    "actual_updates": 4,
+    "profile_updates": {
+      "FP16": 4,
+      "W8A8": 4
+    },
+    "training_complete": false,
+    "quantized_operators": [
+      "graph.node_input.0",
+      "graph.node_input.2",
+      "graph.edge_input.0",
+      "graph.edge_input.2",
+      "graph.node_condition",
+      "graph.edge_condition",
+      "graph.edge_updates.0.0",
+      "graph.edge_updates.0.2",
+      "graph.edge_updates.1.0",
+      "graph.edge_updates.1.2",
+      "graph.messages.0.0",
+      "graph.messages.0.2",
+      "graph.messages.1.0",
+      "graph.messages.1.2",
+      "graph.updates.0.input_linear",
+      "graph.updates.0.hidden_linear",
+      "graph.updates.1.input_linear",
+      "graph.updates.1.hidden_linear",
+      "imagination.input_linear",
+      "imagination.hidden_linear",
+      "contact_head",
+      "event_head.0",
+      "event_head.2",
+      "reward_head.0",
+      "reward_head.2",
+      "uncertainty_head",
+      "residual_head.0",
+      "residual_head.2",
+      "node_prior.input_linear",
+      "node_prior.hidden_linear",
+      "edge_prior.input_linear",
+      "edge_prior.hidden_linear",
+      "measurement_visibility_head",
+      "residual_load_adapter.0",
+      "residual_load_adapter.2"
+    ],
+    "source_sha256": "78b946272cbb070534b7adf4de69d736e93d86cf9bedc834f62768c3259a3af9",
+    "deployment_runtime": "v213 physical executor; explicit development migration",
+    "formal_results_eligible": false,
+    "observation": "FP32",
+    "physical_state": "FP32; inherited internal solver arithmetic",
+    "activation_scale": "frozen QAT per tensor",
+    "weight_scale": "frozen QAT per output channel"
+  },
+  "calls": [
+    {
+      "id": 0,
+      "x_dtype": "torch.int8",
+      "y_dtype": "torch.int8",
+      "z_dtype": "torch.int32",
+      "device": "cuda:0"
+    },
+    {
+      "id": 1,
+      "x_dtype": "torch.int8",
+      "y_dtype": "torch.int8",
+      "z_dtype": "torch.int32",
+      "device": "cuda:0"
+    },
+    {
+      "id": 2,
+      "x_dtype": "torch.int8",
+      "y_dtype": "torch.int8",
+      "z_dtype": "torch.int32",
+      "device": "cuda:0"
+    },
+    {
+      "id": 3,
+      "x_dtype": "torch.int8",
+      "y_dtype": "torch.int8",
+      "z_dtype": "torch.int32",
+      "device": "cuda:0"
+    },
+    {
+      "id": 4,
+      "x_dtype": "torch.int8",
+      "y_dtype": "torch.int8",
+      "z_dtype": "torch.int32",
+      "device": "cuda:0"
+    },
+    {
+      "id": 5,
+      "x_dtype": "torch.int8",
+      "y_dtype": "torch.int8",
+      "z_dtype": "torch.int32",
+      "device": "cuda:0"
+    },
+    {
+      "id": 6,
+      "x_dtype": "torch.int8",
+      "y_dtype": "torch.int8",
+      "z_dtype": "torch.int32",
+      "device": "cuda:0"
+    },
+    {
+      "id": 7,
+      "x_dtype": "torch.int8",
+      "y_dtype": "torch.int8",
+      "z_dtype": "torch.int32",
+      "device": "cuda:0"
+    },
+    {
+      "id": 8,
+      "x_dtype": "torch.int8",
+      "y_dtype": "torch.int8",
+      "z_dtype": "torch.int32",
+      "device": "cuda:0"
+    },
+    {
+      "id": 9,
+      "x_dtype": "torch.int8",
+      "y_dtype": "torch.int8",
+      "z_dtype": "torch.int32",
+      "device": "cuda:0"
+    },
+    {
+      "id": 10,
+      "x_dtype": "torch.int8",
+      "y_dtype": "torch.int8",
+      "z_dtype": "torch.int32",
+      "device": "cuda:0"
+    },
+    {
+      "id": 11,
+      "x_dtype": "torch.int8",
+      "y_dtype": "torch.int8",
+      "z_dtype": "torch.int32",
+      "device": "cuda:0"
+    },
+    {
+      "id": 12,
+      "x_dtype": "torch.int8",
+      "y_dtype": "torch.int8",
+      "z_dtype": "torch.int32",
+      "device": "cuda:0"
+    },
+    {
+      "id": 13,
+      "x_dtype": "torch.int8",
+      "y_dtype": "torch.int8",
+      "z_dtype": "torch.int32",
+      "device": "cuda:0"
+    },
+    {
+      "id": 14,
+      "x_dtype": "torch.int8",
+      "y_dtype": "torch.int8",
+      "z_dtype": "torch.int32",
+      "device": "cuda:0"
+    },
+    {
+      "id": 15,
+      "x_dtype": "torch.int8",
+      "y_dtype": "torch.int8",
+      "z_dtype": "torch.int32",
+      "device": "cuda:0"
+    },
+    {
+      "id": 16,
+      "x_dtype": "torch.int8",
+      "y_dtype": "torch.int8",
+      "z_dtype": "torch.int32",
+      "device": "cuda:0"
+    },
+    {
+      "id": 17,
+      "x_dtype": "torch.int8",
+      "y_dtype": "torch.int8",
+      "z_dtype": "torch.int32",
+      "device": "cuda:0"
+    },
+    {
+      "id": 18,
+      "x_dtype": "torch.int8",
+      "y_dtype": "torch.int8",
+      "z_dtype": "torch.int32",
+      "device": "cuda:0"
+    },
+    {
+      "id": 19,
+      "x_dtype": "torch.int8",
+      "y_dtype": "torch.int8",
+      "z_dtype": "torch.int32",
+      "device": "cuda:0"
+    },
+    {
+      "id": 20,
+      "x_dtype": "torch.int8",
+      "y_dtype": "torch.int8",
+      "z_dtype": "torch.int32",
+      "device": "cuda:0"
+    },
+    {
+      "id": 21,
+      "x_dtype": "torch.int8",
+      "y_dtype": "torch.int8",
+      "z_dtype": "torch.int32",
+      "device": "cuda:0"
+    },
+    {
+      "id": 22,
+      "x_dtype": "torch.int8",
+      "y_dtype": "torch.int8",
+      "z_dtype": "torch.int32",
+      "device": "cuda:0"
+    },
+    {
+      "id": 23,
+      "x_dtype": "torch.int8",
+      "y_dtype": "torch.int8",
+      "z_dtype": "torch.int32",
+      "device": "cuda:0"
+    },
+    {
+      "id": 24,
+      "x_dtype": "torch.int8",
+      "y_dtype": "torch.int8",
+      "z_dtype": "torch.int32",
+      "device": "cuda:0"
+    },
+    {
+      "id": 25,
+      "x_dtype": "torch.int8",
+      "y_dtype": "torch.int8",
+      "z_dtype": "torch.int32",
+      "device": "cuda:0"
+    },
+    {
+      "id": 26,
+      "x_dtype": "torch.int8",
+      "y_dtype": "torch.int8",
+      "z_dtype": "torch.int32",
+      "device": "cuda:0"
+    },
+    {
+      "id": 27,
+      "x_dtype": "torch.int8",
+      "y_dtype": "torch.int8",
+      "z_dtype": "torch.int32",
+      "device": "cuda:0"
+    },
+    {
+      "id": 28,
+      "x_dtype": "torch.int8",
+      "y_dtype": "torch.int8",
+      "z_dtype": "torch.int32",
+      "device": "cuda:0"
+    },
+    {
+      "id": 29,
+      "x_dtype": "torch.int8",
+      "y_dtype": "torch.int8",
+      "z_dtype": "torch.int32",
+      "device": "cuda:0"
+    },
+    {
+      "id": 30,
+      "x_dtype": "torch.int8",
+      "y_dtype": "torch.int8",
+      "z_dtype": "torch.int32",
+      "device": "cuda:0"
+    },
+    {
+      "id": 31,
+      "x_dtype": "torch.int8",
+      "y_dtype": "torch.int8",
+      "z_dtype": "torch.int32",
+      "device": "cuda:0"
+    },
+    {
+      "id": 32,
+      "x_dtype": "torch.int8",
+      "y_dtype": "torch.int8",
+      "z_dtype": "torch.int32",
+      "device": "cuda:0"
+    },
+    {
+      "id": 33,
+      "x_dtype": "torch.int8",
+      "y_dtype": "torch.int8",
+      "z_dtype": "torch.int32",
+      "device": "cuda:0"
+    },
+    {
+      "id": 34,
+      "x_dtype": "torch.int8",
+      "y_dtype": "torch.int8",
+      "z_dtype": "torch.int32",
+      "device": "cuda:0"
+    }
+  ],
+  "checks": [
+    {
+      "operator": "graph.node_input.0",
+      "max_abs_error": 1.1641532182693481e-10
+    },
+    {
+      "operator": "graph.node_input.2",
+      "max_abs_error": 1.862645149230957e-09
+    },
+    {
+      "operator": "graph.edge_input.0",
+      "max_abs_error": 9.313225746154785e-10
+    },
+    {
+      "operator": "graph.edge_input.2",
+      "max_abs_error": 1.862645149230957e-09
+    },
+    {
+      "operator": "graph.node_condition",
+      "max_abs_error": 1.862645149230957e-09
+    },
+    {
+      "operator": "graph.edge_condition",
+      "max_abs_error": 9.313225746154785e-10
+    },
+    {
+      "operator": "graph.edge_updates.0.0",
+      "max_abs_error": 1.862645149230957e-09
+    },
+    {
+      "operator": "graph.edge_updates.0.2",
+      "max_abs_error": 1.862645149230957e-09
+    },
+    {
+      "operator": "graph.edge_updates.1.0",
+      "max_abs_error": 3.725290298461914e-09
+    },
+    {
+      "operator": "graph.edge_updates.1.2",
+      "max_abs_error": 4.656612873077393e-10
+    },
+    {
+      "operator": "graph.messages.0.0",
+      "max_abs_error": 1.862645149230957e-09
+    },
+    {
+      "operator": "graph.messages.0.2",
+      "max_abs_error": 9.313225746154785e-10
+    },
+    {
+      "operator": "graph.messages.1.0",
+      "max_abs_error": 1.862645149230957e-09
+    },
+    {
+      "operator": "graph.messages.1.2",
+      "max_abs_error": 1.862645149230957e-09
+    },
+    {
+      "operator": "graph.updates.0.input_linear",
+      "max_abs_error": 1.862645149230957e-09
+    },
+    {
+      "operator": "graph.updates.0.hidden_linear",
+      "max_abs_error": 1.862645149230957e-09
+    },
+    {
+      "operator": "graph.updates.1.input_linear",
+      "max_abs_error": 3.725290298461914e-09
+    },
+    {
+      "operator": "graph.updates.1.hidden_linear",
+      "max_abs_error": 3.725290298461914e-09
+    },
+    {
+      "operator": "imagination.input_linear",
+      "max_abs_error": 1.862645149230957e-09
+    },
+    {
+      "operator": "imagination.hidden_linear",
+      "max_abs_error": 1.862645149230957e-09
+    },
+    {
+      "operator": "contact_head",
+      "max_abs_error": 4.656612873077393e-10
+    },
+    {
+      "operator": "event_head.0",
+      "max_abs_error": 3.725290298461914e-09
+    },
+    {
+      "operator": "event_head.2",
+      "max_abs_error": 0.0
+    },
+    {
+      "operator": "reward_head.0",
+      "max_abs_error": 9.313225746154785e-10
+    },
+    {
+      "operator": "reward_head.2",
+      "max_abs_error": 0.0
+    },
+    {
+      "operator": "uncertainty_head",
+      "max_abs_error": 0.0
+    },
+    {
+      "operator": "residual_head.0",
+      "max_abs_error": 1.862645149230957e-09
+    },
+    {
+      "operator": "residual_head.2",
+      "max_abs_error": 9.313225746154785e-10
+    },
+    {
+      "operator": "node_prior.input_linear",
+      "max_abs_error": 3.725290298461914e-09
+    },
+    {
+      "operator": "node_prior.hidden_linear",
+      "max_abs_error": 1.862645149230957e-09
+    },
+    {
+      "operator": "edge_prior.input_linear",
+      "max_abs_error": 3.725290298461914e-09
+    },
+    {
+      "operator": "edge_prior.hidden_linear",
+      "max_abs_error": 1.862645149230957e-09
+    },
+    {
+      "operator": "measurement_visibility_head",
+      "max_abs_error": 4.656612873077393e-10
+    },
+    {
+      "operator": "residual_load_adapter.0",
+      "max_abs_error": 9.313225746154785e-10
+    },
+    {
+      "operator": "residual_load_adapter.2",
+      "max_abs_error": 1.862645149230957e-09
+    }
+  ],
+  "all_int32_products_exact": true,
+  "native_calls": 35,
+  "input_source": "observed posterior hidden state repeated to operator width; numeric fixture",
+  "policy_action_generated": false,
+  "closed_loop_success": false,
+  "arrays_sha256": "81c1c5040ba7e3019763d3a597f04c8adc9d8ae8f66bef88fdb49108b6a68354",
+  "source_sha256": "088ed1c5fbc64dfecd14a1e38ebbbe6ea1d45a34ac410cf6a1326194c7ab5184"
+}

@@ -1,0 +1,37 @@
+{
+  "pid": 584494,
+  "epoch": 1793646433.6508687,
+  "proof": {
+    "pid": 584492,
+    "device": "cpu",
+    "engineering_only": true,
+    "formal_SR": null,
+    "actual_optimizer_updates": 0,
+    "publication_latency_claimed": false,
+    "phase": "CPU_restore_probe_complete",
+    "logical_parameters": 1098888,
+    "teacher_checkpoint": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-release-pruning-v42-development-H10/checkpoint.pt",
+      "sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082"
+    },
+    "torch": "2.7.1+cu128",
+    "python": "3.11.14 (main, Oct 14 2025, 21:26:53) [Clang 20.1.4 ]",
+    "GPU": null,
+    "weights_sha256": "ac55def19595bc8aada4824a05e1c318d217bc2a1b75abb693d705526ce148c5",
+    "epoch": 1793646433.2224703,
+    "CUDA_started": false
+  },
+  "source_binding": {
+    "files": {
+      "deferred_residual_finite_candidate_v57.py": "801f63887047ff33c66ccfb0a4561b797d07bc2e73b9b1b325202f5e11b71c47",
+      "qualify_deferred_residual_v57.py": "e099fc7d30648bf211b8a60440e9a01b47e570d2b69a154fbeb4d29c33d6b718",
+      "qualify_inference_parallel_v64.py": "55ddd6524b14b473b26b0a11235e654f980c9ac575e767bf011e58cb85339813",
+      "inference_qualification_owner_v64.py": "aab2fcb262ba59b9a4b5b31035a4199764dc67ffd2c491aff5dda1a75b5b3a7e",
+      "NOMINAL_PLAN_FIXTURES.json": "4b1bd371fdfcd8401630bdec9a82952a46f0fa10b2cbc1999c0464f4b1e7e2ea"
+    },
+    "mirror_complete": "/opt/qawm-contact/round11/inference-qualification-v64/MIRROR_COMPLETE.json",
+    "source_math_and_1098888_parameters_unchanged": true,
+    "actual_native_deployment_not_modified": true
+  },
+  "waiting_actual_A3_completion": true
+}

@@ -1,0 +1,30 @@
+{
+  "schema": "qawm-continuation-next-actions-v51",
+  "epoch": 1793641011.8510094,
+  "goal_active": true,
+  "completion_unproven": true,
+  "completed_this_turn": [
+    "Native precision-aware full-model deployment blueprint V48, no trial launched",
+    "QAT TorchVersion metadata safe-load bug reproduced and corrected in immutable source V49 before GPU calibration",
+    "Live measured-only PTQ/QAT deployment exporter V50, no recipe relabeling"
+  ],
+  "next_actions": [
+    "Finish exact-source/checkpoint relay from A100 deployment-exports to native staging; preserve hashes and reject incomplete recipes.",
+    "Connect six paired PTQ/ordinary/contact FP16/W8A8 evaluations to exclusive native execution after the registered float/ablation comparison; keep same reset catalogue and metric.",
+    "Qualify a real W8A8 integer GEMM path before claiming integer deployment latency; current switchable W8A8 code is fake-quantized FP32 GEMM and must remain labeled as such.",
+    "Keep following the active development run and the queued prefix-certificate fix; do not modify or erase assigned trials.",
+    "Collect standalone deployment timing, ranking/contact metrics and recipe support after actual QAT training; counters and CPU green checks are not success results."
+  ],
+  "performance_evidence": {
+    "sample_planning_ms": 36876.62059901049,
+    "sample_observe_ms": 73.91668600030243,
+    "scope": "Native simulation integration diagnostic only, not standalone deployment latency",
+    "source": "LIVE_PLANNING_COST_EVIDENCE_V46.json",
+    "physics_is_current_dominant_cost": true
+  },
+  "QAT_active_binding": "QAT_SAFE_METADATA_AMENDMENT_V49.json",
+  "QAT_actual_optimizer_updates_at_last_check": 0,
+  "native_quant_package": "NATIVE_QAT_PACKAGE_V48.json",
+  "native_quant_true_integer_engine": false,
+  "no_goal_requirement_reduced": true
+}

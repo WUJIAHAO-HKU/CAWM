@@ -1,0 +1,944 @@
+#usda 1.0
+(
+    endTimeCode = 1000000
+    kilogramsPerUnit = 0.000001
+    metersPerUnit = 0.001
+    startTimeCode = 0
+    timeCodesPerSecond = 10
+    upAxis = "Z"
+)
+
+def PhysicsScene "physicsScene" (
+    prepend apiSchemas = ["PhysxSceneAPI", "MaterialBindingAPI"]
+)
+{
+    rel material:binding:physics = </physicsScene/defaultMaterial> (
+        bindMaterialAs = "strongerThanDescendants"
+    )
+    vector3f physics:gravityDirection = (0, 0, -1)
+    float physics:gravityMagnitude = 9810
+    float physxScene:bounceThreshold = 1
+    uniform token physxScene:broadphaseType = "GPU"
+    bool physxScene:enableCCD = 0
+    bool physxScene:enableEnhancedDeterminism = 0
+    bool physxScene:enableGPUDynamics = 1
+    bool physxScene:enableSceneQuerySupport = 0
+    bool physxScene:enableStabilization = 0
+    float physxScene:frictionCorrelationDistance = 0.0025
+    float physxScene:frictionOffsetThreshold = 0.0025
+    uint physxScene:gpuCollisionStackSize = 67108864
+    uint physxScene:gpuFoundLostAggregatePairsCapacity = 33554432
+    uint physxScene:gpuFoundLostPairsCapacity = 2097152
+    uint physxScene:gpuHeapCapacity = 67108864
+    uint physxScene:gpuMaxNumPartitions = 1
+    uint physxScene:gpuMaxParticleContacts = 1048576
+    uint physxScene:gpuMaxRigidContactCount = 8388608
+    uint physxScene:gpuMaxRigidPatchCount = 8388608
+    uint physxScene:gpuMaxSoftBodyContacts = 1048576
+    uint64 physxScene:gpuTempBufferCapacity = 16777216
+    uint physxScene:gpuTotalAggregatePairsCapacity = 2097152
+    uniform uint physxScene:maxPositionIterationCount = 192
+    uniform uint physxScene:maxVelocityIterationCount = 0
+    uniform uint physxScene:minPositionIterationCount = 1
+    uniform uint physxScene:minVelocityIterationCount = 0
+    custom bool physxScene:solveArticulationContactLast = 1
+    uniform token physxScene:solverType = "TGS"
+    uint physxScene:timeStepsPerSecond = 1200
+
+    def Material "defaultMaterial" (
+        prepend apiSchemas = ["PhysicsMaterialAPI", "PhysxMaterialAPI"]
+    )
+    {
+        float physics:dynamicFriction = 1
+        float physics:restitution = 0
+        float physics:staticFriction = 1
+        float physxMaterial:compliantContactDamping = 0
+        float physxMaterial:compliantContactStiffness = 0
+        uniform token physxMaterial:frictionCombineMode = "average"
+        uniform token physxMaterial:restitutionCombineMode = "average"
+    }
+}
+
+def "World"
+{
+    def Xform "Table" (
+        prepend references = @/opt/data/private/qawm_assembly/Mini/assets/runtime/table/table.usd@
+    )
+    {
+        quatd xformOp:orient = (0.7071067690849304, 0, 0, 0.7071067690849304)
+        double3 xformOp:translate = (6.875, 0, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+        over "Collisions"
+        {
+            over "Cube"
+            {
+                bool physics:collisionEnabled = 0
+                float physxCollision:contactOffset = 0.002
+                float physxCollision:restOffset = 0
+                double3 xformOp:translate = (0, 1.95125, -6.269722879614621)
+            }
+        }
+    }
+
+    def Cube "TableAnalyticCollision" (
+        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "MaterialBindingAPI"]
+    )
+    {
+        rel material:binding:physics = </World/Table/Collisions/TableSurface>
+        bool physics:collisionEnabled = 1
+        float physxCollision:contactOffset = 0.002
+        float physxCollision:restOffset = 0
+        double size = 2
+        token visibility = "invisible"
+        float3 xformOp:scale = (8, 5.6875005, 6.25)
+        double3 xformOp:translate = (4.923750000000002, -6.678844233221071e-8, -6.269722879614621)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Xform "FixedSupportCube"
+    {
+        quatd xformOp:orient = (1, 0, 0, 0)
+        double3 xformOp:scale = (1, 1, 1)
+        double3 xformOp:translate = (3.9127447605133057, 0, 0.15527711808681488)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+        def "geometry"
+        {
+            def Cube "mesh" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/FixedSupportCube/geometry/material> (
+                    bindMaterialAs = "strongerThanDescendants"
+                )
+                rel material:binding:physics = </World/FixedSupportCube/geometry/material> (
+                    bindMaterialAs = "strongerThanDescendants"
+                )
+                float physxCollision:contactOffset = 0.002
+                float physxCollision:restOffset = 0
+                double size = 0.35
+                quatd xformOp:orient = (1, 0, 0, 0)
+                double3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (0, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Material "material" (
+                prepend apiSchemas = ["PhysicsMaterialAPI", "PhysxMaterialAPI"]
+            )
+            {
+                token outputs:displacement.connect = </World/FixedSupportCube/geometry/material/Shader.outputs:displacement>
+                token outputs:surface.connect = </World/FixedSupportCube/geometry/material/Shader.outputs:surface>
+                float physics:dynamicFriction = 0.9
+                float physics:restitution = 0
+                float physics:staticFriction = 0.9
+                float physxMaterial:compliantContactDamping = 0
+                float physxMaterial:compliantContactStiffness = 0
+                uniform token physxMaterial:frictionCombineMode = "average"
+                uniform token physxMaterial:restitutionCombineMode = "average"
+
+                def Shader "Shader"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    float3 inputs:diffuseColor = (0.18, 0.23, 0.29)
+                    float3 inputs:emissiveColor = (0, 0, 0)
+                    float inputs:metallic = 0.55
+                    float inputs:opacity = 1
+                    float inputs:roughness = 0.38
+                    token outputs:displacement
+                    token outputs:surface
+                }
+            }
+        }
+
+        def Mesh "BrushedSteelSurface" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23]
+            rel material:binding = </World/FixedSupportCube/SteelMaterial>
+            normal3f[] normals = [(-1, 0, 0), (-1, 0, 0), (-1, 0, 0), (-1, 0, 0), (1, 0, 0), (1, 0, 0), (1, 0, 0), (1, 0, 0), (0, -1, 0), (0, -1, 0), (0, -1, 0), (0, -1, 0), (0, 1, 0), (0, 1, 0), (0, 1, 0), (0, 1, 0), (0, 0, -1), (0, 0, -1), (0, 0, -1), (0, 0, -1), (0, 0, 1), (0, 0, 1), (0, 0, 1), (0, 0, 1)] (
+                interpolation = "vertex"
+            )
+            point3f[] points = [(-0.1750875, -0.1750875, 0.1750875), (-0.1750875, 0.1750875, 0.1750875), (-0.1750875, 0.1750875, -0.1750875), (-0.1750875, -0.1750875, -0.1750875), (0.1750875, -0.1750875, -0.1750875), (0.1750875, 0.1750875, -0.1750875), (0.1750875, 0.1750875, 0.1750875), (0.1750875, -0.1750875, 0.1750875), (0.1750875, -0.1750875, -0.1750875), (0.1750875, -0.1750875, 0.1750875), (-0.1750875, -0.1750875, 0.1750875), (-0.1750875, -0.1750875, -0.1750875), (-0.1750875, 0.1750875, -0.1750875), (-0.1750875, 0.1750875, 0.1750875), (0.1750875, 0.1750875, 0.1750875), (0.1750875, 0.1750875, -0.1750875), (-0.1750875, 0.1750875, -0.1750875), (0.1750875, 0.1750875, -0.1750875), (0.1750875, -0.1750875, -0.1750875), (-0.1750875, -0.1750875, -0.1750875), (-0.1750875, -0.1750875, 0.1750875), (0.1750875, -0.1750875, 0.1750875), (0.1750875, 0.1750875, 0.1750875), (-0.1750875, 0.1750875, 0.1750875)]
+            texCoord2f[] primvars:st = [(0, 1), (1, 1), (1, 0), (0, 0), (0, 0), (1, 0), (1, 1), (0, 1), (0, 1), (1, 1), (1, 0), (0, 0), (0, 0), (1, 0), (1, 1), (0, 1), (0, 1), (1, 1), (1, 0), (0, 0), (0, 0), (1, 0), (1, 1), (0, 1)] (
+                interpolation = "vertex"
+            )
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Material "SteelMaterial"
+        {
+            token outputs:surface.connect = </World/FixedSupportCube/SteelMaterial/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                float3 inputs:diffuseColor.connect = </World/FixedSupportCube/SteelMaterial/basecolor.outputs:rgb>
+                float inputs:metallic = 0.9
+                float inputs:roughness = 0.31
+                float inputs:roughness.connect = </World/FixedSupportCube/SteelMaterial/roughness.outputs:r>
+                token outputs:surface
+            }
+
+            def Shader "UV"
+            {
+                uniform token info:id = "UsdPrimvarReader_float2"
+                token inputs:varname = "st"
+                float2 outputs:result
+            }
+
+            def Shader "basecolor"
+            {
+                uniform token info:id = "UsdUVTexture"
+                asset inputs:file = @/root/blockdata/qawm-contact-task2/Mini/new_data/contact_physics_v1/appearance/machined-steel-v4/brushed/brushed_basecolor.png@
+                token inputs:sourceColorSpace = "sRGB"
+                float2 inputs:st.connect = </World/FixedSupportCube/SteelMaterial/UV.outputs:result>
+                float3 outputs:rgb
+            }
+
+            def Shader "roughness"
+            {
+                uniform token info:id = "UsdUVTexture"
+                asset inputs:file = @/root/blockdata/qawm-contact-task2/Mini/new_data/contact_physics_v1/appearance/machined-steel-v4/brushed/brushed_roughness.png@
+                token inputs:sourceColorSpace = "raw"
+                float2 inputs:st.connect = </World/FixedSupportCube/SteelMaterial/UV.outputs:result>
+                float outputs:r
+            }
+        }
+    }
+
+    def Xform "Robot" (
+        prepend references = @/opt/data/private/qawm_assembly/Mini/assets/runtime/franka_mini.usd@
+    )
+    {
+        quatd xformOp:orient = (1, 0, 0, 0)
+        double3 xformOp:translate = (0, 0, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+        over "panda_link0" (
+            prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        )
+        {
+            float physxRigidBody:angularDamping = 0
+            bool physxRigidBody:disableGravity = 1
+            bool physxRigidBody:enableGyroscopicForces = 1
+            float physxRigidBody:linearDamping = 0
+            float physxRigidBody:maxAngularVelocity = 3666
+            float physxRigidBody:maxContactImpulse = 1e32
+            float physxRigidBody:maxDepenetrationVelocity = 1
+            float physxRigidBody:maxLinearVelocity = 1000
+            float physxRigidBody:sleepThreshold = 0
+            int physxRigidBody:solverPositionIterationCount = 192
+            int physxRigidBody:solverVelocityIterationCount = 0
+            float physxRigidBody:stabilizationThreshold = 0
+        }
+
+        over "panda_link1" (
+            prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        )
+        {
+            float physxRigidBody:angularDamping = 0
+            bool physxRigidBody:disableGravity = 1
+            bool physxRigidBody:enableGyroscopicForces = 1
+            float physxRigidBody:linearDamping = 0
+            float physxRigidBody:maxAngularVelocity = 3666
+            float physxRigidBody:maxContactImpulse = 1e32
+            float physxRigidBody:maxDepenetrationVelocity = 1
+            float physxRigidBody:maxLinearVelocity = 1000
+            float physxRigidBody:sleepThreshold = 0
+            int physxRigidBody:solverPositionIterationCount = 192
+            int physxRigidBody:solverVelocityIterationCount = 0
+            float physxRigidBody:stabilizationThreshold = 0
+        }
+
+        over "panda_link2" (
+            prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        )
+        {
+            float physxRigidBody:angularDamping = 0
+            bool physxRigidBody:disableGravity = 1
+            bool physxRigidBody:enableGyroscopicForces = 1
+            float physxRigidBody:linearDamping = 0
+            float physxRigidBody:maxAngularVelocity = 3666
+            float physxRigidBody:maxContactImpulse = 1e32
+            float physxRigidBody:maxDepenetrationVelocity = 1
+            float physxRigidBody:maxLinearVelocity = 1000
+            float physxRigidBody:sleepThreshold = 0
+            int physxRigidBody:solverPositionIterationCount = 192
+            int physxRigidBody:solverVelocityIterationCount = 0
+            float physxRigidBody:stabilizationThreshold = 0
+        }
+
+        over "panda_link3" (
+            prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        )
+        {
+            float physxRigidBody:angularDamping = 0
+            bool physxRigidBody:disableGravity = 1
+            bool physxRigidBody:enableGyroscopicForces = 1
+            float physxRigidBody:linearDamping = 0
+            float physxRigidBody:maxAngularVelocity = 3666
+            float physxRigidBody:maxContactImpulse = 1e32
+            float physxRigidBody:maxDepenetrationVelocity = 1
+            float physxRigidBody:maxLinearVelocity = 1000
+            float physxRigidBody:sleepThreshold = 0
+            int physxRigidBody:solverPositionIterationCount = 192
+            int physxRigidBody:solverVelocityIterationCount = 0
+            float physxRigidBody:stabilizationThreshold = 0
+        }
+
+        over "panda_link4" (
+            prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        )
+        {
+            float physxRigidBody:angularDamping = 0
+            bool physxRigidBody:disableGravity = 1
+            bool physxRigidBody:enableGyroscopicForces = 1
+            float physxRigidBody:linearDamping = 0
+            float physxRigidBody:maxAngularVelocity = 3666
+            float physxRigidBody:maxContactImpulse = 1e32
+            float physxRigidBody:maxDepenetrationVelocity = 1
+            float physxRigidBody:maxLinearVelocity = 1000
+            float physxRigidBody:sleepThreshold = 0
+            int physxRigidBody:solverPositionIterationCount = 192
+            int physxRigidBody:solverVelocityIterationCount = 0
+            float physxRigidBody:stabilizationThreshold = 0
+        }
+
+        over "panda_link5" (
+            prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        )
+        {
+            float physxRigidBody:angularDamping = 0
+            bool physxRigidBody:disableGravity = 1
+            bool physxRigidBody:enableGyroscopicForces = 1
+            float physxRigidBody:linearDamping = 0
+            float physxRigidBody:maxAngularVelocity = 3666
+            float physxRigidBody:maxContactImpulse = 1e32
+            float physxRigidBody:maxDepenetrationVelocity = 1
+            float physxRigidBody:maxLinearVelocity = 1000
+            float physxRigidBody:sleepThreshold = 0
+            int physxRigidBody:solverPositionIterationCount = 192
+            int physxRigidBody:solverVelocityIterationCount = 0
+            float physxRigidBody:stabilizationThreshold = 0
+        }
+
+        over "panda_link6" (
+            prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        )
+        {
+            float physxRigidBody:angularDamping = 0
+            bool physxRigidBody:disableGravity = 1
+            bool physxRigidBody:enableGyroscopicForces = 1
+            float physxRigidBody:linearDamping = 0
+            float physxRigidBody:maxAngularVelocity = 3666
+            float physxRigidBody:maxContactImpulse = 1e32
+            float physxRigidBody:maxDepenetrationVelocity = 1
+            float physxRigidBody:maxLinearVelocity = 1000
+            float physxRigidBody:sleepThreshold = 0
+            int physxRigidBody:solverPositionIterationCount = 192
+            int physxRigidBody:solverVelocityIterationCount = 0
+            float physxRigidBody:stabilizationThreshold = 0
+        }
+
+        over "panda_link7" (
+            prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        )
+        {
+            float physxRigidBody:angularDamping = 0
+            bool physxRigidBody:disableGravity = 1
+            bool physxRigidBody:enableGyroscopicForces = 1
+            float physxRigidBody:linearDamping = 0
+            float physxRigidBody:maxAngularVelocity = 3666
+            float physxRigidBody:maxContactImpulse = 1e32
+            float physxRigidBody:maxDepenetrationVelocity = 1
+            float physxRigidBody:maxLinearVelocity = 1000
+            float physxRigidBody:sleepThreshold = 0
+            int physxRigidBody:solverPositionIterationCount = 192
+            int physxRigidBody:solverVelocityIterationCount = 0
+            float physxRigidBody:stabilizationThreshold = 0
+        }
+
+        over "force_sensor" (
+            prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        )
+        {
+            float physxRigidBody:angularDamping = 0
+            bool physxRigidBody:disableGravity = 1
+            bool physxRigidBody:enableGyroscopicForces = 1
+            float physxRigidBody:linearDamping = 0
+            float physxRigidBody:maxAngularVelocity = 3666
+            float physxRigidBody:maxContactImpulse = 1e32
+            float physxRigidBody:maxDepenetrationVelocity = 1
+            float physxRigidBody:maxLinearVelocity = 1000
+            float physxRigidBody:sleepThreshold = 0
+            int physxRigidBody:solverPositionIterationCount = 192
+            int physxRigidBody:solverVelocityIterationCount = 0
+            float physxRigidBody:stabilizationThreshold = 0
+        }
+
+        over "panda_hand" (
+            prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        )
+        {
+            float physxRigidBody:angularDamping = 0
+            bool physxRigidBody:disableGravity = 1
+            bool physxRigidBody:enableGyroscopicForces = 1
+            float physxRigidBody:linearDamping = 0
+            float physxRigidBody:maxAngularVelocity = 3666
+            float physxRigidBody:maxContactImpulse = 1e32
+            float physxRigidBody:maxDepenetrationVelocity = 1
+            float physxRigidBody:maxLinearVelocity = 1000
+            float physxRigidBody:sleepThreshold = 0
+            int physxRigidBody:solverPositionIterationCount = 192
+            int physxRigidBody:solverVelocityIterationCount = 0
+            float physxRigidBody:stabilizationThreshold = 0
+        }
+
+        over "panda_leftfinger" (
+            prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        )
+        {
+            float physxRigidBody:angularDamping = 0
+            float physxRigidBody:cfmScale = 0.025
+            bool physxRigidBody:disableGravity = 1
+            bool physxRigidBody:enableGyroscopicForces = 1
+            float physxRigidBody:linearDamping = 0
+            float physxRigidBody:maxAngularVelocity = 3666
+            float physxRigidBody:maxContactImpulse = 1e32
+            float physxRigidBody:maxDepenetrationVelocity = 1
+            float physxRigidBody:maxLinearVelocity = 1000
+            float physxRigidBody:sleepThreshold = 0
+            int physxRigidBody:solverPositionIterationCount = 192
+            int physxRigidBody:solverVelocityIterationCount = 0
+            float physxRigidBody:stabilizationThreshold = 0
+
+            over "MiniNeedle" (
+                prepend apiSchemas = ["PhysxCollisionAPI"]
+            )
+            {
+                float physxCollision:contactOffset = 0.002
+                float physxCollision:restOffset = 0
+            }
+
+            over "MiniNeedleTip" (
+                prepend apiSchemas = ["PhysxCollisionAPI"]
+            )
+            {
+                float physxCollision:contactOffset = 0.002
+                float physxCollision:restOffset = 0
+                uniform int physxSDFMeshCollision:sdfResolution = 1024
+            }
+        }
+
+        over "panda_rightfinger" (
+            prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        )
+        {
+            float physxRigidBody:angularDamping = 0
+            float physxRigidBody:cfmScale = 0.025
+            bool physxRigidBody:disableGravity = 1
+            bool physxRigidBody:enableGyroscopicForces = 1
+            float physxRigidBody:linearDamping = 0
+            float physxRigidBody:maxAngularVelocity = 3666
+            float physxRigidBody:maxContactImpulse = 1e32
+            float physxRigidBody:maxDepenetrationVelocity = 1
+            float physxRigidBody:maxLinearVelocity = 1000
+            float physxRigidBody:sleepThreshold = 0
+            int physxRigidBody:solverPositionIterationCount = 192
+            int physxRigidBody:solverVelocityIterationCount = 0
+            float physxRigidBody:stabilizationThreshold = 0
+
+            over "MiniNeedle" (
+                prepend apiSchemas = ["PhysxCollisionAPI"]
+            )
+            {
+                float physxCollision:contactOffset = 0.002
+                float physxCollision:restOffset = 0
+            }
+
+            over "MiniNeedleTip" (
+                prepend apiSchemas = ["PhysxCollisionAPI"]
+            )
+            {
+                float physxCollision:contactOffset = 0.002
+                float physxCollision:restOffset = 0
+                uniform int physxSDFMeshCollision:sdfResolution = 1024
+            }
+        }
+
+        over "panda_fingertip_centered" (
+            prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        )
+        {
+            float physxRigidBody:angularDamping = 0
+            bool physxRigidBody:disableGravity = 1
+            bool physxRigidBody:enableGyroscopicForces = 1
+            float physxRigidBody:linearDamping = 0
+            float physxRigidBody:maxAngularVelocity = 3666
+            float physxRigidBody:maxContactImpulse = 1e32
+            float physxRigidBody:maxDepenetrationVelocity = 1
+            float physxRigidBody:maxLinearVelocity = 1000
+            float physxRigidBody:sleepThreshold = 0
+            int physxRigidBody:solverPositionIterationCount = 192
+            int physxRigidBody:solverVelocityIterationCount = 0
+            float physxRigidBody:stabilizationThreshold = 0
+        }
+
+        over "root_joint"
+        {
+            bool physxArticulation:enabledSelfCollisions = 0
+            int physxArticulation:solverPositionIterationCount = 192
+            int physxArticulation:solverVelocityIterationCount = 0
+        }
+    }
+
+    def Xform "Cube" (
+        prepend apiSchemas = ["PhysicsMassAPI", "PhysicsRigidBodyAPI", "PhysxRigidBodyAPI", "PhysxContactReportAPI"]
+    )
+    {
+        float physics:mass = 0.000975
+        float physxContactReport:threshold = 1
+        float physxRigidBody:angularDamping = 0
+        bool physxRigidBody:disableGravity = 0
+        float physxRigidBody:linearDamping = 0
+        float physxRigidBody:maxDepenetrationVelocity = 1
+        float physxRigidBody:sleepThreshold = 0
+        int physxRigidBody:solverPositionIterationCount = 32
+        int physxRigidBody:solverVelocityIterationCount = 0
+        float physxRigidBody:stabilizationThreshold = 0
+        quatd xformOp:orient = (1, 0, 0, 0)
+        double3 xformOp:scale = (1, 1, 1)
+        double3 xformOp:translate = (3.83774471282959, 0, 0.35537710785865784)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+        def "geometry"
+        {
+            def Cube "mesh" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/Cube/geometry/material> (
+                    bindMaterialAs = "strongerThanDescendants"
+                )
+                rel material:binding:physics = </World/Cube/geometry/material> (
+                    bindMaterialAs = "strongerThanDescendants"
+                )
+                float physxCollision:contactOffset = 0.002
+                float physxCollision:restOffset = 0
+                double size = 0.049999999999999996
+                quatd xformOp:orient = (1, 0, 0, 0)
+                double3 xformOp:scale = (1, 1, 1)
+                double3 xformOp:translate = (0, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Material "material" (
+                prepend apiSchemas = ["PhysicsMaterialAPI", "PhysxMaterialAPI"]
+            )
+            {
+                token outputs:displacement.connect = </World/Cube/geometry/material/Shader.outputs:displacement>
+                token outputs:surface.connect = </World/Cube/geometry/material/Shader.outputs:surface>
+                float physics:dynamicFriction = 0.9
+                float physics:restitution = 0
+                float physics:staticFriction = 0.9
+                float physxMaterial:compliantContactDamping = 0
+                float physxMaterial:compliantContactStiffness = 0
+                uniform token physxMaterial:frictionCombineMode = "average"
+                uniform token physxMaterial:restitutionCombineMode = "average"
+
+                def Shader "Shader"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    float3 inputs:diffuseColor = (0.55, 0.57, 0.6)
+                    float3 inputs:emissiveColor = (0, 0, 0)
+                    float inputs:metallic = 0.95
+                    float inputs:opacity = 1
+                    float inputs:roughness = 0.26
+                    token outputs:displacement
+                    token outputs:surface
+                }
+            }
+        }
+
+        def Mesh "BrushedSteelSurface" (
+            prepend apiSchemas = ["MaterialBindingAPI"]
+        )
+        {
+            int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+            int[] faceVertexIndices = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23]
+            rel material:binding = </World/Cube/SteelMaterial>
+            normal3f[] normals = [(-1, 0, 0), (-1, 0, 0), (-1, 0, 0), (-1, 0, 0), (1, 0, 0), (1, 0, 0), (1, 0, 0), (1, 0, 0), (0, -1, 0), (0, -1, 0), (0, -1, 0), (0, -1, 0), (0, 1, 0), (0, 1, 0), (0, 1, 0), (0, 1, 0), (0, 0, -1), (0, 0, -1), (0, 0, -1), (0, 0, -1), (0, 0, 1), (0, 0, 1), (0, 0, 1), (0, 0, 1)] (
+                interpolation = "vertex"
+            )
+            point3f[] points = [(-0.0250125, -0.0250125, 0.0250125), (-0.0250125, 0.0250125, 0.0250125), (-0.0250125, 0.0250125, -0.0250125), (-0.0250125, -0.0250125, -0.0250125), (0.0250125, -0.0250125, -0.0250125), (0.0250125, 0.0250125, -0.0250125), (0.0250125, 0.0250125, 0.0250125), (0.0250125, -0.0250125, 0.0250125), (0.0250125, -0.0250125, -0.0250125), (0.0250125, -0.0250125, 0.0250125), (-0.0250125, -0.0250125, 0.0250125), (-0.0250125, -0.0250125, -0.0250125), (-0.0250125, 0.0250125, -0.0250125), (-0.0250125, 0.0250125, 0.0250125), (0.0250125, 0.0250125, 0.0250125), (0.0250125, 0.0250125, -0.0250125), (-0.0250125, 0.0250125, -0.0250125), (0.0250125, 0.0250125, -0.0250125), (0.0250125, -0.0250125, -0.0250125), (-0.0250125, -0.0250125, -0.0250125), (-0.0250125, -0.0250125, 0.0250125), (0.0250125, -0.0250125, 0.0250125), (0.0250125, 0.0250125, 0.0250125), (-0.0250125, 0.0250125, 0.0250125)]
+            texCoord2f[] primvars:st = [(0, 1), (1, 1), (1, 0), (0, 0), (0, 0), (1, 0), (1, 1), (0, 1), (0, 1), (1, 1), (1, 0), (0, 0), (0, 0), (1, 0), (1, 1), (0, 1), (0, 1), (1, 1), (1, 0), (0, 0), (0, 0), (1, 0), (1, 1), (0, 1)] (
+                interpolation = "vertex"
+            )
+            uniform token subdivisionScheme = "none"
+        }
+
+        def Material "SteelMaterial"
+        {
+            token outputs:surface.connect = </World/Cube/SteelMaterial/Surface.outputs:surface>
+
+            def Shader "Surface"
+            {
+                uniform token info:id = "UsdPreviewSurface"
+                float3 inputs:diffuseColor.connect = </World/Cube/SteelMaterial/basecolor.outputs:rgb>
+                float inputs:metallic = 0.9
+                float inputs:roughness = 0.24
+                float inputs:roughness.connect = </World/Cube/SteelMaterial/roughness.outputs:r>
+                token outputs:surface
+            }
+
+            def Shader "UV"
+            {
+                uniform token info:id = "UsdPrimvarReader_float2"
+                token inputs:varname = "st"
+                float2 outputs:result
+            }
+
+            def Shader "basecolor"
+            {
+                uniform token info:id = "UsdUVTexture"
+                asset inputs:file = @/root/blockdata/qawm-contact-task2/Mini/new_data/contact_physics_v1/appearance/machined-steel-v4/gold-pvd/gold_pvd_basecolor.png@
+                token inputs:sourceColorSpace = "sRGB"
+                float2 inputs:st.connect = </World/Cube/SteelMaterial/UV.outputs:result>
+                float3 outputs:rgb
+            }
+
+            def Shader "roughness"
+            {
+                uniform token info:id = "UsdUVTexture"
+                asset inputs:file = @/root/blockdata/qawm-contact-task2/Mini/new_data/contact_physics_v1/appearance/machined-steel-v4/gold-pvd/gold_pvd_roughness.png@
+                token inputs:sourceColorSpace = "raw"
+                float2 inputs:st.connect = </World/Cube/SteelMaterial/UV.outputs:result>
+                float outputs:r
+            }
+        }
+    }
+
+    def DomeLight "DomeLight"
+    {
+        color3f inputs:color = (0.9, 0.93, 1)
+        float inputs:colorTemperature = 6500
+        bool inputs:enableColorTemperature = 0
+        float inputs:exposure = 0
+        float inputs:intensity = 1200
+        bool inputs:normalize = 0
+        asset inputs:texture:file = @/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/appearance/machined-steel-v3/studio-reflections-v1.png@
+        token inputs:texture:format = "latlong"
+        bool visibleInPrimaryRay = 1
+        quatd xformOp:orient = (1, 0, 0, 0)
+        double3 xformOp:scale = (1, 1, 1)
+        double3 xformOp:translate = (0, 0, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+    }
+
+    def DistantLight "KeyLight"
+    {
+        float inputs:angle = 0.4
+        color3f inputs:color = (1, 0.95, 0.88)
+        float inputs:colorTemperature = 6500
+        bool inputs:enableColorTemperature = 0
+        float inputs:exposure = 0
+        float inputs:intensity = 1200
+        bool inputs:normalize = 0
+        quatd xformOp:orient = (0.9238795638084412, 0.3826834261417389, 0, 0)
+        double3 xformOp:scale = (1, 1, 1)
+        double3 xformOp:translate = (0, 0, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+    }
+
+    def DistantLight "SteelFillFront"
+    {
+        float inputs:angle = 18
+        color3f inputs:color = (1, 0.96, 0.9)
+        float inputs:colorTemperature = 6500
+        bool inputs:enableColorTemperature = 0
+        float inputs:exposure = 0
+        float inputs:intensity = 850
+        bool inputs:normalize = 0
+        quatd xformOp:orient = (0.8155827522277832, 0.5786404609680176, 0, 0)
+        double3 xformOp:scale = (1, 1, 1)
+        double3 xformOp:translate = (0, 0, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+    }
+
+    def DistantLight "SteelFillRight"
+    {
+        float inputs:angle = 18
+        color3f inputs:color = (0.88, 0.94, 1)
+        float inputs:colorTemperature = 6500
+        bool inputs:enableColorTemperature = 0
+        float inputs:exposure = 0
+        float inputs:intensity = 850
+        bool inputs:normalize = 0
+        quatd xformOp:orient = (0.8280672430992126, 0, 0.5606288313865662, 0)
+        double3 xformOp:scale = (1, 1, 1)
+        double3 xformOp:translate = (0, 0, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+    }
+
+    def RectLight "SteelSoftboxFront"
+    {
+        color3f inputs:color = (0.97, 0.98, 1)
+        float inputs:height = 0.55
+        float inputs:intensity = 1800
+        float inputs:width = 1.4
+        quatf xformOp:orient = (0.85655266, 0.51153266, 0.06820436, 0)
+        double3 xformOp:translate = (4.037744649393527, -1.5, 1.1553771203853789)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+    }
+
+    def RectLight "SteelSoftboxSide"
+    {
+        color3f inputs:color = (0.97, 0.98, 1)
+        float inputs:height = 1.2
+        float inputs:intensity = 1400
+        float inputs:width = 0.5
+        quatf xformOp:orient = (0.8377361, -0.160593, 0.52192724, 0)
+        double3 xformOp:translate = (5.137744649393527, 0.4, 0.9553771203853788)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+    }
+
+    def RectLight "SteelSoftboxRim"
+    {
+        color3f inputs:color = (0.97, 0.98, 1)
+        float inputs:height = 0.35
+        float inputs:intensity = 1600
+        float inputs:width = 0.9
+        quatf xformOp:orient = (0.9258852, -0.14031325, -0.35078314, -0)
+        double3 xformOp:translate = (2.837744649393527, 0.4, 1.4553771203853791)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+    }
+
+    def Camera "ReviewCamera_fixed_detail"
+    {
+        custom token cameraProjectionType = "pinhole"
+        float2 clippingRange = (0.01, 500)
+        float focalLength = 24
+        float focusDistance = 400
+        float fStop = 0
+        float horizontalAperture = 7.5
+        float horizontalApertureOffset = 0
+        bool omni:kit:cameraLock = 1
+        float verticalAperture = 7.5
+        float verticalApertureOffset = 0
+        quatd xformOp:orient = (0.8250101804733276, 0.48215341567993164, 0.14872997999191284, 0.25449106097221375)
+        double3 xformOp:scale = (1, 1, 1)
+        double3 xformOp:translate = (5.412744522094727, -2.200000047683716, 1.7427771091461182)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+    }
+
+    def Camera "ReviewCamera_wrist"
+    {
+        custom token cameraProjectionType = "pinhole"
+        float2 clippingRange = (0.01, 500)
+        float focalLength = 24
+        float focusDistance = 400
+        float fStop = 0
+        float horizontalAperture = 4.8
+        float horizontalApertureOffset = 0
+        bool omni:kit:cameraLock = 1
+        float verticalAperture = 4.8
+        float verticalApertureOffset = 0
+        quatd xformOp:orient = (0.9927983283996582, 6.677138397748195e-9, 0.1197974681854248, -1.384430561301997e-7)
+        double3 xformOp:scale = (1, 1, 1)
+        double3 xformOp:translate = (4.217352390289307, -0.000863594701513648, 1.9125851392745972)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+    }
+
+    def Xform "TargetMarker_0_m1"
+    {
+        quatd xformOp:orient = (1, 0, 0, 0)
+        double3 xformOp:scale = (1, 1, 1)
+        double3 xformOp:translate = (3.9877445697784424, -0.032999999821186066, 0.3304271101951599)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+        def "geometry"
+        {
+            def Cube "mesh" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/TargetMarker_0_m1/geometry/material> (
+                    bindMaterialAs = "strongerThanDescendants"
+                )
+                double size = 0.00015
+                quatd xformOp:orient = (1, 0, 0, 0)
+                double3 xformOp:scale = (453.3333435058594, 13.333333015441895, 1)
+                double3 xformOp:translate = (0, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Material "material"
+            {
+                token outputs:displacement.connect = </World/TargetMarker_0_m1/geometry/material/Shader.outputs:displacement>
+                token outputs:surface.connect = </World/TargetMarker_0_m1/geometry/material/Shader.outputs:surface>
+
+                def Shader "Shader"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    float3 inputs:diffuseColor = (0, 0.8, 0.75)
+                    float3 inputs:emissiveColor = (0, 0, 0)
+                    float inputs:metallic = 0
+                    float inputs:opacity = 1
+                    float inputs:roughness = 0.7
+                    token outputs:displacement
+                    token outputs:surface
+                }
+            }
+        }
+    }
+
+    def Xform "TargetMarker_0_1"
+    {
+        quatd xformOp:orient = (1, 0, 0, 0)
+        double3 xformOp:scale = (1, 1, 1)
+        double3 xformOp:translate = (3.9877445697784424, 0.032999999821186066, 0.3304271101951599)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+        def "geometry"
+        {
+            def Cube "mesh" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/TargetMarker_0_1/geometry/material> (
+                    bindMaterialAs = "strongerThanDescendants"
+                )
+                double size = 0.00015
+                quatd xformOp:orient = (1, 0, 0, 0)
+                double3 xformOp:scale = (453.3333435058594, 13.333333015441895, 1)
+                double3 xformOp:translate = (0, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Material "material"
+            {
+                token outputs:displacement.connect = </World/TargetMarker_0_1/geometry/material/Shader.outputs:displacement>
+                token outputs:surface.connect = </World/TargetMarker_0_1/geometry/material/Shader.outputs:surface>
+
+                def Shader "Shader"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    float3 inputs:diffuseColor = (0, 0.8, 0.75)
+                    float3 inputs:emissiveColor = (0, 0, 0)
+                    float inputs:metallic = 0
+                    float inputs:opacity = 1
+                    float inputs:roughness = 0.7
+                    token outputs:displacement
+                    token outputs:surface
+                }
+            }
+        }
+    }
+
+    def Xform "TargetMarker_1_m1"
+    {
+        quatd xformOp:orient = (1, 0, 0, 0)
+        double3 xformOp:scale = (1, 1, 1)
+        double3 xformOp:translate = (3.954744577407837, 0, 0.3304271101951599)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+        def "geometry"
+        {
+            def Cube "mesh" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/TargetMarker_1_m1/geometry/material> (
+                    bindMaterialAs = "strongerThanDescendants"
+                )
+                double size = 0.00015
+                quatd xformOp:orient = (1, 0, 0, 0)
+                double3 xformOp:scale = (13.333333015441895, 453.3333435058594, 1)
+                double3 xformOp:translate = (0, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Material "material"
+            {
+                token outputs:displacement.connect = </World/TargetMarker_1_m1/geometry/material/Shader.outputs:displacement>
+                token outputs:surface.connect = </World/TargetMarker_1_m1/geometry/material/Shader.outputs:surface>
+
+                def Shader "Shader"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    float3 inputs:diffuseColor = (0, 0.8, 0.75)
+                    float3 inputs:emissiveColor = (0, 0, 0)
+                    float inputs:metallic = 0
+                    float inputs:opacity = 1
+                    float inputs:roughness = 0.7
+                    token outputs:displacement
+                    token outputs:surface
+                }
+            }
+        }
+    }
+
+    def Xform "TargetMarker_1_1"
+    {
+        quatd xformOp:orient = (1, 0, 0, 0)
+        double3 xformOp:scale = (1, 1, 1)
+        double3 xformOp:translate = (4.020744800567627, 0, 0.3304271101951599)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+        def "geometry"
+        {
+            def Cube "mesh" (
+                prepend apiSchemas = ["MaterialBindingAPI"]
+            )
+            {
+                rel material:binding = </World/TargetMarker_1_1/geometry/material> (
+                    bindMaterialAs = "strongerThanDescendants"
+                )
+                double size = 0.00015
+                quatd xformOp:orient = (1, 0, 0, 0)
+                double3 xformOp:scale = (13.333333015441895, 453.3333435058594, 1)
+                double3 xformOp:translate = (0, 0, 0)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+            }
+
+            def Material "material"
+            {
+                token outputs:displacement.connect = </World/TargetMarker_1_1/geometry/material/Shader.outputs:displacement>
+                token outputs:surface.connect = </World/TargetMarker_1_1/geometry/material/Shader.outputs:surface>
+
+                def Shader "Shader"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    float3 inputs:diffuseColor = (0, 0.8, 0.75)
+                    float3 inputs:emissiveColor = (0, 0, 0)
+                    float inputs:metallic = 0
+                    float inputs:opacity = 1
+                    float inputs:roughness = 0.7
+                    token outputs:displacement
+                    token outputs:surface
+                }
+            }
+        }
+    }
+
+    def Sphere "VdwContactPadLeft"
+    {
+        color3f[] primvars:displayColor = [(0.78, 0.69, 0.34)]
+        double radius = 0.0039
+        double3 xformOp:translate
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+
+    def Sphere "VdwContactPadRight"
+    {
+        color3f[] primvars:displayColor = [(0.78, 0.69, 0.34)]
+        double radius = 0.0039
+        double3 xformOp:translate
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+}
+

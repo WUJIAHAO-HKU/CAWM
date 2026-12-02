@@ -1,0 +1,33 @@
+{
+  "data_origin": "synthetic",
+  "phase": "bounded_incomplete",
+  "complete": false,
+  "actual_qat_optimizer_updates": {
+    "ordinary": 2,
+    "contact": 2
+  },
+  "profile_updates": {
+    "ordinary": {
+      "FP16": 2,
+      "W8A8": 2
+    },
+    "contact": {
+      "FP16": 2,
+      "W8A8": 2
+    }
+  },
+  "rank_support": {
+    "ordinary": {
+      "optimizer_updates_with_rank_pairs": 0,
+      "trained_pairs_seen": 0,
+      "optimizer_updates_with_nonzero_rank_gradient": 0
+    },
+    "contact": {
+      "optimizer_updates_with_rank_pairs": 0,
+      "trained_pairs_seen": 0,
+      "optimizer_updates_with_nonzero_rank_gradient": 0
+    }
+  },
+  "pending_component_cursor": 1,
+  "checkpoint_sha256": "15d8cc413b9baea8b986ffed0749c69c43779ab1409e22a381d455b5325bdcf9"
+}

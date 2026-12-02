@@ -1,0 +1,48 @@
+[
+  {
+    "episode_id": 2026111902,
+    "cohort": "contact-wide-aperture-train-v1",
+    "original_shard": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/contact-wide-aperture-train-v1/attempts/2026111902/dataset/episode-2026111902.pt",
+    "original_shard_sha256": "52c1dee55006f69c2d864e674e077f1ad442eab986fc15f99868dd24662f06e8",
+    "split": "train",
+    "original_frames": 33,
+    "actual_actions": 32,
+    "control_hz": 10,
+    "simulation_elapsed_s": 3.2,
+    "cameras": [
+      "fixed_detail_global",
+      "wrist"
+    ],
+    "collection_policy": "seeded_correlated_random_with_static_public_command_projection",
+    "actual_collection_status": "complete",
+    "complete_successful_pick_place_claimed": false,
+    "exported_file": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/collection-video-export-20261102/actual-collection-2026111902.npz",
+    "exported_sha256": "f79aecfc84818c83e371fd508ad4bee66db4dc86c1efabf348cf50f647c07bb1",
+    "original_RGB_bytes_preserved": true,
+    "simulator_placement_or_new_rendering_used": false,
+    "new_GPU_jobs_started": 0
+  },
+  {
+    "episode_id": 2026112004,
+    "cohort": "contact-motion-excitation-train-v1",
+    "original_shard": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/contact-motion-excitation-train-v1/attempts/2026112004/dataset/episode-2026112004.pt",
+    "original_shard_sha256": "8d0aa590694adf51a1d512b2d6bdc462765e1e65505d1684c8821e3aa94ec88d",
+    "split": "train",
+    "original_frames": 33,
+    "actual_actions": 32,
+    "control_hz": 10,
+    "simulation_elapsed_s": 3.2,
+    "cameras": [
+      "fixed_detail_global",
+      "wrist"
+    ],
+    "collection_policy": "seeded_correlated_random_with_static_public_command_projection",
+    "actual_collection_status": "complete",
+    "complete_successful_pick_place_claimed": false,
+    "exported_file": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/collection-video-export-20261102/actual-collection-2026112004.npz",
+    "exported_sha256": "7a670e8654fc9fddd675bcbf16233df4435cc1d32c96fb5ead612251d4040e2e",
+    "original_RGB_bytes_preserved": true,
+    "simulator_placement_or_new_rendering_used": false,
+    "new_GPU_jobs_started": 0
+  }
+]

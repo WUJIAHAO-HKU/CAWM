@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "covered": [
+    "v225 belief.jsonl fields and types",
+    "v225 m0 forecast JSON fields and types",
+    "H/K shapes",
+    "xyzw to wxyz conversion"
+  ],
+  "not_covered": [
+    "actual robot observation transport",
+    "actual QAWM optimizer/checkpoint",
+    "CUDA kernel exports",
+    "full simulator state restoration",
+    "training native log writer"
+  ],
+  "origin": "synthetic",
+  "real_reference": "sources/v225/belief.jsonl and m0-210.json",
+  "interpretation": "payload format compatibility for the named visualization interfaces, not experimental equivalence"
+}

@@ -1,0 +1,46 @@
+{
+  "phase": "measured_RGB_observer_completed_teacher_watcher_active",
+  "pid": 32524,
+  "previous_owned_watcher_pid": 31440,
+  "previous_command": {
+    "stopped": true,
+    "pid": 31440,
+    "command": "C:\\Anaconda\\python.exe -u C:\\Users\\\u5434\u5bb6\u8c6a\\Documents\\ChatGPT\\\u6b63\u5728\u8fdb\u884c\u7684\u79d1\u7814\u9879\u76ee\\outputs\\qawm-contact-paper-cvpr2026\\round11\\transfer_completed_native_v9.py"
+  },
+  "epoch": 1793564185.8786142,
+  "watcher_source_sha256": "b3fa9ce3a0800aec2f76df60503b7ac4442439f1e57eb7c78ccbe66b1d98d42b",
+  "binder_source_sha256": "7ab7d4db3858633b59d70abf21e822e0f52a916c9fab274812b1afb491cee4e7",
+  "actual_observer_implementation_evidence": {
+    "schema": "qawm-measured-temporal-RGB-observer-implementation-v2",
+    "source_sha256": "76b81914115849cb4f6907842daf54630563a75d5f4644a7cfd4d9e2dfd2392d",
+    "measurement_tests": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/temporal-RGB-geometry-candidate-v2/MEASUREMENT_TESTS.json",
+      "sha256": "8414ccefb1b95fef9ce144ee4b430e1bb2e637050fcf5e61e0fafc5bf6e97acc"
+    },
+    "retained_development_replay": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/temporal-RGB-geometry-candidate-v2/RESULT.json",
+      "sha256": "7072ae2908395f8b307a972a3b2324f7eb9bf47b25a339be91e25e2ac911bbc5"
+    },
+    "native_prefix_integration": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/temporal-RGB-geometry-candidate-v2/NATIVE_PREFIX2_INTEGRATION.json",
+      "sha256": "4dac9ff84c7ca6d2d5fe928fd98d2859b589725adb7a09b2f51fa31327f52580"
+    },
+    "no_NN_module_removed": true,
+    "all_original_stereo_and_visibility_checks_retained": true,
+    "current_dual_RGB_only": true,
+    "simulator_truth_inputs_or_labels_added": false,
+    "completed_teacher_budget_required": {
+      "grounding": 5000,
+      "H1": 100,
+      "H5": 100,
+      "H10": 100
+    },
+    "completed_teacher_actual_first_input_comparison_still_required": true,
+    "integration_resolution_for_completed_teacher_s": 0.0005,
+    "comparison_requirement": "Use the same observation estimator for all compared variants before independent test",
+    "scope": "Completed teacher DEVELOPMENT observation implementation; no formal SR qualification"
+  },
+  "formal_training_or_QAT_changed": false,
+  "intermediate_teacher_promoted": false,
+  "formal_SR": null
+}

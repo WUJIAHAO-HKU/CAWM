@@ -1,0 +1,33 @@
+{
+  "host": "EBCloud RTX 4090 D",
+  "remote_directory": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/learned-budget-v215",
+  "owner_pid": 63300,
+  "trial_pid": 63301,
+  "events": [
+    {
+      "stage": "trial_start",
+      "group": "2026112101:0",
+      "configuration": {
+        "id": "FP16-H3-K8",
+        "profile": "FP16",
+        "horizon": 3,
+        "candidates": 8,
+        "iterations": 1
+      }
+    },
+    {
+      "stage": "executed",
+      "control": 1,
+      "seconds": 291.93172335997224,
+      "return_delta": -0.0006095625410290628
+    },
+    {
+      "stage": "executed",
+      "control": 2,
+      "seconds": 144.25434089824557,
+      "return_delta": 0.0
+    }
+  ],
+  "complete_utility_network_trained": false,
+  "formal_success_rate": null
+}

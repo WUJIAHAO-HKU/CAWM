@@ -1,0 +1,23 @@
+{
+  "pid": 47917,
+  "root": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v2-reprojection10px",
+  "interruption": {
+    "schema": "qawm-evaluation-infrastructure-interruption-v1",
+    "seed": 2026112101,
+    "actual_controls": 22,
+    "reason": "Owner noncritical telemetry rename raised ENOENT and terminated native worker",
+    "archive": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v2-reprojection10px/jobs/M0-H1-U10/technical-interruptions/seed2026112101-owner-IO-46779",
+    "learned_policy_success_not_measured": true,
+    "not_added_as_model_SR_failure": true,
+    "retry_same_development_seed_under_same_checkpoint_physics_budget_and10px_profile": true,
+    "epoch": 1793600466.3746524
+  },
+  "IO_regression": {
+    "transient_ENOENT_retried": true,
+    "post_commit_exact_bytes_verified": true,
+    "noncritical_failure_did_not_raise": true,
+    "epoch": 1793600466.370465
+  },
+  "training_and_model_unchanged": true,
+  "epoch": 1793600466.378169
+}

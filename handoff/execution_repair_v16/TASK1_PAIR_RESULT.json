@@ -1,0 +1,51 @@
+{
+  "passed": true,
+  "result": {
+    "manifest": "SYNTHETIC_NATIVE_TASK1_RELEASE_V16",
+    "endpoint": {
+      "success": true,
+      "checks": {
+        "one_second": true,
+        "center_within_clearance": true,
+        "support": true,
+        "drift": true,
+        "slow": true,
+        "rotation_stable": true,
+        "withdrawn": true,
+        "adhesion_released": true
+      },
+      "mean_center_error_um": 0.20756228547708871
+    },
+    "rows": 240000,
+    "max_step_um": 0.1938318866356665,
+    "force_nonzero_samples": 50323,
+    "task1_original_replay_verified": false,
+    "fresh_process_replay": {
+      "max_column_difference": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "same_shape": true,
+      "position_agreement_0_1um": true,
+      "force_agreement_1e_14N": true
+    }
+  }
+}

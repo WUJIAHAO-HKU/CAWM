@@ -1,0 +1,144 @@
+{
+  "schema": "qawm-task2-current-scene-user-adopted-20261101",
+  "authority": "User: run the current development scene and adjust the paper;2026-11-01",
+  "cube_edge_um": 49.99999999999999,
+  "support_cube_edge_um": 350.0,
+  "source_to_target_nominal_offset_um": [
+    150.0,
+    0.0,
+    0.0
+  ],
+  "topology": "Source and target regions lie on the same raised support; no transfer to a separate receiving platform",
+  "material_density_kg_m3": 7800.0,
+  "simulator_physics_hz": 4000,
+  "control_hz": 10,
+  "scene_config": {
+    "project_root": "/opt/data/private/qawm_assembly",
+    "physics_hz": 4000,
+    "control_hz": 10,
+    "physics_length_unit_m": 0.001,
+    "physics_mass_unit_kg": 1e-06,
+    "robot_scale": 0.0125,
+    "table_scale": 0.0125,
+    "object_shape": "cube",
+    "support_cube_size_m": 0.00035,
+    "ball_radius_m": 2.4999999999999998e-05,
+    "ball_density_kg_m3": 7800.0,
+    "ball_friction": 0.6,
+    "ball_restitution": 0.0,
+    "ball_metallic": 0.95,
+    "ball_roughness": 0.26,
+    "grip_force_limit_n": 3e-08,
+    "finger_joint_stiffness_n_m": 7.5,
+    "finger_joint_damping_n_s_m": 0.173,
+    "arm_servo_mode": "ideal-reference",
+    "finger_inertial_model": "legacy",
+    "physics_rate_contact_audit": true,
+    "closed_aperture_m": 5.2508729e-05,
+    "adhesion_mode": "synthetic-finite-range",
+    "adhesion_range_m": 5e-07,
+    "adhesion_overlap_tolerance_m": 1e-07,
+    "table_adhesion_peak_n": 2e-09,
+    "finger_adhesion_peak_n": 4e-09,
+    "arm_joint_stiffness_nm_rad": 10.0,
+    "arm_joint_damping_nm_s_rad": 0.002,
+    "max_translation_speed_m_s": 0.0002,
+    "max_yaw_speed_rad_s": 0.1,
+    "max_aperture_speed_m_s": 0.0002,
+    "image_size": 512,
+    "solver_velocity_iterations": 1,
+    "max_depenetration_velocity_m_s": 0.001,
+    "contact_offset_m": 2e-06,
+    "table_collision_mode": "analytic-box",
+    "initial_ball_gap_m": 1e-07,
+    "needle_sdf_resolution": 1024,
+    "finger_cfm_scale": 0.0,
+    "source_position_m": null,
+    "target_offset_m": [
+      0.00015,
+      0.0,
+      0.0
+    ]
+  },
+  "scene_config_source": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-native-v18/native-scene/scene-config.json",
+    "sha256": "fed41be8a9ed78823120d2d1ae7f233071b2743477b6e77cb50b7ab67f73328e"
+  },
+  "endpoint_protocol": {
+    "control_hz": 10,
+    "decisions": 300,
+    "stable_steps": 10,
+    "xy_tolerance_m": 5e-06,
+    "max_window_drift_m": 2e-06,
+    "support_gap_tolerance_m": 5e-07,
+    "penetration_tolerance_m": 1e-07,
+    "speed_tolerance_m_s": 2e-06,
+    "angular_speed_tolerance_rad_s": 0.05,
+    "tool_clearance_m": 2e-05,
+    "lift_threshold_m": 2e-05,
+    "require_lift": true,
+    "metric_version": "cube-lift-place-v2"
+  },
+  "reset_contract": {
+    "schema": "qawm-independent-task2-reset-contract-v3",
+    "created_at": "2026-10-30T17:01:55.625316+08:00",
+    "parent_campaign_manifest_sha256": "93ac144b18743d39daf995e50f32b34e490da754c766b6ca5d7ae4bffe050f8f",
+    "camera_condition_sha256": "811451fbedd45e7bd0e49bbeeca362aa9744ab5f6a5ff65c375c5881e1a6a194",
+    "physical_parent_full_condition_sha256": "7ec8f4cefdb991423d0cd9cb6c3955edf2f9df72ff353f73d54e891c5abe67d0",
+    "catalogue_file": "reset-catalogue.json",
+    "catalogue_sha256": "0ae0fff68188b6400db6a90bf71092a8f3d02b9959041a0ed3294ccc6a85399c",
+    "scope": "Same literal nearby ungrasped development starts; complete pick-move-place-release-retreat required; matched2um contact-generation condition",
+    "reason": "ArmBallEnv.reset(seed) otherwise only sets an identifier and produces the same initial geometry",
+    "api": "ArmBallEnv.reset(seed,hand_offset_m,aperture_m,object_offset_xy_m)",
+    "generation": "numpy Generator(PCG64(episode_seed)); draw objectXY[2],relative handXY[2],handZ,aperture in that order; literal stored values are authoritative",
+    "distributions": {
+      "object_offset_xy_m": [
+        -1.5e-05,
+        1.5e-05
+      ],
+      "relative_hand_xy_m": [
+        -1e-05,
+        1e-05
+      ],
+      "hand_z_offset_m": [
+        2e-05,
+        8e-05
+      ],
+      "aperture_m": [
+        8e-05,
+        0.00014
+      ]
+    },
+    "cube_initial_orientation": "identity; current reset API has no orientation variation",
+    "target_region": "fixed declared scene marker; current API has no target randomization",
+    "object_offset_semantics": "simultaneously translates source object and commanded hand base; independent relative hand offsets then applied",
+    "counts": {
+      "validation": 4,
+      "development": 2
+    },
+    "same_catalogue_for_all_methods_and_fitting_seeds": true,
+    "initial_success": false,
+    "actions": "model-only standard MPPI; no scripted grasp, descent, hold, release or recovery",
+    "invalid_or_invisible_resets": "retain failures and reasons in full assigned denominators; no rejection resampling",
+    "final_test_execution": "Only after frozen trained checkpoints and budget/configuration selection; no test-data training or calibration",
+    "old701_capture": "old-view previously inspected capture excluded; newly collected B2 data has a separate condition-bound identifier",
+    "validation_and_prediction_recording": "seeded random action exploration; label actual split, never training episodes",
+    "outcomes_seen_before_freeze": false,
+    "unchanged_evaluation": "300 controls; last10 stable; unchanged endpoint and full-rate QA; explicit FP32 H5/K16/I1 development budget",
+    "parent_reset_contract_sha256": "d643f5f8c0877cd3b16ffa84069b73513ce976696bacff12af7fd9ba48f7fae9",
+    "immutable_prior_catalogues_preserved": true,
+    "validation_use": "Blind qualification only; no tuning/checkpoint selection using711\u2013714 outcomes",
+    "development_use": "901/902 model-only native trials after actual learned-observation/reward/native readiness",
+    "excluded_groups": "801\u2013808 prediction test and202611001\u2013128 final test remain untouched",
+    "nominal_300um_approach_claimed": false,
+    "source_contract_sha256": "a61bece6b6c7fc5c50fc6b0da6de9ed7996e558063c27c2ca54009c13562e0a4"
+  },
+  "reset_contract_source": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-native-v18/reset-contract.json",
+    "sha256": "8966fcf30103ad4d230c0f77d4a065c2d4bcf8468394dc303d66cdcfcbcaad56"
+  },
+  "training_supervision": "Frozen RGB-derived labels, visible events and temporal co-motion, plus declared scalar reward feedback; no simulator contact training labels added",
+  "quantitative_status": "pending",
+  "development_steps_are_not_formal_SR": true,
+  "formal_results_complete": false
+}

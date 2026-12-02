@@ -1,0 +1,297 @@
+{
+  "origin": "RECONSTRUCTED_DESIGN_V13",
+  "arrays": {
+    "adhesion.npz": {
+      "gap_m": {
+        "shape": [
+          601
+        ],
+        "dtype": "float64",
+        "finite": true
+      },
+      "force_n": {
+        "shape": [
+          3,
+          601
+        ],
+        "dtype": "float64",
+        "finite": true
+      },
+      "peak_force_n": {
+        "shape": [
+          3
+        ],
+        "dtype": "float64",
+        "finite": true
+      },
+      "d0_m": {
+        "shape": [],
+        "dtype": "float64",
+        "finite": true
+      },
+      "range_m": {
+        "shape": [],
+        "dtype": "float64",
+        "finite": true
+      }
+    },
+    "paired_example.npz": {
+      "time_s": {
+        "shape": [
+          11
+        ],
+        "dtype": "float64",
+        "finite": true
+      },
+      "jaw_displacement_um": {
+        "shape": [
+          11
+        ],
+        "dtype": "float64",
+        "finite": true
+      },
+      "cube_displacement_um": {
+        "shape": [
+          2,
+          11
+        ],
+        "dtype": "float64",
+        "finite": true
+      },
+      "branch_endpoint_error_um": {
+        "shape": [
+          2,
+          2
+        ],
+        "dtype": "float64",
+        "finite": true
+      },
+      "branch_success": {
+        "shape": [
+          2,
+          2
+        ],
+        "dtype": "bool",
+        "finite": true
+      },
+      "actions": {
+        "shape": [
+          2
+        ],
+        "dtype": "<U8",
+        "finite": null
+      }
+    },
+    "predictions.npz": {
+      "variant": {
+        "shape": [
+          4
+        ],
+        "dtype": "<U12",
+        "finite": null
+      },
+      "horizon": {
+        "shape": [
+          4
+        ],
+        "dtype": "int64",
+        "finite": true
+      },
+      "target_position_m": {
+        "shape": [
+          128,
+          4,
+          3
+        ],
+        "dtype": "float64",
+        "finite": true
+      },
+      "predicted_position_m": {
+        "shape": [
+          4,
+          128,
+          4,
+          3
+        ],
+        "dtype": "float64",
+        "finite": true
+      },
+      "event_target": {
+        "shape": [
+          128,
+          4,
+          3
+        ],
+        "dtype": "int64",
+        "finite": true
+      },
+      "event_probability": {
+        "shape": [
+          4,
+          128,
+          4,
+          3
+        ],
+        "dtype": "float64",
+        "finite": true
+      },
+      "window_ids": {
+        "shape": [
+          128
+        ],
+        "dtype": "int64",
+        "finite": true
+      }
+    },
+    "quantization.npz": {
+      "profiles": {
+        "shape": [
+          5
+        ],
+        "dtype": "<U12",
+        "finite": null
+      },
+      "teacher_scores": {
+        "shape": [
+          128,
+          16
+        ],
+        "dtype": "float64",
+        "finite": true
+      },
+      "student_scores": {
+        "shape": [
+          5,
+          128,
+          16
+        ],
+        "dtype": "float64",
+        "finite": true
+      },
+      "candidate_actions": {
+        "shape": [
+          128,
+          16,
+          5,
+          5
+        ],
+        "dtype": "float64",
+        "finite": true
+      },
+      "teacher_positions_m": {
+        "shape": [
+          128,
+          16,
+          5,
+          3
+        ],
+        "dtype": "float64",
+        "finite": true
+      },
+      "student_positions_m": {
+        "shape": [
+          5,
+          128,
+          16,
+          5,
+          3
+        ],
+        "dtype": "float64",
+        "finite": true
+      },
+      "latency_s": {
+        "shape": [
+          5,
+          128
+        ],
+        "dtype": "float64",
+        "finite": true
+      },
+      "peak_memory_gib": {
+        "shape": [
+          5,
+          128
+        ],
+        "dtype": "float64",
+        "finite": true
+      }
+    },
+    "timeline.npz": {
+      "time_s": {
+        "shape": [
+          221
+        ],
+        "dtype": "float64",
+        "finite": true
+      },
+      "stage": {
+        "shape": [
+          221
+        ],
+        "dtype": "int64",
+        "finite": true
+      },
+      "contact_target": {
+        "shape": [
+          221,
+          3
+        ],
+        "dtype": "float64",
+        "finite": true
+      },
+      "contact_score": {
+        "shape": [
+          221,
+          3
+        ],
+        "dtype": "float64",
+        "finite": true
+      },
+      "horizon": {
+        "shape": [
+          221
+        ],
+        "dtype": "int64",
+        "finite": true
+      },
+      "candidates": {
+        "shape": [
+          221
+        ],
+        "dtype": "int64",
+        "finite": true
+      },
+      "precision": {
+        "shape": [
+          221
+        ],
+        "dtype": "<U4",
+        "finite": null
+      },
+      "decision_latency_s": {
+        "shape": [
+          221
+        ],
+        "dtype": "float64",
+        "finite": true
+      },
+      "configuration_utilities": {
+        "shape": [
+          221,
+          36
+        ],
+        "dtype": "float64",
+        "finite": true
+      },
+      "selected_configuration": {
+        "shape": [
+          221
+        ],
+        "dtype": "int64",
+        "finite": true
+      }
+    }
+  },
+  "episode_schema": "v126 original endpoint input; mandatory context/protocol/termination and SI diagnostic rows",
+  "bindings": "diagnostic tensor contract only; no model/checkpoint/kernel execution"
+}

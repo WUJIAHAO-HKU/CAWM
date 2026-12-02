@@ -1,0 +1,198 @@
+FILE /opt/qawm-contact/round11/canonical-runtime-v23-synchronous-grasp/run_canonical_backend.py
+"""Run the unchanged scientific trainer with an immutable numerical backend."""
+import hashlib,json
+from pathlib import Path
+import runpy,sys
+
+B=Path('/opt/qawm-contact');R=B/'round11/matched-contact-campaign-v3';release=Path(__file__).resolve().parent
+entry=Path(sys.argv[1]);args=sys.argv[2:]
+sys.path[:0]=[str(release),str(entry.parent),args[args.index('--model-source')+1],args[args.index('--runtime')+1],str(B/'source-v4-kernel5')]
+import torch,integrated_entry
+from canonical_backend import CanonicalBackend
+from exact_repair_exit import install as install_repair
+from exact_geometry_execution import install as install_geometry_constants
+from exact_geometry_autograd import install as install_geometry_AD
+geometry_handles=[];early_handles=[];contact_handles=[];normal_graph_handles=[]
+from coupled_friction_completion_candidate import install as install_joint_friction
+from normal_projection_history_candidate import install as install_normal_history
+from consistent_residual_certificate_candidate import install as install_cone_certificate
+from joint_contact_velocity_candidate import install as install_jaw_response
+from normal_projection_graph_candidate import install as install_normal_graph
+from stable_visual_attachment_loss import install as install_stable_RGB_likelihood
+RGB_loss_handles=[]
+from early_failed_training_windows import install as install_early
+from early_failed_training_windows import install_objective_metadata
+output=Path(args[args.index('--output')+1]);original_prepare=integrated_entry.prepare_integrated_model
+# In-process stack sampling avoids ptrace, which these servers disallow.
+import faulthandler,signal
+output.mkdir(parents=True,exist_ok=True)
+stack_log=(output/'IN_PROCESS_STACKS.log').open('a')
+faulthandler.enable(file=stack_log,all_threads=True)
+faulthandler.register(signal.SIGUSR1,file=stack_log,all_threads=True)
+
+original_save=torch.save;handles=[]
+if entry.name=='train_full_joint.py':install_objective_metadata()
+from static_target_prune import install as install_static_prune
+prune=install_static_prune(output,int(args[args.index('--horizon')+1])) if '--horizon' in args else None
+from rejected_window_cache import install as install_failed_curation
+failed_curation=install_failed_curation(output,int(args[args.index('--horizon')+1])) if '--horizon' in args else None
+manifest_sha=hashlib.sha256((release/'source-manifest.json').read_bytes()).hexdigest()
+sha_normal_graph=hashlib.sha256((release/'normal_projection_graph_candidate.py').read_bytes()).hexdigest()
+normal_graph_comparison_sha='a8cb76e91cc14c90531396880042c064f30a23f2e2efdbce8b09f3b993cbb2f1'
+for name,digest in json.loads((release/'source-manifest.json').read_text())['files'].items():
+    if hashlib.sha256((release/name).read_bytes()).hexdigest()!=digest:
+        raise RuntimeError('Immutable numerical backend changed:'+name)
+
+def prepare(model,*a,**kw):
+    result=original_prepare(model,*a,**kw)
+    from grasp_dynamics_repair_v22 import install_math
+    math_repair=install_math(model,Path(args[args.index('--runtime')+1])/'full-condition.json')
+    RGB_loss_handles.append(install_stable_RGB_likelihood())
+    before=[(n,id(p),tuple(p.shape)) for n,p in model.named_parameters()]
+    handle=CanonicalBackend(model.physics,output);model.physics._mathematical_core=lambda:handle
+    def receipt(record):
+        output.mkdir(parents=True,exist_ok=True)
+        (output/'REPAIR_AD_EQUIVALENCE.json').write_text(json.dumps(record,indent=2))
+    repair=install_repair(model.physics,enable_training=True,comparison_callback=receipt)
+    constants=install_geometry_constants(model,capture=False)
+    def geometry_event(record):
+        with (output/'EXACT_GEOMETRY_AD_CHECKS.jsonl').open('a') as stream:stream.write(json.dumps(record)+'\n')
+    geometry=install_geometry_AD(model,event=geometry_event)
+    geometry_handles.append(dict(constants=constants,autograd=geometry))
+    contact_handles.append(dict(friction=install_joint_friction(model),history=install_normal_history(model),cone=install_cone_certificate(model),jaw=install_jaw_response(model)))
+    def normal_graph_event(record):
+        with (output/'EXACT_NORMAL_GRAPH_CHECKS.jsonl').open('a') as stream:stream.write(json.dumps(record)+'\n')
+    normal_graph_handles.append(install_normal_graph(model,event=normal_graph_event))
+
+    from grasp_dynamics_repair_v22 import install_kinematics
+    kinematic_repair=install_kinematics(model)
+    from predictor_substep_candidate import install as numerical_resolution
+    resolution_receipt=numerical_resolution(model.physics,.002)
+    model.integrated_physics_provenance['grasp_dynamics_repair']=dict(math=math_repair,kinematics=kinematic_repair,resolution=resolution_receipt)
+    (output/'GRASP_DYNAMICS_REPAIR.json').write_text(json.dumps(model.integrated_physics_provenance['grasp_dynamics_repair'],indent=2))
+    if entry.name=='train_full_joint.py':early_handles.append(install_early(model,output))
+
+    if before!=[(n,id(p),tuple(p.shape)) for n,p in model.named_parameters()]:raise RuntimeError('Numerical backend changed NN parameters')
+    handles.append((handle,repair));return result
+
+def save(payload,*a,**kw):
+    if isinstance(payload,dict) and 'state_dict' in payload and 'training_protocol' in payload:
+        payload=dict(payload,contact_recovery_provenance=dict(executors=contact_handles,source_files={name:json.loads((release/'source-manifest.json').read_text())['files'][name] for name in ['coupled_friction_completion_candidate.py', 'normal_projection_history_candidate.py', 'consistent_residual_certificate_candidate.py', 'joint_velocity_boundary_candidate.py', 'joint_contact_velocity_candidate.py']},numerical_admissibility_or_solution_may_change=True,shared_prismatic_velocity_response=True,neural_equations_changed=False,mechanical_limits_changed=False),early_rejection_provenance=dict(counters=early_handles,CPU_102_neural_gradients_bitwise_proof_sha256='d676320d1dccfbd1f9fc2fbe316d3e74fb9c0f3a435ada4c1c9041d9cbc62da0',accepted_windows_compute_original_full_H=True,partial_control_rows_never_accepted=True),geometry_execution_provenance=dict(verified_geometry=geometry_handles,NN_equations_changed=False),failed_window_curation_provenance=dict(counters=failed_curation,never_accept_unchecked=True,cache_lifetime="until next optimizer step"),static_target_prune_provenance=dict(counts=prune,admission_changed=False,target_values_passed_to_model=False),training_backend_provenance=dict(backend='Canonical tensor CUDA graphs with recurrent input replay',
+            immutable_backend_manifest_sha256=manifest_sha,neural_architecture_changed=False,
+            snapshots=[dict(kernel=h.snapshot(),repair=r) for h,r in handles]))
+    if isinstance(payload,dict) and 'state_dict' in payload and 'training_protocol' in payload:
+        payload=dict(payload,normal_projection_graph_provenance=dict(
+            source_sha256=sha_normal_graph,
+            full_joint_comparison_sha256=normal_graph_comparison_sha,
+            all_physical_constraints_and_active_bases_retained=True,
+            neural_equations_changed=False,
+            snapshots=[dict(calls=h.calls,encountered_calls=h.encountered_calls,
+                enabled_calls=h.enabled_calls,receipts=h.receipts,routing=h.routing) for h in normal_graph_handles]))
+    if isinstance(payload,dict) and 'state_dict' in payload and 'training_protocol' in payload:
+        payload=dict(payload,RGB_attachment_likelihood_provenance=dict(
+            implementation=RGB_loss_handles,
+            intended_bernoulli_union_likelihood_unchanged=True,
+            probability_clamp_gradient_plateau_removed=True,
+            supervised_labels_and_neural_architecture_unchanged=True,
+            applies_at_matched_H10_phase_boundary=True))
+    return original_save(payload,*a,**kw)
+
+integrated_entry.prepare_integrated_model=prepare;torch.save=save
+sys.argv=[str(entry),*args];runpy.run_path(str(entry),run_name='__main__')
+
+FILE /opt/qawm-contact/round11/continuation600-v175/train_full_joint.py
+"""Keep original trainer source, model, optimizer and all admitted physics."""
+from pathlib import Path
+import hashlib,json,os,runpy,sys
+D=Path(__file__).resolve().parent;P=Path('/opt/qawm-contact/round11/qualified-QAT-owner-v112')
+proof=json.loads((P/'TRAINING_ADMISSION.json').read_text())
+for binding in proof['immutable_files']:
+ if hashlib.sha256(Path(binding['path']).read_bytes()).hexdigest()!=binding['sha256']:
+  raise RuntimeError('Admitted executor source changed: '+binding['path'])
+sys.path.insert(0,str(P))
+import integrated_entry,torch
+from fused_training_executor_v101 import install_for_qualification
+original_prepare=integrated_entry.prepare_integrated_model
+original_save=torch.save
+receipts=[]
+def prepare(model,*args,**kwargs):
+ value=original_prepare(model,*args,**kwargs)
+ receipt=install_for_qualification(model)
+ receipt.update(live_training_admitted=True,admission=proof['full_neural_gradient_proof'])
+ model.integrated_physics_provenance['qualified_equivalent_tiny_QP_training_execution']=receipt
+ receipts.append(receipt)
+ return value
+def save(payload,*args,**kwargs):
+ if isinstance(payload,dict):
+  payload=dict(payload,continuation600_v175=dict(protocol_path=str(D/'PROTOCOL.json'),
+   protocol_sha256=hashlib.sha256((D/'PROTOCOL.json').read_bytes()).hexdigest(),
+   numerical_admission=proof['full_neural_gradient_proof'],model_receipts=receipts,
+   budget_extension_does_not_qualify_success=True))
+ return original_save(payload,*args,**kwargs)
+integrated_entry.prepare_integrated_model=prepare;torch.save=save
+source=Path(os.environ['QAWM600_SCIENTIFIC_ENTRY'])
+sys.path.insert(0,str(source.parent))
+runpy.run_path(str(source),run_name='__main__')
+
+FILE /opt/qawm-contact/round11/canonical-runtime-v23-synchronous-grasp/synchronous_contact_integration_v21.py
+"""Advance object and gripper from the SAME contact-geometry time level.
+
+The original integrator moved the gripper first, solved velocities against that
+future geometry, then moved the object. With tapered fingers the final position
+projection could cancel a valid sticking lift. This retains every force,
+friction/residual solve and constraint, and synchronizes the two integrations.
+"""
+from pathlib import Path
+import hashlib,inspect,textwrap
+
+def install(physics):
+    owner=None;source=None
+    for cls in type(physics).__mro__:
+        fn=cls.__dict__.get('step')
+        if fn is None:continue
+        try:text=textwrap.dedent(inspect.getsource(fn))
+        except (OSError,TypeError):continue
+        if 'old_fingers=state.finger_tip_m' in text and 'for _ in range(count):' in text:
+            owner=cls;source=text;break
+    if owner is None:raise RuntimeError('Original complete microstep integrator not found')
+    if getattr(owner,'_synchronous_contact_integration_v21',False):return dict(already_installed=True)
+    anchor='''        old_fingers=state.finger_tip_m
+        state=self._project_positions(self._actuator_step(state,action,dt))
+        state=replace(state,finger_velocity_m_s=(state.finger_tip_m-old_fingers)/dt)'''
+    assert source.count(anchor)==1
+    source=source.replace(anchor,'''        previous=state
+        free=self._actuator_step(previous,action,dt)
+        # Contact geometry remains at t; targets and commanded velocities are
+        # those for this interval. Neither body has been integrated yet.
+        state=replace(previous,commanded_position_m=free.commanded_position_m,
+            commanded_yaw_rad=free.commanded_yaw_rad,commanded_aperture_m=free.commanded_aperture_m,
+            finger_velocity_m_s=(free.finger_tip_m-previous.finger_tip_m)/dt,
+            finger_angular_velocity_rad_s=free.finger_angular_velocity_rad_s,
+            finger_rotation_reference_m=free.finger_rotation_reference_m,yaw_reference_rad=free.yaw_reference_rad)
+        state=self._project_positions(state)
+        state=replace(state,finger_velocity_m_s=(free.finger_tip_m-previous.finger_tip_m)/dt)''')
+    anchor='        state=self._velocity_solve(state,dt,attraction)'
+    assert source.count(anchor)==1
+    source=source.replace(anchor,anchor+'''
+        live=self.last_contact_solution_live
+        raw_boundary=state.finger_velocity_m_s+torch.cross(state.finger_angular_velocity_rad_s,
+            state.object_position_m[:,None]+live['lever_m'][:,:2]-state.finger_tip_m,dim=-1)
+        correction=((live['boundary_v'][:,:2]-raw_boundary)*self._position_context['axes']).sum(-1).mean(-1)
+        free_q_velocity=(free.finger_joint_position_m-previous.finger_joint_position_m).mean(-1)/dt
+        end_q=state.finger_joint_position_m+(free_q_velocity+correction)[:,None]*dt
+        end_q=torch.maximum(self._position_context['lo'],torch.minimum(self._position_context['hi'],end_q))''')
+    anchor='''        state=self._project_positions(state)
+        state=replace(state,object_yaw_rad=_yaw(state.object_quaternion_wxyz))'''
+    assert source.count(anchor)==1
+    source=source.replace(anchor,'''        state=replace(state,hand_position_m=free.hand_position_m,finger_rotation_m=free.finger_rotation_m,
+            finger_joint_position_m=end_q,finger_tip_m=self._position_declared_tip(free,end_q))
+        state=self._project_positions(state)
+        state=replace(state,object_yaw_rad=_yaw(state.object_quaternion_wxyz))''')
+    original=owner.__dict__['step'];namespace=dict(original.__globals__)
+    exec(compile(source,'<qawm-synchronous-contact-integration-v21>','exec'),namespace)
+    owner.step=namespace['step'];owner._synchronous_contact_integration_v21=True
+    return dict(schema='qawm-synchronous-contact-microstep-v21',all_force_and_residual_terms_retained=True,
+        object_and_gripper_geometry_evaluated_at_same_start_time=True,actual_contact_joint_velocity_integrated=True,
+        force_speed_and_final_feasibility_bounds_unchanged=True,
+        source_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest())
+

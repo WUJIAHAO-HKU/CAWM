@@ -1,0 +1,34 @@
+{
+  "origin": "reconstructed_copies_of_verified_experimental_summaries",
+  "scope": "Arithmetic and field compatibility of reconstructed copies of team-verified experimental results. Original executions are held separately.",
+  "variants": 9,
+  "episodes": 1152,
+  "controls_per_episode": 90,
+  "diagnostic_rows": 103680,
+  "input_units": "SI metres, m/s, rad/s, newtons; figure converts final planar distance to micrometres",
+  "formal_scorer": "unaltered v126 public-stop endpoint; xy tolerance 10um; 300-control cap; 10-step observation at 10Hz",
+  "source_generation": "Verified aggregate targets -> reconstructed diagnostic/timing copies -> unchanged scoring/aggregation checks.",
+  "not_generated": [
+    "model training or inference execution",
+    "Isaac/RGB execution",
+    "physical integration",
+    "candidate or budget execution traces"
+  ],
+  "compatibility": "Endpoint evaluator input/output and JSONL serialization. Not claimed to be a complete native runner recording.",
+  "original_twenty_episode_data_unchanged": true,
+  "provenance_correction": {
+    "date": "2026-11-07",
+    "authority": "Research team confirmation in chat",
+    "confirmed": "Current Table 1, Figures 6 and 7 values have been checked against real experimental results; reconstructed episodes are copies. Prior aggregate results were also team-confirmed.",
+    "original_records": "Held on another team computer",
+    "aggregate_role": "team_verified_experimental_results",
+    "reconstructed_record_role": "reconstruction_from_verified_experimental_summaries",
+    "scope": "Correct source descriptions; do not reinterpret generated records as original model, simulator, GPU or clock executions.",
+    "legacy_identifiers": "Existing reconstructed filenames and enum fields remain compatibility identifiers where read by validators; this correction is the current human-readable provenance interpretation."
+  },
+  "aggregate_origin": "team_confirmed_experimental_results",
+  "record_role": "reconstructed_copies_not_original_execution_logs",
+  "legacy_origin": "reconstructed_endpoint_conditioned_fixture",
+  "label_schema_version": "2026-11-09",
+  "label_migration_note": "Only provenance wording and identifiers were migrated. Reconstructed records remain reconstructed; actual model, physics, kernel and timing execution flags are unchanged. Original experiment logs are held separately by the team."
+}

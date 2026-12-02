@@ -1,0 +1,45 @@
+{
+  "phase": "relaying_repaired_actual_checkpoints",
+  "published": [
+    "A1-synchronous-H10",
+    "A2-synchronous-H10",
+    "A3-synchronous-H10",
+    "M0-synchronous-H10"
+  ],
+  "new": [
+    {
+      "tag": "A3-synchronous-H10",
+      "checkpoint": {
+        "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/A3-synchronous-H10/checkpoint.pt",
+        "sha256": "a2f63bae803d68b33970329fc22b0799434efc8be7158aa0fbd8599996ace567"
+      },
+      "actual_phase_updates": {
+        "grounding": 0,
+        "H1": 100,
+        "H5": 100,
+        "H10": 100
+      },
+      "final_test": true,
+      "epoch": 1793650539.7037334
+    },
+    {
+      "tag": "A1-synchronous-H10",
+      "checkpoint": {
+        "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/A1-synchronous-H10/checkpoint.pt",
+        "sha256": "610d31dcfdf91a3a8823a2ee9e971ca1b1894e978e82ecf1c0fe4e388999215a"
+      },
+      "actual_phase_updates": {
+        "grounding": 0,
+        "H1": 100,
+        "H5": 100,
+        "H10": 100
+      },
+      "final_test": true,
+      "epoch": 1793650559.8001552
+    }
+  ],
+  "native_job": "M0-release-pruning-v42-development-H10",
+  "native_phase": "learned_model_closed_loop_running",
+  "pid": 31172,
+  "epoch": 1793650559.9143012
+}

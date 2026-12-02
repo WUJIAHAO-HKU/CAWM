@@ -1,0 +1,889 @@
+{
+  "schema": "qawm-pixel-likelihood-goal-estimator-fix-v1",
+  "recorded_at": "2026-11-02T03:02:01.131403+08:00",
+  "original_native_attempt": {
+    "scope": "development_diagnostic_execution",
+    "phase": "complete_diagnostic_attempt",
+    "PID": 58877,
+    "SDK_started": true,
+    "executed_controls": 0,
+    "formal_SR": null,
+    "formal_qualification": false,
+    "optimizer_updates": 0,
+    "plan_sha256": "cfa39cb75cb5aab1a49c2d346c481a32c25d7dde44d29cb92a18dba8fb610de5",
+    "episode_seed": 202610901,
+    "updated_epoch": 1793559195.372531,
+    "SDK_start_requested": true,
+    "started_policy_call": 0,
+    "policy_call_started_epoch": 1793559186.073181,
+    "success": false,
+    "outcome": "planning_or_perception_failure"
+  },
+  "original_replay": {
+    "phase": "complete",
+    "rows": [
+      {
+        "label": "H1",
+        "checkpoint_sha256": "a33600858276a8115fa02cf41f4d34c1e952d9ac60df3934a123874d5335872a",
+        "updates": {
+          "grounding": 5000,
+          "H1": 100,
+          "H5": 0,
+          "H10": 0
+        },
+        "geometry_valid": [
+          [
+            true,
+            false
+          ]
+        ],
+        "velocity_valid": [
+          [
+            true
+          ]
+        ],
+        "fresh_geometry": [
+          [
+            true,
+            false
+          ]
+        ],
+        "object_confidence": [
+          [
+            0.932587206363678
+          ]
+        ],
+        "goal_confidence": [
+          [
+            0.0
+          ]
+        ],
+        "keypoint_pixels": [
+          [
+            [
+              [
+                216.81472778320312,
+                193.071044921875
+              ],
+              [
+                288.7256774902344,
+                226.76536560058594
+              ]
+            ],
+            [
+              [
+                161.46299743652344,
+                262.3106994628906
+              ],
+              [
+                465.63580322265625,
+                233.60028076171875
+              ]
+            ]
+          ]
+        ],
+        "visible_probability": [
+          [
+            [
+              0.9967470169067383,
+              0.9971885085105896
+            ],
+            [
+              0.932587206363678,
+              0.9932115077972412
+            ]
+          ]
+        ],
+        "goal_audit": {
+          "visible_views": [
+            [
+              true,
+              true
+            ]
+          ],
+          "usable_views": [
+            [
+              true,
+              true
+            ]
+          ],
+          "ray_positive_depth": [
+            [
+              true,
+              true
+            ]
+          ],
+          "ray_incidence_deg": [
+            [
+              28.36574935913086,
+              80.90703582763672
+            ]
+          ],
+          "condition_ratio": [
+            0.6133590340614319
+          ],
+          "reprojection_px": [
+            [
+              1.4984818696975708,
+              3.320612907409668
+            ]
+          ],
+          "marker_plane_z_m": [
+            0.0003304271085653454
+          ],
+          "fresh_valid": [
+            [
+              false
+            ]
+          ],
+          "static_history_used": [
+            [
+              false
+            ]
+          ]
+        },
+        "estimated_position": [
+          [
+            0.003831007517874241,
+            -1.411513949278742e-05,
+            0.00035790129913948476
+          ]
+        ],
+        "estimated_goal": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "additional_audits": {
+          "last_object_velocity_audit": {
+            "elapsed_measurement_steps": [
+              [
+                1
+              ]
+            ],
+            "current_measurement": [
+              [
+                true
+              ]
+            ],
+            "measurement_supported": [
+              [
+                false
+              ]
+            ],
+            "velocity_valid": [
+              [
+                true
+              ]
+            ],
+            "missing_measurement_not_set_to_zero": true
+          },
+          "last_world_prior_observation_audit": {
+            "eligible": [
+              [
+                false
+              ]
+            ],
+            "used": [
+              [
+                false
+              ]
+            ],
+            "physical_valid": [
+              [
+                false
+              ]
+            ],
+            "extra_full_control_rollouts": 0,
+            "wall_s": 0.0,
+            "cache_reused": false,
+            "no_fabricated_measurements": true,
+            "confidence_lifetime_extended": false
+          }
+        }
+      },
+      {
+        "label": "H5",
+        "checkpoint_sha256": "e2d83723b885bb35cf0ca793f2156628a04c1a28b3e482866729dd8f6723fba0",
+        "updates": {
+          "grounding": 5000,
+          "H1": 100,
+          "H5": 48,
+          "H10": 0
+        },
+        "geometry_valid": [
+          [
+            true,
+            false
+          ]
+        ],
+        "velocity_valid": [
+          [
+            true
+          ]
+        ],
+        "fresh_geometry": [
+          [
+            true,
+            false
+          ]
+        ],
+        "object_confidence": [
+          [
+            0.9518568515777588
+          ]
+        ],
+        "goal_confidence": [
+          [
+            0.0
+          ]
+        ],
+        "keypoint_pixels": [
+          [
+            [
+              [
+                217.3319091796875,
+                193.42518615722656
+              ],
+              [
+                288.1480712890625,
+                226.6212921142578
+              ]
+            ],
+            [
+              [
+                161.6569366455078,
+                262.4988098144531
+              ],
+              [
+                465.4224548339844,
+                233.8349609375
+              ]
+            ]
+          ]
+        ],
+        "visible_probability": [
+          [
+            [
+              0.9971634745597839,
+              0.9977884292602539
+            ],
+            [
+              0.9518568515777588,
+              0.9958873391151428
+            ]
+          ]
+        ],
+        "goal_audit": {
+          "visible_views": [
+            [
+              true,
+              true
+            ]
+          ],
+          "usable_views": [
+            [
+              true,
+              true
+            ]
+          ],
+          "ray_positive_depth": [
+            [
+              true,
+              true
+            ]
+          ],
+          "ray_incidence_deg": [
+            [
+              28.360929489135742,
+              80.90258026123047
+            ]
+          ],
+          "condition_ratio": [
+            0.6133279204368591
+          ],
+          "reprojection_px": [
+            [
+              1.5333012342453003,
+              3.9013538360595703
+            ]
+          ],
+          "marker_plane_z_m": [
+            0.0003304271085653454
+          ],
+          "fresh_valid": [
+            [
+              false
+            ]
+          ],
+          "static_history_used": [
+            [
+              false
+            ]
+          ]
+        },
+        "estimated_position": [
+          [
+            0.0038310696836560965,
+            -1.4178516721585765e-05,
+            0.0003574941656552255
+          ]
+        ],
+        "estimated_goal": [
+          [
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "additional_audits": {
+          "last_object_velocity_audit": {
+            "elapsed_measurement_steps": [
+              [
+                1
+              ]
+            ],
+            "current_measurement": [
+              [
+                true
+              ]
+            ],
+            "measurement_supported": [
+              [
+                false
+              ]
+            ],
+            "velocity_valid": [
+              [
+                true
+              ]
+            ],
+            "missing_measurement_not_set_to_zero": true
+          },
+          "last_world_prior_observation_audit": {
+            "eligible": [
+              [
+                false
+              ]
+            ],
+            "used": [
+              [
+                false
+              ]
+            ],
+            "physical_valid": [
+              [
+                false
+              ]
+            ],
+            "extra_full_control_rollouts": 0,
+            "wall_s": 0.0,
+            "cache_reused": false,
+            "no_fabricated_measurements": true,
+            "confidence_lifetime_extended": false
+          }
+        }
+      }
+    ],
+    "public_observation_sha256": "b4263bbb96ecba787973aee120e4cdb77dcc3e175bfdb5b9fb665080ce4a282e",
+    "DEV_only": true,
+    "training_or_actions_executed": false,
+    "simulator_truth_used": false,
+    "epoch": 1793559322.3635235
+  },
+  "fixed_replay": {
+    "phase": "complete",
+    "rows": [
+      {
+        "label": "H1",
+        "checkpoint_sha256": "a33600858276a8115fa02cf41f4d34c1e952d9ac60df3934a123874d5335872a",
+        "updates": {
+          "grounding": 5000,
+          "H1": 100,
+          "H5": 0,
+          "H10": 0
+        },
+        "geometry_valid": [
+          [
+            true,
+            true
+          ]
+        ],
+        "velocity_valid": [
+          [
+            true
+          ]
+        ],
+        "fresh_geometry": [
+          [
+            true,
+            true
+          ]
+        ],
+        "object_confidence": [
+          [
+            0.932587206363678
+          ]
+        ],
+        "goal_confidence": [
+          [
+            0.9932115077972412
+          ]
+        ],
+        "keypoint_pixels": [
+          [
+            [
+              [
+                216.81472778320312,
+                193.071044921875
+              ],
+              [
+                288.7256774902344,
+                226.76536560058594
+              ]
+            ],
+            [
+              [
+                161.46299743652344,
+                262.3106994628906
+              ],
+              [
+                465.63580322265625,
+                233.60028076171875
+              ]
+            ]
+          ]
+        ],
+        "visible_probability": [
+          [
+            [
+              0.9967470169067383,
+              0.9971885085105896
+            ],
+            [
+              0.932587206363678,
+              0.9932115077972412
+            ]
+          ]
+        ],
+        "goal_audit": {
+          "visible_views": [
+            [
+              true,
+              true
+            ]
+          ],
+          "usable_views": [
+            [
+              true,
+              true
+            ]
+          ],
+          "ray_positive_depth": [
+            [
+              true,
+              true
+            ]
+          ],
+          "ray_incidence_deg": [
+            [
+              28.36574935913086,
+              80.90703582763672
+            ]
+          ],
+          "condition_ratio": [
+            0.6133590340614319
+          ],
+          "reprojection_px": [
+            [
+              2.0648722648620605,
+              0.43700143694877625
+            ]
+          ],
+          "marker_plane_z_m": [
+            0.0003304271085653454
+          ],
+          "fresh_valid": [
+            [
+              true
+            ]
+          ],
+          "original_world_ray_reprojection_px": [
+            [
+              1.4984818696975708,
+              3.320612907409668
+            ]
+          ],
+          "pixel_likelihood_iterations": 5,
+          "all_visible_cameras_retained": true,
+          "fitting_metric": "sum squared RGB-predicted pixel reprojection residuals at declared equal1px noise floor",
+          "visibility_gate": 0.5,
+          "max_reprojection_px": 3.0,
+          "min_incidence_deg": 1.0,
+          "numerical_solve_valid": [
+            true
+          ],
+          "simulator_pose_or_goal_used": false,
+          "static_history_used": [
+            [
+              false
+            ]
+          ]
+        },
+        "estimated_position": [
+          [
+            0.003831007517874241,
+            -1.411513949278742e-05,
+            0.00035790129913948476
+          ]
+        ],
+        "estimated_goal": [
+          [
+            0.003987303003668785,
+            5.329135888132441e-07,
+            0.00035527709405869246
+          ]
+        ],
+        "additional_audits": {
+          "last_object_velocity_audit": {
+            "elapsed_measurement_steps": [
+              [
+                1
+              ]
+            ],
+            "current_measurement": [
+              [
+                true
+              ]
+            ],
+            "measurement_supported": [
+              [
+                false
+              ]
+            ],
+            "velocity_valid": [
+              [
+                true
+              ]
+            ],
+            "missing_measurement_not_set_to_zero": true
+          },
+          "last_world_prior_observation_audit": {
+            "eligible": [
+              [
+                false
+              ]
+            ],
+            "used": [
+              [
+                false
+              ]
+            ],
+            "physical_valid": [
+              [
+                false
+              ]
+            ],
+            "extra_full_control_rollouts": 0,
+            "wall_s": 0.0,
+            "cache_reused": false,
+            "no_fabricated_measurements": true,
+            "confidence_lifetime_extended": false
+          }
+        }
+      },
+      {
+        "label": "H5",
+        "checkpoint_sha256": "e2d83723b885bb35cf0ca793f2156628a04c1a28b3e482866729dd8f6723fba0",
+        "updates": {
+          "grounding": 5000,
+          "H1": 100,
+          "H5": 48,
+          "H10": 0
+        },
+        "geometry_valid": [
+          [
+            true,
+            true
+          ]
+        ],
+        "velocity_valid": [
+          [
+            true
+          ]
+        ],
+        "fresh_geometry": [
+          [
+            true,
+            true
+          ]
+        ],
+        "object_confidence": [
+          [
+            0.9518568515777588
+          ]
+        ],
+        "goal_confidence": [
+          [
+            0.9958873391151428
+          ]
+        ],
+        "keypoint_pixels": [
+          [
+            [
+              [
+                217.3319091796875,
+                193.42518615722656
+              ],
+              [
+                288.1480712890625,
+                226.6212921142578
+              ]
+            ],
+            [
+              [
+                161.6569366455078,
+                262.4988098144531
+              ],
+              [
+                465.4224548339844,
+                233.8349609375
+              ]
+            ]
+          ]
+        ],
+        "visible_probability": [
+          [
+            [
+              0.9971634745597839,
+              0.9977884292602539
+            ],
+            [
+              0.9518568515777588,
+              0.9958873391151428
+            ]
+          ]
+        ],
+        "goal_audit": {
+          "visible_views": [
+            [
+              true,
+              true
+            ]
+          ],
+          "usable_views": [
+            [
+              true,
+              true
+            ]
+          ],
+          "ray_positive_depth": [
+            [
+              true,
+              true
+            ]
+          ],
+          "ray_incidence_deg": [
+            [
+              28.360929489135742,
+              80.90258026123047
+            ]
+          ],
+          "condition_ratio": [
+            0.6133279204368591
+          ],
+          "reprojection_px": [
+            [
+              2.2872321605682373,
+              0.5470912456512451
+            ]
+          ],
+          "marker_plane_z_m": [
+            0.0003304271085653454
+          ],
+          "fresh_valid": [
+            [
+              true
+            ]
+          ],
+          "original_world_ray_reprojection_px": [
+            [
+              1.5333012342453003,
+              3.9013538360595703
+            ]
+          ],
+          "pixel_likelihood_iterations": 5,
+          "all_visible_cameras_retained": true,
+          "fitting_metric": "sum squared RGB-predicted pixel reprojection residuals at declared equal1px noise floor",
+          "visibility_gate": 0.5,
+          "max_reprojection_px": 3.0,
+          "min_incidence_deg": 1.0,
+          "numerical_solve_valid": [
+            true
+          ],
+          "simulator_pose_or_goal_used": false,
+          "static_history_used": [
+            [
+              false
+            ]
+          ]
+        },
+        "estimated_position": [
+          [
+            0.0038310696836560965,
+            -1.4178516721585765e-05,
+            0.0003574941656552255
+          ]
+        ],
+        "estimated_goal": [
+          [
+            0.00398712744936347,
+            3.830114962966036e-07,
+            0.00035527709405869246
+          ]
+        ],
+        "additional_audits": {
+          "last_object_velocity_audit": {
+            "elapsed_measurement_steps": [
+              [
+                1
+              ]
+            ],
+            "current_measurement": [
+              [
+                true
+              ]
+            ],
+            "measurement_supported": [
+              [
+                false
+              ]
+            ],
+            "velocity_valid": [
+              [
+                true
+              ]
+            ],
+            "missing_measurement_not_set_to_zero": true
+          },
+          "last_world_prior_observation_audit": {
+            "eligible": [
+              [
+                false
+              ]
+            ],
+            "used": [
+              [
+                false
+              ]
+            ],
+            "physical_valid": [
+              [
+                false
+              ]
+            ],
+            "extra_full_control_rollouts": 0,
+            "wall_s": 0.0,
+            "cache_reused": false,
+            "no_fabricated_measurements": true,
+            "confidence_lifetime_extended": false
+          }
+        }
+      }
+    ],
+    "public_observation_sha256": "b4263bbb96ecba787973aee120e4cdb77dcc3e175bfdb5b9fb665080ce4a282e",
+    "DEV_only": true,
+    "training_or_actions_executed": false,
+    "simulator_truth_used": false,
+    "epoch": 1793559451.1904058
+  },
+  "geometric_tests": {
+    "phase": "passed_geometric_roundtrip_and_incompatible_views_rejection",
+    "source_sha256": "ae30c27516be862dcd208b6f48bbafcbdb71733f6dd4e19c075270c6531ce2b3",
+    "synthetic_points_on_declared_plane": [
+      {
+        "offset_m": [
+          -2e-05,
+          0
+        ],
+        "valid": [
+          [
+            true
+          ]
+        ],
+        "error_m": 8.29913915367797e-12,
+        "both_views_retained": true
+      },
+      {
+        "offset_m": [
+          0,
+          0
+        ],
+        "valid": [
+          [
+            true
+          ]
+        ],
+        "error_m": 1.3073986337985843e-12,
+        "both_views_retained": true
+      },
+      {
+        "offset_m": [
+          2e-05,
+          1e-05
+        ],
+        "valid": [
+          [
+            true
+          ]
+        ],
+        "error_m": 1.000444171950221e-11,
+        "both_views_retained": true
+      }
+    ],
+    "incompatible_visible_views_rejected": true,
+    "incompatible_reprojection_px": [
+      [
+        27.729761123657227,
+        7.932032585144043
+      ]
+    ],
+    "all_views_invisible_rejected": true,
+    "original3px_visibility_positive_depth_and_incidence_limits_unchanged": true,
+    "simulator_truth_used": false,
+    "formal_training_or_results_modified": false
+  },
+  "native_deployment": {
+    "phase": "intermediate_H5_native_owner_started",
+    "pid": 61829,
+    "root": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-H5-native-v21-pixel-goal",
+    "epoch": 1793559555.2402258,
+    "formal_SR": null,
+    "binding": {
+      "root": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-H5-native-v21-pixel-goal",
+      "world_optimizer_steps": 148,
+      "phase_updates": {
+        "grounding": 5000,
+        "H1": 100,
+        "H5": 48,
+        "H10": 0
+      },
+      "coarse_substep_s": 0.002
+    }
+  },
+  "final_teacher_watcher": {
+    "phase": "qualified_pixel_geometry_full_teacher_watcher_started",
+    "new_pid": 42740,
+    "old_expected_pid": 42592,
+    "old_phase": "awaiting_complete_contact_rich_M0",
+    "timestamp": "2026-11-02T03:01:06.367004+08:00",
+    "main_training_or_QAT_modified": false,
+    "formal_results_claimed": false
+  },
+  "main_training_QAT_architecture_data_budgets_unchanged": true,
+  "all_visible_cameras_and_original3px_limits_retained": true,
+  "simulator_pose_or_goal_XY_added": false,
+  "formal_SR": null
+}

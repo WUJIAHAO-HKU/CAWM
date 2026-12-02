@@ -1,0 +1,26 @@
+{
+  "pid": 695094,
+  "epoch": 1793756662.3352797,
+  "phase": "current_M0_frozen_training_stopped",
+  "export": {
+    "checkpoint": {
+      "path": "/opt/qawm-contact/round11/rigid-position600-v182/exports/M0/USER_FROZEN_V199/checkpoint.pt",
+      "sha256": "e7cf453c8c478422b209a03980f067874726da18105f4a13ad90217a110ec6f8"
+    },
+    "receipt": {
+      "path": "/opt/qawm-contact/round11/rigid-position600-v182/exports/M0/USER_FROZEN_V199/NATIVE_TRAINING_RECEIPT.json",
+      "sha256": "0a6dd93542cddad08565f8292b073309b71dfe0d557e37dfc8d4be28c84f21b6"
+    },
+    "actual_phase_updates": {
+      "grounding": 0,
+      "H1": 200,
+      "H5": 200,
+      "H10": 120
+    },
+    "actual_training_updates": 520,
+    "selected_by": "Latest committed checkpoint at user stop request; no test outcomes inspected",
+    "training_owner_terminated": true,
+    "training_worker_exited": true,
+    "epoch": 1793756662.334986
+  }
+}

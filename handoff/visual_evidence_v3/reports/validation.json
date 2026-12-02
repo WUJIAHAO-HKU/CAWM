@@ -1,0 +1,466 @@
+{
+  "status": "PASS",
+  "n_checks": 114,
+  "figures": 10,
+  "tables": 11,
+  "scope": "asset/source integrity and displayed numeric consistency; not a complete experimental trial audit",
+  "checks": [
+    {
+      "check": "all active figures and tables registered",
+      "passed": true
+    },
+    {
+      "check": "fig:teaser declared source",
+      "passed": true
+    },
+    {
+      "check": "fig:teaser source paper/data/provenance.json",
+      "passed": true
+    },
+    {
+      "check": "fig:teaser hash paper/figures/Figure1_scale_humanoid_v7_current_task2.png",
+      "passed": true
+    },
+    {
+      "check": "fig:architecture declared source",
+      "passed": true
+    },
+    {
+      "check": "fig:architecture source paper/sec/3_method.tex",
+      "passed": true
+    },
+    {
+      "check": "fig:architecture source paper/data/provenance.json",
+      "passed": true
+    },
+    {
+      "check": "fig:architecture hash paper/figures/Figure2_architecture_quant_budget_v8_open_panels.png",
+      "passed": true
+    },
+    {
+      "check": "fig:task1_scene declared source",
+      "passed": true
+    },
+    {
+      "check": "fig:task1_scene source paper/data/provenance.json",
+      "passed": true
+    },
+    {
+      "check": "fig:task1_scene source paper/data/task1_geometry_success.json",
+      "passed": true
+    },
+    {
+      "check": "fig:task1_scene hash paper/data/video_reference_frames/insertion-06.png",
+      "passed": true
+    },
+    {
+      "check": "fig:task1_scene hash paper/figures/Task1_adhesion_mechanism_v1.png",
+      "passed": true
+    },
+    {
+      "check": "fig:policy_success declared source",
+      "passed": true
+    },
+    {
+      "check": "fig:policy_success source paper/data/external_baselines.csv",
+      "passed": true
+    },
+    {
+      "check": "fig:policy_success source paper/data/fixed_configurations.csv",
+      "passed": true
+    },
+    {
+      "check": "fig:policy_success source paper/scripts/plot_legacy_placeholders.py",
+      "passed": true
+    },
+    {
+      "check": "fig:policy_success hash paper/figures/Figure_task1_policy_comparison_placeholder.pdf",
+      "passed": true
+    },
+    {
+      "check": "tab:task1_comparison declared source",
+      "passed": true
+    },
+    {
+      "check": "tab:task1_comparison source paper/data/external_baselines.csv",
+      "passed": true
+    },
+    {
+      "check": "tab:task1_comparison source paper/data/fixed_configurations.csv",
+      "passed": true
+    },
+    {
+      "check": "tab:syn_task2_main declared source",
+      "passed": true
+    },
+    {
+      "check": "tab:syn_task2_main source sources/synthetic/SYNTHETIC_ONLY_data.json",
+      "passed": true
+    },
+    {
+      "check": "fig:task2_controls declared source",
+      "passed": true
+    },
+    {
+      "check": "fig:task2_controls source paper/scripts/plot_synthetic_task2_controls.py",
+      "passed": true
+    },
+    {
+      "check": "fig:task2_controls source sources/synthetic/SYNTHETIC_ONLY_data.json",
+      "passed": true
+    },
+    {
+      "check": "fig:task2_controls hash paper/figures/SYNTHETIC_ONLY_task2_controls.pdf",
+      "passed": true
+    },
+    {
+      "check": "fig:task2_scene declared source",
+      "passed": true
+    },
+    {
+      "check": "fig:task2_scene source paper/data/provenance.json",
+      "passed": true
+    },
+    {
+      "check": "fig:task2_scene source paper/data/task2_current_scene_protocol.json",
+      "passed": true
+    },
+    {
+      "check": "fig:task2_scene hash paper/figures/Task2_global_sim_v1.png",
+      "passed": true
+    },
+    {
+      "check": "fig:task2_scene hash paper/figures/Task2_wrist_sim_v1.png",
+      "passed": true
+    },
+    {
+      "check": "fig:task2_scene hash paper/figures/Task2_adhesion_mechanism_v1.png",
+      "passed": true
+    },
+    {
+      "check": "fig:synthetic_release declared source",
+      "passed": true
+    },
+    {
+      "check": "fig:synthetic_release source paper/data/SYNTHETIC_ONLY_release_pairs.json",
+      "passed": true
+    },
+    {
+      "check": "fig:synthetic_release source paper/scripts/plot_synthetic_pairs.py",
+      "passed": true
+    },
+    {
+      "check": "fig:synthetic_release hash paper/figures/SYNTHETIC_ONLY_release_pairs.pdf",
+      "passed": true
+    },
+    {
+      "check": "fig:recorded_release_diagnostic declared source",
+      "passed": true
+    },
+    {
+      "check": "fig:recorded_release_diagnostic source paper/scripts/plot_v225_release_diagnostics.py",
+      "passed": true
+    },
+    {
+      "check": "fig:recorded_release_diagnostic source sources/v225/belief.jsonl",
+      "passed": true
+    },
+    {
+      "check": "fig:recorded_release_diagnostic source sources/v225/probe.json",
+      "passed": true
+    },
+    {
+      "check": "fig:recorded_release_diagnostic source sources/v225/provenance.json",
+      "passed": true
+    },
+    {
+      "check": "fig:recorded_release_diagnostic source sources/v225/diagnostic_frame_index.json",
+      "passed": true
+    },
+    {
+      "check": "fig:recorded_release_diagnostic source sources/v225/m0-210.json",
+      "passed": true
+    },
+    {
+      "check": "fig:recorded_release_diagnostic source sources/v225/m0-280.json",
+      "passed": true
+    },
+    {
+      "check": "fig:recorded_release_diagnostic source sources/v225/m0-315.json",
+      "passed": true
+    },
+    {
+      "check": "fig:recorded_release_diagnostic source sources/v225/m0-365.json",
+      "passed": true
+    },
+    {
+      "check": "fig:recorded_release_diagnostic hash paper/figures/v225_release_diagnostics.pdf",
+      "passed": true
+    },
+    {
+      "check": "fig:supp_resources declared source",
+      "passed": true
+    },
+    {
+      "check": "fig:supp_resources source paper/data/external_baselines.csv",
+      "passed": true
+    },
+    {
+      "check": "fig:supp_resources source paper/scripts/plot_results.py",
+      "passed": true
+    },
+    {
+      "check": "fig:supp_resources hash paper/figures/FigureS1_policy_resources.pdf",
+      "passed": true
+    },
+    {
+      "check": "tab:task1_geometry declared source",
+      "passed": true
+    },
+    {
+      "check": "tab:task1_geometry source paper/data/task1_geometry_success.json",
+      "passed": true
+    },
+    {
+      "check": "tab:external_success declared source",
+      "passed": true
+    },
+    {
+      "check": "tab:external_success source paper/data/external_baselines.csv",
+      "passed": true
+    },
+    {
+      "check": "tab:external_resources declared source",
+      "passed": true
+    },
+    {
+      "check": "tab:external_resources source paper/data/external_baselines.csv",
+      "passed": true
+    },
+    {
+      "check": "fig:precision_allocation declared source",
+      "passed": true
+    },
+    {
+      "check": "fig:precision_allocation source paper/data/fixed_configurations.csv",
+      "passed": true
+    },
+    {
+      "check": "fig:precision_allocation source paper/data/selectors.csv",
+      "passed": true
+    },
+    {
+      "check": "fig:precision_allocation source paper/scripts/plot_legacy_placeholders.py",
+      "passed": true
+    },
+    {
+      "check": "fig:precision_allocation hash paper/figures/Figure_legacy_precision_placeholder.pdf",
+      "passed": true
+    },
+    {
+      "check": "tab:fixed_results declared source",
+      "passed": true
+    },
+    {
+      "check": "tab:fixed_results source paper/data/fixed_configurations.csv",
+      "passed": true
+    },
+    {
+      "check": "tab:selector_results declared source",
+      "passed": true
+    },
+    {
+      "check": "tab:selector_results source paper/data/selectors.csv",
+      "passed": true
+    },
+    {
+      "check": "tab:synthetic_release_pairs declared source",
+      "passed": true
+    },
+    {
+      "check": "tab:synthetic_release_pairs source paper/data/SYNTHETIC_ONLY_release_pairs.json",
+      "passed": true
+    },
+    {
+      "check": "tab:syn_abl declared source",
+      "passed": true
+    },
+    {
+      "check": "tab:syn_abl source sources/synthetic/SYNTHETIC_ONLY_data.json",
+      "passed": true
+    },
+    {
+      "check": "tab:syn_qat declared source",
+      "passed": true
+    },
+    {
+      "check": "tab:syn_qat source sources/synthetic/SYNTHETIC_ONLY_data.json",
+      "passed": true
+    },
+    {
+      "check": "tab:syn_alloc declared source",
+      "passed": true
+    },
+    {
+      "check": "tab:syn_alloc source sources/synthetic/SYNTHETIC_ONLY_data.json",
+      "passed": true
+    },
+    {
+      "check": "Task1 aggregate smolvla",
+      "passed": true
+    },
+    {
+      "check": "Task1 aggregate act",
+      "passed": true
+    },
+    {
+      "check": "Task1 aggregate pi0",
+      "passed": true
+    },
+    {
+      "check": "Task1 aggregate pi05",
+      "passed": true
+    },
+    {
+      "check": "Task1 aggregate dp",
+      "passed": true
+    },
+    {
+      "check": "Task1 aggregate fp32_low",
+      "passed": true
+    },
+    {
+      "check": "Task1 aggregate fp32_high",
+      "passed": true
+    },
+    {
+      "check": "Task1 aggregate fp16_low",
+      "passed": true
+    },
+    {
+      "check": "Task1 aggregate fp16_high",
+      "passed": true
+    },
+    {
+      "check": "Task1 aggregate int8_low",
+      "passed": true
+    },
+    {
+      "check": "Task1 aggregate int8_high",
+      "passed": true
+    },
+    {
+      "check": "Task1 aggregate native_fp32_high",
+      "passed": true
+    },
+    {
+      "check": "Task1 aggregate direct_prior",
+      "passed": true
+    },
+    {
+      "check": "Task1 aggregate budget",
+      "passed": true
+    },
+    {
+      "check": "Task1 aggregate precision",
+      "passed": true
+    },
+    {
+      "check": "Task1 aggregate joint",
+      "passed": true
+    },
+    {
+      "check": "21 best feasible",
+      "passed": true
+    },
+    {
+      "check": "21 candidate dimensions",
+      "passed": true
+    },
+    {
+      "check": "21 FP16 MAE",
+      "passed": true
+    },
+    {
+      "check": "21 W8A8 MAE",
+      "passed": true
+    },
+    {
+      "check": "21 RGB/trace alignment",
+      "passed": true
+    },
+    {
+      "check": "28 best feasible",
+      "passed": true
+    },
+    {
+      "check": "28 candidate dimensions",
+      "passed": true
+    },
+    {
+      "check": "28 FP16 MAE",
+      "passed": true
+    },
+    {
+      "check": "28 W8A8 MAE",
+      "passed": true
+    },
+    {
+      "check": "28 RGB/trace alignment",
+      "passed": true
+    },
+    {
+      "check": "31.5 best feasible",
+      "passed": true
+    },
+    {
+      "check": "31.5 candidate dimensions",
+      "passed": true
+    },
+    {
+      "check": "31.5 FP16 MAE",
+      "passed": true
+    },
+    {
+      "check": "31.5 W8A8 MAE",
+      "passed": true
+    },
+    {
+      "check": "31.5 RGB/trace alignment",
+      "passed": true
+    },
+    {
+      "check": "36.5 best feasible",
+      "passed": true
+    },
+    {
+      "check": "36.5 candidate dimensions",
+      "passed": true
+    },
+    {
+      "check": "36.5 FP16 MAE",
+      "passed": true
+    },
+    {
+      "check": "36.5 W8A8 MAE",
+      "passed": true
+    },
+    {
+      "check": "36.5 RGB/trace alignment",
+      "passed": true
+    },
+    {
+      "check": "paper shear support score 0.07",
+      "passed": true
+    },
+    {
+      "check": "paper support 6.24 nN",
+      "passed": true
+    },
+    {
+      "check": "paper feasible counts 6 then 16",
+      "passed": true
+    }
+  ],
+  "failures": []
+}

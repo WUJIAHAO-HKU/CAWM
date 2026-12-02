@@ -1,0 +1,62 @@
+{
+  "schema": "qawm-original-static-native-properties-v1",
+  "source_sha256": "a1e67b4b1574c601550fe421a0f01f872e38701e8de618ab7bc70fff498ba01f",
+  "original_tick_source_sha256": "4833454ec282a6c0b892ff6117590b371d694f5c238c4fa392cb4de350e12f62",
+  "original_adhesion_source_sha256": "2b9b19725e83edc0e80ef8d92d9aecb729a62dbb6bc798539baccdcff524c18e",
+  "cache": {
+    "arm_joint_limits": [
+      [
+        -2.8972997665405273,
+        2.8972997665405273
+      ],
+      [
+        -1.762799859046936,
+        1.762799859046936
+      ],
+      [
+        -2.8972997665405273,
+        2.8972997665405273
+      ],
+      [
+        -3.0717997550964355,
+        -0.0697999894618988
+      ],
+      [
+        -2.8972997665405273,
+        2.8972997665405273
+      ],
+      [
+        -0.017500000074505806,
+        3.752500057220459
+      ],
+      [
+        -2.8972997665405273,
+        2.8972997665405273
+      ]
+    ],
+    "object_local_com_m": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "finger_local_com_m": {
+      "10": [
+        0.0,
+        0.00014250001311302184,
+        0.00028874999284744264
+      ],
+      "11": [
+        0.0,
+        0.00014250001311302184,
+        0.00028874999284744264
+      ]
+    }
+  },
+  "actual_control_boundary_checks": 3,
+  "original_math_unchanged": true,
+  "physics_hz": 600,
+  "substeps_per_control": 60,
+  "user_directed_timestep_change": true,
+  "live_pose_velocity_contact_or_force_cached": false,
+  "latency_improvement_measured": false
+}

@@ -1,0 +1,5 @@
+{
+  "returncode": 0,
+  "stdout": "native_float_trainer_source_hash PASS\nnative_phase_recipe_source_hash PASS\nfloat_native_resume_keys PASS\nfloat_strict_model_load PASS\nfloat_native_sampler_cursor_counters PASS\nfloat_adam_moments_loaded PASS\nfloat_pending_gradients_loaded PASS\nfloat_next_update_exact PASS\nfloat_uninterrupted_vs_resume_exact PASS\nphase_lr_switch_preserves_adam PASS\nnative_float_curve_parser PASS\nnative_qat_curve_parser PASS\nqat_native_paired_resume_block PASS\nordinary_qat_strict_load PASS\nordinary_qat_next_update_exact PASS\nordinary_uninterrupted_vs_resume_exact PASS\nordinary_native_resume_matches PASS\nordinary_native_qat_export_loader PASS\nordinary_FP16_all_operators_finite PASS\nordinary_W8A8_all_operators_finite PASS\ncontact_qat_strict_load PASS\ncontact_qat_next_update_exact PASS\ncontact_uninterrupted_vs_resume_exact PASS\ncontact_native_resume_matches PASS\ncontact_native_qat_export_loader PASS\ncontact_FP16_all_operators_finite PASS\ncontact_W8A8_all_operators_finite PASS\n{\"passed\": true, \"tests\": 27, \"parameters\": 1098888}\n",
+  "stderr": ""
+}

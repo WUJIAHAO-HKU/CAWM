@@ -1,0 +1,78 @@
+{
+  "date": "2026-11-07",
+  "basis": "User/team confirmation that current chart values match real experiments; reconstructed episodes are copies.",
+  "local": "Live manuscript, latest handoff and v10/v11/v12 mirrors updated; original versions backed up.",
+  "ebcloud": "Six result/archive roots corrected; 14 additional QAWM evaluation/video/pilot roots scanned for false-result labels with no additional hits.",
+  "unavailable_servers": [
+    {
+      "name": "AIMAX 4090",
+      "status": "SSH and jump-host route timed out; no modifications"
+    },
+    {
+      "name": "A100 training",
+      "status": "SSH alias, internal address and Tailscale address timed out; no modifications"
+    }
+  ],
+  "validation": {
+    "numeric_inputs_unchanged": true,
+    "table_groups": 14,
+    "ablation_groups": 9,
+    "budget_configurations": 36,
+    "heatmap_cells": 108,
+    "pair_points": 40,
+    "remote_validation": "all three PASS",
+    "server_file_hashes": [
+      {
+        "root": "/root/qawm-paper-update-v12-20261107",
+        "files": 144,
+        "mismatches": []
+      },
+      {
+        "root": "/root/qawm-ablation-single-v10-20261107",
+        "files": 45,
+        "mismatches": []
+      },
+      {
+        "root": "/root/qawm-budget-grid-v11-20261107",
+        "files": 72,
+        "mismatches": []
+      }
+    ],
+    "main_pdf_pages": 10,
+    "supplementary_pdf_pages": 7,
+    "handoff_pages": 38
+  },
+  "rendering_note": "All values agree. Cross-platform heatmap PNG pixels differ; numeric and style checks passed.",
+  "preserved": "Reconstructed records, genuine simulation terminology, historical test artifacts, execution flags and compatibility identifiers remain distinguished from experimental summaries.",
+  "backup_local": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-provenance-backup-20261107",
+  "backup_ebcloud": "/root/qawm-provenance-backup-20261107",
+  "layout_revision": {
+    "kind": "layout_only",
+    "before_pages": 11,
+    "after_pages": 10,
+    "figure_pages": {
+      "1": 2,
+      "2": 4,
+      "3": 5,
+      "4": 5,
+      "5": 6,
+      "6": 7,
+      "7": 7,
+      "8": 7,
+      "9": 8
+    },
+    "body_and_captions_unchanged": true,
+    "data_and_figure_assets_unchanged": 36,
+    "overfull_boxes": 0,
+    "backup_local": "C:\\Users\\吴家豪\\Documents\\ChatGPT\\正在进行的科研项目\\outputs\\qawm-layout-backup-20261107",
+    "backup_server": "/root/qawm-layout-backup-20261107",
+    "main_pdf_sha256": "f4126bb419509936087d1124d01501ab837a28db5f6d996d13cbd8605c3e9b40",
+    "changes": [
+      "Remove forced float flushes",
+      "Queue result figures early while preserving numbering",
+      "Use flexible placement and compact float gaps",
+      "Keep ablation paragraph intact",
+      "Scale diagnostic plate from 97% to 93% of text width"
+    ]
+  }
+}

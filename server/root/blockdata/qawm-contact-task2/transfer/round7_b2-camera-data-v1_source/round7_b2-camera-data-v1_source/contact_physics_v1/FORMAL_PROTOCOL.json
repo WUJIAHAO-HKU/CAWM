@@ -1,0 +1,87 @@
+{
+  "schema": "qawm-formal-centered-training-cohort-v1",
+  "authorization": "User2026-10-30 explicitly requested full learned mainmodel+heads+QAT+matched baselines; no architectural simplification",
+  "native_full_condition_sha256": "a029561d56524fa8c1d85ba27eda13ffeec05dc4b650356f64674167d7148da8",
+  "collection": {
+    "episodes": [
+      {
+        "episode_id": "202610603",
+        "split": "train"
+      }
+    ],
+    "observations_per_episode": 33,
+    "reset_kind": "centered-positive-clearance-v1",
+    "reset_kwargs": {
+      "hand_offset_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "aperture_m": 5.32e-05,
+      "object_offset_xy_m": [
+        0.0,
+        0.0
+      ]
+    },
+    "random_policy": {
+      "distribution": "normal0,.55 per5D",
+      "correlation_old": 0.4,
+      "new_noise": 0.6,
+      "refresh_every_controls": 4,
+      "clip": [
+        -1,
+        1
+      ],
+      "RNG": "independent numpy.default_rng(episode_id) per episode",
+      "state_used_for_sampling": false
+    },
+    "public_command_domain": "Unchanged local-contact-v1: commanded aperture>=52.508729um, commanded tool z>=support+50.5um; no added XYZ displacement cap; normalized5D actions with existing200um/s maximum translation speed and10Hz control",
+    "first_failed_control_stops": true,
+    "whole_failed_episode_excluded": true,
+    "complete_clean_prior_episodes_retained": true
+  },
+  "reserved_validation_ids": [
+    "202610701",
+    "202610702",
+    "202610703",
+    "202610704"
+  ],
+  "reserved_fresh_test_ids": [
+    "202610801",
+    "202610802",
+    "202610803",
+    "202610804",
+    "202610805",
+    "202610806",
+    "202610807",
+    "202610808"
+  ],
+  "development_only_ids": [
+    "202610501",
+    "202610502",
+    "202610503",
+    "202610504",
+    "202610591"
+  ],
+  "nominal_Task2_SR": false,
+  "successful_demonstrations": false,
+  "global_physics_qualified": false,
+  "orientation_qualified": false,
+  "max_job_seconds": 1200,
+  "physics_unchanged": {
+    "force_n": 3e-08,
+    "physics_hz": 4000,
+    "control_hz": 10,
+    "TGS_velocity_iterations": 1,
+    "proxy": "48convexTipSlabs",
+    "native_and_CAD_threshold_m": -1e-07
+  },
+  "tensor_contract": "InferTfromobservations; actions/rewardsT-1; metadata expected33 is checked, never used to truncate or pad; no numerical-regex source rewriting",
+  "reward_bookkeeping": "Private pre-control objectp/v/omega are recorded4090environment-side solely for scalarRewardTracker; never public observations/pose/event labels",
+  "infrastructure_recovery": {
+    "prior_attempt": "formal-cohort601-v3",
+    "reason": "Native processSIGSEGVreturncode-11; preserve601, retry remaining preassigned episode in independent SDK",
+    "source_physics_changed": false,
+    "extra_failed_attempts_preserved": true
+  }
+}

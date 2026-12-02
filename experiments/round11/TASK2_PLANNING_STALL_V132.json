@@ -1,0 +1,1042 @@
+{
+  "epoch": 1793681327.5656192,
+  "current_policy_calls": 65,
+  "recent": [
+    {
+      "index": 61,
+      "action": [
+        0.13982044160366058,
+        0.5827930569648743,
+        -0.12652422487735748,
+        -0.32803821563720703,
+        0.6141610145568848
+      ],
+      "timing": {
+        "policy_ms": 48210.13143300661,
+        "observe_ms": 80.20268700784072,
+        "planning_ms": 48129.92874599877,
+        "first_in_episode": false,
+        "batch": 1,
+        "scope": "CUDA-synchronized permitted GPU-ready input to GPU-ready learned-MPPI action; excludes bridge/sim/storage/H2D",
+        "budget": {
+          "horizon": 5,
+          "candidates": 16,
+          "iterations": 1,
+          "noise_std": 0.35,
+          "temperature": 1.0,
+          "discount": 0.99,
+          "profile": "FP32"
+        },
+        "device": "cuda:0",
+        "deadline_ms": 100,
+        "deadline_missed": true,
+        "call_succeeded": true,
+        "development_only": true,
+        "first_only_declared_stationary_reset_prior": false,
+        "later_missing_velocity_zero_filled": false,
+        "executor_agreement_preflight_included": false
+      },
+      "planner": {
+        "outcome": "plan_ready",
+        "first_action": [
+          0.13982044160366058,
+          0.5827930569648743,
+          -0.12652422487735748,
+          -0.32803821563720703,
+          0.6141610145568848
+        ],
+        "returned_score": -3.6751761436462402,
+        "returned_sequence": [
+          [
+            0.13982044160366058,
+            0.5827930569648743,
+            -0.12652422487735748,
+            -0.32803821563720703,
+            0.6141610145568848
+          ],
+          [
+            0.08710634708404541,
+            0.1587599813938141,
+            -0.2051306515932083,
+            0.23219409584999084,
+            0.504043698310852
+          ],
+          [
+            -0.5342984199523926,
+            0.09547381848096848,
+            -0.3860287070274353,
+            0.199368417263031,
+            0.5045368671417236
+          ],
+          [
+            -0.38517624139785767,
+            0.13545797765254974,
+            -0.33767274022102356,
+            0.08841361850500107,
+            0.2725001275539398
+          ],
+          [
+            -0.2513088285923004,
+            0.09880568087100983,
+            -0.16974854469299316,
+            0.35773518681526184,
+            0.28847846388816833
+          ]
+        ],
+        "temporal_RGB_measurement": [
+          {
+            "raw_stereo_valid": true,
+            "views": [
+              {
+                "view": 0,
+                "accepted": true,
+                "features": 11,
+                "bidirectional_features": 11,
+                "inliers": 10,
+                "inlier_fraction": 0.9090909090909091,
+                "affine_scale": 1.009368838995856,
+                "neural_difference_px": 0.26890684441454604,
+                "patch_correlation": 0.9850320903558237,
+                "reason": "current_bidirectional_RGB_measurement",
+                "pixel": [
+                  258.4721763772595,
+                  198.58538539623942
+                ]
+              },
+              {
+                "view": 1,
+                "accepted": false,
+                "features": 45,
+                "bidirectional_features": 42,
+                "inliers": 20,
+                "inlier_fraction": 0.47619047619047616,
+                "affine_scale": 1.0004015365310082,
+                "neural_difference_px": 0.5229019189523109,
+                "reason": "motion_or_neural_ROI_check_failed"
+              }
+            ],
+            "both_current_RGB_tracks_accepted": false,
+            "confidence_or_geometry_flags_overridden": false,
+            "current_RGB_tracks_accepted": 1,
+            "new_neural_stereo_anchor": true,
+            "tracked_stereo_valid": true
+          }
+        ],
+        "visual_task_potential": {
+          "schema": "qawm-predicted-visual-terminal-task-score-precision-v89",
+          "settings": {
+            "distance_scale_m": 5e-05,
+            "goal_xy_scale_m": 5e-06,
+            "lift_scale_m": 2e-05,
+            "release_clearance_m": 2e-05,
+            "transport_xy_scale_m": 2.5e-05,
+            "goal_weight": 2.0,
+            "reach_weight": 1.0,
+            "lift_weight": 1.0,
+            "release_weight": 0.25,
+            "goal_xy_tolerance_m": 5e-06,
+            "support_gap_tolerance_m": 5e-07,
+            "penetration_tolerance_m": 1e-07,
+            "support_transition_scale_m": 5e-07
+          },
+          "source_sha256": "1641d6a493e18bbf132b91d89770ba5dec476f680e1d18ce8f67a84ced33e17f",
+          "neural_architecture_or_weights_changed": false,
+          "learned_reward_retained": true,
+          "scripted_action_generator": false,
+          "simulator_state_or_outcomes_used": false,
+          "training_supervision_changed": false,
+          "formal_evaluation_qualified": false,
+          "change": "Retain3D goal, reach, lift and release; add explicitXY precision at the existing5um task scale",
+          "last_terminal_components": {
+            "goal": [
+              -7.25417947769165
+            ],
+            "goal_3d": [
+              -1.78455650806427
+            ],
+            "goal_xy_precision": [
+              -5.46962308883667
+            ],
+            "reach": [
+              -0.4034610688686371
+            ],
+            "lift": [
+              0.0
+            ],
+            "release": [
+              0.0
+            ],
+            "predicted_goal_distance_m": [
+              7.203419227153063e-05
+            ],
+            "predicted_mean_finger_gap_m": [
+              2.484984725015238e-05
+            ],
+            "predicted_minimum_finger_gap_m": [
+              6.538159141200595e-06
+            ],
+            "predicted_lift_height_m": [
+              0.0
+            ],
+            "predicted_goal_xy_m": [
+              7.203419227153063e-05
+            ],
+            "predicted_support_membership": [
+              1.0
+            ],
+            "predicted_completed_region_membership": [
+              0.0
+            ]
+          }
+        },
+        "contact_consistent_RGB_observer": [
+          {
+            "rejected_current_RGB_pose": [
+              [
+                false
+              ]
+            ],
+            "estimated_CAD_gaps_m": [
+              [
+                1.2948901712661609e-05,
+                1.1812750017270446e-05,
+                6.885209586471319e-06
+              ]
+            ],
+            "previous_evidence_present": true,
+            "tracker_anchor_invalidated": false
+          }
+        ],
+        "oriented_support_observation": [
+          {
+            "correction_applied": [
+              false
+            ],
+            "orientation_extent_m": [
+              2.5222312615369447e-05
+            ],
+            "required_height_correction_m": [
+              0.0
+            ],
+            "constrained_reprojection_px": [
+              [
+                2.122373580932617,
+                0.6199826598167419
+              ]
+            ],
+            "original_fresh": [
+              true
+            ],
+            "known_support_footprint": [
+              true
+            ]
+          }
+        ],
+        "feasibility_backtracking": null
+      }
+    },
+    {
+      "index": 62,
+      "action": [
+        -0.017880620434880257,
+        0.1020822674036026,
+        -0.24140088260173798,
+        0.19128738343715668,
+        0.34785759449005127
+      ],
+      "timing": {
+        "policy_ms": 72245.67071298952,
+        "observe_ms": 81.41198099474423,
+        "planning_ms": 72164.25873199478,
+        "first_in_episode": false,
+        "batch": 1,
+        "scope": "CUDA-synchronized permitted GPU-ready input to GPU-ready learned-MPPI action; excludes bridge/sim/storage/H2D",
+        "budget": {
+          "horizon": 5,
+          "candidates": 16,
+          "iterations": 1,
+          "noise_std": 0.35,
+          "temperature": 1.0,
+          "discount": 0.99,
+          "profile": "FP32"
+        },
+        "device": "cuda:0",
+        "deadline_ms": 100,
+        "deadline_missed": true,
+        "call_succeeded": true,
+        "development_only": true,
+        "first_only_declared_stationary_reset_prior": false,
+        "later_missing_velocity_zero_filled": false,
+        "executor_agreement_preflight_included": false
+      },
+      "planner": {
+        "outcome": "plan_ready",
+        "first_action": [
+          -0.017880620434880257,
+          0.1020822674036026,
+          -0.24140088260173798,
+          0.19128738343715668,
+          0.34785759449005127
+        ],
+        "returned_score": -3.519589900970459,
+        "returned_sequence": [
+          [
+            -0.017880620434880257,
+            0.1020822674036026,
+            -0.24140088260173798,
+            0.19128738343715668,
+            0.34785759449005127
+          ],
+          [
+            -0.4746297001838684,
+            -0.15057829022407532,
+            -0.36018845438957214,
+            0.28954416513442993,
+            0.31151917576789856
+          ],
+          [
+            -0.3225072920322418,
+            -0.017115116119384766,
+            -0.2551758289337158,
+            0.04078395292162895,
+            -0.024867165833711624
+          ],
+          [
+            -0.09417511522769928,
+            0.03485621139407158,
+            0.06732645630836487,
+            0.5073106288909912,
+            0.08929859846830368
+          ],
+          [
+            0.08130721747875214,
+            -0.2251618206501007,
+            0.03709297254681587,
+            0.10408294200897217,
+            -0.2621972858905792
+          ]
+        ],
+        "temporal_RGB_measurement": [
+          {
+            "raw_stereo_valid": true,
+            "views": [
+              {
+                "view": 0,
+                "accepted": true,
+                "features": 11,
+                "bidirectional_features": 11,
+                "inliers": 9,
+                "inlier_fraction": 0.8181818181818182,
+                "affine_scale": 0.9946123408112743,
+                "neural_difference_px": 1.0441927508439308,
+                "patch_correlation": 0.9832282336220752,
+                "reason": "current_bidirectional_RGB_measurement",
+                "pixel": [
+                  258.82695935675014,
+                  198.73773461442443
+                ]
+              },
+              {
+                "view": 1,
+                "accepted": false,
+                "features": 37,
+                "bidirectional_features": 29,
+                "inliers": 19,
+                "inlier_fraction": 0.6551724137931034,
+                "affine_scale": 1.0017767021089246,
+                "neural_difference_px": 1.5284125505201271,
+                "reason": "motion_or_neural_ROI_check_failed"
+              }
+            ],
+            "both_current_RGB_tracks_accepted": false,
+            "confidence_or_geometry_flags_overridden": false,
+            "current_RGB_tracks_accepted": 1,
+            "new_neural_stereo_anchor": true,
+            "tracked_stereo_valid": true
+          }
+        ],
+        "visual_task_potential": {
+          "schema": "qawm-predicted-visual-terminal-task-score-precision-v89",
+          "settings": {
+            "distance_scale_m": 5e-05,
+            "goal_xy_scale_m": 5e-06,
+            "lift_scale_m": 2e-05,
+            "release_clearance_m": 2e-05,
+            "transport_xy_scale_m": 2.5e-05,
+            "goal_weight": 2.0,
+            "reach_weight": 1.0,
+            "lift_weight": 1.0,
+            "release_weight": 0.25,
+            "goal_xy_tolerance_m": 5e-06,
+            "support_gap_tolerance_m": 5e-07,
+            "penetration_tolerance_m": 1e-07,
+            "support_transition_scale_m": 5e-07
+          },
+          "source_sha256": "1641d6a493e18bbf132b91d89770ba5dec476f680e1d18ce8f67a84ced33e17f",
+          "neural_architecture_or_weights_changed": false,
+          "learned_reward_retained": true,
+          "scripted_action_generator": false,
+          "simulator_state_or_outcomes_used": false,
+          "training_supervision_changed": false,
+          "formal_evaluation_qualified": false,
+          "change": "Retain3D goal, reach, lift and release; add explicitXY precision at the existing5um task scale",
+          "last_terminal_components": {
+            "goal": [
+              -7.2277607917785645
+            ],
+            "goal_3d": [
+              -1.7743425369262695
+            ],
+            "goal_xy_precision": [
+              -5.453418254852295
+            ],
+            "reach": [
+              -0.24671831727027893
+            ],
+            "lift": [
+              0.0
+            ],
+            "release": [
+              0.0
+            ],
+            "predicted_goal_distance_m": [
+              7.141254900489002e-05
+            ],
+            "predicted_mean_finger_gap_m": [
+              1.3990927982376888e-05
+            ],
+            "predicted_minimum_finger_gap_m": [
+              1.132749457610771e-05
+            ],
+            "predicted_lift_height_m": [
+              0.0
+            ],
+            "predicted_goal_xy_m": [
+              7.141254900489002e-05
+            ],
+            "predicted_support_membership": [
+              1.0
+            ],
+            "predicted_completed_region_membership": [
+              0.0
+            ]
+          }
+        },
+        "contact_consistent_RGB_observer": [
+          {
+            "rejected_current_RGB_pose": [
+              [
+                false
+              ]
+            ],
+            "estimated_CAD_gaps_m": [
+              [
+                1.0174982890021056e-05,
+                1.5454466847586446e-05,
+                6.297894287854433e-06
+              ]
+            ],
+            "previous_evidence_present": true,
+            "tracker_anchor_invalidated": false
+          }
+        ],
+        "oriented_support_observation": [
+          {
+            "correction_applied": [
+              false
+            ],
+            "orientation_extent_m": [
+              2.5220766474376433e-05
+            ],
+            "required_height_correction_m": [
+              0.0
+            ],
+            "constrained_reprojection_px": [
+              [
+                2.3086345195770264,
+                0.6728489398956299
+              ]
+            ],
+            "original_fresh": [
+              true
+            ],
+            "known_support_footprint": [
+              true
+            ]
+          }
+        ],
+        "feasibility_backtracking": null
+      }
+    },
+    {
+      "index": 63,
+      "action": [
+        -0.41285809874534607,
+        -0.23522892594337463,
+        -0.5023798942565918,
+        0.02263604663312435,
+        0.30305036902427673
+      ],
+      "timing": {
+        "policy_ms": 29094.50318699237,
+        "observe_ms": 77.27411200175993,
+        "planning_ms": 29017.22907499061,
+        "first_in_episode": false,
+        "batch": 1,
+        "scope": "CUDA-synchronized permitted GPU-ready input to GPU-ready learned-MPPI action; excludes bridge/sim/storage/H2D",
+        "budget": {
+          "horizon": 5,
+          "candidates": 16,
+          "iterations": 1,
+          "noise_std": 0.35,
+          "temperature": 1.0,
+          "discount": 0.99,
+          "profile": "FP32"
+        },
+        "device": "cuda:0",
+        "deadline_ms": 100,
+        "deadline_missed": true,
+        "call_succeeded": true,
+        "development_only": true,
+        "first_only_declared_stationary_reset_prior": false,
+        "later_missing_velocity_zero_filled": false,
+        "executor_agreement_preflight_included": false
+      },
+      "planner": {
+        "outcome": "plan_ready",
+        "first_action": [
+          -0.41285809874534607,
+          -0.23522892594337463,
+          -0.5023798942565918,
+          0.02263604663312435,
+          0.30305036902427673
+        ],
+        "returned_score": -3.3809962272644043,
+        "returned_sequence": [
+          [
+            -0.41285809874534607,
+            -0.23522892594337463,
+            -0.5023798942565918,
+            0.02263604663312435,
+            0.30305036902427673
+          ],
+          [
+            -0.34189850091934204,
+            0.007611233741044998,
+            -0.3460196852684021,
+            -0.1377989649772644,
+            -0.20668727159500122
+          ],
+          [
+            -0.10330246388912201,
+            0.23626010119915009,
+            0.008756648749113083,
+            0.3840959072113037,
+            -0.1765832006931305
+          ],
+          [
+            0.12119940668344498,
+            -0.08488842844963074,
+            -0.04196764901280403,
+            0.10020395368337631,
+            -0.3927727937698364
+          ],
+          [
+            0.047048263251781464,
+            0.05453331023454666,
+            -0.08988527953624725,
+            -0.04708392173051834,
+            -0.11459935456514359
+          ]
+        ],
+        "temporal_RGB_measurement": [
+          {
+            "raw_stereo_valid": true,
+            "views": [
+              {
+                "view": 0,
+                "accepted": true,
+                "features": 11,
+                "bidirectional_features": 11,
+                "inliers": 9,
+                "inlier_fraction": 0.8181818181818182,
+                "affine_scale": 0.9913528938461341,
+                "neural_difference_px": 0.8060037975608201,
+                "patch_correlation": 0.9833944433526108,
+                "reason": "current_bidirectional_RGB_measurement",
+                "pixel": [
+                  258.84749931141505,
+                  198.83395061364592
+                ]
+              },
+              {
+                "view": 1,
+                "accepted": false,
+                "features": 26,
+                "bidirectional_features": 23,
+                "inliers": 15,
+                "inlier_fraction": 0.6521739130434783,
+                "affine_scale": 1.0057571977646438,
+                "neural_difference_px": 1.2283327502231605,
+                "reason": "motion_or_neural_ROI_check_failed"
+              }
+            ],
+            "both_current_RGB_tracks_accepted": false,
+            "confidence_or_geometry_flags_overridden": false,
+            "current_RGB_tracks_accepted": 1,
+            "new_neural_stereo_anchor": true,
+            "tracked_stereo_valid": true
+          }
+        ],
+        "visual_task_potential": {
+          "schema": "qawm-predicted-visual-terminal-task-score-precision-v89",
+          "settings": {
+            "distance_scale_m": 5e-05,
+            "goal_xy_scale_m": 5e-06,
+            "lift_scale_m": 2e-05,
+            "release_clearance_m": 2e-05,
+            "transport_xy_scale_m": 2.5e-05,
+            "goal_weight": 2.0,
+            "reach_weight": 1.0,
+            "lift_weight": 1.0,
+            "release_weight": 0.25,
+            "goal_xy_tolerance_m": 5e-06,
+            "support_gap_tolerance_m": 5e-07,
+            "penetration_tolerance_m": 1e-07,
+            "support_transition_scale_m": 5e-07
+          },
+          "source_sha256": "1641d6a493e18bbf132b91d89770ba5dec476f680e1d18ce8f67a84ced33e17f",
+          "neural_architecture_or_weights_changed": false,
+          "learned_reward_retained": true,
+          "scripted_action_generator": false,
+          "simulator_state_or_outcomes_used": false,
+          "training_supervision_changed": false,
+          "formal_evaluation_qualified": false,
+          "change": "Retain3D goal, reach, lift and release; add explicitXY precision at the existing5um task scale",
+          "last_terminal_components": {
+            "goal": [
+              -7.22197151184082
+            ],
+            "goal_3d": [
+              -1.7721068859100342
+            ],
+            "goal_xy_precision": [
+              -5.449864864349365
+            ],
+            "reach": [
+              -0.12483619898557663
+            ],
+            "lift": [
+              0.0
+            ],
+            "release": [
+              0.0
+            ],
+            "predicted_goal_distance_m": [
+              7.127691060304642e-05
+            ],
+            "predicted_mean_finger_gap_m": [
+              6.648142516496591e-06
+            ],
+            "predicted_minimum_finger_gap_m": [
+              0.0
+            ],
+            "predicted_lift_height_m": [
+              0.0
+            ],
+            "predicted_goal_xy_m": [
+              7.127691060304642e-05
+            ],
+            "predicted_support_membership": [
+              1.0
+            ],
+            "predicted_completed_region_membership": [
+              0.0
+            ]
+          }
+        },
+        "contact_consistent_RGB_observer": [
+          {
+            "rejected_current_RGB_pose": [
+              [
+                false
+              ]
+            ],
+            "estimated_CAD_gaps_m": [
+              [
+                5.22884693054948e-06,
+                2.3025240807328373e-05,
+                6.5311905927956104e-06
+              ]
+            ],
+            "previous_evidence_present": true,
+            "tracker_anchor_invalidated": false
+          }
+        ],
+        "oriented_support_observation": [
+          {
+            "correction_applied": [
+              false
+            ],
+            "orientation_extent_m": [
+              2.5220131647074595e-05
+            ],
+            "required_height_correction_m": [
+              0.0
+            ],
+            "constrained_reprojection_px": [
+              [
+                1.966815710067749,
+                0.571373701095581
+              ]
+            ],
+            "original_fresh": [
+              true
+            ],
+            "known_support_footprint": [
+              true
+            ]
+          }
+        ],
+        "feasibility_backtracking": null
+      }
+    },
+    {
+      "index": 64,
+      "action": [
+        -0.31862664222717285,
+        -0.04019617289304733,
+        -0.2664908766746521,
+        -0.12709614634513855,
+        -0.1825840175151825
+      ],
+      "timing": {
+        "policy_ms": 33273.324462992605,
+        "observe_ms": 99.03562199906446,
+        "planning_ms": 33174.28884099354,
+        "first_in_episode": false,
+        "batch": 1,
+        "scope": "CUDA-synchronized permitted GPU-ready input to GPU-ready learned-MPPI action; excludes bridge/sim/storage/H2D",
+        "budget": {
+          "horizon": 5,
+          "candidates": 16,
+          "iterations": 1,
+          "noise_std": 0.35,
+          "temperature": 1.0,
+          "discount": 0.99,
+          "profile": "FP32"
+        },
+        "device": "cuda:0",
+        "deadline_ms": 100,
+        "deadline_missed": true,
+        "call_succeeded": true,
+        "development_only": true,
+        "first_only_declared_stationary_reset_prior": false,
+        "later_missing_velocity_zero_filled": false,
+        "executor_agreement_preflight_included": false
+      },
+      "planner": {
+        "outcome": "plan_ready",
+        "first_action": [
+          -0.31862664222717285,
+          -0.04019617289304733,
+          -0.2664908766746521,
+          -0.12709614634513855,
+          -0.1825840175151825
+        ],
+        "returned_score": -3.3822708129882812,
+        "returned_sequence": [
+          [
+            -0.31862664222717285,
+            -0.04019617289304733,
+            -0.2664908766746521,
+            -0.12709614634513855,
+            -0.1825840175151825
+          ],
+          [
+            -0.05446747690439224,
+            0.23033742606639862,
+            0.10005632042884827,
+            0.4018893539905548,
+            -0.10677371919155121
+          ],
+          [
+            0.15429110825061798,
+            -0.12984344363212585,
+            -0.026221483945846558,
+            0.3431031107902527,
+            -0.4479098618030548
+          ],
+          [
+            0.1197400689125061,
+            -0.005568701308220625,
+            -0.11559142172336578,
+            0.14535817503929138,
+            -0.1978190839290619
+          ],
+          [
+            0.3380368947982788,
+            -0.21066997945308685,
+            -0.1572256088256836,
+            0.15669980645179749,
+            0.1310395449399948
+          ]
+        ],
+        "temporal_RGB_measurement": [
+          {
+            "raw_stereo_valid": true,
+            "views": [
+              {
+                "view": 0,
+                "accepted": false,
+                "features": 11,
+                "bidirectional_features": 9,
+                "inliers": 6,
+                "inlier_fraction": 0.6666666666666666,
+                "affine_scale": 1.0027785666729339,
+                "neural_difference_px": 2.0645518703377044,
+                "reason": "motion_or_neural_ROI_check_failed"
+              },
+              {
+                "view": 1,
+                "accepted": false,
+                "features": 35,
+                "bidirectional_features": 29,
+                "inliers": 23,
+                "inlier_fraction": 0.7931034482758621,
+                "affine_scale": 1.0075657709642254,
+                "neural_difference_px": 0.063469560815223,
+                "patch_correlation": 0.46361854966540833,
+                "reason": "current_RGB_appearance_check_failed"
+              }
+            ],
+            "both_current_RGB_tracks_accepted": false,
+            "confidence_or_geometry_flags_overridden": false,
+            "current_RGB_tracks_accepted": 0,
+            "new_neural_stereo_anchor": true,
+            "tracked_stereo_valid": true
+          }
+        ],
+        "visual_task_potential": {
+          "schema": "qawm-predicted-visual-terminal-task-score-precision-v89",
+          "settings": {
+            "distance_scale_m": 5e-05,
+            "goal_xy_scale_m": 5e-06,
+            "lift_scale_m": 2e-05,
+            "release_clearance_m": 2e-05,
+            "transport_xy_scale_m": 2.5e-05,
+            "goal_weight": 2.0,
+            "reach_weight": 1.0,
+            "lift_weight": 1.0,
+            "release_weight": 0.25,
+            "goal_xy_tolerance_m": 5e-06,
+            "support_gap_tolerance_m": 5e-07,
+            "penetration_tolerance_m": 1e-07,
+            "support_transition_scale_m": 5e-07
+          },
+          "source_sha256": "1641d6a493e18bbf132b91d89770ba5dec476f680e1d18ce8f67a84ced33e17f",
+          "neural_architecture_or_weights_changed": false,
+          "learned_reward_retained": true,
+          "scripted_action_generator": false,
+          "simulator_state_or_outcomes_used": false,
+          "training_supervision_changed": false,
+          "formal_evaluation_qualified": false,
+          "change": "Retain3D goal, reach, lift and release; add explicitXY precision at the existing5um task scale",
+          "last_terminal_components": {
+            "goal": [
+              -7.1962890625
+            ],
+            "goal_3d": [
+              -1.7621996402740479
+            ],
+            "goal_xy_precision": [
+              -5.434089660644531
+            ],
+            "reach": [
+              -0.13918642699718475
+            ],
+            "lift": [
+              0.0
+            ],
+            "release": [
+              0.0
+            ],
+            "predicted_goal_distance_m": [
+              7.067764090606943e-05
+            ],
+            "predicted_mean_finger_gap_m": [
+              7.466917850251775e-06
+            ],
+            "predicted_minimum_finger_gap_m": [
+              0.0
+            ],
+            "predicted_lift_height_m": [
+              0.0
+            ],
+            "predicted_goal_xy_m": [
+              7.067764090606943e-05
+            ],
+            "predicted_support_membership": [
+              1.0
+            ],
+            "predicted_completed_region_membership": [
+              0.0
+            ]
+          }
+        },
+        "contact_consistent_RGB_observer": [
+          {
+            "rejected_current_RGB_pose": [
+              [
+                false
+              ]
+            ],
+            "estimated_CAD_gaps_m": [
+              [
+                8.665016139275394e-06,
+                2.1438361727632582e-05,
+                3.4906843211501837e-06
+              ]
+            ],
+            "previous_evidence_present": true,
+            "tracker_anchor_invalidated": false
+          }
+        ],
+        "oriented_support_observation": [
+          {
+            "correction_applied": [
+              false
+            ],
+            "orientation_extent_m": [
+              2.5224006094504148e-05
+            ],
+            "required_height_correction_m": [
+              0.0
+            ],
+            "constrained_reprojection_px": [
+              [
+                0.8421208262443542,
+                0.2432633340358734
+              ]
+            ],
+            "original_fresh": [
+              true
+            ],
+            "known_support_footprint": [
+              true
+            ]
+          }
+        ],
+        "feasibility_backtracking": null
+      }
+    }
+  ],
+  "comparison_with_old_memory_safe_run": {
+    "old_calls": 203,
+    "first_different_actions": [
+      {
+        "index": 0,
+        "old": [
+          -0.05553845316171646,
+          -0.08967997133731842,
+          -0.23731930553913116,
+          -0.13362915813922882,
+          0.03296379745006561
+        ],
+        "new": [
+          -0.05557316541671753,
+          -0.0896824300289154,
+          -0.2373674511909485,
+          -0.13363948464393616,
+          0.03291426599025726
+        ]
+      },
+      {
+        "index": 1,
+        "old": [
+          -0.15603592991828918,
+          -0.07827866822481155,
+          -0.3794468641281128,
+          -0.3125782012939453,
+          0.17258602380752563
+        ],
+        "new": [
+          -0.15605109930038452,
+          -0.0781797468662262,
+          -0.3794337511062622,
+          -0.3126722574234009,
+          0.1726682484149933
+        ]
+      },
+      {
+        "index": 2,
+        "old": [
+          0.026216743513941765,
+          -0.0644908994436264,
+          -0.5939224362373352,
+          -0.5755661725997925,
+          0.17528152465820312
+        ],
+        "new": [
+          0.026109451428055763,
+          -0.06436613947153091,
+          -0.5939092040061951,
+          -0.5756035447120667,
+          0.17534568905830383
+        ]
+      },
+      {
+        "index": 3,
+        "old": [
+          -0.01928761973977089,
+          0.02459125965833664,
+          -0.870858907699585,
+          -0.470694899559021,
+          0.019194982945919037
+        ],
+        "new": [
+          -0.01943054422736168,
+          0.024669889360666275,
+          -0.870869517326355,
+          -0.47073256969451904,
+          0.01918351650238037
+        ]
+      },
+      {
+        "index": 4,
+        "old": [
+          0.31036657094955444,
+          0.3084309697151184,
+          -0.8927335143089294,
+          0.08962054550647736,
+          -0.10147909075021744
+        ],
+        "new": [
+          0.31012535095214844,
+          0.30859580636024475,
+          -0.8927308320999146,
+          0.08951278030872345,
+          -0.10138189047574997
+        ]
+      },
+      {
+        "index": 5,
+        "old": [
+          0.09558731317520142,
+          -0.13909372687339783,
+          -0.9453033208847046,
+          0.09962436556816101,
+          -0.08276815712451935
+        ],
+        "new": [
+          0.0953802838921547,
+          -0.13910050690174103,
+          -0.9453028440475464,
+          0.0995611697435379,
+          -0.08284187316894531
+        ]
+      }
+    ],
+    "exact_equal_actions_in_compared_prefix": 0
+  }
+}

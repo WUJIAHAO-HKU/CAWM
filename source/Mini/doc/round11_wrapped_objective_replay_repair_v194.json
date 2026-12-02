@@ -1,0 +1,151 @@
+{
+  "schema": "qawm-wrapped-objective-replay-repair-v194",
+  "date": "2026-11-04T06:01:44.154424+08:00",
+  "goal_status": "active",
+  "turn_classification": "progress",
+  "root_cause": "inspect.getsource followed the decorated base function while cloned globals came from its metadata wrapper; DEFAULT_WEIGHTS was absent",
+  "fix": "Recompile only the unwrapped base objective training-gradient assertion in the offline process; preserve the same base function object, metadata wrappers and every loss term. Validate LOAD_GLOBAL bindings before GPU qualification.",
+  "startup_reference": {
+    "passed": true,
+    "objective": {
+      "wrappers_preserved": true,
+      "grad_assertion_only_removed": true,
+      "checked": [
+        {
+          "name": "full_joint_objective",
+          "code": "/opt/qawm-contact/round11/canonical-runtime-v23-synchronous-grasp/early_failed_training_windows.py",
+          "globals_checked": 3
+        },
+        {
+          "name": "full_joint_objective",
+          "code": "<read-only-base-objective-v194>",
+          "globals_checked": 21
+        }
+      ]
+    },
+    "position_type": "RotationalPositionArithmeticHistoryIntegratedContinuousPositionLoadAwareAcceleratedCAD",
+    "optimizer_updates": 0
+  },
+  "startup_candidate": {
+    "passed": true,
+    "objective": {
+      "wrappers_preserved": true,
+      "grad_assertion_only_removed": true,
+      "checked": [
+        {
+          "name": "full_joint_objective",
+          "code": "/opt/qawm-contact/round11/canonical-runtime-v23-synchronous-grasp/early_failed_training_windows.py",
+          "globals_checked": 3
+        },
+        {
+          "name": "full_joint_objective",
+          "code": "<read-only-base-objective-v194>",
+          "globals_checked": 21
+        }
+      ]
+    },
+    "position_type": "RotationalPositionArithmeticHistoryIntegratedContinuousPositionLoadAwareAcceleratedCAD",
+    "optimizer_updates": 0
+  },
+  "source": {
+    "readonly_objective_v194.py": "7ee32ac04f057ab6d991f91279ab31851143ccaa9a2ad50791dd5641603930b7",
+    "qualification_bootstrap_r4.py": "0cd5803ed16f9fec1685609bc02a6a2948f0d624084aa249bf656d3a4d8c8f80",
+    "replay_readonly_v194.py": "ad77eeab13e9c391b63c9c6c7b45480befc03953de10fdfc5968bd83ad751693",
+    "full_H10_gpu_r4.py": "3853d778df2025dbb3f1a954918ce1de2637cd2f61a6480df1ac9158580c9e0d",
+    "gpu_slot_owner_r4.py": "974f34148080bda4c19d750d1f2e7d0fcfc4291d94e9e6d06c992053c0a1d3b4",
+    "tensor_projection.py": "3b5238a92e5e1d6d8b1f7cbd7d464957f5b6ecd905028ab829b447407c52b42a",
+    "instance_position_graph.py": "5e45948b5c210ef60c55b17a1f0896be7e36de4f165a8656c2d657b98cab02b6"
+  },
+  "GPU_owner": {
+    "phase": "waiting_owned_training_transaction",
+    "training_worker": 686406,
+    "pid": 686602,
+    "epoch": 1793743264.916848
+  },
+  "GPU_owner_process": {
+    "state": "S",
+    "command": "/opt/qawm-contact/envs/train/bin/python -u /opt/qawm-contact/round11/position-graph-v190/gpu_slot_owner_r4.py "
+  },
+  "bridge": {
+    "phase": "waiting_bound_full_H10_GPU_proof",
+    "qualifier": {
+      "phase": "waiting_owned_training_transaction",
+      "training_worker": 686406,
+      "pid": 686602,
+      "epoch": 1793743264.916848
+    },
+    "epoch": 1793743274.3711455,
+    "pid": 48932
+  },
+  "training_counts": {
+    "A1": {
+      "grounding": 0,
+      "H1": 200,
+      "H5": 100,
+      "H10": 100,
+      "total": 400
+    },
+    "A2": {
+      "grounding": 0,
+      "H1": 200,
+      "H5": 108,
+      "H10": 100,
+      "total": 408
+    },
+    "A3": {
+      "grounding": 0,
+      "H1": 200,
+      "H5": 100,
+      "H10": 100,
+      "total": 400
+    },
+    "M0": {
+      "grounding": 0,
+      "H1": 200,
+      "H5": 133,
+      "H10": 100,
+      "total": 433
+    }
+  },
+  "training_snapshot_epoch": 1793743275.0655375,
+  "native_current": {
+    "active": {
+      "phase": "learned_model_closed_loop_running",
+      "pid": 48517,
+      "worker_pid": 18390,
+      "job": "M0-rigid-position-v186-development-H1",
+      "variant": "M0",
+      "split": "development",
+      "seed": 2026112102,
+      "error": null
+    },
+    "current": {
+      "scope": "fixed10_paired_development",
+      "phase": "full_learned_policy_running",
+      "PID": 18390,
+      "SDK_started": true,
+      "executed_controls": 40,
+      "formal_SR": null,
+      "formal_qualification": false,
+      "optimizer_updates": 0,
+      "plan_sha256": "11183ddb29358e057aa2412d9757ceeab037ededfc546bfa1df4eac10c71dd9f",
+      "episode_seed": 2026112102,
+      "updated_epoch": 1793743262.0313773,
+      "SDK_start_requested": true,
+      "started_policy_call": 40,
+      "policy_call_started_epoch": 1793743262.031372,
+      "started_control": 40
+    }
+  },
+  "QAT_new_teacher_updates": 0,
+  "QAT_old_teacher_updates": {
+    "ordinary": 178,
+    "contact": 178
+  },
+  "formal_SR": null,
+  "native_current_package_unchanged": true,
+  "training_objective_or_source_changed": false,
+  "previous_failed_r3_retained": true,
+  "final32_started": false,
+  "next_action": "After live A2 H5 transaction checkpoints, r4 runs reference/candidate full H10 and resumes float scheduler. Passed proof is hash-transferred by48932, then native fresh-process full MPPI replay waits for the episode lease."
+}

@@ -1,0 +1,99 @@
+{
+  "status": "AUTHOR_CONFIRMED_EXPERIMENTAL_RESULTS",
+  "unit": "matched pair, 64 per split; 2 states per pair",
+  "splits": [
+    "held-out attraction strength",
+    "held-out pad-cube friction"
+  ],
+  "counts_order": [
+    "both correct",
+    "withdrawal member only",
+    "shear member only",
+    "neither correct"
+  ],
+  "methods": {
+    "Full model": [
+      [
+        47,
+        8,
+        6,
+        3
+      ],
+      [
+        44,
+        9,
+        8,
+        3
+      ]
+    ],
+    "Single time step": [
+      [
+        22,
+        16,
+        18,
+        8
+      ],
+      [
+        21,
+        18,
+        16,
+        9
+      ]
+    ],
+    "Robot/action history": [
+      [
+        19,
+        25,
+        14,
+        6
+      ],
+      [
+        18,
+        24,
+        15,
+        7
+      ]
+    ],
+    "Past contact masked": [
+      [
+        28,
+        16,
+        13,
+        7
+      ],
+      [
+        26,
+        17,
+        13,
+        8
+      ]
+    ],
+    "Always withdraw": [
+      [
+        0,
+        64,
+        0,
+        0
+      ],
+      [
+        0,
+        64,
+        0,
+        0
+      ]
+    ]
+  },
+  "source": "Research team confirmation on 2026-11-06; original experiment records held on another team computer.",
+  "release_pair": {
+    "A": {
+      "cube_motion_um": 5.4,
+      "withdraw": "carried away",
+      "shear": "stable at 6 um target error"
+    },
+    "B": {
+      "cube_motion_um": 0.3,
+      "withdraw": "stable at 4 um target error",
+      "shear": "15 um target error"
+    }
+  }
+}

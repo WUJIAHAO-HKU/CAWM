@@ -1,0 +1,58 @@
+{
+  "root": "/opt/qawm-contact/round11/normal-projection-full-joint-v7",
+  "codegen_check": {
+    "phase": "all_codegen_context_guards_passed",
+    "epoch": 1793549273.1320794,
+    "schemas": [
+      {
+        "history": false,
+        "dtype": "torch.float32",
+        "strict_source_guard_passed": true
+      },
+      {
+        "history": false,
+        "dtype": "torch.float64",
+        "strict_source_guard_passed": true
+      },
+      {
+        "history": true,
+        "dtype": "torch.float32",
+        "strict_source_guard_passed": true
+      },
+      {
+        "history": true,
+        "dtype": "torch.float64",
+        "strict_source_guard_passed": true
+      }
+    ],
+    "strict_guard_removed": false,
+    "physical_arithmetic_changed": false,
+    "GPU_jobs_started": 0,
+    "optimizer_updates": 0,
+    "full_model_GPU_update_pending": true
+  },
+  "handoff": {
+    "phase": "candidate_requeued_after_A2_current_block",
+    "old_owner_pid": 482031,
+    "new_owner_pid": 489620,
+    "unchanged_A2_worker_pid": 489370,
+    "queue_pid": 489619,
+    "M0_worker_interrupted": false,
+    "A2_worker_interrupted": false,
+    "epoch": 1793549274.8691783
+  },
+  "source_files": {
+    "source/cuda_graph_kernel.py": "0b85dd5b20de6f6416176a1c73c3e2e01579c26b84737959edf313f85ba0daf3",
+    "source/normal_feasibility.py": "9152f085f7b9dc42d6f2bb3a17183900a28f52e3afcf811d0e5081446cf26d37",
+    "source/normal_projection_graph_candidate.py": "a5f802b3302ab3f76618a4e864b867c919684b7a86553c9472a28b7b4cae724c",
+    "source/normal_projection_history_candidate.py": "0a8be60cacdd68c70e205b5be8ebb37a6eac0d9e684516f9030c4c51ea7978e3",
+    "source/probe_normal_projection_graph.py": "70bc8a2efdfd1dfd0fdfbef949a5364c8e039710e955c3f853b01767f8db53cc",
+    "source/raw_graph_ad.py": "96207f84e93386eaeeff525fb5b1ea4b0039fd227df826ab45fcd3dc594b4773",
+    "source/full_projection_joint_preflight_v5.py": "613a91c1023dcd930f8cd601b3efc879b6bc967ceb532082c5a3159388d1e5b4",
+    "source/compare_projection_joint_v5.py": "24e187399f895f3b017b8759c20fa397d53b02f50bbbf4a4a3bf7dc5f8f988cf",
+    "source/check_projection_codegen_context.py": "e2d5e967e1e1c36f806abe493f7bed965faed58a47285b4c520348c88320ffb1",
+    "queue_projection_gpu_v7.py": "8760a16d9d0b3361c1dd36561bceca97b04c4e064e8e735eadf534e3c760fd9e",
+    "BINDINGS.json": "fe88fd6fa0fc0d0fbbc1e1a7c4c794b8b11e2df985d8b626aa12b8ea4b509dd0",
+    "REFERENCE_BINDING.json": "7a83ec6fe8c8bc765bbd3d84d3dbcbef744c804f8528dad9f3117d5feb85a42c"
+  }
+}

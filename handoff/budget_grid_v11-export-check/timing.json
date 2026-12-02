@@ -1,0 +1,1539 @@
+{
+  "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+  "label_source": "synthetic_duration_expansion",
+  "configuration": {
+    "profile": "FP16",
+    "horizon": 5,
+    "candidates": 16,
+    "iterations": 1
+  },
+  "call_seconds": [
+    127.85057108886724,
+    127.87814877937437,
+    138.90868322581963,
+    125.91587191953177,
+    150.56535891806973,
+    152.6263647903248,
+    122.79574188021294,
+    119.37248015667065,
+    128.72874315258815,
+    113.30928315540544,
+    130.3500995263437,
+    124.38271321544269,
+    113.34069676316099,
+    121.48201380138546,
+    132.92634269711357,
+    127.14397412510895,
+    130.84740250338353,
+    143.5296702865516,
+    117.08646262173058,
+    134.94075619250526,
+    137.87782274171056,
+    136.29772998280805,
+    133.41976158372935,
+    130.03336220653674,
+    139.4830256246578,
+    129.30347024474386,
+    122.67957190382059,
+    131.5765213033579,
+    110.64873382796266,
+    127.91430103124574,
+    145.02591869331792,
+    118.97029220479364,
+    120.41005998285243,
+    130.2898224855809,
+    130.61226801329144,
+    121.2679214892822,
+    119.35757446129752,
+    101.6823137623948,
+    143.30431856652797,
+    127.94252874677444,
+    108.24926495918933,
+    140.54304354369614,
+    142.01869274601924,
+    143.46772170390986,
+    115.05153772484945,
+    125.94817901654713,
+    136.37888777373328,
+    117.79178151089964,
+    130.97377627794086,
+    132.36573090551678,
+    134.03051849240128,
+    152.84888269817034,
+    122.04067403948494,
+    126.00533827566582,
+    134.61857799273133,
+    139.4233042816681,
+    108.12773380914743,
+    153.41084850248166,
+    129.84121141374143,
+    120.15489297222673,
+    133.07049184914533,
+    140.22330040747775,
+    113.32236845568096,
+    112.14633454274107,
+    140.86028971569823,
+    122.53164644207668,
+    170.12142332112103,
+    138.27681790608958,
+    139.42482414311246,
+    127.33868301359708,
+    111.55451719229511,
+    130.54147824585513,
+    115.39113883401771,
+    150.27186467359078,
+    133.8250798559802,
+    107.12433139549668,
+    117.31258680467498,
+    141.71004919096234,
+    149.67283554580632,
+    131.01839973529653
+  ],
+  "planning_seconds": [
+    119.23637815992764,
+    119.97679883958031,
+    133.49646019442523,
+    121.44739222793655,
+    140.6016759757129,
+    146.36734723147998,
+    115.65810817908374,
+    111.89859822861156,
+    124.03920244133123,
+    105.87095812270034,
+    123.50903021753729,
+    118.94956358376773,
+    107.81796110085845,
+    113.13225256339155,
+    124.29874134888809,
+    118.69473487142811,
+    125.76776871020961,
+    137.7894214162095,
+    111.66123583185227,
+    128.13447552090554,
+    131.1363405065599,
+    127.23552142319055,
+    127.28229329667008,
+    122.35770756613111,
+    131.52640951167774,
+    121.11783728770669,
+    116.76457656912761,
+    124.33045727584206,
+    105.96500763686373,
+    120.68558147617755,
+    135.55534946172276,
+    110.96552372899494,
+    115.47075559860936,
+    122.19372541606947,
+    121.48449602519355,
+    115.59311230196016,
+    113.69743927036097,
+    97.23543108682429,
+    137.89913048180262,
+    119.62560188021706,
+    103.37980833482013,
+    130.86493186077024,
+    132.57937393040922,
+    136.1873009449714,
+    107.66525947725762,
+    117.53509157323879,
+    129.37913909074354,
+    110.12167531111392,
+    121.87224359181353,
+    124.49431400056699,
+    124.69147520935638,
+    142.48704671407506,
+    117.52540331354126,
+    119.249756563502,
+    127.0431167239863,
+    130.90636254485636,
+    103.12000770690895,
+    146.77588068086578,
+    122.49645721911163,
+    112.2243140039044,
+    126.37191233664764,
+    130.47900422904743,
+    108.71065934137455,
+    107.88027909308417,
+    134.66020797108595,
+    115.59095360568108,
+    161.54938313218003,
+    132.5992543917187,
+    132.18126567110832,
+    121.29418666168365,
+    104.6598670596901,
+    124.65378690181245,
+    109.61755700198346,
+    143.98936379450433,
+    124.75236291054067,
+    102.98211054762173,
+    110.13741758881054,
+    133.28207670996096,
+    143.0574849037264,
+    124.3289353652238
+  ],
+  "call_records": [
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 1,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 127.85057108886724,
+      "planning_seconds": 119.23637815992764,
+      "timing": {
+        "planning_ms": 119236.37815992764
+      },
+      "synthetic_clock_start_s": 0.0,
+      "synthetic_clock_end_s": 127.85057108886724
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 2,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 127.87814877937437,
+      "planning_seconds": 119.97679883958031,
+      "timing": {
+        "planning_ms": 119976.79883958031
+      },
+      "synthetic_clock_start_s": 127.85057108886724,
+      "synthetic_clock_end_s": 255.72871986824163
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 3,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 138.90868322581963,
+      "planning_seconds": 133.49646019442523,
+      "timing": {
+        "planning_ms": 133496.46019442522
+      },
+      "synthetic_clock_start_s": 255.72871986824163,
+      "synthetic_clock_end_s": 394.63740309406126
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 4,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 125.91587191953177,
+      "planning_seconds": 121.44739222793655,
+      "timing": {
+        "planning_ms": 121447.39222793655
+      },
+      "synthetic_clock_start_s": 394.63740309406126,
+      "synthetic_clock_end_s": 520.5532750135931
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 5,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 150.56535891806973,
+      "planning_seconds": 140.6016759757129,
+      "timing": {
+        "planning_ms": 140601.67597571292
+      },
+      "synthetic_clock_start_s": 520.5532750135931,
+      "synthetic_clock_end_s": 671.1186339316628
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 6,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 152.6263647903248,
+      "planning_seconds": 146.36734723147998,
+      "timing": {
+        "planning_ms": 146367.34723147997
+      },
+      "synthetic_clock_start_s": 671.1186339316628,
+      "synthetic_clock_end_s": 823.7449987219876
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 7,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 122.79574188021294,
+      "planning_seconds": 115.65810817908374,
+      "timing": {
+        "planning_ms": 115658.10817908373
+      },
+      "synthetic_clock_start_s": 823.7449987219876,
+      "synthetic_clock_end_s": 946.5407406022006
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 8,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 119.37248015667065,
+      "planning_seconds": 111.89859822861156,
+      "timing": {
+        "planning_ms": 111898.59822861156
+      },
+      "synthetic_clock_start_s": 946.5407406022006,
+      "synthetic_clock_end_s": 1065.9132207588711
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 9,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 128.72874315258815,
+      "planning_seconds": 124.03920244133123,
+      "timing": {
+        "planning_ms": 124039.20244133123
+      },
+      "synthetic_clock_start_s": 1065.9132207588711,
+      "synthetic_clock_end_s": 1194.6419639114592
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 10,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 113.30928315540544,
+      "planning_seconds": 105.87095812270034,
+      "timing": {
+        "planning_ms": 105870.95812270035
+      },
+      "synthetic_clock_start_s": 1194.6419639114592,
+      "synthetic_clock_end_s": 1307.9512470668647
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 11,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 130.3500995263437,
+      "planning_seconds": 123.50903021753729,
+      "timing": {
+        "planning_ms": 123509.03021753729
+      },
+      "synthetic_clock_start_s": 1307.9512470668647,
+      "synthetic_clock_end_s": 1438.3013465932083
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 12,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 124.38271321544269,
+      "planning_seconds": 118.94956358376773,
+      "timing": {
+        "planning_ms": 118949.56358376773
+      },
+      "synthetic_clock_start_s": 1438.3013465932083,
+      "synthetic_clock_end_s": 1562.684059808651
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 13,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 113.34069676316099,
+      "planning_seconds": 107.81796110085845,
+      "timing": {
+        "planning_ms": 107817.96110085846
+      },
+      "synthetic_clock_start_s": 1562.684059808651,
+      "synthetic_clock_end_s": 1676.024756571812
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 14,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 121.48201380138546,
+      "planning_seconds": 113.13225256339155,
+      "timing": {
+        "planning_ms": 113132.25256339155
+      },
+      "synthetic_clock_start_s": 1676.024756571812,
+      "synthetic_clock_end_s": 1797.5067703731975
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 15,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 132.92634269711357,
+      "planning_seconds": 124.29874134888809,
+      "timing": {
+        "planning_ms": 124298.74134888808
+      },
+      "synthetic_clock_start_s": 1797.5067703731975,
+      "synthetic_clock_end_s": 1930.433113070311
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 16,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 127.14397412510895,
+      "planning_seconds": 118.69473487142811,
+      "timing": {
+        "planning_ms": 118694.73487142811
+      },
+      "synthetic_clock_start_s": 1930.433113070311,
+      "synthetic_clock_end_s": 2057.57708719542
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 17,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 130.84740250338353,
+      "planning_seconds": 125.76776871020961,
+      "timing": {
+        "planning_ms": 125767.76871020961
+      },
+      "synthetic_clock_start_s": 2057.57708719542,
+      "synthetic_clock_end_s": 2188.4244896988034
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 18,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 143.5296702865516,
+      "planning_seconds": 137.7894214162095,
+      "timing": {
+        "planning_ms": 137789.42141620952
+      },
+      "synthetic_clock_start_s": 2188.4244896988034,
+      "synthetic_clock_end_s": 2331.954159985355
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 19,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 117.08646262173058,
+      "planning_seconds": 111.66123583185227,
+      "timing": {
+        "planning_ms": 111661.23583185226
+      },
+      "synthetic_clock_start_s": 2331.954159985355,
+      "synthetic_clock_end_s": 2449.040622607086
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 20,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 134.94075619250526,
+      "planning_seconds": 128.13447552090554,
+      "timing": {
+        "planning_ms": 128134.47552090554
+      },
+      "synthetic_clock_start_s": 2449.040622607086,
+      "synthetic_clock_end_s": 2583.9813787995913
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 21,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 137.87782274171056,
+      "planning_seconds": 131.1363405065599,
+      "timing": {
+        "planning_ms": 131136.34050655988
+      },
+      "synthetic_clock_start_s": 2583.9813787995913,
+      "synthetic_clock_end_s": 2721.859201541302
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 22,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 136.29772998280805,
+      "planning_seconds": 127.23552142319055,
+      "timing": {
+        "planning_ms": 127235.52142319054
+      },
+      "synthetic_clock_start_s": 2721.859201541302,
+      "synthetic_clock_end_s": 2858.15693152411
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 23,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 133.41976158372935,
+      "planning_seconds": 127.28229329667008,
+      "timing": {
+        "planning_ms": 127282.29329667008
+      },
+      "synthetic_clock_start_s": 2858.15693152411,
+      "synthetic_clock_end_s": 2991.576693107839
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 24,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 130.03336220653674,
+      "planning_seconds": 122.35770756613111,
+      "timing": {
+        "planning_ms": 122357.70756613111
+      },
+      "synthetic_clock_start_s": 2991.576693107839,
+      "synthetic_clock_end_s": 3121.610055314376
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 25,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 139.4830256246578,
+      "planning_seconds": 131.52640951167774,
+      "timing": {
+        "planning_ms": 131526.40951167775
+      },
+      "synthetic_clock_start_s": 3121.610055314376,
+      "synthetic_clock_end_s": 3261.093080939034
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 26,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 129.30347024474386,
+      "planning_seconds": 121.11783728770669,
+      "timing": {
+        "planning_ms": 121117.83728770669
+      },
+      "synthetic_clock_start_s": 3261.093080939034,
+      "synthetic_clock_end_s": 3390.396551183778
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 27,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 122.67957190382059,
+      "planning_seconds": 116.76457656912761,
+      "timing": {
+        "planning_ms": 116764.57656912762
+      },
+      "synthetic_clock_start_s": 3390.396551183778,
+      "synthetic_clock_end_s": 3513.0761230875983
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 28,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 131.5765213033579,
+      "planning_seconds": 124.33045727584206,
+      "timing": {
+        "planning_ms": 124330.45727584207
+      },
+      "synthetic_clock_start_s": 3513.0761230875983,
+      "synthetic_clock_end_s": 3644.652644390956
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 29,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 110.64873382796266,
+      "planning_seconds": 105.96500763686373,
+      "timing": {
+        "planning_ms": 105965.00763686374
+      },
+      "synthetic_clock_start_s": 3644.652644390956,
+      "synthetic_clock_end_s": 3755.3013782189187
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 30,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 127.91430103124574,
+      "planning_seconds": 120.68558147617755,
+      "timing": {
+        "planning_ms": 120685.58147617754
+      },
+      "synthetic_clock_start_s": 3755.3013782189187,
+      "synthetic_clock_end_s": 3883.2156792501646
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 31,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 145.02591869331792,
+      "planning_seconds": 135.55534946172276,
+      "timing": {
+        "planning_ms": 135555.34946172277
+      },
+      "synthetic_clock_start_s": 3883.2156792501646,
+      "synthetic_clock_end_s": 4028.2415979434827
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 32,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 118.97029220479364,
+      "planning_seconds": 110.96552372899494,
+      "timing": {
+        "planning_ms": 110965.52372899494
+      },
+      "synthetic_clock_start_s": 4028.2415979434827,
+      "synthetic_clock_end_s": 4147.211890148276
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 33,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 120.41005998285243,
+      "planning_seconds": 115.47075559860936,
+      "timing": {
+        "planning_ms": 115470.75559860936
+      },
+      "synthetic_clock_start_s": 4147.211890148276,
+      "synthetic_clock_end_s": 4267.621950131129
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 34,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 130.2898224855809,
+      "planning_seconds": 122.19372541606947,
+      "timing": {
+        "planning_ms": 122193.72541606947
+      },
+      "synthetic_clock_start_s": 4267.621950131129,
+      "synthetic_clock_end_s": 4397.91177261671
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 35,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 130.61226801329144,
+      "planning_seconds": 121.48449602519355,
+      "timing": {
+        "planning_ms": 121484.49602519356
+      },
+      "synthetic_clock_start_s": 4397.91177261671,
+      "synthetic_clock_end_s": 4528.524040630001
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 36,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 121.2679214892822,
+      "planning_seconds": 115.59311230196016,
+      "timing": {
+        "planning_ms": 115593.11230196017
+      },
+      "synthetic_clock_start_s": 4528.524040630001,
+      "synthetic_clock_end_s": 4649.791962119283
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 37,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 119.35757446129752,
+      "planning_seconds": 113.69743927036097,
+      "timing": {
+        "planning_ms": 113697.43927036098
+      },
+      "synthetic_clock_start_s": 4649.791962119283,
+      "synthetic_clock_end_s": 4769.14953658058
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 38,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 101.6823137623948,
+      "planning_seconds": 97.23543108682429,
+      "timing": {
+        "planning_ms": 97235.43108682429
+      },
+      "synthetic_clock_start_s": 4769.14953658058,
+      "synthetic_clock_end_s": 4870.8318503429755
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 39,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 143.30431856652797,
+      "planning_seconds": 137.89913048180262,
+      "timing": {
+        "planning_ms": 137899.13048180263
+      },
+      "synthetic_clock_start_s": 4870.8318503429755,
+      "synthetic_clock_end_s": 5014.136168909504
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 40,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 127.94252874677444,
+      "planning_seconds": 119.62560188021706,
+      "timing": {
+        "planning_ms": 119625.60188021706
+      },
+      "synthetic_clock_start_s": 5014.136168909504,
+      "synthetic_clock_end_s": 5142.078697656279
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 41,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 108.24926495918933,
+      "planning_seconds": 103.37980833482013,
+      "timing": {
+        "planning_ms": 103379.80833482013
+      },
+      "synthetic_clock_start_s": 5142.078697656279,
+      "synthetic_clock_end_s": 5250.327962615468
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 42,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 140.54304354369614,
+      "planning_seconds": 130.86493186077024,
+      "timing": {
+        "planning_ms": 130864.93186077024
+      },
+      "synthetic_clock_start_s": 5250.327962615468,
+      "synthetic_clock_end_s": 5390.871006159165
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 43,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 142.01869274601924,
+      "planning_seconds": 132.57937393040922,
+      "timing": {
+        "planning_ms": 132579.37393040923
+      },
+      "synthetic_clock_start_s": 5390.871006159165,
+      "synthetic_clock_end_s": 5532.889698905184
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 44,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 143.46772170390986,
+      "planning_seconds": 136.1873009449714,
+      "timing": {
+        "planning_ms": 136187.30094497142
+      },
+      "synthetic_clock_start_s": 5532.889698905184,
+      "synthetic_clock_end_s": 5676.357420609093
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 45,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 115.05153772484945,
+      "planning_seconds": 107.66525947725762,
+      "timing": {
+        "planning_ms": 107665.25947725763
+      },
+      "synthetic_clock_start_s": 5676.357420609093,
+      "synthetic_clock_end_s": 5791.408958333943
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 46,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 125.94817901654713,
+      "planning_seconds": 117.53509157323879,
+      "timing": {
+        "planning_ms": 117535.09157323878
+      },
+      "synthetic_clock_start_s": 5791.408958333943,
+      "synthetic_clock_end_s": 5917.35713735049
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 47,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 136.37888777373328,
+      "planning_seconds": 129.37913909074354,
+      "timing": {
+        "planning_ms": 129379.13909074354
+      },
+      "synthetic_clock_start_s": 5917.35713735049,
+      "synthetic_clock_end_s": 6053.7360251242235
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 48,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 117.79178151089964,
+      "planning_seconds": 110.12167531111392,
+      "timing": {
+        "planning_ms": 110121.67531111391
+      },
+      "synthetic_clock_start_s": 6053.7360251242235,
+      "synthetic_clock_end_s": 6171.527806635123
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 49,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 130.97377627794086,
+      "planning_seconds": 121.87224359181353,
+      "timing": {
+        "planning_ms": 121872.24359181353
+      },
+      "synthetic_clock_start_s": 6171.527806635123,
+      "synthetic_clock_end_s": 6302.501582913063
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 50,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 132.36573090551678,
+      "planning_seconds": 124.49431400056699,
+      "timing": {
+        "planning_ms": 124494.31400056698
+      },
+      "synthetic_clock_start_s": 6302.501582913063,
+      "synthetic_clock_end_s": 6434.86731381858
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 51,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 134.03051849240128,
+      "planning_seconds": 124.69147520935638,
+      "timing": {
+        "planning_ms": 124691.47520935639
+      },
+      "synthetic_clock_start_s": 6434.86731381858,
+      "synthetic_clock_end_s": 6568.897832310981
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 52,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 152.84888269817034,
+      "planning_seconds": 142.48704671407506,
+      "timing": {
+        "planning_ms": 142487.04671407506
+      },
+      "synthetic_clock_start_s": 6568.897832310981,
+      "synthetic_clock_end_s": 6721.746715009152
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 53,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 122.04067403948494,
+      "planning_seconds": 117.52540331354126,
+      "timing": {
+        "planning_ms": 117525.40331354126
+      },
+      "synthetic_clock_start_s": 6721.746715009152,
+      "synthetic_clock_end_s": 6843.787389048636
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 54,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 126.00533827566582,
+      "planning_seconds": 119.249756563502,
+      "timing": {
+        "planning_ms": 119249.756563502
+      },
+      "synthetic_clock_start_s": 6843.787389048636,
+      "synthetic_clock_end_s": 6969.792727324302
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 55,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 134.61857799273133,
+      "planning_seconds": 127.0431167239863,
+      "timing": {
+        "planning_ms": 127043.1167239863
+      },
+      "synthetic_clock_start_s": 6969.792727324302,
+      "synthetic_clock_end_s": 7104.411305317033
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 56,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 139.4233042816681,
+      "planning_seconds": 130.90636254485636,
+      "timing": {
+        "planning_ms": 130906.36254485637
+      },
+      "synthetic_clock_start_s": 7104.411305317033,
+      "synthetic_clock_end_s": 7243.834609598701
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 57,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 108.12773380914743,
+      "planning_seconds": 103.12000770690895,
+      "timing": {
+        "planning_ms": 103120.00770690895
+      },
+      "synthetic_clock_start_s": 7243.834609598701,
+      "synthetic_clock_end_s": 7351.9623434078485
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 58,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 153.41084850248166,
+      "planning_seconds": 146.77588068086578,
+      "timing": {
+        "planning_ms": 146775.88068086578
+      },
+      "synthetic_clock_start_s": 7351.9623434078485,
+      "synthetic_clock_end_s": 7505.37319191033
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 59,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 129.84121141374143,
+      "planning_seconds": 122.49645721911163,
+      "timing": {
+        "planning_ms": 122496.45721911163
+      },
+      "synthetic_clock_start_s": 7505.37319191033,
+      "synthetic_clock_end_s": 7635.214403324072
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 60,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 120.15489297222673,
+      "planning_seconds": 112.2243140039044,
+      "timing": {
+        "planning_ms": 112224.3140039044
+      },
+      "synthetic_clock_start_s": 7635.214403324072,
+      "synthetic_clock_end_s": 7755.369296296299
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 61,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 133.07049184914533,
+      "planning_seconds": 126.37191233664764,
+      "timing": {
+        "planning_ms": 126371.91233664764
+      },
+      "synthetic_clock_start_s": 7755.369296296299,
+      "synthetic_clock_end_s": 7888.439788145444
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 62,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 140.22330040747775,
+      "planning_seconds": 130.47900422904743,
+      "timing": {
+        "planning_ms": 130479.00422904744
+      },
+      "synthetic_clock_start_s": 7888.439788145444,
+      "synthetic_clock_end_s": 8028.663088552922
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 63,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 113.32236845568096,
+      "planning_seconds": 108.71065934137455,
+      "timing": {
+        "planning_ms": 108710.65934137456
+      },
+      "synthetic_clock_start_s": 8028.663088552922,
+      "synthetic_clock_end_s": 8141.985457008603
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 64,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 112.14633454274107,
+      "planning_seconds": 107.88027909308417,
+      "timing": {
+        "planning_ms": 107880.27909308417
+      },
+      "synthetic_clock_start_s": 8141.985457008603,
+      "synthetic_clock_end_s": 8254.131791551345
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 65,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 140.86028971569823,
+      "planning_seconds": 134.66020797108595,
+      "timing": {
+        "planning_ms": 134660.20797108594
+      },
+      "synthetic_clock_start_s": 8254.131791551345,
+      "synthetic_clock_end_s": 8394.992081267043
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 66,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 122.53164644207668,
+      "planning_seconds": 115.59095360568108,
+      "timing": {
+        "planning_ms": 115590.95360568108
+      },
+      "synthetic_clock_start_s": 8394.992081267043,
+      "synthetic_clock_end_s": 8517.52372770912
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 67,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 170.12142332112103,
+      "planning_seconds": 161.54938313218003,
+      "timing": {
+        "planning_ms": 161549.38313218002
+      },
+      "synthetic_clock_start_s": 8517.52372770912,
+      "synthetic_clock_end_s": 8687.645151030241
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 68,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 138.27681790608958,
+      "planning_seconds": 132.5992543917187,
+      "timing": {
+        "planning_ms": 132599.25439171868
+      },
+      "synthetic_clock_start_s": 8687.645151030241,
+      "synthetic_clock_end_s": 8825.92196893633
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 69,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 139.42482414311246,
+      "planning_seconds": 132.18126567110832,
+      "timing": {
+        "planning_ms": 132181.26567110833
+      },
+      "synthetic_clock_start_s": 8825.92196893633,
+      "synthetic_clock_end_s": 8965.346793079443
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 70,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 127.33868301359708,
+      "planning_seconds": 121.29418666168365,
+      "timing": {
+        "planning_ms": 121294.18666168365
+      },
+      "synthetic_clock_start_s": 8965.346793079443,
+      "synthetic_clock_end_s": 9092.68547609304
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 71,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 111.55451719229511,
+      "planning_seconds": 104.6598670596901,
+      "timing": {
+        "planning_ms": 104659.8670596901
+      },
+      "synthetic_clock_start_s": 9092.68547609304,
+      "synthetic_clock_end_s": 9204.239993285335
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 72,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 130.54147824585513,
+      "planning_seconds": 124.65378690181245,
+      "timing": {
+        "planning_ms": 124653.78690181245
+      },
+      "synthetic_clock_start_s": 9204.239993285335,
+      "synthetic_clock_end_s": 9334.78147153119
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 73,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 115.39113883401771,
+      "planning_seconds": 109.61755700198346,
+      "timing": {
+        "planning_ms": 109617.55700198346
+      },
+      "synthetic_clock_start_s": 9334.78147153119,
+      "synthetic_clock_end_s": 9450.172610365209
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 74,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 150.27186467359078,
+      "planning_seconds": 143.98936379450433,
+      "timing": {
+        "planning_ms": 143989.36379450432
+      },
+      "synthetic_clock_start_s": 9450.172610365209,
+      "synthetic_clock_end_s": 9600.4444750388
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 75,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 133.8250798559802,
+      "planning_seconds": 124.75236291054067,
+      "timing": {
+        "planning_ms": 124752.36291054067
+      },
+      "synthetic_clock_start_s": 9600.4444750388,
+      "synthetic_clock_end_s": 9734.26955489478
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 76,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 107.12433139549668,
+      "planning_seconds": 102.98211054762173,
+      "timing": {
+        "planning_ms": 102982.11054762173
+      },
+      "synthetic_clock_start_s": 9734.26955489478,
+      "synthetic_clock_end_s": 9841.393886290276
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 77,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 117.31258680467498,
+      "planning_seconds": 110.13741758881054,
+      "timing": {
+        "planning_ms": 110137.41758881054
+      },
+      "synthetic_clock_start_s": 9841.393886290276,
+      "synthetic_clock_end_s": 9958.706473094951
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 78,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 141.71004919096234,
+      "planning_seconds": 133.28207670996096,
+      "timing": {
+        "planning_ms": 133282.07670996097
+      },
+      "synthetic_clock_start_s": 9958.706473094951,
+      "synthetic_clock_end_s": 10100.416522285914
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 79,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 149.67283554580632,
+      "planning_seconds": 143.0574849037264,
+      "timing": {
+        "planning_ms": 143057.48490372638
+      },
+      "synthetic_clock_start_s": 10100.416522285914,
+      "synthetic_clock_end_s": 10250.089357831721
+    },
+    {
+      "data_origin": "synthetic_budget_grid_endpoint_and_timing_fixture",
+      "control": 80,
+      "configuration": {
+        "profile": "FP16",
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1
+      },
+      "call_seconds": 131.01839973529653,
+      "planning_seconds": 124.3289353652238,
+      "timing": {
+        "planning_ms": 124328.9353652238
+      },
+      "synthetic_clock_start_s": 10250.089357831721,
+      "synthetic_clock_end_s": 10381.107757567017
+    }
+  ],
+  "observation_controls_excluded": 10,
+  "measured_wall_clock": false,
+  "formal_result": false
+}

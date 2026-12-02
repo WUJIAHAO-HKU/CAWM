@@ -1,0 +1,21 @@
+{
+  "manifest": "REAL_NATIVE_TASK1_RELEASE_V15",
+  "endpoint": {
+    "success": false,
+    "checks": {
+      "one_second": true,
+      "center_within_clearance": true,
+      "support": true,
+      "drift": true,
+      "slow": false,
+      "rotation_stable": false,
+      "withdrawn": true,
+      "adhesion_released": true
+    },
+    "mean_center_error_um": 0.052869842017993794
+  },
+  "rows": 12000,
+  "max_step_um": 2.4584199154951256,
+  "force_nonzero_samples": 6234,
+  "task1_original_replay_verified": false
+}

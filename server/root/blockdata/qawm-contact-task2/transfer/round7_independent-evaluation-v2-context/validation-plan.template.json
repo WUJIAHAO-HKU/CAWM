@@ -1,0 +1,151 @@
+{
+  "schema": "qawm-independent-evaluation-plan-v2-context",
+  "variant": "M0",
+  "fitting_seed": 0,
+  "expected_architecture": "qawm-contact-full-neural-visual-graph-context-v3",
+  "budget": {
+    "horizon": 10,
+    "candidates": 128,
+    "iterations": 2,
+    "noise_std": 0.35,
+    "temperature": 1.0,
+    "discount": 0.99,
+    "profile": "FP32"
+  },
+  "decisions": 300,
+  "stable_tail_controls": 10,
+  "early_success_stop": false,
+  "scripted_action_fallback": false,
+  "declared_stationary_reset_prior": true,
+  "inference_backend": "cudagraph",
+  "compile_geometry": false,
+  "training_protocol": {
+    "path": "/opt/qawm-contact/formal-main-campaign-v6/training_protocol.json",
+    "sha256": "3058d66d8a6415db52c3e1af4a9582805bb8c8585436a4630bd1358fa57cc75b"
+  },
+  "campaign_manifest": {
+    "path": "/opt/qawm-contact/formal-main-campaign-v6/contract-manifest.json",
+    "sha256": "66201c407195f90c6bbd29b4e8eee2866389fee11fe4c33016381a2eb7a00ed5"
+  },
+  "model_source": {
+    "path": "/opt/qawm-contact/round7/full-joint-neural-release-v4",
+    "sha256": "3b597598c68e46ce8593b2be2cf6e3e17fb883ccd1f4a85e0c405eedb05d7f5b"
+  },
+  "runtime": {
+    "path": "/opt/qawm-contact/round5/integrated-release-v6",
+    "sha256": "71e25cbb823d8b196dde180a526fb6015bc2881209ab0873716eaee79594fb38"
+  },
+  "framework_source": "/opt/qawm-contact/source-v4-kernel5",
+  "framework_manifest_sha256": "04d27c930862ed2ba3d47913a73226f874794951131502cc0868b658c087bb78",
+  "sensor_contract": {
+    "path": "/opt/qawm-contact/round7/b2-camera-data-v1/sensor-contract.json",
+    "sha256": "7142e70e8bf69529ef11b7c708c4fe40c1115b7474b3f55a34b15708816502db"
+  },
+  "planner": {
+    "path": "/opt/qawm-contact/formal-main-campaign-v1/formal_mppi.py",
+    "sha256": "0f00c0b028f300269385655a24db5ce0516df28f1ffe99ad03fe027a28afc683"
+  },
+  "ablation_helper": {
+    "path": "/opt/qawm-contact/formal-main-campaign-v1/ablation_variants.py",
+    "sha256": "8f8b3f0aac880178d3e1d8387c9babb322502df051ea3725b2a7bc9a1975070f"
+  },
+  "endpoint_evaluator": {
+    "path": "/opt/qawm-contact/round7/independent-evaluation-v2-context/isolated_endpoint_v2.py",
+    "sha256": "1908f73a5b388e238cc0971cdea7fdc8ba57043074e9d13e4e14bcb18070a480"
+  },
+  "native_bridge": {
+    "path": "/opt/qawm-contact/round7/independent-evaluation-v2-context/native_bridge.py",
+    "sha256": "e84daebebacb480514ebe887a4ee71dc580adf6edb8164d4f76da331a91f58e0"
+  },
+  "phase_geometry_reference": {
+    "path": "/opt/qawm-contact/round7/independent-evaluation-v2-context/phase_geometry_qa_reference.py",
+    "sha256": "e76ab586e45a48c70f334c10fc96a291d095cba5f400bb2e0c85d69de3e0f991"
+  },
+  "native_scene": {
+    "path": "/opt/qawm-contact/round7/b2-camera-data-v1",
+    "sha256": "67490eb4bfc3f1f7d7cdc662d355640ffc44b2a4bbc131734f03a78ce40253cc"
+  },
+  "native_queue_lock": "/tmp/qawm-mini-modal-runtime/539f42af369636d0/queue.lock",
+  "native_project_root": "/opt/data/private/qawm_assembly",
+  "native_physics_reference": {
+    "path": "/opt/qawm-contact/round5/integrated-release-v6/full-condition.json",
+    "sha256": "ca2e409ae65fed99b1c97cd902b786f94467a4c85ffe751cb0f5b80f756c902a"
+  },
+  "declared_robot_CAD": {
+    "path": "/opt/qawm-contact/round5/integrated-release-v6/declared-robot-colliders.json",
+    "sha256": "a499c5d85762693bcf77d85e0d2e649eab7194e63b84bd7997f89e73885d7624"
+  },
+  "full_native_condition_sha256": "a029561d56524fa8c1d85ba27eda13ffeec05dc4b650356f64674167d7148da8",
+  "reset_catalogue": {
+    "path": "/opt/qawm-contact/formal-evaluation-reset-v2/reset-catalogue.json",
+    "sha256": "bea88434b4eee1b6681e9b3bd114327a275c7def499fe1505e7b51ffa2e80d4d"
+  },
+  "reset_contract": {
+    "path": "/opt/qawm-contact/formal-evaluation-reset-v2/reset-contract.json",
+    "sha256": "d643f5f8c0877cd3b16ffa84069b73513ce976696bacff12af7fd9ba48f7fae9"
+  },
+  "qualification_rules": {
+    "path": "/opt/qawm-contact/formal-evaluation-qualification-v2/qualification-rules.json",
+    "sha256": "48dfe3487dd92ed53b672877f8ef081327adb30c699f69ecbf80ef911ce69f85"
+  },
+  "validation_ready": {
+    "path": null,
+    "sha256": null
+  },
+  "prediction_ready": {
+    "path": null,
+    "sha256": null
+  },
+  "validation_condition_receipt": {
+    "path": null,
+    "sha256": null
+  },
+  "training_evidence_logs": [],
+  "checkpoint": {
+    "path": null,
+    "sha256": null
+  },
+  "qualification": {
+    "path": null,
+    "sha256": null
+  },
+  "train_dataset": {
+    "path": null,
+    "sha256": null
+  },
+  "selection_receipt": {
+    "path": null,
+    "sha256": null
+  },
+  "latency_replay": {
+    "path": null,
+    "sha256": null
+  },
+  "replay_protocol": {
+    "warmup_calls": 10,
+    "repetitions": 3,
+    "resource_sample_interval_s": 0.1
+  },
+  "endpoint_protocol": {
+    "control_hz": 10,
+    "decisions": 300,
+    "stable_steps": 10,
+    "xy_tolerance_m": 5e-06,
+    "max_window_drift_m": 2e-06,
+    "support_gap_tolerance_m": 5e-07,
+    "penetration_tolerance_m": 1e-07,
+    "speed_tolerance_m_s": 2e-06,
+    "angular_speed_tolerance_rad_s": 0.05,
+    "tool_clearance_m": 2e-05,
+    "lift_threshold_m": 2e-05,
+    "require_lift": true,
+    "metric_version": "cube-lift-place-v2"
+  },
+  "split": "validation",
+  "episode_seeds": [
+    202610701,
+    202610702,
+    202610703,
+    202610704
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "production_status": {
+    "phase": "collecting_two_independent_full_task_streams",
+    "pid": 12350,
+    "actual_successful_training_episodes": 0,
+    "epoch": 1793591154.5837145,
+    "previous_episode_success": null,
+    "workers": {
+      "0": {
+        "worker_pid": 13609,
+        "returncode": null,
+        "status": {
+          "phase": "initializing_persistent_native_SDK",
+          "pid": 13609,
+          "collector_type": "RGB_visual_servo_teacher",
+          "learned_model_SR_claim": false,
+          "actual_successful_training_episodes": 0,
+          "actual_failed_training_attempts": 0,
+          "epoch": 1793590986.9440384
+        }
+      },
+      "1": {
+        "worker_pid": 13610,
+        "returncode": null,
+        "status": {
+          "phase": "initializing_persistent_native_SDK",
+          "pid": 13610,
+          "collector_type": "RGB_visual_servo_teacher",
+          "learned_model_SR_claim": false,
+          "actual_successful_training_episodes": 0,
+          "actual_failed_training_attempts": 0,
+          "epoch": 1793590987.2058434
+        }
+      }
+    },
+    "shared_GPU_lease_owned": true,
+    "deployed_model_latency_claimed": false,
+    "actual_failed_training_attempts": 0,
+    "actual_recorded_training_attempts": 0
+  },
+  "fast_current_status": {
+    "phase": "completed_actual_collection_episode",
+    "pid": 7260,
+    "collector_type": "RGB_visual_servo_teacher",
+    "learned_model_SR_claim": false,
+    "actual_successful_training_episodes": 1,
+    "actual_failed_training_attempts": 2,
+    "epoch": 1793590981.4112346,
+    "current_episode": 202611030003,
+    "current_split": "train",
+    "actual_controls": 20,
+    "teacher_stage": "lift",
+    "last_physics_control_wall_s": 2.1480542689969297,
+    "actual_completed_episodes": 4,
+    "development_success": true
+  },
+  "pilot_success": true,
+  "pilot_wall_s": 252.27245116233826,
+  "journal": "/opt/data/private/qawm_assembly/Mini/doc/past_experiment.md",
+  "epoch": 1793591163.1543417
+}

@@ -1,0 +1,103 @@
+{
+  "schema": "qawm-independent-reset-catalogue-v3",
+  "entries": [
+    {
+      "split": "validation",
+      "episode_seed": 202610711,
+      "reset_kwargs": {
+        "object_offset_xy_m": [
+          -1.2160220870613186e-05,
+          -1.1771024548178675e-05
+        ],
+        "hand_offset_m": [
+          -9.37424458293299e-06,
+          -9.114555885710212e-06,
+          3.872912735132426e-05
+        ],
+        "aperture_m": 9.338424462134382e-05
+      }
+    },
+    {
+      "split": "validation",
+      "episode_seed": 202610712,
+      "reset_kwargs": {
+        "object_offset_xy_m": [
+          1.498478459251122e-05,
+          9.379265854325758e-06
+        ],
+        "hand_offset_m": [
+          7.329784531253115e-06,
+          -1.4803180264704734e-06,
+          3.8329771547851824e-05
+        ],
+        "aperture_m": 0.00012508229751555727
+      }
+    },
+    {
+      "split": "validation",
+      "episode_seed": 202610713,
+      "reset_kwargs": {
+        "object_offset_xy_m": [
+          -5.069967682322693e-06,
+          -1.1730721969272527e-05
+        ],
+        "hand_offset_m": [
+          -6.074495923324712e-06,
+          -8.883145369907854e-06,
+          2.4569974027929823e-05
+        ],
+        "aperture_m": 0.00011573373949935354
+      }
+    },
+    {
+      "split": "validation",
+      "episode_seed": 202610714,
+      "reset_kwargs": {
+        "object_offset_xy_m": [
+          -5.945466867981376e-06,
+          1.1483033135828533e-05
+        ],
+        "hand_offset_m": [
+          7.61326312465211e-06,
+          -1.6867151434781076e-07,
+          6.57770867522865e-05
+        ],
+        "aperture_m": 9.190595889932763e-05
+      }
+    },
+    {
+      "split": "development",
+      "episode_seed": 202610901,
+      "reset_kwargs": {
+        "object_offset_xy_m": [
+          -7.77952961423893e-06,
+          -1.4241329969954141e-05
+        ],
+        "hand_offset_m": [
+          -6.637544918566276e-06,
+          3.3223329178617267e-06,
+          3.491652100642738e-05
+        ],
+        "aperture_m": 0.00010601573991825128
+      }
+    },
+    {
+      "split": "development",
+      "episode_seed": 202610902,
+      "reset_kwargs": {
+        "object_offset_xy_m": [
+          -1.4014807448000672e-06,
+          6.243869163681873e-06
+        ],
+        "hand_offset_m": [
+          -1.6855259067907416e-06,
+          -1.7175472347802741e-06,
+          5.5542193048871964e-05
+        ],
+        "aperture_m": 0.00012948630867380464
+      }
+    }
+  ],
+  "parent_catalogue_sha256": "bea88434b4eee1b6681e9b3bd114327a275c7def499fe1505e7b51ffa2e80d4d",
+  "outcomes_seen_before_freeze": false
+}

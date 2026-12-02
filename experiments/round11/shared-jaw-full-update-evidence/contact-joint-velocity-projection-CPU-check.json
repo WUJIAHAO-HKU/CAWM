@@ -1,0 +1,65 @@
+{
+  "phase": "complete",
+  "cases": [
+    {
+      "case": "contact-normal-failure-detail-v1",
+      "seed": 0,
+      "finite_gradients": true,
+      "directional_FD": -0.11616048193863612,
+      "autograd": -0.11616052315480849,
+      "relative_error": 4.121617236396702e-08,
+      "normal_force_n": [
+        [
+          2.306017593752883e-06,
+          2.308078211102085e-06
+        ]
+      ]
+    },
+    {
+      "case": "contact-normal-failure-detail-v1",
+      "seed": 1,
+      "finite_gradients": true,
+      "directional_FD": 0.09210258575893039,
+      "autograd": 0.09210257605170885,
+      "relative_error": 9.707221540478095e-09,
+      "normal_force_n": [
+        [
+          2.306017593752883e-06,
+          2.308078211102085e-06
+        ]
+      ]
+    },
+    {
+      "case": "contact-swept-boundary-probe-v1",
+      "seed": 0,
+      "finite_gradients": true,
+      "directional_FD": -0.11682090385614576,
+      "autograd": -0.11682090422240561,
+      "relative_error": 3.662598557774288e-10,
+      "normal_force_n": [
+        [
+          1.5199605695966585e-07,
+          1.5413993412123292e-07
+        ]
+      ]
+    },
+    {
+      "case": "contact-swept-boundary-probe-v1",
+      "seed": 1,
+      "finite_gradients": true,
+      "directional_FD": 0.09143386269623387,
+      "autograd": 0.0914338628310683,
+      "relative_error": 1.3483443528361505e-10,
+      "normal_force_n": [
+        [
+          1.5199605695966585e-07,
+          1.5413993412123292e-07
+        ]
+      ]
+    }
+  ],
+  "formal": false,
+  "optimizer_updates": 0,
+  "scope": "Seven-coordinate projection on captured TRAIN failure inputs; full NN window validation is separate",
+  "epoch": 1793537649.6199281
+}

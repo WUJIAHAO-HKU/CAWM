@@ -1,0 +1,30 @@
+{
+  "schema": "qawm-Task2-success-priority-QA-amendment-20261102-v1",
+  "created_epoch": 1793583456.7248003,
+  "user_instruction": "Penetration is acceptable as a recorded simulation diagnostic; prioritize complete main-model task success rate",
+  "native_QA_termination": "Record every actual failed QA, continue the learned closed loop; never promote passed flags",
+  "model_architecture_or_physical_constraints_changed": false,
+  "native_simulator_physics_changed": false,
+  "success_endpoint_changed": false,
+  "endpoint_protocol": {
+    "control_hz": 10,
+    "decisions": 300,
+    "stable_steps": 10,
+    "xy_tolerance_m": 5e-06,
+    "max_window_drift_m": 2e-06,
+    "support_gap_tolerance_m": 5e-07,
+    "penetration_tolerance_m": 1e-07,
+    "speed_tolerance_m_s": 2e-06,
+    "angular_speed_tolerance_rad_s": 0.05,
+    "tool_clearance_m": 2e-05,
+    "lift_threshold_m": 2e-05,
+    "require_lift": true,
+    "metric_version": "cube-lift-place-v2"
+  },
+  "fixed_decisions": 300,
+  "camera_or_action_contract_failures_and_SDK_exceptions_still_fail": true,
+  "old_attempts_retained_and_not_reclassified": true,
+  "same_rule_required_for_all_future_Task2_methods_and_fitting_seeds": true,
+  "development_attempt_is_not_formal_full_teacher_SR": true,
+  "formal_SR": null
+}

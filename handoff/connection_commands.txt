@@ -1,0 +1,27 @@
+QAWM connection commands  2026-11-04
+No passwords or private keys included. Aliases require the existing local SSH config.
+
+AIMAX active endpoint
+ssh -i "$HOME\.ssh\soa_machinelearning" -p 25118 root@219.223.181.7
+ssh -i "$HOME\.ssh\soa_machinelearning" -J rae@100.103.192.125 -p 25118 root@219.223.181.7
+
+QAWM dual A100 machine 2
+ssh -i "$HOME\.ssh\soa_machinelearning" -p 50791 root@10.103.9.37
+ssh machinelearning-a100
+ssh -i "$HOME\.ssh\soa_machinelearning" root@100.90.72.15
+
+EBCloud RTX 4090 D
+ssh -i "$HOME\.ssh\id_rsa" -p 32914 root@ssh-cn-huabei1.ebcloud.com
+
+SOA dual A100 machine 1
+ssh -i "$HOME\.ssh\soa_product" -p 63645 root@10.103.9.40
+ssh product-a100
+ssh -i "$HOME\.ssh\soa_product" root@100.127.55.78
+
+Campus relay Xinyan
+ssh rae@100.103.192.125
+ssh rae@192.168.10.104
+
+Campus relay Yongxiang
+ssh xiang@100.97.232.16
+ssh xiang@192.168.10.108

@@ -1,0 +1,21 @@
+{
+  "physics_hz": 4000,
+  "expected_physics_ticks_per_control": 400,
+  "controls": 26,
+  "actual_shadow_snapshots": 3,
+  "shadow_contact_cases": 0,
+  "passed_shadow_snapshots": 3,
+  "physical_simulation_or_action_changed": false,
+  "QA_subsampling": false,
+  "private_diagnostics_to_policy_or_training": false,
+  "authoritative_contact_reference_frames": 2117,
+  "captured_contact_summaries_equal": 2117,
+  "captured_contact_summary_differences_retained": 0,
+  "contact_frame_audit": "Original live reference snapshot for every contact-positive frame",
+  "source_sha256": "fab4b0a18c52d9b4173b87f9cd7d08e993e2c3cb30bafe754d2406fa4e407833",
+  "last_control": 26,
+  "last_simulation_and_capture_wall_s": 17.68592831400747,
+  "last_buffer_copy_and_contact_reconstruction_wall_s": 0.18948161198932212,
+  "last_batch_geometry_wall_s": 1.5924088680039858,
+  "actual_retained_physics_ticks_in_control": 400
+}

@@ -1,0 +1,355 @@
+{
+  "schema_version": "1.0",
+  "status": "recording_contract_for_future_runs",
+  "storage": "HDF5 with gzip/chunking; one file per episode and one per planning call",
+  "time_basis": "simulation time, perf_counter wall time separately; no frame repetition as measurements",
+  "quaternion_order": "xyzw; unit norm",
+  "frames": "world SI, explicit camera-to-world and tool-to-world matrices",
+  "dimensions": {
+    "T": "real control observations",
+    "Q": "physics substeps",
+    "J": "robot joints",
+    "I": "MPPI iterations",
+    "K": "candidates",
+    "H": "horizon",
+    "R": "reward components"
+  },
+  "streams": {
+    "observation/time_s": {
+      "shape": [
+        "T"
+      ],
+      "dtype": "float64",
+      "unit": "s",
+      "meaning": "monotonic simulation clock"
+    },
+    "observation/rgb": {
+      "shape": [
+        "T",
+        2,
+        512,
+        512,
+        3
+      ],
+      "dtype": "uint8",
+      "unit": "0..255",
+      "meaning": "lossless RGB; fixed then wrist"
+    },
+    "observation/intrinsics": {
+      "shape": [
+        "T",
+        2,
+        3,
+        3
+      ],
+      "dtype": "float64",
+      "unit": "pixels",
+      "meaning": "per-view pinhole intrinsics"
+    },
+    "observation/T_world_camera": {
+      "shape": [
+        "T",
+        2,
+        4,
+        4
+      ],
+      "dtype": "float64",
+      "unit": "m",
+      "meaning": "camera-to-world, optical axes x right y down z forward"
+    },
+    "observation/valid": {
+      "shape": [
+        "T",
+        2
+      ],
+      "dtype": "bool",
+      "unit": "boolean",
+      "meaning": "observation validity"
+    },
+    "robot/joint_position": {
+      "shape": [
+        "T",
+        "J"
+      ],
+      "dtype": "float32",
+      "unit": "rad",
+      "meaning": "joint order in manifest"
+    },
+    "robot/joint_velocity": {
+      "shape": [
+        "T",
+        "J"
+      ],
+      "dtype": "float32",
+      "unit": "rad/s",
+      "meaning": "joint order in manifest"
+    },
+    "robot/T_world_tool": {
+      "shape": [
+        "T",
+        4,
+        4
+      ],
+      "dtype": "float64",
+      "unit": "m",
+      "meaning": "tool-to-world transform"
+    },
+    "robot/aperture_m": {
+      "shape": [
+        "T"
+      ],
+      "dtype": "float64",
+      "unit": "m",
+      "meaning": "full jaw gap"
+    },
+    "action/requested": {
+      "shape": [
+        "T",
+        5
+      ],
+      "dtype": "float32",
+      "unit": "normalized",
+      "meaning": "dx dy dz yaw aperture-rate policy outputs"
+    },
+    "action/commanded": {
+      "shape": [
+        "T",
+        5
+      ],
+      "dtype": "float32",
+      "unit": "normalized",
+      "meaning": "after clipping and actuator constraints"
+    },
+    "action/executed_tool_delta": {
+      "shape": [
+        "T",
+        5
+      ],
+      "dtype": "float64",
+      "unit": "mixed SI",
+      "meaning": "actual dx dy dz d_yaw d_aperture; not action normalization"
+    },
+    "belief/state": {
+      "shape": [
+        "T",
+        13
+      ],
+      "dtype": "float64",
+      "unit": "mixed SI",
+      "meaning": "position xyz, quaternion xyzw, linear velocity xyz, angular velocity xyz"
+    },
+    "belief/gru": {
+      "shape": [
+        "T",
+        128
+      ],
+      "dtype": "float32",
+      "unit": "activation",
+      "meaning": "posterior hidden state"
+    },
+    "belief/nodes": {
+      "shape": [
+        "T",
+        4,
+        64
+      ],
+      "dtype": "float32",
+      "unit": "activation",
+      "meaning": "left jaw,right jaw,cube,platform"
+    },
+    "belief/edges": {
+      "shape": [
+        "T",
+        3,
+        32
+      ],
+      "dtype": "float32",
+      "unit": "activation",
+      "meaning": "left-cube,right-cube,platform-cube"
+    },
+    "belief/events": {
+      "shape": [
+        "T",
+        3,
+        3
+      ],
+      "dtype": "float32",
+      "unit": "score 0..1",
+      "meaning": "contact,slip,separation scores; calibration not presumed"
+    },
+    "belief/valid": {
+      "shape": [
+        "T"
+      ],
+      "dtype": "bool",
+      "unit": "boolean",
+      "meaning": "posterior geometry valid"
+    },
+    "physics/time_s": {
+      "shape": [
+        "Q"
+      ],
+      "dtype": "float64",
+      "unit": "s",
+      "meaning": "every physics substep, same simulation clock"
+    },
+    "physics/cube_state": {
+      "shape": [
+        "Q",
+        13
+      ],
+      "dtype": "float64",
+      "unit": "mixed SI",
+      "meaning": "same rigid state layout as belief/state; simulator truth"
+    },
+    "physics/gap_m": {
+      "shape": [
+        "Q",
+        3
+      ],
+      "dtype": "float64",
+      "unit": "m",
+      "meaning": "signed surface gap, negative overlap"
+    },
+    "physics/contact_force_N": {
+      "shape": [
+        "Q",
+        3,
+        3
+      ],
+      "dtype": "float64",
+      "unit": "N",
+      "meaning": "net contact force on cube in world frame"
+    },
+    "physics/adhesion_force_N": {
+      "shape": [
+        "Q",
+        3,
+        3
+      ],
+      "dtype": "float64",
+      "unit": "N",
+      "meaning": "adhesive component, force on cube in world frame"
+    },
+    "physics/friction_force_N": {
+      "shape": [
+        "Q",
+        3,
+        3
+      ],
+      "dtype": "float64",
+      "unit": "N",
+      "meaning": "tangential component, force on cube"
+    },
+    "physics/torque_Nm": {
+      "shape": [
+        "Q",
+        3,
+        3
+      ],
+      "dtype": "float64",
+      "unit": "N m",
+      "meaning": "torque about cube center in world frame"
+    }
+  },
+  "planning_streams": {
+    "actions": {
+      "shape": [
+        "I",
+        "K",
+        "H",
+        5
+      ],
+      "dtype": "float32",
+      "unit": "normalized",
+      "meaning": "all MPPI sampled action sequences"
+    },
+    "predicted_state": {
+      "shape": [
+        "I",
+        "K",
+        "H+1",
+        13
+      ],
+      "dtype": "float64",
+      "unit": "mixed SI",
+      "meaning": "includes state at rollout start"
+    },
+    "predicted_events": {
+      "shape": [
+        "I",
+        "K",
+        "H",
+        3,
+        3
+      ],
+      "dtype": "float32",
+      "unit": "score 0..1",
+      "meaning": "model predictions, not simulator truth"
+    },
+    "reward_terms": {
+      "shape": [
+        "I",
+        "K",
+        "H",
+        "R"
+      ],
+      "dtype": "float32",
+      "unit": "reward",
+      "meaning": "named terms declared in manifest"
+    },
+    "score": {
+      "shape": [
+        "I",
+        "K"
+      ],
+      "dtype": "float32",
+      "unit": "return",
+      "meaning": "actual optimizer scores"
+    },
+    "feasible": {
+      "shape": [
+        "I",
+        "K"
+      ],
+      "dtype": "bool",
+      "unit": "boolean",
+      "meaning": "candidate constraint outcome"
+    },
+    "weights": {
+      "shape": [
+        "I",
+        "K"
+      ],
+      "dtype": "float32",
+      "unit": "normalized",
+      "meaning": "MPPI weights after masking"
+    },
+    "returned_sequence": {
+      "shape": [
+        "H",
+        5
+      ],
+      "dtype": "float32",
+      "unit": "normalized",
+      "meaning": "final MPPI output, may differ from best sample"
+    },
+    "best_sample_index": {
+      "shape": [
+        "I"
+      ],
+      "dtype": "int64",
+      "unit": "index",
+      "meaning": "highest-scoring feasible sample, -1 if none"
+    }
+  },
+  "variable_budget": "Store each plan separately; never pad K/H with fake predictions. step JSONL identifies plan file and actual precision.",
+  "invalid_values": "Invalid estimates use valid=false and NaN; finite values required where valid=true. Feasible=false marks invalid candidate paths.",
+  "information_boundary": "physics/ is simulator diagnostic truth and must never be loaded as policy input",
+  "conditional_diagnostics": {
+    "quantization": "same QAT master hash; paired input/action IDs; exact backend; per-module FP32/reference/student outputs and masks",
+    "training": "dataset manifest, split hashes, optimizer/scheduler/RNG state, successful update counter, losses, skips, checkpoints",
+    "paired_release": "full scene/contact-memory snapshots, matching IDs and residuals, four branch recordings, randomized scoring before execution",
+    "calibration": "reliability/calibration data required before scores are called calibrated probabilities"
+  }
+}

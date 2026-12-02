@@ -1,0 +1,33 @@
+{
+  "root": "/opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference/QAT/source-v8-float-entry-binding",
+  "manifest_sha256": "49afd08b4bd829c6cce46aac101806b2ae2b59cf8165912c1fc641c0797bc01d",
+  "owner": {
+    "path": "/opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference/qat_owner_v12_float_entry_binding.py",
+    "sha256": "a9408b06bb4c703ff47acd98ac339443e4419e248a7dc9c05ba6cd985603a419"
+  },
+  "proof": {
+    "phase": "actual_H10_entry_binding_verified_and_incomplete_budget_refused",
+    "entry": {
+      "path": "/opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference/phase-H10/entry",
+      "sha256": "8bb92476a7c91537785f7aa78935e9e59af2bd5ae45f6f06c27b94f86bd6cd32",
+      "files": {
+        "h10_resume_amendment.py": "ebf388fd725d003d97d367e5462c08665fa79c860a11bf2b2988fa6a8a854b62",
+        "train_full_joint.py": "b03186178219abb0d24460f11154773e0e52ab1b80cacd6f0fcc75fb2a651f47"
+      },
+      "scope": "Actual checkpoint trainer provenance only; not completed-budget admission"
+    },
+    "actual_teacher_counts": {
+      "grounding": 5000,
+      "H1": 100,
+      "H5": 100,
+      "H10": 40
+    },
+    "wrong_neural_source_root_rejected": true,
+    "incomplete_teacher_budget_rejected": true,
+    "checkpoint_sha256_read": "5efb14e356f9166b21d95cd7c7635fe4488e1fa0661961da0100df8d5e2f254b",
+    "checkpoint_still_same_at_postcheck": true,
+    "checkpoint_writes_performed": 0,
+    "GPU_jobs_started": 0,
+    "formal_QAT_updates": 0
+  }
+}

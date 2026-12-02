@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "data_origin": "synthetic_training_execution",
+  "branch": "allocator",
+  "snapshots": [
+    {
+      "step": 0,
+      "path": "allocator/step-0000.pt",
+      "sha256": "2dfe4f5f9d566225bf4b14d7798d5af31906f70f1332b1b4916448244be3d1bf",
+      "model_digest": "085fc3e0294f9accd42546f24abf5ef87fe5658ce900ce0cb2358d1e9497f541",
+      "optimizer_digest": "41b431f7e96cd7b00f0c392fb4678683b8c1a5b95db5816e84b17af7fb5a8ffb",
+      "rng_digest": "ed211140f50dab920fff27d76879ba6cc2ec37eeb2fc3c54393bb3d3c3c71747"
+    },
+    {
+      "step": 1,
+      "path": "allocator/step-0001.pt",
+      "sha256": "2583d6f03a43b8bd696449338cbb307618f4a54973af854dc659f13fcb7ff7cc",
+      "model_digest": "f32b28bb7bf1fa5b32044028dcdd6545eaa5b7feea3daa7debb24866dab534bd",
+      "optimizer_digest": "dcecf23c3ce4ac34cd558ad1fe4abf377c3cf851b2d7dab5d67865b088ad198f",
+      "rng_digest": "e4727b059db720b7e8438bdcea420bbc96c9c6ab3bd30551b699d375f3d5d4ca"
+    },
+    {
+      "step": 2,
+      "path": "allocator/step-0002.pt",
+      "sha256": "20b85371350a66dd02fe4a82cc838d3945fc05a46263815b3c3a7417bae90787",
+      "model_digest": "691c9fc47404b9446e524201a9526567bbbbd7974fb80e6bf4c0bf9ca85be38a",
+      "optimizer_digest": "becfb7bf01371da1a873a21faafbdbbca7c19cc1595907174867f538d81cf095",
+      "rng_digest": "c94b5d889af175d2bdf8298e8406ded916986f0b19103d726c648e92da2364ee"
+    }
+  ],
+  "actual_updates": 2,
+  "resumed_updates": 2,
+  "losses": [
+    8.108123779296875,
+    7.295682430267334
+  ],
+  "device": "cpu",
+  "scaler_used": false,
+  "objective": "synthetic utility regression; not task outcome labels"
+}

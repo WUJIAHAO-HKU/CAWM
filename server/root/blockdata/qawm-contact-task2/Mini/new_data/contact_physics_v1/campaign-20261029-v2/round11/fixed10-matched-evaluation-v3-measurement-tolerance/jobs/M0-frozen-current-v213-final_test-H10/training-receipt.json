@@ -1,0 +1,85 @@
+{
+  "scope": "user_frozen_current_M0_independent_test_v199",
+  "variant_id": "M0",
+  "training_episodes": 10,
+  "trained_horizon": 10,
+  "snapshot_sha256": "0f8d5cb542d58be49687c50bf6c221dd1dbfbb8f83a425efb6aad284ac112b17",
+  "checkpoint_sha256": "e7cf453c8c478422b209a03980f067874726da18105f4a13ad90217a110ec6f8",
+  "logical_parameters": 1098888,
+  "actual_phase_updates": {
+    "grounding": 0,
+    "H1": 200,
+    "H5": 200,
+    "H10": 120
+  },
+  "world_optimizer_steps": 840,
+  "global_qualification_flags": {
+    "scene_qualified": false,
+    "target_marker_qualified": false,
+    "orientation_qualified": false
+  },
+  "training_protocol_sha256": "b338ec7d7b5b11beb440942b08793ded9bd07d3c7db09578bbe2096cc60b8316",
+  "position_solver": {
+    "rotational_position.py": "827b043e78751c567ec204befedfa5a19155765ea5d21096c75e3d39076e7e42",
+    "full_support_position.py": "ac9db2360e9b6130e19f3d570b84959ace3121b5e1873040f058a122adeb4d98"
+  },
+  "repaired_training_provenance": {
+    "actual_phase_updates": {
+      "grounding": 0,
+      "H1": 200,
+      "H5": 200,
+      "H10": 120
+    },
+    "same10_episodes": true,
+    "visual_auxiliary_updates_separate": 48,
+    "pretraining_lineage": {
+      "initial_checkpoint": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/initializers/M0/checkpoint.pt",
+      "sha256": "4e0ff7eafae368bf56dd713f1e3e867dd2268d7cd73ca641e3f8c4fe63dc27a2",
+      "variant": "M0",
+      "inherited_same_phase_counts": {
+        "grounding": 0,
+        "H1": 100,
+        "H5": 10,
+        "H10": 10
+      },
+      "same_visual_auxiliary_updates": 48,
+      "auxiliary_episode": 202611030002,
+      "auxiliary_steps_not_world_updates": true,
+      "formal_result": true
+    },
+    "original300_parent": {
+      "path": "/opt/qawm-contact/round11/fixed10-grasp-repaired-v2/exports/M0/H10/checkpoint.pt",
+      "sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082"
+    },
+    "numerical_training_protocol_sha256": "b338ec7d7b5b11beb440942b08793ded9bd07d3c7db09578bbe2096cc60b8316",
+    "position_solver_admission": {
+      "schema": "qawm-rotational-position-pilot-admission-v181",
+      "position_source_sha256": "827b043e78751c567ec204befedfa5a19155765ea5d21096c75e3d39076e7e42",
+      "forward_records": 9,
+      "accepted_records": 8,
+      "full_model_gradient_all_finite": true,
+      "nonzero_gradient_tensors": 102,
+      "full_model_parameter_count": 1098888,
+      "effective_batch": 4,
+      "checked_horizon": 10,
+      "neural_architecture_changed": false,
+      "loss_sampler_and_thresholds_changed": false,
+      "changes": "Seven generalized DOF incremental position projection with rigid-body rotation",
+      "scope": "One full B4 H10 training update, separate from frozen paper evaluations",
+      "bindings": {
+        "cpu-incremental-all-replay.json": "b2cad3779fad2143f9e51e6148f0775f33acf4518d1d8a8a97281c60f693b7dc",
+        "cpu-incremental-gradient-replay.json": "1664d913d399663d5ebdd321c21ee6842448567bbcde947428ed9da1df230362"
+      },
+      "full_H10_forward_pass": true,
+      "all_support_VJP_pass": true,
+      "support_source_sha256": "ac9db2360e9b6130e19f3d570b84959ace3121b5e1873040f058a122adeb4d98",
+      "H10_evidence_sha256": "6f690326cfe80fa8e2163eb8526fdc88995d9fac4bd6f384f2a12fe8bc1d7dfe",
+      "support_VJP_evidence_sha256": "fb625afa4c88840c508268ccbe86cfe9a80bb5961333b7ca21819a57aea0e1f1"
+    }
+  },
+  "final_all600": false,
+  "user_stopped_training": true,
+  "selected_before_fresh_test": true,
+  "previous600_budget_not_claimed_complete": true,
+  "float_training_entry": "30bbd2311f4bbc3504435ac7707f68c5198ee948de11b02460b90a22e6d2a6b7"
+}

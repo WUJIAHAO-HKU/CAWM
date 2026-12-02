@@ -1,0 +1,9 @@
+{
+  "phase": "failed",
+  "PID": 6550,
+  "formal_SR": null,
+  "optimizer_updates": 0,
+  "epoch": 1793525795.0528488,
+  "error": "ValueError('Use the declared CUDAgraph inference backend')",
+  "traceback": "Traceback (most recent call last):\n  File \"/root/blockdata/qawm-contact-task2/opt/qawm-contact/round11/operations/benchmark_compiled_development.py\", line 39, in <module>\n    policy=DiagnosticPolicy(plan,device='cuda:0')\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/blockdata/qawm-contact-task2/opt/qawm-contact/round11/compiled-development-v2/package/diagnostic_policy.py\", line 75, in __init__\n    self._optimization_counters=install(self.model,fusion='whole')\n                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/blockdata/qawm-contact-task2/opt/qawm-contact/round11/compiled-development-v2/package/fused_velocity_checked.py\", line 23, in install\n    raise ValueError('Use the declared CUDAgraph inference backend')\nValueError: Use the declared CUDAgraph inference backend\n"
+}

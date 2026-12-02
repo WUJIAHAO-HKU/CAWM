@@ -1,0 +1,194 @@
+{
+  "phase": "complete_CPU_geometry_thread_sweep",
+  "results": [
+    {
+      "torch_threads": 32,
+      "BLAS_threads": 32,
+      "seconds_per_actual_tick": [
+        0.00872018800873775,
+        0.017159941999125294,
+        0.011180551009601913,
+        0.0335230640048394
+      ],
+      "mean_seconds_per_tick": 0.01764593625557609,
+      "max_seconds_per_tick": 0.0335230640048394,
+      "output_bitwise_equal": true,
+      "replay_matches_retained_actual_geometry": true,
+      "threadpools": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 32,
+          "prefix": "libopenblas",
+          "filepath": "/opt/data/private/qawm_assembly/envs/isaac-glibc235/lib/python3.11/site-packages/numpy.libs/libopenblas64_p-r0-0cf96a72.3.23.dev.so",
+          "version": "0.3.23.dev",
+          "threading_layer": "pthreads",
+          "architecture": "SkylakeX"
+        },
+        {
+          "user_api": "openmp",
+          "internal_api": "openmp",
+          "num_threads": 32,
+          "prefix": "libgomp",
+          "filepath": "/opt/data/private/qawm_assembly/envs/isaac-glibc235/lib/python3.11/site-packages/torch/lib/libgomp-c9fef706.so.1",
+          "version": null
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 32,
+          "prefix": "libscipy_openblas",
+          "filepath": "/opt/data/private/qawm_assembly/envs/isaac-glibc235/lib/python3.11/site-packages/scipy.libs/libscipy_openblas-68440149.so",
+          "version": "0.3.28",
+          "threading_layer": "pthreads",
+          "architecture": "SkylakeX"
+        }
+      ]
+    },
+    {
+      "torch_threads": 1,
+      "BLAS_threads": 1,
+      "seconds_per_actual_tick": [
+        0.006329611991532147,
+        0.006280746005359106,
+        0.006128507011453621,
+        0.006150394008727744
+      ],
+      "mean_seconds_per_tick": 0.0062223147542681545,
+      "max_seconds_per_tick": 0.006329611991532147,
+      "output_bitwise_equal": true,
+      "replay_matches_retained_actual_geometry": true,
+      "threadpools": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libopenblas",
+          "filepath": "/opt/data/private/qawm_assembly/envs/isaac-glibc235/lib/python3.11/site-packages/numpy.libs/libopenblas64_p-r0-0cf96a72.3.23.dev.so",
+          "version": "0.3.23.dev",
+          "threading_layer": "pthreads",
+          "architecture": "SkylakeX"
+        },
+        {
+          "user_api": "openmp",
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "prefix": "libgomp",
+          "filepath": "/opt/data/private/qawm_assembly/envs/isaac-glibc235/lib/python3.11/site-packages/torch/lib/libgomp-c9fef706.so.1",
+          "version": null
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libscipy_openblas",
+          "filepath": "/opt/data/private/qawm_assembly/envs/isaac-glibc235/lib/python3.11/site-packages/scipy.libs/libscipy_openblas-68440149.so",
+          "version": "0.3.28",
+          "threading_layer": "pthreads",
+          "architecture": "SkylakeX"
+        }
+      ]
+    },
+    {
+      "torch_threads": 2,
+      "BLAS_threads": 1,
+      "seconds_per_actual_tick": [
+        0.007151479003368877,
+        0.006208318998687901,
+        0.006285330004175194,
+        0.00623974199697841
+      ],
+      "mean_seconds_per_tick": 0.006471217500802595,
+      "max_seconds_per_tick": 0.007151479003368877,
+      "output_bitwise_equal": true,
+      "replay_matches_retained_actual_geometry": true,
+      "threadpools": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libopenblas",
+          "filepath": "/opt/data/private/qawm_assembly/envs/isaac-glibc235/lib/python3.11/site-packages/numpy.libs/libopenblas64_p-r0-0cf96a72.3.23.dev.so",
+          "version": "0.3.23.dev",
+          "threading_layer": "pthreads",
+          "architecture": "SkylakeX"
+        },
+        {
+          "user_api": "openmp",
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "prefix": "libgomp",
+          "filepath": "/opt/data/private/qawm_assembly/envs/isaac-glibc235/lib/python3.11/site-packages/torch/lib/libgomp-c9fef706.so.1",
+          "version": null
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libscipy_openblas",
+          "filepath": "/opt/data/private/qawm_assembly/envs/isaac-glibc235/lib/python3.11/site-packages/scipy.libs/libscipy_openblas-68440149.so",
+          "version": "0.3.28",
+          "threading_layer": "pthreads",
+          "architecture": "SkylakeX"
+        }
+      ]
+    },
+    {
+      "torch_threads": 4,
+      "BLAS_threads": 1,
+      "seconds_per_actual_tick": [
+        0.006577663007192314,
+        0.006263090006541461,
+        0.006145471008494496,
+        0.006316629005596042
+      ],
+      "mean_seconds_per_tick": 0.006325713256956078,
+      "max_seconds_per_tick": 0.006577663007192314,
+      "output_bitwise_equal": true,
+      "replay_matches_retained_actual_geometry": true,
+      "threadpools": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libopenblas",
+          "filepath": "/opt/data/private/qawm_assembly/envs/isaac-glibc235/lib/python3.11/site-packages/numpy.libs/libopenblas64_p-r0-0cf96a72.3.23.dev.so",
+          "version": "0.3.23.dev",
+          "threading_layer": "pthreads",
+          "architecture": "SkylakeX"
+        },
+        {
+          "user_api": "openmp",
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "prefix": "libgomp",
+          "filepath": "/opt/data/private/qawm_assembly/envs/isaac-glibc235/lib/python3.11/site-packages/torch/lib/libgomp-c9fef706.so.1",
+          "version": null
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libscipy_openblas",
+          "filepath": "/opt/data/private/qawm_assembly/envs/isaac-glibc235/lib/python3.11/site-packages/scipy.libs/libscipy_openblas-68440149.so",
+          "version": "0.3.28",
+          "threading_layer": "pthreads",
+          "architecture": "SkylakeX"
+        }
+      ]
+    }
+  ],
+  "trace_indices": [
+    0,
+    399,
+    7199,
+    14399
+  ],
+  "standalone_policy_latency": false,
+  "simulator_physics_or_control_rate_changed": false,
+  "training_uses_private_data": false,
+  "selected_cpu_threads": 1,
+  "selected_BLAS_threads": 1,
+  "local_geometry_speedup": 2.8359118676007156,
+  "whole_native_control_speedup_measured": false
+}

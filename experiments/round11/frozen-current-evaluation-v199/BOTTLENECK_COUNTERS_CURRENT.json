@@ -1,0 +1,270 @@
+{
+  "epoch": 1793763210.0787394,
+  "calls": 112,
+  "mean_s": {
+    "policy_ms": 50.127316767617494,
+    "observe_ms": 0.0967731435063927,
+    "planning_ms": 50.0305436241111
+  },
+  "mean_bridge_s": 2.1572478000416595,
+  "mean_completion_s": 0.044269827292898294,
+  "last_call_index": 111,
+  "planner_keys": [
+    "optimizer",
+    "budget",
+    "mode",
+    "iterations",
+    "analytic_task_controller",
+    "best_sample_substitution",
+    "importance_correction",
+    "bounded_sampling",
+    "proposal_distribution",
+    "returned_sequence",
+    "returned_score",
+    "returned_feasible",
+    "returned_mean_re_evaluated",
+    "horizon",
+    "candidates",
+    "iterations_count",
+    "outcome",
+    "first_action",
+    "bounded_search_restart",
+    "planning_IO_resilience",
+    "budget_allocation",
+    "predicted_return_scaling",
+    "visual_observability",
+    "adaptive_integration",
+    "warm_gaussian_reference",
+    "exact_invalid_prefix_pruning",
+    "temporal_RGB_measurement",
+    "visual_task_potential",
+    "support_RGB_geometry",
+    "geometry_acceptance",
+    "contact_consistent_RGB_observer",
+    "oriented_support_observation",
+    "grasp_dynamics_repair",
+    "rigid_position_v182",
+    "static_residual_context_cache",
+    "physics_optimization",
+    "authorization_scope",
+    "transport_retention_cost",
+    "declared_tool_static_clearance",
+    "qualified_original_tensor_fusion"
+  ],
+  "details": {
+    "bounded_search_restart": {
+      "maximum_restarts": 1,
+      "trigger": "no_feasible_candidates",
+      "restart": "clear optimizer warm sequence; retain the caller RNG state and draw a fresh AR1 catalogue",
+      "same_complete_model_and_constraints": true,
+      "task_action_template": false,
+      "forced_hold_or_action_fallback": false,
+      "actual_extra_candidate_and_rollout_work_recorded": true,
+      "development_only": true,
+      "banks": {
+        "length": 1,
+        "last": {
+          "record": {
+            "optimizer": "MPPI",
+            "budget": {
+              "horizon": 5,
+              "candidates": 16,
+              "iterations": 1,
+              "noise_std": 0.35,
+              "temperature": 1.0,
+              "discount": 0.99,
+              "profile": "FP32"
+            },
+            "mode": "hybrid",
+            "iterations": {
+              "length": 1,
+              "last": {
+                "iteration": 0,
+                "proposals": {
+                  "length": 16,
+                  "last": {
+                    "length": 5,
+                    "last": {
+                      "length": 5,
+                      "last": -0.08509847521781921
+                    }
+                  }
+                },
+                "scores": {
+                  "length": 16,
+                  "last": -4.640730857849121
+                },
+                "feasible": {
+                  "length": 16,
+                  "last": true
+                },
+                "feasible_count": 3,
+                "weights": {
+                  "length": 16,
+                  "last": 0.10582751035690308
+                },
+                "updated_nominal_sequence": {
+                  "length": 5,
+                  "last": {
+                    "length": 5,
+                    "last": -0.18841396272182465
+                  }
+                }
+              }
+            },
+            "analytic_task_controller": false,
+            "best_sample_substitution": false,
+            "importance_correction": "matching stationary AR1 Gaussian reference likelihood ratio",
+            "bounded_sampling": "projected Gaussian perturbations",
+            "qualification_scope": "frozen_current_independent_evaluation_v199",
+            "proposal_distribution": {
+              "temporal_correlation": 0.8,
+              "marginal_noise_std_source": "unchanged MPPI budget",
+              "covariance": "sigma^2*rho^abs(t-s), independent control dimensions",
+              "full_rank": true,
+              "importance_correction": "matching stationary AR1 Gaussian reference likelihood ratio",
+              "action_bounds": "same projected-Gaussian approximation as the baseline",
+              "task_directions_or_action_scripts": false,
+              "NN_or_physical_modules_removed": false,
+              "development_only": true
+            },
+            "returned_sequence": {
+              "length": 5,
+              "last": {
+                "length": 5,
+                "last": -0.18841396272182465
+              }
+            },
+            "returned_score": -4.167614936828613,
+            "returned_feasible": true,
+            "returned_mean_re_evaluated": true,
+            "horizon": 5,
+            "candidates": 16,
+            "iterations_count": 1,
+            "outcome": "plan_ready",
+            "first_action": {
+              "length": 5,
+              "last": -0.42988845705986023
+            }
+          },
+          "work": {
+            "model_imagine_calls": 2,
+            "trajectory_sequences_requested": 17,
+            "predicted_controls_requested": 85
+          },
+          "wall_s": 25.89031490200432
+        }
+      },
+      "restarts_used": 0,
+      "actual_candidate_sequences": 16,
+      "work": {
+        "model_imagine_calls": 2,
+        "trajectory_sequences_requested": 17,
+        "predicted_controls_requested": 85
+      },
+      "configured_budget_per_bank": {
+        "horizon": 5,
+        "candidates": 16,
+        "iterations": 1,
+        "noise_std": 0.35,
+        "temperature": 1.0,
+        "discount": 0.99,
+        "profile": "FP32"
+      },
+      "returned_action_requires_original_full_model_validation": true
+    },
+    "adaptive_integration": {
+      "near_substep_s": 0.002,
+      "adaptive_integration": {
+        "schema": "qawm-independent-adaptive-candidate-results-v2",
+        "coarse_substep_s": 0.002,
+        "fine_substep_s": 0.0005,
+        "controls": 1116,
+        "retries": 271,
+        "actual_microsteps_including_retries": 110000,
+        "accepted_coarse_rows": 8707,
+        "refined_rows": 599,
+        "attempts": {
+          "length": 1116,
+          "last": {
+            "coarse_feasible": {
+              "length": 1,
+              "last": true
+            },
+            "coarse_microsteps": 50,
+            "retry": false,
+            "accepted_source": {
+              "length": 1,
+              "last": "coarse"
+            },
+            "returned_feasible": {
+              "length": 1,
+              "last": true
+            }
+          }
+        },
+        "training_or_QAT_admitted": false,
+        "all_neural_layers_physical_laws_iterations_and_feasibility_thresholds_retained": true
+      },
+      "scope": "Independent per-candidate acceptance; current version retains whole-batch fine computation"
+    },
+    "exact_invalid_prefix_pruning": {
+      "schema": "qawm-exact-infeasible-prefix-pruning-v1",
+      "valid_and_training_trajectories_unchanged": true,
+      "remaining_states_for_rejected_trajectories_not_fabricated": true
+    },
+    "rigid_position_v182": {
+      "schema": "qawm-uniform-position-inference-v182",
+      "primary": {
+        "schema": "qawm-rigid-body-position-candidate-v181",
+        "generalized_dof": 7,
+        "cube_inertia_metric": true,
+        "neural_architecture_changed": false,
+        "force_and_joint_bounds_changed": false,
+        "solver_iterations_changed": false,
+        "admitted": true,
+        "all_support_vertices_fallback": true,
+        "maximum_constraint_rows": 13,
+        "scope": "same checkpoint-bound transition in reference and accelerated planners"
+      },
+      "reference": {
+        "schema": "qawm-rigid-body-position-candidate-v181",
+        "generalized_dof": 7,
+        "cube_inertia_metric": true,
+        "neural_architecture_changed": false,
+        "force_and_joint_bounds_changed": false,
+        "solver_iterations_changed": false,
+        "admitted": true,
+        "all_support_vertices_fallback": true,
+        "maximum_constraint_rows": 13
+      },
+      "source_bindings": {
+        "rotational_position.py": "827b043e78751c567ec204befedfa5a19155765ea5d21096c75e3d39076e7e42",
+        "full_support_position.py": "ac9db2360e9b6130e19f3d570b84959ace3121b5e1873040f058a122adeb4d98"
+      },
+      "neural_weights_unchanged": true,
+      "both_engines_use_same_repaired_equations": true
+    },
+    "physics_optimization": {
+      "complete_original_normal_KKT_graph": true,
+      "partial_core_fusion": false,
+      "all_active_bases_retained": true,
+      "geometry_execution": {
+        "constant_allocations": 14,
+        "constant_hits": 418,
+        "captured_calls": 1134827,
+        "neural_architecture_changed": false,
+        "physical_iterations_changed": false,
+        "CAD_or_constraints_changed": false,
+        "training_uses_original_autograd": true
+      },
+      "normal_projection_graph_calls": 135192
+    }
+  },
+  "iterations_summary": [
+    {
+      "feasible_count": 3,
+      "proposal_count": 16
+    }
+  ]
+}

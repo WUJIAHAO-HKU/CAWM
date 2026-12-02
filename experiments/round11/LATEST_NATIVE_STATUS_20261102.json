@@ -1,0 +1,183 @@
+{
+  "epoch": 1793630213.559106,
+  "owner": {
+    "pid": 11147,
+    "phase": "learned_model_closed_loop_running",
+    "SR": null,
+    "job": "M0-synchronous-H10",
+    "variant": "M0",
+    "split": "final_test",
+    "seed": 2026111701,
+    "worker_pid": 27103,
+    "current": {
+      "scope": "fixed10_paired_final_test",
+      "phase": "full_learned_policy_running",
+      "PID": 27103,
+      "SDK_started": true,
+      "executed_controls": 12,
+      "formal_SR": null,
+      "formal_qualification": false,
+      "optimizer_updates": 0,
+      "plan_sha256": "3f11b7ad437a0483b7d0a468c6dd6cce213a2adac07edb804efe0d4ff2805f79",
+      "episode_seed": 2026111701,
+      "updated_epoch": 1793630172.318926,
+      "SDK_start_requested": true,
+      "started_policy_call": 12,
+      "policy_call_started_epoch": 1793630172.318925,
+      "started_control": 12
+    },
+    "epoch": 1793630211.8812134,
+    "attempt": {
+      "episode_seed": 2026112101,
+      "success": false,
+      "outcome": "fixed_horizon_task_failure",
+      "executed_controls": 300,
+      "actual_status": {
+        "scope": "fixed10_paired_development",
+        "phase": "complete_diagnostic_attempt",
+        "PID": 11163,
+        "SDK_started": true,
+        "executed_controls": 300,
+        "formal_SR": null,
+        "formal_qualification": false,
+        "optimizer_updates": 0,
+        "plan_sha256": "9d1b7f680480a9999e53f196170d1447632813a8c99adebaa8bf6784185e163b",
+        "episode_seed": 2026112101,
+        "updated_epoch": 1793628569.775451,
+        "SDK_start_requested": true,
+        "started_policy_call": 299,
+        "policy_call_started_epoch": 1793628504.6444447,
+        "started_control": 300,
+        "success": false,
+        "outcome": "fixed_horizon_task_failure"
+      },
+      "worker_pid": 11163,
+      "worker_exit_code": 0,
+      "started_epoch": 1793615615.8860147,
+      "ended_epoch": 1793628573.5770066,
+      "checkpoint_sha256": "4e0ff7eafae368bf56dd713f1e3e867dd2268d7cd73ca641e3f8c4fe63dc27a2",
+      "full_fixed_horizon_required": 300,
+      "hidden_truth_used_by_policy": false,
+      "teacher_actions_used": false
+    }
+  },
+  "prefix": {
+    "schema": "qawm-passive-observed-prefix-v33",
+    "pid": 14730,
+    "job": "M0-synchronous-H10",
+    "seed": 2026111701,
+    "observed_controls": 12,
+    "prefix_satisfies_same_endpoint_conditions": false,
+    "diagnostic_result": {
+      "success": false,
+      "complete": true,
+      "protocol": {
+        "control_hz": 10,
+        "decisions": 12,
+        "stable_steps": 10,
+        "xy_tolerance_m": 5e-06,
+        "max_window_drift_m": 2e-06,
+        "support_gap_tolerance_m": 5e-07,
+        "penetration_tolerance_m": 1e-07,
+        "speed_tolerance_m_s": 2e-06,
+        "angular_speed_tolerance_rad_s": 0.05,
+        "tool_clearance_m": 2e-05,
+        "lift_threshold_m": 2e-05,
+        "require_lift": true,
+        "metric_version": "cube-lift-place-v2"
+      },
+      "scope": "isolated fixed-horizon endpoint diagnostics; no control decisions",
+      "metric_version": "cube-lift-place-v2",
+      "peak_lift_m": -9.997165761888027e-08,
+      "stages": {
+        "lifted": false,
+        "reached_target": false,
+        "tool_withdrawn": true,
+        "stable_placement": false
+      },
+      "final_xy_error_m": 0.00014999994401451895,
+      "final_support_gap_m": -8.969672073705771e-11,
+      "last_window_drift_m": 9.476670208112548e-13,
+      "stable_window_seconds": 1.0,
+      "cube_half_side_m": 2.4999999999999998e-05
+    },
+    "formal_fixed_horizon": 300,
+    "formal_task_SR": null,
+    "policy_actions_or_episode_termination_changed": false,
+    "private_diagnostics_read_offline_only": true,
+    "evaluator_binding": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/runtime/round11/complete-k16-package/isolated_endpoint_v2.py",
+      "sha256": "1908f73a5b388e238cc0971cdea7fdc8ba57043074e9d13e4e14bcb18070a480"
+    },
+    "checkpoint": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-synchronous-H10/checkpoint.pt",
+      "sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082"
+    },
+    "epoch": 1793630204.839361
+  },
+  "priority": {
+    "schema": "qawm-final-model-evaluation-priority-v36",
+    "pid": 23445,
+    "phase": "prioritizing_prespecified_complete_models",
+    "newly_deferred": [],
+    "previously_deferred": [
+      "M0-synchronous-H1",
+      "M0-synchronous-H10-U10",
+      "M0-synchronous-H5"
+    ],
+    "assigned_jobs_unchanged": [],
+    "complete_model_final_test_jobs_unchanged": true,
+    "training_dataset_and_endpoint_unchanged": true,
+    "formal_SR": null,
+    "epoch": 1793630205.5524013
+  },
+  "attempts": {
+    "jobs/M0-grasp-repaired-v22r2-U10/seed2026112101/PAIRED_ATTEMPT.json": {
+      "episode_seed": 2026112101,
+      "success": false,
+      "outcome": "fixed_horizon_task_failure",
+      "executed_controls": 300,
+      "actual_status": {
+        "scope": "fixed10_paired_development",
+        "phase": "complete_diagnostic_attempt",
+        "PID": 11163,
+        "SDK_started": true,
+        "executed_controls": 300,
+        "formal_SR": null,
+        "formal_qualification": false,
+        "optimizer_updates": 0,
+        "plan_sha256": "9d1b7f680480a9999e53f196170d1447632813a8c99adebaa8bf6784185e163b",
+        "episode_seed": 2026112101,
+        "updated_epoch": 1793628569.775451,
+        "SDK_start_requested": true,
+        "started_policy_call": 299,
+        "policy_call_started_epoch": 1793628504.6444447,
+        "started_control": 300,
+        "success": false,
+        "outcome": "fixed_horizon_task_failure"
+      },
+      "worker_pid": 11163,
+      "worker_exit_code": 0,
+      "started_epoch": 1793615615.8860147,
+      "ended_epoch": 1793628573.5770066,
+      "checkpoint_sha256": "4e0ff7eafae368bf56dd713f1e3e867dd2268d7cd73ca641e3f8c4fe63dc27a2",
+      "full_fixed_horizon_required": 300,
+      "hidden_truth_used_by_policy": false,
+      "teacher_actions_used": false
+    },
+    "jobs/M0-grasp-repaired-v22r2-U10/seed2026112101/ATTEMPT_STARTED.json": {
+      "worker_pid": 11163,
+      "started_epoch": 1793615615.8860147,
+      "assignment": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-grasp-repaired-v22r2-U10/ASSIGNED-2026112101.json"
+    },
+    "jobs/M0-synchronous-H10/seed2026111701/ATTEMPT_STARTED.json": {
+      "worker_pid": 27103,
+      "started_epoch": 1793629697.1039834,
+      "assignment": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-synchronous-H10/ASSIGNED-2026111701.json"
+    }
+  },
+  "logs": {
+    "final-model-eval-priority-v36.log": ""
+  },
+  "gpu": "0, 61 %, 16433 MiB"
+}

@@ -1,0 +1,35 @@
+{
+  "schema": "qawm-actual-RGB-model-overlay-v129",
+  "renderer_version": 129,
+  "sensor_view_order": [
+    "fixed_detail",
+    "wrist"
+  ],
+  "episode": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-public-stop-recorded-v128-development-H10/seed2026112101",
+  "actual_success": false,
+  "development_preview": true,
+  "control_rate_hz": 10,
+  "encoded_fps": 30,
+  "imagination_time": "Each actual RGB instant paused while 5 future steps are revealed",
+  "belief_time": "Real 10Hz control timeline; 3 encoded frames per control observation",
+  "GRU": "128 actual coordinates; not semantic interpretation or attention",
+  "contact_graph": "Actual model probabilities; graph panel is an abstraction over original RGB",
+  "trajectory_coordinates": "World-model physical predictions projected using recorded intrinsic and camera_to_world",
+  "policy_scores": "Actual logged candidate scores; returned mean/recovery sequence shown separately from best sample",
+  "generated_future_RGB": false,
+  "hidden_truth_overlay": false,
+  "frames": {
+    "dualRGB_GRU_contact_graph": 21,
+    "candidate_trajectories_world_model": 105
+  },
+  "source_receipts": [
+    "model-000.pt",
+    "model-001.pt",
+    "model-002.pt",
+    "model-003.pt",
+    "model-004.pt",
+    "model-005.pt",
+    "model-006.pt"
+  ],
+  "wall_s": 3.740565061569214
+}

@@ -1,0 +1,40 @@
+{
+  "schema": "qawm-native-PID-reuse-runtime-repair-v2",
+  "native_bridge": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/native_bridge_unique_runtime_v2.py",
+    "sha256": "5ae8a91ae64d886c456e2824f07e8f7d0d1dced28a8e69164c23fb6266745134"
+  },
+  "requeued": [
+    {
+      "old": "A2-H5-U10",
+      "new": "A2-H5-runtime-v2-U10",
+      "checkpoint": {
+        "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/A2-H5-runtime-v2-U10/checkpoint.pt",
+        "sha256": "c05c297f9b0620db7ae93cc78076c6a6bd0031e6d001940f30b9820a4cfd7821"
+      },
+      "same_seeds": [
+        2026112101,
+        2026112102
+      ]
+    },
+    {
+      "old": "M0-H10-U10",
+      "new": "M0-H10-runtime-v2-U10",
+      "checkpoint": {
+        "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-H10-runtime-v2-U10/checkpoint.pt",
+        "sha256": "705162c079d26e2fb3b5b57cc48ed2701e112597da685eb8c2a842a9a26b2059"
+      },
+      "same_seeds": [
+        2026112101,
+        2026112102
+      ]
+    }
+  ],
+  "helper_test": "Three unique directories with the same worker ID; historical PID directory preserved",
+  "current_native_trial_interrupted": false,
+  "training_interrupted": false,
+  "scene_control_and_success_criteria_changed": false,
+  "future_exports_use_repaired_bridge": true,
+  "formal_Task2_SR": null,
+  "epoch": 1793607743.7346697
+}

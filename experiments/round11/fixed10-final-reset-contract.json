@@ -1,0 +1,68 @@
+{
+  "schema": "qawm-formal-nominal-final-reset-contract-v1",
+  "created_at": "2026-11-02T08:38:04.286680+08:00",
+  "parent_campaign_manifest_sha256": "e68c059449748f2478b48c022b5d5d9cb4297a09b4c28a269ca4e0bfde500faa",
+  "source_training_protocol_sha256": "17e39d8eae97b5e7710f3a8762776dfe01568746f0ba7e65e8da694bf068981b",
+  "source_evaluation_protocol_sha256": "3db07ff9784e52919f070b8c2b4f038b1419b0e2eebc79a69b86597b88206b86",
+  "frozen_existing_prediction_collection_protocol": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/independent-margin2-cohort-v1/COLLECTION_PROTOCOL.json",
+    "sha256": "eb0bfbc0c3d6b41e34c328bb960046e86e878a44dc529fc0bf110aa97501a25e"
+  },
+  "camera_condition_sha256": "811451fbedd45e7bd0e49bbeeca362aa9744ab5f6a5ff65c375c5881e1a6a194",
+  "physical_parent_full_condition_sha256": "7ec8f4cefdb991423d0cd9cb6c3955edf2f9df72ff353f73d54e891c5abe67d0",
+  "source_nominal_reset_implementation": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-native-v18/native-scene/source/contact_physics_v1/arm_environment.py",
+    "sha256": "7180df0449fd231d4a931036fafcfc45ff58cc95937a018188dfb7149b1edd30"
+  },
+  "catalogue_file": "reset-catalogue.json",
+  "catalogue_sha256": "800c460ade7158ef803570a296b9f2210847e6124a33e8d4fcc736ef20ce2add",
+  "scope": "Full ungrasped pick-move-place-release-retreat from nominal300um approach with preregistered reset variation.",
+  "counts": {
+    "final_closed_loop": 128
+  },
+  "checkpoint_fitting_seeds": [
+    0,
+    1,
+    2
+  ],
+  "distributions": {
+    "object_offset_xy_m": [
+      -1.5e-05,
+      1.5e-05
+    ],
+    "relative_hand_xy_m": [
+      -1e-05,
+      1e-05
+    ],
+    "hand_z_offset_m": [
+      0.00025,
+      0.00035
+    ],
+    "aperture_m": [
+      0.00012,
+      0.00018
+    ]
+  },
+  "nominal_reference_hand_z_offset_m": 0.0003,
+  "generation": "numpy Generator(PCG64(episode_seed)); objectXY2,relative handXY2,handZ,opening. Stored literals are authoritative.",
+  "reset_distribution_choice": "Frozen before any final outcome; nominal250-350um approach is separate from nearby20-80um developer starts and held-contact prediction resets.",
+  "cube_initial_orientation": "identity,unchanged reset API",
+  "target_region": "unchanged fixed RGB marker,150um relocation",
+  "object_offset_semantics": "source object and hand base translated together; extra relative hand offsets then applied",
+  "same_catalogue_for_all_methods_and_fitting_seeds": true,
+  "held_initialization_allowed": false,
+  "scripted_approach_or_grasp_allowed": false,
+  "validation_and_prediction": "Existing independent contact/held strata retain their original IDs, source and purpose; they are not full-task SR.",
+  "final_execution": "Only after trained checkpoints and all precision/search/configuration choices are frozen. No final-outcome training, calibration or model selection.",
+  "invalid_or_invisible_resets": "Retain assigned failures and reasons; no rejection resampling or best-attempt selection.",
+  "first_attempt_per_assigned_model_seed": "Preserve all failures and restarts; never select a later successful retry as the original result.",
+  "native_bridge_split_mapping": "plan.split final_test -> catalogue.split final_closed_loop",
+  "controls_per_episode": 300,
+  "stable_tail_controls": 10,
+  "physics_hz": 4000,
+  "control_hz": 10,
+  "outcomes_seen_before_freeze": false,
+  "SDK_started": false,
+  "test_executed": false,
+  "numpy_version": "1.22.2"
+}

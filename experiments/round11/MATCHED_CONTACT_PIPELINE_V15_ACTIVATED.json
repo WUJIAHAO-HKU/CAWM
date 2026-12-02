@@ -1,0 +1,70 @@
+{
+  "native": {
+    "pid": 7700,
+    "previous_watcher_pid": 49368,
+    "source_sha256": "ef40b6f18ac3b12663e51a4b0adf83dacb303f025ba7914ea37dea2da3d343db",
+    "actual_completed_teacher_required": true,
+    "current_training_and_native_workers_unchanged": true,
+    "formal_Task2_SR": null,
+    "epoch": 1793582540.5782237
+  },
+  "QAT": {
+    "phase": "awaiting_actual_complete_M0_matched_contact_RGB",
+    "pid": 527923,
+    "previous_owner": [
+      {
+        "pid": 520306,
+        "argv": [
+          "/opt/qawm-contact/envs/train/bin/python",
+          "-u",
+          "/opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference/qat_owner_v7_visual_geometry_score.py",
+          "QAT"
+        ]
+      }
+    ],
+    "source": {
+      "path": "/opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference/qat_owner_v11_contact_budget_status.py",
+      "sha256": "0ab8db11ffe5e89d35319ba829c0af130f716e8dbb5a1f859edb5f0de0e8b196"
+    },
+    "QAT_source_manifest_sha256": "834d1acf73901b700caba3349179fcea8b6966d5508f54dbd94bfc486bfabad6",
+    "formal_QAT_updates": 0,
+    "actual_teacher_required": {
+      "grounding": 5000,
+      "H1": 100,
+      "H5": 100,
+      "H10": 100
+    },
+    "full_architecture_preserved": true,
+    "effective_batch": 4,
+    "posterior_H1_physics_microbatch": 1,
+    "epoch": 1793582543.0250778
+  },
+  "proof": {
+    "batch_operator": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/batched-contact-observer-CPU-v4/STATUS.json",
+      "sha256": "b7364961cf4d399de54179ece852bae55c461ac2578e91d0bd6d7b23d6eb2b6e"
+    },
+    "actual_recovered_GPU_plan": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/M0-H5-contact-consistent-native-v1/REPLAY.json",
+      "sha256": "805101c8b9f7d50a0107ed845274d79c643f60437461f47f7cedaa740cc238c4"
+    },
+    "actual_first_complete_native_MPPI": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/M0-H5-contact-consistent-native-v1/FIRST_EXECUTOR_AGREEMENT.json",
+      "sha256": "03ebe808ff4f2568ccc57dba301dca5d8c4d39baccef8d431a4ec55cf11ef938"
+    },
+    "actual_completed_native_controls": 48,
+    "neural_parameters": 1098888,
+    "formal_Task2_SR": null,
+    "full_QAT_B4_backward_not_yet_measured": true,
+    "B1_frames": 27,
+    "B4_independent_row_comparisons": 44,
+    "posterior_H1_physics_microbatch": 1,
+    "effective_training_batch": 4,
+    "archive": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/M0-H5-contact-consistent-native-v1/MATCHED_CONTACT_OPERATOR_ADMISSION.json",
+      "sha256": "e98a8ed1fc7b32547e94d874f18bbe5ec3d3115160d7c4f7699f0f3279f125d7"
+    }
+  },
+  "formal_QAT_updates": 0,
+  "formal_Task2_SR": null
+}

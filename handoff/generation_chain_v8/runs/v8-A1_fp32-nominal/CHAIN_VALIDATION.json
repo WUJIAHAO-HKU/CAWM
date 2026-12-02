@@ -1,0 +1,41 @@
+{
+  "hash_chain_valid": true,
+  "events": 214,
+  "executed_controls": 44,
+  "decisions": 44,
+  "has_checkpoint_binding": true,
+  "sealed": true,
+  "completed_evaluation": true,
+  "result": {
+    "checkpoint_sha256": "5ff9f96dfd04ecc8b4d87acc3c041195c6438d12e8b6ba35916f8e18c0083db3",
+    "completed_evaluation": true,
+    "condition": "nominal",
+    "data_origin": "synthetic_closed_loop_execution",
+    "executed_controls": 44,
+    "formal_result": false,
+    "outcome": {
+      "controls": 44,
+      "final_adhesion_active": false,
+      "final_error_um": 5.9793402271365155,
+      "grasped_once": true,
+      "lifted": true,
+      "max_controls": 300,
+      "peak_lift_um": 75.18479627277702,
+      "reason": "stable_release",
+      "require_lift": true,
+      "stable_duration_s": 1.0,
+      "stable_end_step": 41,
+      "stable_start_step": 31,
+      "success": true,
+      "target_tolerance_um": 10.0,
+      "withdrawn": true
+    },
+    "policy": "A1_fp32",
+    "quotas_used": false,
+    "run_id": "v8-A1_fp32-nominal",
+    "task": "pick_place",
+    "termination": "fixed_observation_complete"
+  },
+  "status": "PASS",
+  "scope": "logged generation and execution linkage; not a claim about model performance"
+}

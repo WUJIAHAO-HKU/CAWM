@@ -1,0 +1,32 @@
+{
+  "status": "labels_events_ready",
+  "camera_condition_sha256": "7142e70e8bf69529ef11b7c708c4fe40c1115b7474b3f55a34b15708816502db",
+  "full_native_condition_sha256": "a029561d56524fa8c1d85ba27eda13ffeec05dc4b650356f64674167d7148da8",
+  "episode_ids": [
+    "202610601",
+    "202610602",
+    "202610603",
+    "202610604"
+  ],
+  "frames": 101,
+  "transitions": 97,
+  "dataset": {
+    "path": "/opt/qawm-contact/round7/b2-camera-data-v1/dataset/manifest.json",
+    "sha256": "9bc1df685c62f95506f2cb798983d1ed6de58c7638c657ef1c982f0a3bf0d4c4"
+  },
+  "labels": {
+    "path": "/opt/qawm-contact/round7/b2-camera-data-v1/labels/manifest.json",
+    "sha256": "15a050e880d5b7a8a2067476fa777a91da325adad5655597c66136f0d6296d38"
+  },
+  "quality": {
+    "path": "/opt/qawm-contact/round7/b2-camera-data-v1/dataset/transition-quality-mask.json",
+    "sha256": "9d1c9b570677481dd79a562d0b7331e9c4f1112f563f5ec8f3562d091e52b502"
+  },
+  "events": {
+    "path": "/opt/qawm-contact/round7/b2-camera-data-v1/events/manifest.json",
+    "sha256": "0a2992a130726f94ceef3a2368d200f77d86c3d58614901a4d4f43de6a66ab41"
+  },
+  "no_simulator_truth": true,
+  "no_future_pose_initialization": true,
+  "thresholds_unchanged": true
+}

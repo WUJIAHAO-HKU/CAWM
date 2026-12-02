@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "data_origin": "synthetic_native_isaac_recovery",
+  "complete_state_scalars": 75,
+  "control": "Zero twist and all ten tangential slip histories; keep pose/velocity/commands unchanged",
+  "reports": [
+    {
+      "frame": 1200,
+      "complete_state_exact": true,
+      "zeroed_history_differs": false,
+      "omitted_history_max_state_difference": 0.0,
+      "omitted_history_max_position_difference_um": 0.0
+    },
+    {
+      "frame": 3000,
+      "complete_state_exact": true,
+      "zeroed_history_differs": true,
+      "omitted_history_max_state_difference": 0.021661443328754214,
+      "omitted_history_max_position_difference_um": 0.0003179579030785362
+    },
+    {
+      "frame": 3480,
+      "complete_state_exact": true,
+      "zeroed_history_differs": true,
+      "omitted_history_max_state_difference": 0.00897687937481395,
+      "omitted_history_max_position_difference_um": 9.064644857659232e-05
+    }
+  ]
+}

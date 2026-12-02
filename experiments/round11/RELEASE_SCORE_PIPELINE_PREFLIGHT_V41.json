@@ -1,0 +1,40 @@
+{
+  "package_hashes_valid": true,
+  "pilot_readiness": {
+    "scope": "development_diagnostic_execution",
+    "decision": "allow_attempt",
+    "logical_parameters": 1098888,
+    "actual_phase_updates": {
+      "grounding": 0,
+      "H1": 100,
+      "H5": 100,
+      "H10": 100
+    },
+    "actual_model_counters": {
+      "world_optimizer_steps": 620
+    },
+    "global_qualification_flags": {
+      "scene_qualified": false,
+      "target_marker_qualified": false,
+      "orientation_qualified": false
+    },
+    "known_development_accuracy": null,
+    "completed_training_budget": true,
+    "formal_qualification": false,
+    "formal_SR": null,
+    "variant_id": "M0",
+    "prediction_mode": "hybrid",
+    "fixed10_small_data_study": true
+  },
+  "prospective_test_seeds": 32,
+  "publisher": {
+    "schema": "qawm-release-score-test-publisher-v41",
+    "pid": 31095,
+    "epoch": 1793632761.9845195,
+    "development_complete": 0,
+    "development_required": 2,
+    "published": [],
+    "formal_SR": null,
+    "phase": "waiting_prespecified_full_development_trials"
+  }
+}

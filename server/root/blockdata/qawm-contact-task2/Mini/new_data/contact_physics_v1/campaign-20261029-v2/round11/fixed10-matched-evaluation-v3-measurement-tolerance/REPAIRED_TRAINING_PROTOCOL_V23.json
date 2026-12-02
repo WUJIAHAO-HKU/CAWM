@@ -1,0 +1,187 @@
+{
+  "schema": "qawm-fixed10-corrected-physics-training-v2",
+  "data": {
+    "phase": "dataset_ready",
+    "episodes": [
+      {
+        "episode": "202611030002",
+        "actions": 67,
+        "frames": 68,
+        "RGB_fit_valid": 68,
+        "visible_corners": 688,
+        "resolved_events": 209,
+        "visible_separation_positives": 0,
+        "RGB_attachment_positive_windows": 17
+      },
+      {
+        "episode": "202611040002",
+        "actions": 68,
+        "frames": 69,
+        "RGB_fit_valid": 69,
+        "visible_corners": 737,
+        "resolved_events": 189,
+        "visible_separation_positives": 0,
+        "RGB_attachment_positive_windows": 18
+      },
+      {
+        "episode": "202611040001",
+        "actions": 68,
+        "frames": 69,
+        "RGB_fit_valid": 69,
+        "visible_corners": 678,
+        "resolved_events": 192,
+        "visible_separation_positives": 1,
+        "RGB_attachment_positive_windows": 18
+      },
+      {
+        "episode": "202611040003",
+        "actions": 67,
+        "frames": 68,
+        "RGB_fit_valid": 68,
+        "visible_corners": 679,
+        "resolved_events": 199,
+        "visible_separation_positives": 0,
+        "RGB_attachment_positive_windows": 17
+      },
+      {
+        "episode": "202611040006",
+        "actions": 67,
+        "frames": 68,
+        "RGB_fit_valid": 68,
+        "visible_corners": 670,
+        "resolved_events": 221,
+        "visible_separation_positives": 0,
+        "RGB_attachment_positive_windows": 17
+      },
+      {
+        "episode": "202611040005",
+        "actions": 67,
+        "frames": 68,
+        "RGB_fit_valid": 68,
+        "visible_corners": 684,
+        "resolved_events": 202,
+        "visible_separation_positives": 0,
+        "RGB_attachment_positive_windows": 17
+      },
+      {
+        "episode": "202611040010",
+        "actions": 67,
+        "frames": 68,
+        "RGB_fit_valid": 68,
+        "visible_corners": 681,
+        "resolved_events": 221,
+        "visible_separation_positives": 0,
+        "RGB_attachment_positive_windows": 17
+      },
+      {
+        "episode": "202611040012",
+        "actions": 66,
+        "frames": 67,
+        "RGB_fit_valid": 67,
+        "visible_corners": 670,
+        "resolved_events": 199,
+        "visible_separation_positives": 0,
+        "RGB_attachment_positive_windows": 16
+      },
+      {
+        "episode": "202611040016",
+        "actions": 67,
+        "frames": 68,
+        "RGB_fit_valid": 68,
+        "visible_corners": 693,
+        "resolved_events": 219,
+        "visible_separation_positives": 0,
+        "RGB_attachment_positive_windows": 16
+      },
+      {
+        "episode": "202611040020",
+        "actions": 68,
+        "frames": 69,
+        "RGB_fit_valid": 69,
+        "visible_corners": 717,
+        "resolved_events": 169,
+        "visible_separation_positives": 0,
+        "RGB_attachment_positive_windows": 18
+      }
+    ],
+    "training_episode_count": 10,
+    "observations": 682,
+    "actions": 672,
+    "manifests": {
+      "dataset": {
+        "path": "/opt/qawm-contact/round11/full-task-fixed10-matched-v1/dataset/manifest.json",
+        "sha256": "709d58e5bc6ff041223facf1d8eeebd34ece815b47a8aa676f0f86044893e7e3"
+      },
+      "labels": {
+        "path": "/opt/qawm-contact/round11/full-task-fixed10-matched-v1/labels/manifest.json",
+        "sha256": "aede0f7f2876c3b4dc3cb0deeaacc4ed3a31745b9dd0f5f96dbc2f2b33f54582"
+      },
+      "quality": {
+        "path": "/opt/qawm-contact/round11/full-task-fixed10-matched-v1/dataset/transition-quality-mask.json",
+        "sha256": "01cfcbe5aa92261adc211cf8142b1142a793d91acab75fcd94c6fe01057510ee"
+      },
+      "events": {
+        "path": "/opt/qawm-contact/round11/full-task-fixed10-matched-v1/events/manifest.json",
+        "sha256": "b9e695bb0dc5e8b5b7552fd31178a89c544cb87649acc2743fbf59f1032a7e53"
+      }
+    },
+    "epoch": 1793597814.6471107
+  },
+  "source_backend": {
+    "path": "/opt/qawm-contact/round11/canonical-runtime-v23-synchronous-grasp",
+    "sha256": "dcf12093517666e85bbc4b67d4bd2e8f892210c4b29799cb8e941cda7a3b389b"
+  },
+  "common_visual_auxiliary_updates": 48,
+  "common_auxiliary_source_episode": 202611030002,
+  "inherited_world_phase_counts": {
+    "grounding": 0,
+    "H1": 100,
+    "H5": 10,
+    "H10": 10
+  },
+  "new_corrected_backend_phase_counts_start_at_zero": true,
+  "final_new_joint_updates": {
+    "H1": 100,
+    "H5": 100,
+    "H10": 100
+  },
+  "early_development_curriculum": [
+    [
+      1,
+      10
+    ],
+    [
+      5,
+      10
+    ],
+    [
+      10,
+      10
+    ],
+    [
+      1,
+      100
+    ],
+    [
+      5,
+      100
+    ],
+    [
+      10,
+      100
+    ]
+  ],
+  "complete_effective_batch": 4,
+  "all_active_NN_modules_trainable": true,
+  "matched_variants": [
+    "M0",
+    "A2"
+  ],
+  "remaining_ablations": [
+    "A1",
+    "A3"
+  ],
+  "remaining_ablations_state": "Queued for matched corrected-backend initializers; prior runs preserved",
+  "protected_test_consumed": false,
+  "formal_result": true
+}

@@ -1,0 +1,44 @@
+{
+  "epoch": 1793757063.049748,
+  "files": [
+    [
+      "checkpoint.pt.stream.pending",
+      8388608,
+      1793757063.0683727
+    ]
+  ],
+  "published": false,
+  "processes": [
+    {
+      "pid": "26154",
+      "cmd": "python3 -c from pathlib import Path\nimport sys,hashlib,json,os\np=Path(sys.argv[1]);expected=sys.argv[2];limit=int(sys.argv[3]);p.parent.mkdir(parents=True,exist_ok=True)\ntmp=p.with_name(p.name+'.stream.pending');h=hashlib.sha256();total=0\nwith tmp.open('wb') as f:\n while True:\n  chunk=sys.stdin.buffer.read(1024*1024)\n  if not chunk:break\n  total+=len(chunk)\n  if total>limit:raise RuntimeError('Transfer bound exceeded')\n  h.update(chunk);f.write(chunk)\n f.flush();os.fsync(f.fileno())\nif h.hexdigest()!=expected:raise RuntimeError('Stream SHA mismatch; original preserved')\ntmp.replace(p);print(js"
+    },
+    {
+      "pid": "26184",
+      "cmd": "python3 -c \nfrom pathlib import Path\nimport json,time\nS=Path('/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance');J=S/'jobs/M0-frozen-current-v199-final_test-H10';D=S/'frozen-current-evaluation-v199'\nr={'epoch':time.time(),'files':[(p.name,p.stat().st_size,p.stat().st_mtime) for p in J.iterdir()],'published':(D/'PUBLISHED.json').exists(),'processes':[]}\nfor p in Path('/proc').iterdir():\n if not p.name.isdigit():continue\n try:cmd=(p/'cmdline').read_text().replace(chr(0),' ')\n except FileNotFoundError"
+    }
+  ],
+  "evaluation": {
+    "phase": "learned_model_closed_loop_running",
+    "job": "M0-rigid-position-v186-development-H5",
+    "seed": 2026112101,
+    "worker_pid": 24017,
+    "current": {
+      "scope": "fixed10_paired_development",
+      "phase": "full_learned_policy_running",
+      "PID": 24017,
+      "SDK_started": true,
+      "executed_controls": 94,
+      "formal_SR": null,
+      "formal_qualification": false,
+      "optimizer_updates": 0,
+      "plan_sha256": "ed8fe728ffcda1122a4034c97a9dff9123b801dd7769ce769b725794328c639c",
+      "episode_seed": 2026112101,
+      "updated_epoch": 1793756961.9524548,
+      "SDK_start_requested": true,
+      "started_policy_call": 94,
+      "policy_call_started_epoch": 1793756961.9524496,
+      "started_control": 94
+    }
+  }
+}

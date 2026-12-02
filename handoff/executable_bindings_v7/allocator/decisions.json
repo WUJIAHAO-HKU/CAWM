@@ -1,0 +1,1418 @@
+[
+  {
+    "case_id": "syn6-episode-00949",
+    "allocator_sha256": "dd9bff75975ec4696442c13594c3a6230827daf9f3cfa8b1fd07c649b9c471dc",
+    "qat_sha256": "afeef0bf153df77a976e2c93910a3bf081d93b357148ba6bc1264779f020c58d",
+    "chosen": {
+      "id": "FP16-H10-K16",
+      "profile": "FP16",
+      "horizon": 10,
+      "candidates": 16,
+      "iterations": 1,
+      "measurements": 64,
+      "remaining_p95_seconds": 0.005417772382497787,
+      "reserve_seconds": 0.001,
+      "peak_resident_bytes": 39835648,
+      "memory_reserve_bytes": 0,
+      "measurement_scope": "bounded neural probe only"
+    },
+    "utility_scores": {
+      "FP16-H3-K8": 0.00011952221393585205,
+      "FP16-H5-K16": -0.0016923025250434875,
+      "FP16-H10-K16": 0.0013771317899227142,
+      "W8A8-H3-K8": 0.0012893341481685638,
+      "W8A8-H5-K16": -0.0016765445470809937,
+      "W8A8-H10-K16": 0.00020038336515426636
+    },
+    "execution": {
+      "selected_candidate": 6,
+      "action": [
+        -0.16388280698448143,
+        0.14386121806359747,
+        0.03840715465601435,
+        0.0,
+        -0.9392198298961443
+      ],
+      "next_state": [
+        -149.4340468147074,
+        0.2723384601324834,
+        25.0,
+        -152.71170295439703,
+        3.149562821404433,
+        25.768143093120287,
+        80.60780170103855,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0
+      ],
+      "return_value": -5.2183307707309724e-05,
+      "neural_scores": [
+        -0.05774339661002159,
+        -0.057671111077070236,
+        -0.05770673230290413,
+        -0.05779694765806198,
+        -0.05779694765806198,
+        -0.05809897556900978,
+        -0.05765904113650322,
+        -0.057779617607593536,
+        -0.05792885273694992,
+        -0.057716239243745804,
+        -0.05780468508601189,
+        -0.057918187230825424,
+        -0.057771652936935425,
+        -0.05787103995680809,
+        -0.057795632630586624,
+        -0.05772876739501953
+      ],
+      "elapsed_seconds": 0.005218330770730972,
+      "executed_config": {
+        "id": "FP16-H10-K16",
+        "profile": "FP16",
+        "horizon": 10,
+        "candidates": 16,
+        "iterations": 1,
+        "measurements": 64,
+        "remaining_p95_seconds": 0.005417772382497787,
+        "reserve_seconds": 0.001,
+        "peak_resident_bytes": 39835648,
+        "memory_reserve_bytes": 0,
+        "measurement_scope": "bounded neural probe only"
+      },
+      "kernel_calls": {
+        "FP16": 40,
+        "W8A8": 0
+      },
+      "H": 10,
+      "K": 16,
+      "probe_scope": "native imagination/reward subgraph + v6 synthetic transition; not full QAWM/Isaac rollout"
+    },
+    "data_origin": "synthetic_component_execution"
+  },
+  {
+    "case_id": "syn6-episode-00950",
+    "allocator_sha256": "dd9bff75975ec4696442c13594c3a6230827daf9f3cfa8b1fd07c649b9c471dc",
+    "qat_sha256": "afeef0bf153df77a976e2c93910a3bf081d93b357148ba6bc1264779f020c58d",
+    "chosen": {
+      "id": "W8A8-H3-K8",
+      "profile": "W8A8",
+      "horizon": 3,
+      "candidates": 8,
+      "iterations": 1,
+      "measurements": 64,
+      "remaining_p95_seconds": 0.004734320286661387,
+      "reserve_seconds": 0.001,
+      "peak_resident_bytes": 39835648,
+      "memory_reserve_bytes": 0,
+      "measurement_scope": "bounded neural probe only"
+    },
+    "utility_scores": {
+      "FP16-H3-K8": -0.0064969174563884735,
+      "FP16-H5-K16": -0.010365750640630722,
+      "FP16-H10-K16": -0.009690560400485992,
+      "W8A8-H3-K8": -0.004880394786596298,
+      "W8A8-H5-K16": -0.00947568565607071,
+      "W8A8-H10-K16": -0.010035336017608643
+    },
+    "execution": {
+      "selected_candidate": 0,
+      "action": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "next_state": [
+        -149.65167053144484,
+        -0.4430125597496499,
+        85.0,
+        -149.65167053144484,
+        -0.4430125597496499,
+        85.0,
+        48.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "return_value": -4.671612754464149e-05,
+      "neural_scores": [
+        -0.017286349087953568,
+        -0.017670776695013046,
+        -0.017670776695013046,
+        -0.017341502010822296,
+        -0.017286349087953568,
+        -0.01767849549651146,
+        -0.01770811155438423,
+        -0.01739555224776268
+      ],
+      "elapsed_seconds": 0.0046716127544641495,
+      "executed_config": {
+        "id": "W8A8-H3-K8",
+        "profile": "W8A8",
+        "horizon": 3,
+        "candidates": 8,
+        "iterations": 1,
+        "measurements": 64,
+        "remaining_p95_seconds": 0.004734320286661387,
+        "reserve_seconds": 0.001,
+        "peak_resident_bytes": 39835648,
+        "memory_reserve_bytes": 0,
+        "measurement_scope": "bounded neural probe only"
+      },
+      "kernel_calls": {
+        "FP16": 0,
+        "W8A8": 12
+      },
+      "H": 3,
+      "K": 8,
+      "probe_scope": "native imagination/reward subgraph + v6 synthetic transition; not full QAWM/Isaac rollout"
+    },
+    "data_origin": "synthetic_component_execution"
+  },
+  {
+    "case_id": "syn6-episode-00951",
+    "allocator_sha256": "dd9bff75975ec4696442c13594c3a6230827daf9f3cfa8b1fd07c649b9c471dc",
+    "qat_sha256": "afeef0bf153df77a976e2c93910a3bf081d93b357148ba6bc1264779f020c58d",
+    "chosen": {
+      "id": "FP16-H10-K16",
+      "profile": "FP16",
+      "horizon": 10,
+      "candidates": 16,
+      "iterations": 1,
+      "measurements": 64,
+      "remaining_p95_seconds": 0.005417772382497787,
+      "reserve_seconds": 0.001,
+      "peak_resident_bytes": 39835648,
+      "memory_reserve_bytes": 0,
+      "measurement_scope": "bounded neural probe only"
+    },
+    "utility_scores": {
+      "FP16-H3-K8": -0.2743828296661377,
+      "FP16-H5-K16": -0.2752828001976013,
+      "FP16-H10-K16": -0.27299171686172485,
+      "W8A8-H3-K8": -0.2734037935733795,
+      "W8A8-H5-K16": -0.2747645974159241,
+      "W8A8-H10-K16": -0.2737087309360504
+    },
+    "execution": {
+      "selected_candidate": 6,
+      "action": [
+        -0.23166007697037538,
+        -0.08826425611156047,
+        -0.9628130712784848,
+        0.0,
+        -0.20573103636289725
+      ],
+      "next_state": [
+        -11.082196726062886,
+        -1.7693282531873353,
+        80.7437385744303,
+        -11.082196726062886,
+        -1.7693282531873353,
+        80.7437385744303,
+        48.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "return_value": -0.2731421122998718,
+      "neural_scores": [
+        -0.06015069782733917,
+        -0.059942249208688736,
+        -0.06016484275460243,
+        -0.060215726494789124,
+        -0.06013966351747513,
+        -0.06011422723531723,
+        -0.05990977957844734,
+        -0.05997902527451515,
+        -0.06014874577522278,
+        -0.05999871715903282,
+        -0.06027316302061081,
+        -0.06014218181371689,
+        -0.06023786962032318,
+        -0.060254354029893875,
+        -0.06039079651236534,
+        -0.06027364358305931
+      ],
+      "elapsed_seconds": 0.005009634420275688,
+      "executed_config": {
+        "id": "FP16-H10-K16",
+        "profile": "FP16",
+        "horizon": 10,
+        "candidates": 16,
+        "iterations": 1,
+        "measurements": 64,
+        "remaining_p95_seconds": 0.005417772382497787,
+        "reserve_seconds": 0.001,
+        "peak_resident_bytes": 39835648,
+        "memory_reserve_bytes": 0,
+        "measurement_scope": "bounded neural probe only"
+      },
+      "kernel_calls": {
+        "FP16": 40,
+        "W8A8": 0
+      },
+      "H": 10,
+      "K": 16,
+      "probe_scope": "native imagination/reward subgraph + v6 synthetic transition; not full QAWM/Isaac rollout"
+    },
+    "data_origin": "synthetic_component_execution"
+  },
+  {
+    "case_id": "syn6-episode-00952",
+    "allocator_sha256": "dd9bff75975ec4696442c13594c3a6230827daf9f3cfa8b1fd07c649b9c471dc",
+    "qat_sha256": "afeef0bf153df77a976e2c93910a3bf081d93b357148ba6bc1264779f020c58d",
+    "chosen": {
+      "id": "FP16-H10-K16",
+      "profile": "FP16",
+      "horizon": 10,
+      "candidates": 16,
+      "iterations": 1,
+      "measurements": 64,
+      "remaining_p95_seconds": 0.005417772382497787,
+      "reserve_seconds": 0.001,
+      "peak_resident_bytes": 39835648,
+      "memory_reserve_bytes": 0,
+      "measurement_scope": "bounded neural probe only"
+    },
+    "utility_scores": {
+      "FP16-H3-K8": 0.00011952221393585205,
+      "FP16-H5-K16": -0.0016923025250434875,
+      "FP16-H10-K16": 0.0013771317899227142,
+      "W8A8-H3-K8": 0.0012893341481685638,
+      "W8A8-H5-K16": -0.0016765445470809937,
+      "W8A8-H10-K16": 0.00020038336515426636
+    },
+    "execution": {
+      "selected_candidate": 6,
+      "action": [
+        0.1931154307465041,
+        0.2594701230774637,
+        0.01119972475850186,
+        0.0,
+        -1.0
+      ],
+      "next_state": [
+        -149.6337591110895,
+        -0.43582638670757157,
+        25.0,
+        -145.77145049615942,
+        4.753576074841702,
+        25.223994495170036,
+        80.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0
+      ],
+      "return_value": -4.9622561782598495e-05,
+      "neural_scores": [
+        -0.05773962289094925,
+        -0.05777924135327339,
+        -0.05772029608488083,
+        -0.057681988924741745,
+        -0.05774028226733208,
+        -0.05770944058895111,
+        -0.05767958238720894,
+        -0.05789952352643013,
+        -0.05773962289094925,
+        -0.05776047334074974,
+        -0.057707879692316055,
+        -0.05778786167502403,
+        -0.05778878182172775,
+        -0.057807207107543945,
+        -0.05780941620469093,
+        -0.0577579103410244
+      ],
+      "elapsed_seconds": 0.0049622561782598495,
+      "executed_config": {
+        "id": "FP16-H10-K16",
+        "profile": "FP16",
+        "horizon": 10,
+        "candidates": 16,
+        "iterations": 1,
+        "measurements": 64,
+        "remaining_p95_seconds": 0.005417772382497787,
+        "reserve_seconds": 0.001,
+        "peak_resident_bytes": 39835648,
+        "memory_reserve_bytes": 0,
+        "measurement_scope": "bounded neural probe only"
+      },
+      "kernel_calls": {
+        "FP16": 40,
+        "W8A8": 0
+      },
+      "H": 10,
+      "K": 16,
+      "probe_scope": "native imagination/reward subgraph + v6 synthetic transition; not full QAWM/Isaac rollout"
+    },
+    "data_origin": "synthetic_component_execution"
+  },
+  {
+    "case_id": "syn6-episode-00953",
+    "allocator_sha256": "dd9bff75975ec4696442c13594c3a6230827daf9f3cfa8b1fd07c649b9c471dc",
+    "qat_sha256": "afeef0bf153df77a976e2c93910a3bf081d93b357148ba6bc1264779f020c58d",
+    "chosen": {
+      "id": "W8A8-H3-K8",
+      "profile": "W8A8",
+      "horizon": 3,
+      "candidates": 8,
+      "iterations": 1,
+      "measurements": 64,
+      "remaining_p95_seconds": 0.004734320286661387,
+      "reserve_seconds": 0.001,
+      "peak_resident_bytes": 39835648,
+      "memory_reserve_bytes": 0,
+      "measurement_scope": "bounded neural probe only"
+    },
+    "utility_scores": {
+      "FP16-H3-K8": -0.0064969174563884735,
+      "FP16-H5-K16": -0.010365750640630722,
+      "FP16-H10-K16": -0.009690560400485992,
+      "W8A8-H3-K8": -0.004880394786596298,
+      "W8A8-H5-K16": -0.00947568565607071,
+      "W8A8-H10-K16": -0.010035336017608643
+    },
+    "execution": {
+      "selected_candidate": 6,
+      "action": [
+        0.13113352745443482,
+        -0.2175204969157292,
+        1.0,
+        0.0,
+        -0.010351662315556188
+      ],
+      "next_state": [
+        -146.58423284687402,
+        -4.272840510653515,
+        85.0,
+        -146.58423284687402,
+        -4.272840510653515,
+        85.0,
+        48.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "return_value": -0.005624036328658119,
+      "neural_scores": [
+        -0.017341502010822296,
+        -0.0180004071444273,
+        -0.017465507611632347,
+        -0.01747513748705387,
+        -0.01762334257364273,
+        -0.017562124878168106,
+        -0.017286349087953568,
+        -0.01739555224776268
+      ],
+      "elapsed_seconds": 0.0045320577919483185,
+      "executed_config": {
+        "id": "W8A8-H3-K8",
+        "profile": "W8A8",
+        "horizon": 3,
+        "candidates": 8,
+        "iterations": 1,
+        "measurements": 64,
+        "remaining_p95_seconds": 0.004734320286661387,
+        "reserve_seconds": 0.001,
+        "peak_resident_bytes": 39835648,
+        "memory_reserve_bytes": 0,
+        "measurement_scope": "bounded neural probe only"
+      },
+      "kernel_calls": {
+        "FP16": 0,
+        "W8A8": 12
+      },
+      "H": 3,
+      "K": 8,
+      "probe_scope": "native imagination/reward subgraph + v6 synthetic transition; not full QAWM/Isaac rollout"
+    },
+    "data_origin": "synthetic_component_execution"
+  },
+  {
+    "case_id": "syn6-episode-00954",
+    "allocator_sha256": "dd9bff75975ec4696442c13594c3a6230827daf9f3cfa8b1fd07c649b9c471dc",
+    "qat_sha256": "afeef0bf153df77a976e2c93910a3bf081d93b357148ba6bc1264779f020c58d",
+    "chosen": {
+      "id": "FP16-H10-K16",
+      "profile": "FP16",
+      "horizon": 10,
+      "candidates": 16,
+      "iterations": 1,
+      "measurements": 64,
+      "remaining_p95_seconds": 0.005417772382497787,
+      "reserve_seconds": 0.001,
+      "peak_resident_bytes": 39835648,
+      "memory_reserve_bytes": 0,
+      "measurement_scope": "bounded neural probe only"
+    },
+    "utility_scores": {
+      "FP16-H3-K8": -0.2743828296661377,
+      "FP16-H5-K16": -0.2752828001976013,
+      "FP16-H10-K16": -0.27299171686172485,
+      "W8A8-H3-K8": -0.2734037935733795,
+      "W8A8-H5-K16": -0.2747645974159241,
+      "W8A8-H10-K16": -0.2737087309360504
+    },
+    "execution": {
+      "selected_candidate": 10,
+      "action": [
+        -0.0684684831896102,
+        0.12654307354961292,
+        -1.0,
+        0.0,
+        -0.06710364346699413
+      ],
+      "next_state": [
+        -7.15102462978195,
+        2.3454550860068877,
+        80.0,
+        -7.15102462978195,
+        2.3454550860068877,
+        80.0,
+        48.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "return_value": -0.2672180798352015,
+      "neural_scores": [
+        -0.060158248990774155,
+        -0.06016584113240242,
+        -0.060131218284368515,
+        -0.06022738665342331,
+        -0.06015443429350853,
+        -0.06023549288511276,
+        -0.06009340658783913,
+        -0.06018028035759926,
+        -0.060331303626298904,
+        -0.06008633226156235,
+        -0.05998368188738823,
+        -0.06019849702715874,
+        -0.06012563407421112,
+        -0.06029278412461281,
+        -0.06033533811569214,
+        -0.06031011790037155
+      ],
+      "elapsed_seconds": 0.004991170018911362,
+      "executed_config": {
+        "id": "FP16-H10-K16",
+        "profile": "FP16",
+        "horizon": 10,
+        "candidates": 16,
+        "iterations": 1,
+        "measurements": 64,
+        "remaining_p95_seconds": 0.005417772382497787,
+        "reserve_seconds": 0.001,
+        "peak_resident_bytes": 39835648,
+        "memory_reserve_bytes": 0,
+        "measurement_scope": "bounded neural probe only"
+      },
+      "kernel_calls": {
+        "FP16": 40,
+        "W8A8": 0
+      },
+      "H": 10,
+      "K": 16,
+      "probe_scope": "native imagination/reward subgraph + v6 synthetic transition; not full QAWM/Isaac rollout"
+    },
+    "data_origin": "synthetic_component_execution"
+  },
+  {
+    "case_id": "syn6-episode-00955",
+    "allocator_sha256": "dd9bff75975ec4696442c13594c3a6230827daf9f3cfa8b1fd07c649b9c471dc",
+    "qat_sha256": "afeef0bf153df77a976e2c93910a3bf081d93b357148ba6bc1264779f020c58d",
+    "chosen": {
+      "id": "FP16-H10-K16",
+      "profile": "FP16",
+      "horizon": 10,
+      "candidates": 16,
+      "iterations": 1,
+      "measurements": 64,
+      "remaining_p95_seconds": 0.005417772382497787,
+      "reserve_seconds": 0.001,
+      "peak_resident_bytes": 39835648,
+      "memory_reserve_bytes": 0,
+      "measurement_scope": "bounded neural probe only"
+    },
+    "utility_scores": {
+      "FP16-H3-K8": 0.00011952221393585205,
+      "FP16-H5-K16": -0.0016923025250434875,
+      "FP16-H10-K16": 0.0013771317899227142,
+      "W8A8-H3-K8": 0.0012893341481685638,
+      "W8A8-H5-K16": -0.0016765445470809937,
+      "W8A8-H10-K16": 0.00020038336515426636
+    },
+    "execution": {
+      "selected_candidate": 12,
+      "action": [
+        -0.057966670783064826,
+        0.2656161308931394,
+        -0.010195838305342327,
+        0.0,
+        -0.9911824178600471
+      ],
+      "next_state": [
+        -149.33262578941878,
+        -0.4335809105417552,
+        25.0,
+        -150.4919592050801,
+        4.8787417073210335,
+        24.796083233893153,
+        80.08817582139953,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0
+      ],
+      "return_value": -4.9889609217643736e-05,
+      "neural_scores": [
+        -0.05774339661002159,
+        -0.057696547359228134,
+        -0.0577460341155529,
+        -0.05784508213400841,
+        -0.05765526369214058,
+        -0.058008838444948196,
+        -0.057865433394908905,
+        -0.05789874494075775,
+        -0.05780131369829178,
+        -0.057867225259542465,
+        -0.05810675397515297,
+        -0.057801902294158936,
+        -0.05757319927215576,
+        -0.05774028226733208,
+        -0.057845231145620346,
+        -0.057808127254247665
+      ],
+      "elapsed_seconds": 0.004988960921764374,
+      "executed_config": {
+        "id": "FP16-H10-K16",
+        "profile": "FP16",
+        "horizon": 10,
+        "candidates": 16,
+        "iterations": 1,
+        "measurements": 64,
+        "remaining_p95_seconds": 0.005417772382497787,
+        "reserve_seconds": 0.001,
+        "peak_resident_bytes": 39835648,
+        "memory_reserve_bytes": 0,
+        "measurement_scope": "bounded neural probe only"
+      },
+      "kernel_calls": {
+        "FP16": 40,
+        "W8A8": 0
+      },
+      "H": 10,
+      "K": 16,
+      "probe_scope": "native imagination/reward subgraph + v6 synthetic transition; not full QAWM/Isaac rollout"
+    },
+    "data_origin": "synthetic_component_execution"
+  },
+  {
+    "case_id": "syn6-episode-00956",
+    "allocator_sha256": "dd9bff75975ec4696442c13594c3a6230827daf9f3cfa8b1fd07c649b9c471dc",
+    "qat_sha256": "afeef0bf153df77a976e2c93910a3bf081d93b357148ba6bc1264779f020c58d",
+    "chosen": {
+      "id": "W8A8-H3-K8",
+      "profile": "W8A8",
+      "horizon": 3,
+      "candidates": 8,
+      "iterations": 1,
+      "measurements": 64,
+      "remaining_p95_seconds": 0.004734320286661387,
+      "reserve_seconds": 0.001,
+      "peak_resident_bytes": 39835648,
+      "memory_reserve_bytes": 0,
+      "measurement_scope": "bounded neural probe only"
+    },
+    "utility_scores": {
+      "FP16-H3-K8": -0.0064969174563884735,
+      "FP16-H5-K16": -0.010365750640630722,
+      "FP16-H10-K16": -0.009690560400485992,
+      "W8A8-H3-K8": -0.004880394786596298,
+      "W8A8-H5-K16": -0.00947568565607071,
+      "W8A8-H10-K16": -0.010035336017608643
+    },
+    "execution": {
+      "selected_candidate": 1,
+      "action": [
+        0.07704532154866009,
+        0.07857578280716103,
+        1.0,
+        0.0,
+        0.05633242988266333
+      ],
+      "next_state": [
+        -147.76814965316902,
+        1.147943187570266,
+        85.0,
+        -147.76814965316902,
+        1.147943187570266,
+        85.0,
+        48.563324298826636,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "return_value": -0.001116029274065416,
+      "neural_scores": [
+        -0.017341502010822296,
+        -0.017286349087953568,
+        -0.0180004071444273,
+        -0.01730004884302616,
+        -0.01759890839457512,
+        -0.017286349087953568,
+        -0.017286349087953568,
+        -0.01739555224776268
+      ],
+      "elapsed_seconds": 0.004530506208539009,
+      "executed_config": {
+        "id": "W8A8-H3-K8",
+        "profile": "W8A8",
+        "horizon": 3,
+        "candidates": 8,
+        "iterations": 1,
+        "measurements": 64,
+        "remaining_p95_seconds": 0.004734320286661387,
+        "reserve_seconds": 0.001,
+        "peak_resident_bytes": 39835648,
+        "memory_reserve_bytes": 0,
+        "measurement_scope": "bounded neural probe only"
+      },
+      "kernel_calls": {
+        "FP16": 0,
+        "W8A8": 12
+      },
+      "H": 3,
+      "K": 8,
+      "probe_scope": "native imagination/reward subgraph + v6 synthetic transition; not full QAWM/Isaac rollout"
+    },
+    "data_origin": "synthetic_component_execution"
+  },
+  {
+    "case_id": "syn6-episode-00957",
+    "allocator_sha256": "dd9bff75975ec4696442c13594c3a6230827daf9f3cfa8b1fd07c649b9c471dc",
+    "qat_sha256": "afeef0bf153df77a976e2c93910a3bf081d93b357148ba6bc1264779f020c58d",
+    "chosen": {
+      "id": "FP16-H10-K16",
+      "profile": "FP16",
+      "horizon": 10,
+      "candidates": 16,
+      "iterations": 1,
+      "measurements": 64,
+      "remaining_p95_seconds": 0.005417772382497787,
+      "reserve_seconds": 0.001,
+      "peak_resident_bytes": 39835648,
+      "memory_reserve_bytes": 0,
+      "measurement_scope": "bounded neural probe only"
+    },
+    "utility_scores": {
+      "FP16-H3-K8": -0.2743828296661377,
+      "FP16-H5-K16": -0.2752828001976013,
+      "FP16-H10-K16": -0.27299171686172485,
+      "W8A8-H3-K8": -0.2734037935733795,
+      "W8A8-H5-K16": -0.2747645974159241,
+      "W8A8-H10-K16": -0.2737087309360504
+    },
+    "execution": {
+      "selected_candidate": 8,
+      "action": [
+        -0.13406350779608742,
+        0.11580771602450572,
+        -1.0,
+        0.0,
+        -0.11821398162715217
+      ],
+      "next_state": [
+        -9.053867799836603,
+        1.8757931282630107,
+        80.0,
+        -9.053867799836603,
+        1.8757931282630107,
+        80.0,
+        48.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "return_value": -0.26747649654550365,
+      "neural_scores": [
+        -0.06015069782733917,
+        -0.060201507061719894,
+        -0.06030086800456047,
+        -0.06028163433074951,
+        -0.059993498027324677,
+        -0.06010556221008301,
+        -0.06029142066836357,
+        -0.060106635093688965,
+        -0.059906959533691406,
+        -0.06007419154047966,
+        -0.060052819550037384,
+        -0.05998723953962326,
+        -0.0600668229162693,
+        -0.0605466403067112,
+        -0.06004827469587326,
+        -0.060270749032497406
+      ],
+      "elapsed_seconds": 0.004978243261575699,
+      "executed_config": {
+        "id": "FP16-H10-K16",
+        "profile": "FP16",
+        "horizon": 10,
+        "candidates": 16,
+        "iterations": 1,
+        "measurements": 64,
+        "remaining_p95_seconds": 0.005417772382497787,
+        "reserve_seconds": 0.001,
+        "peak_resident_bytes": 39835648,
+        "memory_reserve_bytes": 0,
+        "measurement_scope": "bounded neural probe only"
+      },
+      "kernel_calls": {
+        "FP16": 40,
+        "W8A8": 0
+      },
+      "H": 10,
+      "K": 16,
+      "probe_scope": "native imagination/reward subgraph + v6 synthetic transition; not full QAWM/Isaac rollout"
+    },
+    "data_origin": "synthetic_component_execution"
+  },
+  {
+    "case_id": "syn6-episode-00958",
+    "allocator_sha256": "dd9bff75975ec4696442c13594c3a6230827daf9f3cfa8b1fd07c649b9c471dc",
+    "qat_sha256": "afeef0bf153df77a976e2c93910a3bf081d93b357148ba6bc1264779f020c58d",
+    "chosen": {
+      "id": "FP16-H10-K16",
+      "profile": "FP16",
+      "horizon": 10,
+      "candidates": 16,
+      "iterations": 1,
+      "measurements": 64,
+      "remaining_p95_seconds": 0.005417772382497787,
+      "reserve_seconds": 0.001,
+      "peak_resident_bytes": 39835648,
+      "memory_reserve_bytes": 0,
+      "measurement_scope": "bounded neural probe only"
+    },
+    "utility_scores": {
+      "FP16-H3-K8": 0.00011952221393585205,
+      "FP16-H5-K16": -0.0016923025250434875,
+      "FP16-H10-K16": 0.0013771317899227142,
+      "W8A8-H3-K8": 0.0012893341481685638,
+      "W8A8-H5-K16": -0.0016765445470809937,
+      "W8A8-H10-K16": 0.00020038336515426636
+    },
+    "execution": {
+      "selected_candidate": 4,
+      "action": [
+        -0.05485400415183577,
+        0.2124090655455703,
+        0.12542078696668277,
+        0.0,
+        -0.9988868050791919
+      ],
+      "next_state": [
+        -150.4724643602788,
+        -0.2942545966120713,
+        25.0,
+        -151.56954444331552,
+        3.9539267142993344,
+        27.508415739333657,
+        80.01113194920808,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0
+      ],
+      "return_value": -4.982976242899895e-05,
+      "neural_scores": [
+        -0.057731993496418,
+        -0.057949744164943695,
+        -0.0579674057662487,
+        -0.05786527693271637,
+        -0.05761564150452614,
+        -0.05771010369062424,
+        -0.05766351893544197,
+        -0.05772261321544647,
+        -0.05790604278445244,
+        -0.057757798582315445,
+        -0.05775284394621849,
+        -0.057719629257917404,
+        -0.057736318558454514,
+        -0.05794592946767807,
+        -0.05788488686084747,
+        -0.057785142213106155
+      ],
+      "elapsed_seconds": 0.004982976242899895,
+      "executed_config": {
+        "id": "FP16-H10-K16",
+        "profile": "FP16",
+        "horizon": 10,
+        "candidates": 16,
+        "iterations": 1,
+        "measurements": 64,
+        "remaining_p95_seconds": 0.005417772382497787,
+        "reserve_seconds": 0.001,
+        "peak_resident_bytes": 39835648,
+        "memory_reserve_bytes": 0,
+        "measurement_scope": "bounded neural probe only"
+      },
+      "kernel_calls": {
+        "FP16": 40,
+        "W8A8": 0
+      },
+      "H": 10,
+      "K": 16,
+      "probe_scope": "native imagination/reward subgraph + v6 synthetic transition; not full QAWM/Isaac rollout"
+    },
+    "data_origin": "synthetic_component_execution"
+  },
+  {
+    "case_id": "syn6-episode-00959",
+    "allocator_sha256": "dd9bff75975ec4696442c13594c3a6230827daf9f3cfa8b1fd07c649b9c471dc",
+    "qat_sha256": "afeef0bf153df77a976e2c93910a3bf081d93b357148ba6bc1264779f020c58d",
+    "chosen": {
+      "id": "W8A8-H3-K8",
+      "profile": "W8A8",
+      "horizon": 3,
+      "candidates": 8,
+      "iterations": 1,
+      "measurements": 64,
+      "remaining_p95_seconds": 0.004734320286661387,
+      "reserve_seconds": 0.001,
+      "peak_resident_bytes": 39835648,
+      "memory_reserve_bytes": 0,
+      "measurement_scope": "bounded neural probe only"
+    },
+    "utility_scores": {
+      "FP16-H3-K8": -0.0064969174563884735,
+      "FP16-H5-K16": -0.010365750640630722,
+      "FP16-H10-K16": -0.009690560400485992,
+      "W8A8-H3-K8": -0.004880394786596298,
+      "W8A8-H5-K16": -0.00947568565607071,
+      "W8A8-H10-K16": -0.010035336017608643
+    },
+    "execution": {
+      "selected_candidate": 0,
+      "action": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "next_state": [
+        -150.34261373255086,
+        -0.9013149211377753,
+        85.0,
+        -150.34261373255086,
+        -0.9013149211377753,
+        85.0,
+        48.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "return_value": -4.559159278869629e-05,
+      "neural_scores": [
+        -0.017286349087953568,
+        -0.01739555224776268,
+        -0.017506971955299377,
+        -0.017341502010822296,
+        -0.017286349087953568,
+        -0.01759890839457512,
+        -0.017286349087953568,
+        -0.01770811155438423
+      ],
+      "elapsed_seconds": 0.004559159278869629,
+      "executed_config": {
+        "id": "W8A8-H3-K8",
+        "profile": "W8A8",
+        "horizon": 3,
+        "candidates": 8,
+        "iterations": 1,
+        "measurements": 64,
+        "remaining_p95_seconds": 0.004734320286661387,
+        "reserve_seconds": 0.001,
+        "peak_resident_bytes": 39835648,
+        "memory_reserve_bytes": 0,
+        "measurement_scope": "bounded neural probe only"
+      },
+      "kernel_calls": {
+        "FP16": 0,
+        "W8A8": 12
+      },
+      "H": 3,
+      "K": 8,
+      "probe_scope": "native imagination/reward subgraph + v6 synthetic transition; not full QAWM/Isaac rollout"
+    },
+    "data_origin": "synthetic_component_execution"
+  },
+  {
+    "case_id": "syn6-episode-00960",
+    "allocator_sha256": "dd9bff75975ec4696442c13594c3a6230827daf9f3cfa8b1fd07c649b9c471dc",
+    "qat_sha256": "afeef0bf153df77a976e2c93910a3bf081d93b357148ba6bc1264779f020c58d",
+    "chosen": {
+      "id": "FP16-H10-K16",
+      "profile": "FP16",
+      "horizon": 10,
+      "candidates": 16,
+      "iterations": 1,
+      "measurements": 64,
+      "remaining_p95_seconds": 0.005417772382497787,
+      "reserve_seconds": 0.001,
+      "peak_resident_bytes": 39835648,
+      "memory_reserve_bytes": 0,
+      "measurement_scope": "bounded neural probe only"
+    },
+    "utility_scores": {
+      "FP16-H3-K8": -0.2743828296661377,
+      "FP16-H5-K16": -0.2752828001976013,
+      "FP16-H10-K16": -0.27299171686172485,
+      "W8A8-H3-K8": -0.2734037935733795,
+      "W8A8-H5-K16": -0.2747645974159241,
+      "W8A8-H10-K16": -0.2737087309360504
+    },
+    "execution": {
+      "selected_candidate": 3,
+      "action": [
+        -0.008943925200892119,
+        0.24896884717602716,
+        -1.0,
+        0.0,
+        -0.0788543080567447
+      ],
+      "next_state": [
+        -5.806550426824364,
+        5.071888559611972,
+        80.0,
+        -5.806550426824364,
+        5.071888559611972,
+        80.0,
+        48.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "return_value": -0.268218062684821,
+      "neural_scores": [
+        -0.060162026435136795,
+        -0.06012958288192749,
+        -0.06007503718137741,
+        -0.059929873794317245,
+        -0.0601469948887825,
+        -0.060052599757909775,
+        -0.06014714390039444,
+        -0.05997419357299805,
+        -0.06019354611635208,
+        -0.0605730377137661,
+        -0.06024160981178284,
+        -0.05998346209526062,
+        -0.060070376843214035,
+        -0.06022229045629501,
+        -0.06011711061000824,
+        -0.0601106658577919
+      ],
+      "elapsed_seconds": 0.004985280334949493,
+      "executed_config": {
+        "id": "FP16-H10-K16",
+        "profile": "FP16",
+        "horizon": 10,
+        "candidates": 16,
+        "iterations": 1,
+        "measurements": 64,
+        "remaining_p95_seconds": 0.005417772382497787,
+        "reserve_seconds": 0.001,
+        "peak_resident_bytes": 39835648,
+        "memory_reserve_bytes": 0,
+        "measurement_scope": "bounded neural probe only"
+      },
+      "kernel_calls": {
+        "FP16": 40,
+        "W8A8": 0
+      },
+      "H": 10,
+      "K": 16,
+      "probe_scope": "native imagination/reward subgraph + v6 synthetic transition; not full QAWM/Isaac rollout"
+    },
+    "data_origin": "synthetic_component_execution"
+  },
+  {
+    "case_id": "syn6-episode-00961",
+    "allocator_sha256": "dd9bff75975ec4696442c13594c3a6230827daf9f3cfa8b1fd07c649b9c471dc",
+    "qat_sha256": "afeef0bf153df77a976e2c93910a3bf081d93b357148ba6bc1264779f020c58d",
+    "chosen": {
+      "id": "FP16-H10-K16",
+      "profile": "FP16",
+      "horizon": 10,
+      "candidates": 16,
+      "iterations": 1,
+      "measurements": 64,
+      "remaining_p95_seconds": 0.005417772382497787,
+      "reserve_seconds": 0.001,
+      "peak_resident_bytes": 39835648,
+      "memory_reserve_bytes": 0,
+      "measurement_scope": "bounded neural probe only"
+    },
+    "utility_scores": {
+      "FP16-H3-K8": 0.00011952221393585205,
+      "FP16-H5-K16": -0.0016923025250434875,
+      "FP16-H10-K16": 0.0013771317899227142,
+      "W8A8-H3-K8": 0.0012893341481685638,
+      "W8A8-H5-K16": -0.0016765445470809937,
+      "W8A8-H10-K16": 0.00020038336515426636
+    },
+    "execution": {
+      "selected_candidate": 5,
+      "action": [
+        -0.11486503059790236,
+        0.2506832283545171,
+        0.08801973469897766,
+        0.0,
+        -0.9492036753887887
+      ],
+      "next_state": [
+        -149.95465437360426,
+        -0.48406062583573894,
+        25.0,
+        -152.2519549855623,
+        4.529603941254603,
+        26.760394693979553,
+        80.50796324611211,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0
+      ],
+      "return_value": -4.9740783870220186e-05,
+      "neural_scores": [
+        -0.057735808193683624,
+        -0.057808127254247665,
+        -0.05776161327958107,
+        -0.057949744164943695,
+        -0.05774646997451782,
+        -0.05761564150452614,
+        -0.05775938183069229,
+        -0.05795817822217941,
+        -0.05788412690162659,
+        -0.057801902294158936,
+        -0.05791326239705086,
+        -0.057971809059381485,
+        -0.057645343244075775,
+        -0.05777469649910927,
+        -0.05773847922682762,
+        -0.05776161327958107
+      ],
+      "elapsed_seconds": 0.004974078387022018,
+      "executed_config": {
+        "id": "FP16-H10-K16",
+        "profile": "FP16",
+        "horizon": 10,
+        "candidates": 16,
+        "iterations": 1,
+        "measurements": 64,
+        "remaining_p95_seconds": 0.005417772382497787,
+        "reserve_seconds": 0.001,
+        "peak_resident_bytes": 39835648,
+        "memory_reserve_bytes": 0,
+        "measurement_scope": "bounded neural probe only"
+      },
+      "kernel_calls": {
+        "FP16": 40,
+        "W8A8": 0
+      },
+      "H": 10,
+      "K": 16,
+      "probe_scope": "native imagination/reward subgraph + v6 synthetic transition; not full QAWM/Isaac rollout"
+    },
+    "data_origin": "synthetic_component_execution"
+  },
+  {
+    "case_id": "syn6-episode-00962",
+    "allocator_sha256": "dd9bff75975ec4696442c13594c3a6230827daf9f3cfa8b1fd07c649b9c471dc",
+    "qat_sha256": "afeef0bf153df77a976e2c93910a3bf081d93b357148ba6bc1264779f020c58d",
+    "chosen": {
+      "id": "W8A8-H3-K8",
+      "profile": "W8A8",
+      "horizon": 3,
+      "candidates": 8,
+      "iterations": 1,
+      "measurements": 64,
+      "remaining_p95_seconds": 0.004734320286661387,
+      "reserve_seconds": 0.001,
+      "peak_resident_bytes": 39835648,
+      "memory_reserve_bytes": 0,
+      "measurement_scope": "bounded neural probe only"
+    },
+    "utility_scores": {
+      "FP16-H3-K8": -0.0064969174563884735,
+      "FP16-H5-K16": -0.010365750640630722,
+      "FP16-H10-K16": -0.009690560400485992,
+      "W8A8-H3-K8": -0.004880394786596298,
+      "W8A8-H5-K16": -0.00947568565607071,
+      "W8A8-H10-K16": -0.010035336017608643
+    },
+    "execution": {
+      "selected_candidate": 0,
+      "action": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "next_state": [
+        -149.64338510538326,
+        0.10617236197459201,
+        85.0,
+        -149.64338510538326,
+        0.10617236197459201,
+        85.0,
+        48.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "return_value": -4.519542679190636e-05,
+      "neural_scores": [
+        -0.017286349087953568,
+        -0.01777997985482216,
+        -0.01739555224776268,
+        -0.017341502010822296,
+        -0.01739555224776268,
+        -0.01754375547170639,
+        -0.01739555224776268,
+        -0.017286349087953568
+      ],
+      "elapsed_seconds": 0.004519542679190636,
+      "executed_config": {
+        "id": "W8A8-H3-K8",
+        "profile": "W8A8",
+        "horizon": 3,
+        "candidates": 8,
+        "iterations": 1,
+        "measurements": 64,
+        "remaining_p95_seconds": 0.004734320286661387,
+        "reserve_seconds": 0.001,
+        "peak_resident_bytes": 39835648,
+        "memory_reserve_bytes": 0,
+        "measurement_scope": "bounded neural probe only"
+      },
+      "kernel_calls": {
+        "FP16": 0,
+        "W8A8": 12
+      },
+      "H": 3,
+      "K": 8,
+      "probe_scope": "native imagination/reward subgraph + v6 synthetic transition; not full QAWM/Isaac rollout"
+    },
+    "data_origin": "synthetic_component_execution"
+  },
+  {
+    "case_id": "syn6-episode-00963",
+    "allocator_sha256": "dd9bff75975ec4696442c13594c3a6230827daf9f3cfa8b1fd07c649b9c471dc",
+    "qat_sha256": "afeef0bf153df77a976e2c93910a3bf081d93b357148ba6bc1264779f020c58d",
+    "chosen": {
+      "id": "FP16-H10-K16",
+      "profile": "FP16",
+      "horizon": 10,
+      "candidates": 16,
+      "iterations": 1,
+      "measurements": 64,
+      "remaining_p95_seconds": 0.005417772382497787,
+      "reserve_seconds": 0.001,
+      "peak_resident_bytes": 39835648,
+      "memory_reserve_bytes": 0,
+      "measurement_scope": "bounded neural probe only"
+    },
+    "utility_scores": {
+      "FP16-H3-K8": -0.2743828296661377,
+      "FP16-H5-K16": -0.2752828001976013,
+      "FP16-H10-K16": -0.27299171686172485,
+      "W8A8-H3-K8": -0.2734037935733795,
+      "W8A8-H5-K16": -0.2747645974159241,
+      "W8A8-H10-K16": -0.2737087309360504
+    },
+    "execution": {
+      "selected_candidate": 5,
+      "action": [
+        -0.2216601020840941,
+        0.07325441276351898,
+        -0.8712923729639791,
+        0.0,
+        -0.12517222447151036
+      ],
+      "next_state": [
+        -10.18757217688828,
+        1.4492426820290052,
+        82.57415254072042,
+        -10.18757217688828,
+        1.4492426820290052,
+        82.57415254072042,
+        48.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "return_value": -0.28513755669705304,
+      "neural_scores": [
+        -0.060158248990774155,
+        -0.0604378767311573,
+        -0.060120850801467896,
+        -0.060101814568042755,
+        -0.0601508766412735,
+        -0.05992436036467552,
+        -0.06025483459234238,
+        -0.060158248990774155,
+        -0.06040927767753601,
+        -0.06023383140563965,
+        -0.06004933640360832,
+        -0.06026385724544525,
+        -0.060230277478694916,
+        -0.06008552014827728,
+        -0.06000109016895294,
+        -0.06004127115011215
+      ],
+      "elapsed_seconds": 0.00498146191239357,
+      "executed_config": {
+        "id": "FP16-H10-K16",
+        "profile": "FP16",
+        "horizon": 10,
+        "candidates": 16,
+        "iterations": 1,
+        "measurements": 64,
+        "remaining_p95_seconds": 0.005417772382497787,
+        "reserve_seconds": 0.001,
+        "peak_resident_bytes": 39835648,
+        "memory_reserve_bytes": 0,
+        "measurement_scope": "bounded neural probe only"
+      },
+      "kernel_calls": {
+        "FP16": 40,
+        "W8A8": 0
+      },
+      "H": 10,
+      "K": 16,
+      "probe_scope": "native imagination/reward subgraph + v6 synthetic transition; not full QAWM/Isaac rollout"
+    },
+    "data_origin": "synthetic_component_execution"
+  },
+  {
+    "case_id": "syn6-episode-00964",
+    "allocator_sha256": "dd9bff75975ec4696442c13594c3a6230827daf9f3cfa8b1fd07c649b9c471dc",
+    "qat_sha256": "afeef0bf153df77a976e2c93910a3bf081d93b357148ba6bc1264779f020c58d",
+    "chosen": {
+      "id": "FP16-H10-K16",
+      "profile": "FP16",
+      "horizon": 10,
+      "candidates": 16,
+      "iterations": 1,
+      "measurements": 64,
+      "remaining_p95_seconds": 0.005417772382497787,
+      "reserve_seconds": 0.001,
+      "peak_resident_bytes": 39835648,
+      "memory_reserve_bytes": 0,
+      "measurement_scope": "bounded neural probe only"
+    },
+    "utility_scores": {
+      "FP16-H3-K8": 0.00011952221393585205,
+      "FP16-H5-K16": -0.0016923025250434875,
+      "FP16-H10-K16": 0.0013771317899227142,
+      "W8A8-H3-K8": 0.0012893341481685638,
+      "W8A8-H5-K16": -0.0016765445470809937,
+      "W8A8-H10-K16": 0.00020038336515426636
+    },
+    "execution": {
+      "selected_candidate": 4,
+      "action": [
+        -0.11990237252806413,
+        0.27819872210650254,
+        -0.007802333229432524,
+        0.0,
+        -1.0
+      ],
+      "next_state": [
+        -150.5045564372152,
+        0.4100151913360468,
+        25.0,
+        -152.90260388777648,
+        5.973989633466098,
+        24.84395333541135,
+        80.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0
+      ],
+      "return_value": -4.979660734534264e-05,
+      "neural_scores": [
+        -0.057731993496418,
+        -0.057735178619623184,
+        -0.0578085333108902,
+        -0.05769917741417885,
+        -0.05751398578286171,
+        -0.057796910405159,
+        -0.05759056657552719,
+        -0.05762331187725067,
+        -0.05761941894888878,
+        -0.057754021137952805,
+        -0.057734034955501556,
+        -0.05774621292948723,
+        -0.05777283012866974,
+        -0.05774646997451782,
+        -0.05769822373986244,
+        -0.05791659653186798
+      ],
+      "elapsed_seconds": 0.004979660734534264,
+      "executed_config": {
+        "id": "FP16-H10-K16",
+        "profile": "FP16",
+        "horizon": 10,
+        "candidates": 16,
+        "iterations": 1,
+        "measurements": 64,
+        "remaining_p95_seconds": 0.005417772382497787,
+        "reserve_seconds": 0.001,
+        "peak_resident_bytes": 39835648,
+        "memory_reserve_bytes": 0,
+        "measurement_scope": "bounded neural probe only"
+      },
+      "kernel_calls": {
+        "FP16": 40,
+        "W8A8": 0
+      },
+      "H": 10,
+      "K": 16,
+      "probe_scope": "native imagination/reward subgraph + v6 synthetic transition; not full QAWM/Isaac rollout"
+    },
+    "data_origin": "synthetic_component_execution"
+  }
+]

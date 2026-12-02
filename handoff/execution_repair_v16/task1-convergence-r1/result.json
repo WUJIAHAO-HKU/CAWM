@@ -1,0 +1,21 @@
+{
+  "manifest": "SYNTHETIC_NATIVE_TASK1_RELEASE_V16",
+  "endpoint": {
+    "success": false,
+    "checks": {
+      "one_second": true,
+      "center_within_clearance": true,
+      "support": true,
+      "drift": true,
+      "slow": false,
+      "rotation_stable": false,
+      "withdrawn": true,
+      "adhesion_released": true
+    },
+    "mean_center_error_um": 0.053883070200584006
+  },
+  "rows": 192000,
+  "max_step_um": 0.09290014204736442,
+  "force_nonzero_samples": 100584,
+  "task1_original_replay_verified": false
+}

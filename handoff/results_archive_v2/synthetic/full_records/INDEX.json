@@ -1,0 +1,31 @@
+{
+  "data_origin": "synthetic",
+  "execution_source": "synthetic_generator",
+  "paper_metric_source": false,
+  "episodes": 3,
+  "controls_per_episode": 101,
+  "physics_samples_per_episode": 6001,
+  "training_recipes": 6,
+  "updates_per_recipe": 600,
+  "role": "format and visualization tests only",
+  "coverage": [
+    "dual schematic RGB",
+    "trajectory and velocity",
+    "contact surrogate forces",
+    "GRU and graph features",
+    "variable candidate rollouts",
+    "precision probes",
+    "training update arithmetic",
+    "allocation schedule",
+    "terminal scoring"
+  ],
+  "excludes": [
+    "real QAWM weights",
+    "real robot training",
+    "real Isaac render",
+    "calibrated material forces",
+    "full success monitor",
+    "paper success-rate episodes"
+  ],
+  "aggregate_relationship": "Original 56 values and paired counts remain authoritative for reproducing illustrative paper figures; fixtures are not expanded trial data."
+}

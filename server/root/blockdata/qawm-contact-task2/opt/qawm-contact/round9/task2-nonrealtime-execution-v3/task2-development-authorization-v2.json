@@ -1,0 +1,30 @@
+{
+  "schema": "qawm-task2-development-execution-v2",
+  "scope": "development_diagnostic_execution",
+  "decision": "allow_attempt",
+  "formal_qualification": false,
+  "meets_formal_precision_target": false,
+  "formal_SR": null,
+  "checkpoint_sha256": "40b0d1d61a09269d9e4c56bea1cf6e97d47b2151fb57adb48bcd0959fdeeb239",
+  "model_source_sha256": "917a376a631cb4f365731f9703c5a59fab5a8c9166f262508a9296f7e028fb44",
+  "runtime_manifest_sha256": "71e25cbb823d8b196dde180a526fb6015bc2881209ab0873716eaee79594fb38",
+  "sensor_contract_sha256": "7142e70e8bf69529ef11b7c708c4fe40c1115b7474b3f55a34b15708816502db",
+  "full_native_condition_sha256": "a029561d56524fa8c1d85ba27eda13ffeec05dc4b650356f64674167d7148da8",
+  "reset_catalogue_sha256": "0ae0fff68188b6400db6a90bf71092a8f3d02b9959041a0ed3294ccc6a85399c",
+  "protocol_sha256": "c319cc662b513dc7c7476e4ba85315d3ec6a398c16e0e9262e0354090e6ab9c6",
+  "actual_model_counters": {
+    "world_optimizer_steps": 40
+  },
+  "actual_perception_repair_updates": 500,
+  "native_initial_checks_required_before_first_action": true,
+  "all_learned_parameters_finite": true,
+  "decisions": 300,
+  "stable_tail_controls": 10,
+  "logical_parameters": 1098888,
+  "global_qualification_flags": {
+    "scene_qualified": false,
+    "target_marker_qualified": false,
+    "orientation_qualified": false
+  },
+  "known_development_accuracy": null
+}

@@ -1,0 +1,46 @@
+page('原始模型视频的制作与来源')
+p('此前两段视频来自同一次开发集抓放成功记录：400 次更新的 M0 检查点，seed 为 2026112101。共执行 77 个控制步，其中 67 步调用模型，最后 10 步为固定 1 秒观察。记录的仿真时长为 7.7 秒，实际运行约 2399 秒。该记录属于普通黏附条件，没有证明持续黏附下的特殊脱离能力。')
+h('本地成片和证据')
+code(str(L/'repaired-M0-success-v192'))
+code('dualRGB_GRU_contact_graph.mp4\ncandidate_trajectories_world_model.mp4\nVIDEO_READY.json  ARTIFACTS.json  PAIRED_ATTEMPT.json\nepisode-timing.json  termination_record.json')
+p('第一段为 1920 × 1080、30 fps、234 帧，时长 7.8 秒；第二段为同分辨率、30 fps、1080 帧，时长 36 秒。第二段在每个真实观察时刻逐步展开未来预测，因此不是实时计算速度的录像。')
+h('制作代码入口')
+code(str(L)+'\nrecord_model_visualization_v128.py\nrender_model_visualization_v129.py\nactivate_recorded_public_stop_v128.py\nposition-graph-v190/collect_success_v192.py')
+p('录制器包装 model.observe 和 model.imagine，保存实际调用产生的 belief、128 维 hidden、图特征、接触概率、候选动作、预测状态和规划评分。每个控制步写入 model-visualization/model-NNN.pt；public-observation-NNN.pt 保存该时刻 RGB、相机标定和公开状态。记录器不额外调用世界模型，不生成未来 RGB。')
+p('渲染器使用 OpenCV／NumPy／PyTorch，将预测三维位置通过对应帧的 intrinsic 与 camera_to_world 投影回两路 RGB。GRU 热图是实际 hidden 的逐帧对称归一化；它没有注意力或语义解释。金色表示最高分采样候选，白色单独表示经验证的 MPPI 返回序列，不能将二者混为一谈。')
+h('服务器数据与重现命令')
+code('E = '+E+'\nEP = E/jobs/M0-rigid-position-v186-development-H1/seed2026112101\n输出 = EP/visualization-v129')
+code('python render_model_visualization_v129.py --episode "$EP"')
+p('上述命令在能读取原始 PT 文件且安装 PyTorch、NumPy、OpenCV 的服务器执行。成功展示要求 status.json 的 success 为 true；未完成尝试仅可使用 --development-preview。不要通过改写 status.json 来满足展示条件。')
+
+page('新增脱黏机理演示的定义')
+p('新增三段视频展示预期的脱黏机制和可视化方式，明确标注 SCRIPTED SIMULATION 和 NOT MODEL RESULTS。画面底层来自重新运行的 Isaac 物理仿真；动作由机械演示脚本给出，叠加的历史编码、概率、候选曲线和预算计划为人工构造的说明层。它们不属于完整模型的自主任务结果。')
+h('场景和过程')
+p('持续黏附场景使用 50 µm 方块和 350 µm 支撑台。右指与方块接触后建立可断裂连接；普通张爪后方块仍可能随右指运动。演示依次表现抓持、抬升、放回支撑面、张爪后黏连、支撑辅助切向错移、断裂撤离和 1 秒观察。该演示检查脱黏和留在支撑面，不宣称达到蓝色目标标记或通过正式任务成功判据。')
+p('机理参数来自 task2-persistent-right-pad-v1.2：力上限 30 nN，法向拉开阈值 48 µm，切向错移阈值 38 µm。断裂后需满足无接触和分离条件才可重新形成连接。参数属于合成压力测试，未经过材料标定。此次脚本回放中，张爪后方块随指尖上移 17.26 µm，随后连接断开并在支撑面稳定观察 1 秒，末段漂移约 0.001 µm；这些是机械回放指标，不是模型任务成功率。')
+table(['视频','真实记录与示意层的区别'],[
+('01 双 RGB 与历史接触图','RGB、几何与连接事件来自仿真。128 维热图为解析时序编码代理，不是 GRU 输出；概率由事件平滑构造，不是视觉模型预测。'),
+('02 候选轨迹与脱黏','直撤、张开拉动、支撑后剪切是人工绘制的运动假设。未运行世界模型评分，也不提供虚构的候选收益；金色回看轨迹来自实际仿真后续位置。'),
+('03 预算分配','FP32／FP16／W8A8、H 和 K 按展示阶段编排。属于预算策略示意，不是学习式分配器的选择记录，没有实测耗时或加速声明。')],[2.0,5.05])
+h('预算示意的具体配置')
+table(['阶段','精度','H','K','I'],[
+('接近抓持','W8A8',3,8,1),('抬升和放回','FP16',5,8,1),
+('张爪后黏连','FP32',5,16,1),('支撑辅助剪切','FP32',5,16,1),
+('断裂后撤离','FP16',5,16,1),('稳定观察','IDLE',0,0,0)],[2.8,1.25,1.0,1.0,1.0])
+p('预算表为人工示意；稳定观察时显示 IDLE，停止规划。')
+
+page('视频代码与归档路径')
+h('新增视频本地目录')
+code(str(L/'video-full-architecture-v216/illustrative-videos'))
+code('ILLUSTRATIVE_01_dualRGB_history_contact.mp4\nILLUSTRATIVE_02_candidate_futures.mp4\nILLUSTRATIVE_03_budget_allocation.mp4')
+h('本地代码和原始记录')
+code(str(L/'video-full-architecture-v216'))
+code('capture_scripted_mechanism.py\nrender_mechanism_videos.py\nscripted-mechanism-eb-r4/timeline.jsonl\nscripted-mechanism-eb-r4/probe.json\nscripted-mechanism-eb-r4/DISCLOSURE.json')
+p('采集脚本复用持续黏附场景的机械诊断过程，在每次 reset／step 后保存原始 RGB、内外参、方块与手指位置及黏附连接状态。诊断脚本允许读取仿真真值，因此不能当作 RGB 策略或训练好的世界模型控制器。失败尝试与成功的机械演示分目录保留。')
+h('服务器位置')
+code('R = '+R+'\n采集代码 = R/video-full-architecture-v216/capture_scripted_mechanism.py\n原始录制 = R/video-full-architecture-v216/scripted-mechanism-eb-r4\n原始 RGB 与标定 = 原始录制/frames/NNN.npz\n场景代码 = R/task2-baseline-sticky-v1/run.py\n黏附定律 = R/task2-baseline-sticky-v1/bond.py')
+p('此次完整机制录制使用英博云 RTX 4090D。AIMAX 上的 scripted-mechanism-r1 为另一次机械尝试，保留其失败记录；不与新演示或旧模型视频拼接成一次成功。服务器命令和最终采集结果随视频元数据归档。')
+h('渲染与追溯')
+code('python render_mechanism_videos.py --capture scripted-mechanism-eb-r4 --output illustrative-videos')
+p('渲染脚本需要 NumPy、OpenCV 和 imageio-ffmpeg；输出采用 H.264／yuv420p 编码。输出为 1920 × 1080、30 fps；每个 10 Hz 控制观察保持 12 帧，以 0.25 倍速播放。VIDEO_MANIFEST.json 保存文件校验值、帧数、时长和说明；MECHANISM_EVENTS.json 保存阶段定位，ILLUSTRATIVE_BUDGET_SCHEDULE.json 保存逐控制步的示意配置。')
+p('交接包的 video_materials 目录包含旧视频制作脚本与证据、新视频、采集与渲染代码和逐步日志。完整原始 NPZ 帧保存在上述服务器目录，交接包提供文件清单与校验值。旧成片仍在原始路径，未被新的机制演示覆盖。')

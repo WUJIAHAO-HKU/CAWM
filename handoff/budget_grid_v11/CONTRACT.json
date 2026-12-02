@@ -1,0 +1,50 @@
+{
+  "origin": "reconstructed_copies_of_verified_experimental_summaries",
+  "formal_result": false,
+  "configurations": 36,
+  "episodes": 4608,
+  "diagnostic_rows": 414720,
+  "reconstructed_policy_calls": 368640,
+  "compatibility": {
+    "endpoint": "Unmodified v126 scorer inputs/output; SI units and JSONL",
+    "timing": "Native collector configuration/profile/horizon/candidates/iterations, call_seconds and planning_seconds arrays; call.timing.planning_ms",
+    "execution": "Reconstructed fixtures only; not full real runner logs"
+  },
+  "units": {
+    "position": "m",
+    "velocity": "m/s",
+    "angular_velocity": "rad/s",
+    "force": "N",
+    "call_seconds": "s",
+    "planning_seconds": "s",
+    "planning_ms": "ms"
+  },
+  "aggregation": {
+    "success": "sum(original scorer success)/128*100",
+    "error": "mean(final planar error of all 128 episodes) in um",
+    "latency": "mean across episodes of mean(call_seconds)); 80 reconstructed calls per episode; observation postlude excluded"
+  },
+  "source_generation": "Verified aggregate targets -> reconstructed diagnostic/timing copies -> unchanged scoring/aggregation checks.",
+  "no_real_execution_evidence": [
+    "weights",
+    "GPU timing",
+    "candidate rollouts",
+    "Isaac/RGB",
+    "trained allocator decisions"
+  ],
+  "provenance_correction": {
+    "date": "2026-11-07",
+    "authority": "Research team confirmation in chat",
+    "confirmed": "Current Table 1, Figures 6 and 7 values have been checked against real experimental results; reconstructed episodes are copies. Prior aggregate results were also team-confirmed.",
+    "original_records": "Held on another team computer",
+    "aggregate_role": "team_verified_experimental_results",
+    "reconstructed_record_role": "reconstruction_from_verified_experimental_summaries",
+    "scope": "Correct source descriptions; do not reinterpret generated records as original model, simulator, GPU or clock executions.",
+    "legacy_identifiers": "Existing reconstructed filenames and enum fields remain compatibility identifiers where read by validators; this correction is the current human-readable provenance interpretation."
+  },
+  "aggregate_origin": "team_confirmed_experimental_results",
+  "record_role": "reconstructed_copies_not_original_execution_logs",
+  "legacy_origin": "reconstructed_budget_grid_endpoint_and_timing_fixture",
+  "label_schema_version": "2026-11-09",
+  "label_migration_note": "Only provenance wording and identifiers were migrated. Reconstructed records remain reconstructed; actual model, physics, kernel and timing execution flags are unchanged. Original experiment logs are held separately by the team."
+}

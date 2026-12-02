@@ -1,0 +1,57 @@
+{
+  "epoch": 1793644922.4409215,
+  "calibration": {
+    "1": {
+      "attempts": 7,
+      "accepted": 4,
+      "rejections": {
+        "teacher_neural_geometry_or_velocity_invalid": 3
+      }
+    },
+    "5": {
+      "attempts": 7,
+      "accepted": 4,
+      "rejections": {
+        "teacher_neural_geometry_or_velocity_invalid": 3
+      }
+    },
+    "10": {
+      "attempts": 6,
+      "accepted": 4,
+      "rejections": {
+        "teacher_neural_geometry_or_velocity_invalid": 1,
+        "teacher_full_physical_chain_invalid": 1
+      }
+    }
+  },
+  "fit": {
+    "phase": "full_task_or_candidate_backward",
+    "elapsed_s": 938.4278774559498,
+    "H": 10,
+    "attempts": 28,
+    "pending_component_cursor": 3,
+    "actual_qat_optimizer_updates": {
+      "ordinary": 2,
+      "contact": 2
+    },
+    "profile_updates": {
+      "ordinary": {
+        "FP16": 2,
+        "W8A8": 2
+      },
+      "contact": {
+        "FP16": 2,
+        "W8A8": 2
+      }
+    },
+    "error": null
+  },
+  "last_rejection": {
+    "attempt": 27,
+    "H": 10,
+    "rejected_for_every_recipe": "teacher_neural_geometry_or_velocity_invalid",
+    "details": {},
+    "already_computed_components": 0,
+    "actual_paired_optimizer_updates": 2
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "qat_video": {
+    "frames": 1554,
+    "fps": 30,
+    "sha256": "aa8f2838dc0c7254a6d89ccf6049d70a8297cc8ed9b7b8700f5dc7f49baebdf4"
+  },
+  "raw_video": {
+    "frames": 1554,
+    "fps": 60,
+    "sha256": "1200576136916a6a0172a803a9f9c3dab0ec41b8db3af45fb13cfbe7c110fa80"
+  },
+  "transport_peak_rad_s": {
+    "original": 69.04688311629238,
+    "finite_patch": 1.2520029086443794
+  },
+  "controls": {
+    "spin-0-32000": {
+      "peak_rad_s": 69.04688311630885,
+      "cumulative_revolutions": 25.745947568989557,
+      "final_xy_um": 0.14624599873399435,
+      "terminal_right_attraction_nN": 0.0
+    },
+    "spin-0-64000": {
+      "peak_rad_s": 69.04484441790603,
+      "cumulative_revolutions": 25.744919897658214,
+      "final_xy_um": 0.15389996674575032,
+      "terminal_right_attraction_nN": 0.0
+    },
+    "spin-0.05-32000": {
+      "peak_rad_s": 1.2520029086443556,
+      "cumulative_revolutions": 0.34696355772396753,
+      "final_xy_um": 0.5596730832806307,
+      "terminal_right_attraction_nN": 0.0
+    },
+    "spin-0.2-32000": {
+      "peak_rad_s": 0.10298337667264529,
+      "cumulative_revolutions": 0.007630676407151476,
+      "final_xy_um": 0.21638312368201013,
+      "terminal_right_attraction_nN": 0.0
+    },
+    "spin-0.5-32000": {
+      "peak_rad_s": 0.015022377695687851,
+      "cumulative_revolutions": 0.0016451655140818637,
+      "final_xy_um": 0.28508578900907594,
+      "terminal_right_attraction_nN": 0.0
+    }
+  },
+  "mean_hidden_absolute_error": {
+    "FP16": 2.3421437112523967e-05,
+    "W8A8": 0.002078673692368385
+  },
+  "spin_clip": {
+    "frames": 294,
+    "fps": 30,
+    "sha256": "2b4747af6aad6cc362c48a6c8889a36c13f2a68364698e4fd03912bb1b97e8fa"
+  }
+}

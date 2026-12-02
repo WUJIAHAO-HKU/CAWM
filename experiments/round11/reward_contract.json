@@ -1,0 +1,38 @@
+{
+  "schema": "task2-progress-lift-release-scalar-feedback-v1",
+  "required_for_formal_joint": true,
+  "required_for_grounding": false,
+  "environment_only": true,
+  "policy_input": false,
+  "event_or_pose_target": false,
+  "original_reward_preserved": true,
+  "spec": {
+    "cube_side_m": 5e-05,
+    "lift_threshold_m": 2e-05,
+    "goal_tolerance_m": 5e-06,
+    "support_gap_tolerance_m": 5e-07,
+    "penetration_tolerance_m": 1e-07,
+    "tool_clearance_m": 2e-05,
+    "speed_tolerance_m_s": 2e-06,
+    "angular_speed_tolerance_rad_s": 0.05,
+    "progress_weight": 1.0,
+    "goal_weight": 0.1,
+    "lift_progress_weight": 0.5,
+    "released_placement_weight": 2.0,
+    "failure_weight": 1.0,
+    "action_weight": 0.01,
+    "contract": "task2-scalar-progress-lift-release-v1"
+  },
+  "source_sha256": "f3f3aca969fad8d2ccd8c791a2d5b2e9d6dcbe5e045d092140e134726609a032",
+  "implementation_source": "formal-main-campaign-v1/environment_feedback.py",
+  "source_geometry": "declared source/goal calibration; targetCOM=support_top+cube_half",
+  "tool_clearance_source": "trusted environment endpoint actual CAD gap; missing gap is not free space",
+  "public_sidecar_tensor_fields": {
+    "rewards": "[T-1,1] float32 finite scalar only"
+  },
+  "counterfactual_or_scripted_action_generation": false,
+  "formula": "progress +0.1*exp(-distance/50um)+0.5*new_clipped_lift_progress+2*released_placement -failed -0.01*mean(action^2)",
+  "released_placement": "historical lift>=20um AND XY<=5um AND support gap in[-0.1,0.5]um AND toolgap>=20um AND zero finger contacts/adhesion AND speed<=2um/s AND angular speed<=0.05rad/s",
+  "evaluation": "The existing300-control success window and last10 stable controls remain unchanged; reward is not an action controller/termination rule.",
+  "joint_reward_manifest_binding": "same source dataset/shards, matching train split, checksum per scalar reward shard; no mid-phase target replacement"
+}

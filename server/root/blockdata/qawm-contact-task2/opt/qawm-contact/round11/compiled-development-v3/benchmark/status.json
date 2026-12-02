@@ -1,0 +1,893 @@
+{
+  "phase": "complete",
+  "PID": 9073,
+  "formal_SR": null,
+  "optimizer_updates": 0,
+  "epoch": 1793527996.0492663,
+  "completed_calls": [
+    {
+      "repeat": 0,
+      "action": [
+        -0.010747667402029037,
+        0.1300131231546402,
+        0.1420547515153885,
+        -0.05612948536872864,
+        0.08892496675252914
+      ],
+      "max_reference_action_difference": 1.4901161193847656e-08,
+      "candidate_feasibility_equal": true,
+      "agreement": true,
+      "timing": {
+        "policy_ms": 902011.850297451,
+        "observe_ms": 482.1970760822296,
+        "planning_ms": 901529.6532213688,
+        "first_in_episode": true,
+        "batch": 1,
+        "scope": "CUDA-synchronized permitted GPU-ready input to GPU-ready learned-MPPI action; excludes bridge/sim/storage/H2D",
+        "budget": {
+          "horizon": 10,
+          "candidates": 16,
+          "iterations": 1,
+          "noise_std": 0.35,
+          "temperature": 1.0,
+          "discount": 0.99,
+          "profile": "FP32"
+        },
+        "device": "cuda:0",
+        "deadline_ms": 100,
+        "deadline_missed": true,
+        "call_succeeded": true,
+        "development_only": true,
+        "first_only_declared_stationary_reset_prior": true,
+        "later_missing_velocity_zero_filled": false
+      },
+      "physics_backend": {
+        "backend": "compiled-complete-contact-velocity-checked-v2",
+        "fusion": "whole",
+        "calls": 4000,
+        "checked_signatures": [
+          {
+            "batch": 16,
+            "dt": 0.0005,
+            "forward_allclose": true,
+            "validity_identical": true,
+            "finite": true,
+            "comparison": "Every floating output in velocity-equivalent SI units; original boolean flags exact",
+            "absolute_tolerance_m_s": 2e-09,
+            "relative_tolerance": 2e-05,
+            "fields": [
+              {
+                "index": 0,
+                "name": "linear_velocity",
+                "unit": "m/s equivalent",
+                "max_error": 1.8189894035458565e-12,
+                "reference_max": 0.002054264536127448,
+                "accepted": true
+              },
+              {
+                "index": 1,
+                "name": "angular_velocity_times_cube_side",
+                "unit": "m/s equivalent",
+                "max_error": 3.637978807091713e-12,
+                "reference_max": 0.0005086826859042048,
+                "accepted": true
+              },
+              {
+                "index": 2,
+                "name": "normal_J_over_mass",
+                "unit": "m/s equivalent",
+                "max_error": 1.1641532182693481e-10,
+                "reference_max": 0.001448487164452672,
+                "accepted": true
+              },
+              {
+                "index": 3,
+                "name": "drive_J_over_mass",
+                "unit": "m/s equivalent",
+                "max_error": 0.0,
+                "reference_max": 0.0,
+                "accepted": true
+              },
+              {
+                "index": 5,
+                "name": "balanced_normal_J_over_mass",
+                "unit": "m/s equivalent",
+                "max_error": 1.0913936421275139e-11,
+                "reference_max": 0.00010900277993641794,
+                "accepted": true
+              },
+              {
+                "index": 6,
+                "name": "balanced_tangent_norm_J_over_mass",
+                "unit": "m/s equivalent",
+                "max_error": 4.656612873077393e-10,
+                "reference_max": 0.0026011706795543432,
+                "accepted": true
+              },
+              {
+                "index": 7,
+                "name": "boundary_axis_velocity",
+                "unit": "m/s equivalent",
+                "max_error": 7.275957614183426e-12,
+                "reference_max": 0.00010004700015997514,
+                "accepted": true
+              },
+              {
+                "index": 9,
+                "name": "tangent_J_over_mass",
+                "unit": "m/s equivalent",
+                "max_error": 6.821210263296962e-13,
+                "reference_max": 9.4744456873741e-05,
+                "accepted": true
+              }
+            ]
+          },
+          {
+            "batch": 1,
+            "dt": 0.0005,
+            "forward_allclose": true,
+            "validity_identical": true,
+            "finite": true,
+            "comparison": "Every floating output in velocity-equivalent SI units; original boolean flags exact",
+            "absolute_tolerance_m_s": 2e-09,
+            "relative_tolerance": 2e-05,
+            "fields": [
+              {
+                "index": 0,
+                "name": "linear_velocity",
+                "unit": "m/s equivalent",
+                "max_error": 1.8189894035458565e-12,
+                "reference_max": 0.002054264536127448,
+                "accepted": true
+              },
+              {
+                "index": 1,
+                "name": "angular_velocity_times_cube_side",
+                "unit": "m/s equivalent",
+                "max_error": 3.637978807091713e-12,
+                "reference_max": 0.0005086826859042048,
+                "accepted": true
+              },
+              {
+                "index": 2,
+                "name": "normal_J_over_mass",
+                "unit": "m/s equivalent",
+                "max_error": 1.1641532182693481e-10,
+                "reference_max": 0.001448487164452672,
+                "accepted": true
+              },
+              {
+                "index": 3,
+                "name": "drive_J_over_mass",
+                "unit": "m/s equivalent",
+                "max_error": 0.0,
+                "reference_max": 0.0,
+                "accepted": true
+              },
+              {
+                "index": 5,
+                "name": "balanced_normal_J_over_mass",
+                "unit": "m/s equivalent",
+                "max_error": 3.637978807091713e-12,
+                "reference_max": 7.592447946080938e-05,
+                "accepted": true
+              },
+              {
+                "index": 6,
+                "name": "balanced_tangent_norm_J_over_mass",
+                "unit": "m/s equivalent",
+                "max_error": 2.3283064365386963e-10,
+                "reference_max": 0.0024927319027483463,
+                "accepted": true
+              },
+              {
+                "index": 7,
+                "name": "boundary_axis_velocity",
+                "unit": "m/s equivalent",
+                "max_error": 0.0,
+                "reference_max": 1.7865175323095173e-05,
+                "accepted": true
+              },
+              {
+                "index": 9,
+                "name": "tangent_J_over_mass",
+                "unit": "m/s equivalent",
+                "max_error": 6.821210263296962e-13,
+                "reference_max": 9.4744456873741e-05,
+                "accepted": true
+              }
+            ]
+          }
+        ],
+        "neural_architecture_changed": false,
+        "constraints_removed": false,
+        "substeps_changed": false,
+        "repair_identity_exit": {
+          "calls": 2,
+          "first_actual_comparison": {
+            "all_outputs_identical": true
+          },
+          "iteration_upper_bound": 64,
+          "condition": "All rows done; remaining original masked iterations are identities",
+          "constraints_removed": false,
+          "training_math_changed": false,
+          "training_execution_enabled": false,
+          "actual_AD_comparison": null
+        }
+      }
+    },
+    {
+      "repeat": 1,
+      "action": [
+        -0.010747667402029037,
+        0.1300131231546402,
+        0.1420547515153885,
+        -0.05612948536872864,
+        0.08892496675252914
+      ],
+      "max_reference_action_difference": 1.4901161193847656e-08,
+      "candidate_feasibility_equal": true,
+      "agreement": true,
+      "timing": {
+        "policy_ms": 505629.1340403259,
+        "observe_ms": 53.41261811554432,
+        "planning_ms": 505575.72142221034,
+        "first_in_episode": true,
+        "batch": 1,
+        "scope": "CUDA-synchronized permitted GPU-ready input to GPU-ready learned-MPPI action; excludes bridge/sim/storage/H2D",
+        "budget": {
+          "horizon": 10,
+          "candidates": 16,
+          "iterations": 1,
+          "noise_std": 0.35,
+          "temperature": 1.0,
+          "discount": 0.99,
+          "profile": "FP32"
+        },
+        "device": "cuda:0",
+        "deadline_ms": 100,
+        "deadline_missed": true,
+        "call_succeeded": true,
+        "development_only": true,
+        "first_only_declared_stationary_reset_prior": true,
+        "later_missing_velocity_zero_filled": false
+      },
+      "physics_backend": {
+        "backend": "compiled-complete-contact-velocity-checked-v2",
+        "fusion": "whole",
+        "calls": 8000,
+        "checked_signatures": [
+          {
+            "batch": 16,
+            "dt": 0.0005,
+            "forward_allclose": true,
+            "validity_identical": true,
+            "finite": true,
+            "comparison": "Every floating output in velocity-equivalent SI units; original boolean flags exact",
+            "absolute_tolerance_m_s": 2e-09,
+            "relative_tolerance": 2e-05,
+            "fields": [
+              {
+                "index": 0,
+                "name": "linear_velocity",
+                "unit": "m/s equivalent",
+                "max_error": 1.8189894035458565e-12,
+                "reference_max": 0.002054264536127448,
+                "accepted": true
+              },
+              {
+                "index": 1,
+                "name": "angular_velocity_times_cube_side",
+                "unit": "m/s equivalent",
+                "max_error": 3.637978807091713e-12,
+                "reference_max": 0.0005086826859042048,
+                "accepted": true
+              },
+              {
+                "index": 2,
+                "name": "normal_J_over_mass",
+                "unit": "m/s equivalent",
+                "max_error": 1.1641532182693481e-10,
+                "reference_max": 0.001448487164452672,
+                "accepted": true
+              },
+              {
+                "index": 3,
+                "name": "drive_J_over_mass",
+                "unit": "m/s equivalent",
+                "max_error": 0.0,
+                "reference_max": 0.0,
+                "accepted": true
+              },
+              {
+                "index": 5,
+                "name": "balanced_normal_J_over_mass",
+                "unit": "m/s equivalent",
+                "max_error": 1.0913936421275139e-11,
+                "reference_max": 0.00010900277993641794,
+                "accepted": true
+              },
+              {
+                "index": 6,
+                "name": "balanced_tangent_norm_J_over_mass",
+                "unit": "m/s equivalent",
+                "max_error": 4.656612873077393e-10,
+                "reference_max": 0.0026011706795543432,
+                "accepted": true
+              },
+              {
+                "index": 7,
+                "name": "boundary_axis_velocity",
+                "unit": "m/s equivalent",
+                "max_error": 7.275957614183426e-12,
+                "reference_max": 0.00010004700015997514,
+                "accepted": true
+              },
+              {
+                "index": 9,
+                "name": "tangent_J_over_mass",
+                "unit": "m/s equivalent",
+                "max_error": 6.821210263296962e-13,
+                "reference_max": 9.4744456873741e-05,
+                "accepted": true
+              }
+            ]
+          },
+          {
+            "batch": 1,
+            "dt": 0.0005,
+            "forward_allclose": true,
+            "validity_identical": true,
+            "finite": true,
+            "comparison": "Every floating output in velocity-equivalent SI units; original boolean flags exact",
+            "absolute_tolerance_m_s": 2e-09,
+            "relative_tolerance": 2e-05,
+            "fields": [
+              {
+                "index": 0,
+                "name": "linear_velocity",
+                "unit": "m/s equivalent",
+                "max_error": 1.8189894035458565e-12,
+                "reference_max": 0.002054264536127448,
+                "accepted": true
+              },
+              {
+                "index": 1,
+                "name": "angular_velocity_times_cube_side",
+                "unit": "m/s equivalent",
+                "max_error": 3.637978807091713e-12,
+                "reference_max": 0.0005086826859042048,
+                "accepted": true
+              },
+              {
+                "index": 2,
+                "name": "normal_J_over_mass",
+                "unit": "m/s equivalent",
+                "max_error": 1.1641532182693481e-10,
+                "reference_max": 0.001448487164452672,
+                "accepted": true
+              },
+              {
+                "index": 3,
+                "name": "drive_J_over_mass",
+                "unit": "m/s equivalent",
+                "max_error": 0.0,
+                "reference_max": 0.0,
+                "accepted": true
+              },
+              {
+                "index": 5,
+                "name": "balanced_normal_J_over_mass",
+                "unit": "m/s equivalent",
+                "max_error": 3.637978807091713e-12,
+                "reference_max": 7.592447946080938e-05,
+                "accepted": true
+              },
+              {
+                "index": 6,
+                "name": "balanced_tangent_norm_J_over_mass",
+                "unit": "m/s equivalent",
+                "max_error": 2.3283064365386963e-10,
+                "reference_max": 0.0024927319027483463,
+                "accepted": true
+              },
+              {
+                "index": 7,
+                "name": "boundary_axis_velocity",
+                "unit": "m/s equivalent",
+                "max_error": 0.0,
+                "reference_max": 1.7865175323095173e-05,
+                "accepted": true
+              },
+              {
+                "index": 9,
+                "name": "tangent_J_over_mass",
+                "unit": "m/s equivalent",
+                "max_error": 6.821210263296962e-13,
+                "reference_max": 9.4744456873741e-05,
+                "accepted": true
+              }
+            ]
+          }
+        ],
+        "neural_architecture_changed": false,
+        "constraints_removed": false,
+        "substeps_changed": false,
+        "repair_identity_exit": {
+          "calls": 2,
+          "first_actual_comparison": {
+            "all_outputs_identical": true
+          },
+          "iteration_upper_bound": 64,
+          "condition": "All rows done; remaining original masked iterations are identities",
+          "constraints_removed": false,
+          "training_math_changed": false,
+          "training_execution_enabled": false,
+          "actual_AD_comparison": null
+        }
+      }
+    }
+  ],
+  "calls": [
+    {
+      "repeat": 0,
+      "action": [
+        -0.010747667402029037,
+        0.1300131231546402,
+        0.1420547515153885,
+        -0.05612948536872864,
+        0.08892496675252914
+      ],
+      "max_reference_action_difference": 1.4901161193847656e-08,
+      "candidate_feasibility_equal": true,
+      "agreement": true,
+      "timing": {
+        "policy_ms": 902011.850297451,
+        "observe_ms": 482.1970760822296,
+        "planning_ms": 901529.6532213688,
+        "first_in_episode": true,
+        "batch": 1,
+        "scope": "CUDA-synchronized permitted GPU-ready input to GPU-ready learned-MPPI action; excludes bridge/sim/storage/H2D",
+        "budget": {
+          "horizon": 10,
+          "candidates": 16,
+          "iterations": 1,
+          "noise_std": 0.35,
+          "temperature": 1.0,
+          "discount": 0.99,
+          "profile": "FP32"
+        },
+        "device": "cuda:0",
+        "deadline_ms": 100,
+        "deadline_missed": true,
+        "call_succeeded": true,
+        "development_only": true,
+        "first_only_declared_stationary_reset_prior": true,
+        "later_missing_velocity_zero_filled": false
+      },
+      "physics_backend": {
+        "backend": "compiled-complete-contact-velocity-checked-v2",
+        "fusion": "whole",
+        "calls": 4000,
+        "checked_signatures": [
+          {
+            "batch": 16,
+            "dt": 0.0005,
+            "forward_allclose": true,
+            "validity_identical": true,
+            "finite": true,
+            "comparison": "Every floating output in velocity-equivalent SI units; original boolean flags exact",
+            "absolute_tolerance_m_s": 2e-09,
+            "relative_tolerance": 2e-05,
+            "fields": [
+              {
+                "index": 0,
+                "name": "linear_velocity",
+                "unit": "m/s equivalent",
+                "max_error": 1.8189894035458565e-12,
+                "reference_max": 0.002054264536127448,
+                "accepted": true
+              },
+              {
+                "index": 1,
+                "name": "angular_velocity_times_cube_side",
+                "unit": "m/s equivalent",
+                "max_error": 3.637978807091713e-12,
+                "reference_max": 0.0005086826859042048,
+                "accepted": true
+              },
+              {
+                "index": 2,
+                "name": "normal_J_over_mass",
+                "unit": "m/s equivalent",
+                "max_error": 1.1641532182693481e-10,
+                "reference_max": 0.001448487164452672,
+                "accepted": true
+              },
+              {
+                "index": 3,
+                "name": "drive_J_over_mass",
+                "unit": "m/s equivalent",
+                "max_error": 0.0,
+                "reference_max": 0.0,
+                "accepted": true
+              },
+              {
+                "index": 5,
+                "name": "balanced_normal_J_over_mass",
+                "unit": "m/s equivalent",
+                "max_error": 1.0913936421275139e-11,
+                "reference_max": 0.00010900277993641794,
+                "accepted": true
+              },
+              {
+                "index": 6,
+                "name": "balanced_tangent_norm_J_over_mass",
+                "unit": "m/s equivalent",
+                "max_error": 4.656612873077393e-10,
+                "reference_max": 0.0026011706795543432,
+                "accepted": true
+              },
+              {
+                "index": 7,
+                "name": "boundary_axis_velocity",
+                "unit": "m/s equivalent",
+                "max_error": 7.275957614183426e-12,
+                "reference_max": 0.00010004700015997514,
+                "accepted": true
+              },
+              {
+                "index": 9,
+                "name": "tangent_J_over_mass",
+                "unit": "m/s equivalent",
+                "max_error": 6.821210263296962e-13,
+                "reference_max": 9.4744456873741e-05,
+                "accepted": true
+              }
+            ]
+          },
+          {
+            "batch": 1,
+            "dt": 0.0005,
+            "forward_allclose": true,
+            "validity_identical": true,
+            "finite": true,
+            "comparison": "Every floating output in velocity-equivalent SI units; original boolean flags exact",
+            "absolute_tolerance_m_s": 2e-09,
+            "relative_tolerance": 2e-05,
+            "fields": [
+              {
+                "index": 0,
+                "name": "linear_velocity",
+                "unit": "m/s equivalent",
+                "max_error": 1.8189894035458565e-12,
+                "reference_max": 0.002054264536127448,
+                "accepted": true
+              },
+              {
+                "index": 1,
+                "name": "angular_velocity_times_cube_side",
+                "unit": "m/s equivalent",
+                "max_error": 3.637978807091713e-12,
+                "reference_max": 0.0005086826859042048,
+                "accepted": true
+              },
+              {
+                "index": 2,
+                "name": "normal_J_over_mass",
+                "unit": "m/s equivalent",
+                "max_error": 1.1641532182693481e-10,
+                "reference_max": 0.001448487164452672,
+                "accepted": true
+              },
+              {
+                "index": 3,
+                "name": "drive_J_over_mass",
+                "unit": "m/s equivalent",
+                "max_error": 0.0,
+                "reference_max": 0.0,
+                "accepted": true
+              },
+              {
+                "index": 5,
+                "name": "balanced_normal_J_over_mass",
+                "unit": "m/s equivalent",
+                "max_error": 3.637978807091713e-12,
+                "reference_max": 7.592447946080938e-05,
+                "accepted": true
+              },
+              {
+                "index": 6,
+                "name": "balanced_tangent_norm_J_over_mass",
+                "unit": "m/s equivalent",
+                "max_error": 2.3283064365386963e-10,
+                "reference_max": 0.0024927319027483463,
+                "accepted": true
+              },
+              {
+                "index": 7,
+                "name": "boundary_axis_velocity",
+                "unit": "m/s equivalent",
+                "max_error": 0.0,
+                "reference_max": 1.7865175323095173e-05,
+                "accepted": true
+              },
+              {
+                "index": 9,
+                "name": "tangent_J_over_mass",
+                "unit": "m/s equivalent",
+                "max_error": 6.821210263296962e-13,
+                "reference_max": 9.4744456873741e-05,
+                "accepted": true
+              }
+            ]
+          }
+        ],
+        "neural_architecture_changed": false,
+        "constraints_removed": false,
+        "substeps_changed": false,
+        "repair_identity_exit": {
+          "calls": 2,
+          "first_actual_comparison": {
+            "all_outputs_identical": true
+          },
+          "iteration_upper_bound": 64,
+          "condition": "All rows done; remaining original masked iterations are identities",
+          "constraints_removed": false,
+          "training_math_changed": false,
+          "training_execution_enabled": false,
+          "actual_AD_comparison": null
+        }
+      }
+    },
+    {
+      "repeat": 1,
+      "action": [
+        -0.010747667402029037,
+        0.1300131231546402,
+        0.1420547515153885,
+        -0.05612948536872864,
+        0.08892496675252914
+      ],
+      "max_reference_action_difference": 1.4901161193847656e-08,
+      "candidate_feasibility_equal": true,
+      "agreement": true,
+      "timing": {
+        "policy_ms": 505629.1340403259,
+        "observe_ms": 53.41261811554432,
+        "planning_ms": 505575.72142221034,
+        "first_in_episode": true,
+        "batch": 1,
+        "scope": "CUDA-synchronized permitted GPU-ready input to GPU-ready learned-MPPI action; excludes bridge/sim/storage/H2D",
+        "budget": {
+          "horizon": 10,
+          "candidates": 16,
+          "iterations": 1,
+          "noise_std": 0.35,
+          "temperature": 1.0,
+          "discount": 0.99,
+          "profile": "FP32"
+        },
+        "device": "cuda:0",
+        "deadline_ms": 100,
+        "deadline_missed": true,
+        "call_succeeded": true,
+        "development_only": true,
+        "first_only_declared_stationary_reset_prior": true,
+        "later_missing_velocity_zero_filled": false
+      },
+      "physics_backend": {
+        "backend": "compiled-complete-contact-velocity-checked-v2",
+        "fusion": "whole",
+        "calls": 8000,
+        "checked_signatures": [
+          {
+            "batch": 16,
+            "dt": 0.0005,
+            "forward_allclose": true,
+            "validity_identical": true,
+            "finite": true,
+            "comparison": "Every floating output in velocity-equivalent SI units; original boolean flags exact",
+            "absolute_tolerance_m_s": 2e-09,
+            "relative_tolerance": 2e-05,
+            "fields": [
+              {
+                "index": 0,
+                "name": "linear_velocity",
+                "unit": "m/s equivalent",
+                "max_error": 1.8189894035458565e-12,
+                "reference_max": 0.002054264536127448,
+                "accepted": true
+              },
+              {
+                "index": 1,
+                "name": "angular_velocity_times_cube_side",
+                "unit": "m/s equivalent",
+                "max_error": 3.637978807091713e-12,
+                "reference_max": 0.0005086826859042048,
+                "accepted": true
+              },
+              {
+                "index": 2,
+                "name": "normal_J_over_mass",
+                "unit": "m/s equivalent",
+                "max_error": 1.1641532182693481e-10,
+                "reference_max": 0.001448487164452672,
+                "accepted": true
+              },
+              {
+                "index": 3,
+                "name": "drive_J_over_mass",
+                "unit": "m/s equivalent",
+                "max_error": 0.0,
+                "reference_max": 0.0,
+                "accepted": true
+              },
+              {
+                "index": 5,
+                "name": "balanced_normal_J_over_mass",
+                "unit": "m/s equivalent",
+                "max_error": 1.0913936421275139e-11,
+                "reference_max": 0.00010900277993641794,
+                "accepted": true
+              },
+              {
+                "index": 6,
+                "name": "balanced_tangent_norm_J_over_mass",
+                "unit": "m/s equivalent",
+                "max_error": 4.656612873077393e-10,
+                "reference_max": 0.0026011706795543432,
+                "accepted": true
+              },
+              {
+                "index": 7,
+                "name": "boundary_axis_velocity",
+                "unit": "m/s equivalent",
+                "max_error": 7.275957614183426e-12,
+                "reference_max": 0.00010004700015997514,
+                "accepted": true
+              },
+              {
+                "index": 9,
+                "name": "tangent_J_over_mass",
+                "unit": "m/s equivalent",
+                "max_error": 6.821210263296962e-13,
+                "reference_max": 9.4744456873741e-05,
+                "accepted": true
+              }
+            ]
+          },
+          {
+            "batch": 1,
+            "dt": 0.0005,
+            "forward_allclose": true,
+            "validity_identical": true,
+            "finite": true,
+            "comparison": "Every floating output in velocity-equivalent SI units; original boolean flags exact",
+            "absolute_tolerance_m_s": 2e-09,
+            "relative_tolerance": 2e-05,
+            "fields": [
+              {
+                "index": 0,
+                "name": "linear_velocity",
+                "unit": "m/s equivalent",
+                "max_error": 1.8189894035458565e-12,
+                "reference_max": 0.002054264536127448,
+                "accepted": true
+              },
+              {
+                "index": 1,
+                "name": "angular_velocity_times_cube_side",
+                "unit": "m/s equivalent",
+                "max_error": 3.637978807091713e-12,
+                "reference_max": 0.0005086826859042048,
+                "accepted": true
+              },
+              {
+                "index": 2,
+                "name": "normal_J_over_mass",
+                "unit": "m/s equivalent",
+                "max_error": 1.1641532182693481e-10,
+                "reference_max": 0.001448487164452672,
+                "accepted": true
+              },
+              {
+                "index": 3,
+                "name": "drive_J_over_mass",
+                "unit": "m/s equivalent",
+                "max_error": 0.0,
+                "reference_max": 0.0,
+                "accepted": true
+              },
+              {
+                "index": 5,
+                "name": "balanced_normal_J_over_mass",
+                "unit": "m/s equivalent",
+                "max_error": 3.637978807091713e-12,
+                "reference_max": 7.592447946080938e-05,
+                "accepted": true
+              },
+              {
+                "index": 6,
+                "name": "balanced_tangent_norm_J_over_mass",
+                "unit": "m/s equivalent",
+                "max_error": 2.3283064365386963e-10,
+                "reference_max": 0.0024927319027483463,
+                "accepted": true
+              },
+              {
+                "index": 7,
+                "name": "boundary_axis_velocity",
+                "unit": "m/s equivalent",
+                "max_error": 0.0,
+                "reference_max": 1.7865175323095173e-05,
+                "accepted": true
+              },
+              {
+                "index": 9,
+                "name": "tangent_J_over_mass",
+                "unit": "m/s equivalent",
+                "max_error": 6.821210263296962e-13,
+                "reference_max": 9.4744456873741e-05,
+                "accepted": true
+              }
+            ]
+          }
+        ],
+        "neural_architecture_changed": false,
+        "constraints_removed": false,
+        "substeps_changed": false,
+        "repair_identity_exit": {
+          "calls": 2,
+          "first_actual_comparison": {
+            "all_outputs_identical": true
+          },
+          "iteration_upper_bound": 64,
+          "condition": "All rows done; remaining original masked iterations are identities",
+          "constraints_removed": false,
+          "training_math_changed": false,
+          "training_execution_enabled": false,
+          "actual_AD_comparison": null
+        }
+      }
+    }
+  ],
+  "parameters": {
+    "logical_parameters": 1098888,
+    "resident_PyTorch_parameters": 1098888,
+    "resident_parameter_bytes": 4395552,
+    "resident_buffer_bytes": 27,
+    "per_module": {
+      "vision": 100162,
+      "graph": 222112,
+      "fusion": 353280,
+      "posterior": 150144,
+      "imagination": 125568,
+      "contact_head": 579,
+      "event_head": 28035,
+      "reward_head": 12609,
+      "uncertainty_head": 579,
+      "residual_head": 13257,
+      "orientation_head": 25030,
+      "visibility_head": 1026,
+      "node_roi_project": 4288,
+      "edge_roi_project": 2144,
+      "node_prior": 40512,
+      "edge_prior": 17184,
+      "measurement_visibility_head": 386,
+      "residual_load_adapter": 1993
+    },
+    "precision": "FP32",
+    "batch": 1
+  },
+  "hardware": {
+    "GPU": "NVIDIA GeForce RTX 4090 D",
+    "torch": "2.7.0+cu128",
+    "cuda": "12.8",
+    "GPU_UUID": "GPU-bd798f21-ea01-cdb2-b6e2-d87f5d15c564",
+    "exclusive_target_GPU_preflight": true
+  },
+  "scope": "Same registered development input/seed, reset prior each time; cold vs warm compiled executor, not steady closed-loop latency",
+  "neural_architecture_changed": false,
+  "planning_budget_changed": false
+}

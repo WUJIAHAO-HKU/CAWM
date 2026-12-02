@@ -1,0 +1,13 @@
+{
+  "phase": "failed",
+  "pid": 60703,
+  "mode": "smoke",
+  "lease": "/tmp/qawm-mini-modal-runtime/e9294b0962c2e807/queue.lock",
+  "started": 1793464080.6567748,
+  "gpu_idle_preflight": true,
+  "error": "Traceback (most recent call last):\n  File \"/root/blockdata/qawm-contact-task2/Mini/contact_physics_v1/run.py\", line 107, in <module>\n    try:main()\n        ^^^^^^\n  File \"/root/blockdata/qawm-contact-task2/Mini/contact_physics_v1/run.py\", line 69, in main\n    shutil.copyfile(original,runtime/'user.config.json')\n  File \"/root/miniconda3/envs/isaacsim51/lib/python3.11/shutil.py\", line 256, in copyfile\n    with open(src, 'rb') as fsrc:\n         ^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '/root/blockdata/qawm-contact-task2/envs/isaac-glibc235/lib/python3.11/site-packages/isaacsim/kit/data/Kit/Isaac-Sim/5.1/user.config.json'\n",
+  "artifacts_finalized": true,
+  "ended": 1793464080.7945445,
+  "cleanup": "returned",
+  "cleanup_returned_at": 1793464080.7937956
+}

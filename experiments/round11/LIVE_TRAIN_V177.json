@@ -1,0 +1,79 @@
+{
+  "epoch": 1793720679.495073,
+  "owner": {
+    "pid": 672204,
+    "phase": "requires_repair",
+    "epoch": 1793720307.3079724,
+    "error": "KeyError('command')",
+    "traceback": "Traceback (most recent call last):\n  File \"/opt/qawm-contact/round11/continuation600-v175/owner.py\", line 77, in <module>\n    base_QAT=read(Q/'OWNER_STATUS.json')['command']\n             ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^\nKeyError: 'command'\n",
+    "float_counts": {
+      "M0": {
+        "H1": 100,
+        "H5": 100,
+        "H10": 100
+      },
+      "A2": {
+        "H1": 100,
+        "H5": 100,
+        "H10": 100
+      },
+      "A1": {
+        "H1": 100,
+        "H5": 100,
+        "H10": 100
+      },
+      "A3": {
+        "H1": 100,
+        "H5": 100,
+        "H10": 100
+      }
+    },
+    "actual_QAT": {
+      "phase": "full_task_or_candidate_backward",
+      "pid": 671096,
+      "complete": false,
+      "actual_qat_optimizer_updates": {
+        "ordinary": 169,
+        "contact": 169
+      },
+      "profile_updates": {
+        "ordinary": {
+          "FP16": 169,
+          "W8A8": 169
+        },
+        "contact": {
+          "FP16": 169,
+          "W8A8": 169
+        }
+      },
+      "elapsed_s": 6897.797472782433
+    },
+    "adopted_worker_pid": 671096
+  },
+  "QAT_old": {
+    "phase": "bounded_incomplete",
+    "actual_qat_optimizer_updates": {
+      "ordinary": 169,
+      "contact": 169
+    },
+    "profile_updates": {
+      "ordinary": {
+        "FP16": 169,
+        "W8A8": 169
+      },
+      "contact": {
+        "FP16": 169,
+        "W8A8": 169
+      }
+    },
+    "complete": false,
+    "elapsed_s": 6934.1295204386115
+  },
+  "QAT600": null,
+  "handoff_complete": true,
+  "float_runs": {},
+  "log_tail": "Traceback (most recent call last):\n  File \"/opt/qawm-contact/round11/continuation600-v175/owner.py\", line 77, in <module>\n    base_QAT=read(Q/'OWNER_STATUS.json')['command']\n             ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^\nKeyError: 'command'\n",
+  "owner_alive": false,
+  "worker_alive": false,
+  "adopted_alive": false
+}

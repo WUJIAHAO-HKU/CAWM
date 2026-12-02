@@ -1,0 +1,557 @@
+{
+  "schema": "qawm-actual-resilient-closedloop-progress-v149",
+  "epoch": 1793699255.6428313,
+  "local_time": "2026-11-03T17:47:35.642817+08:00",
+  "native": {
+    "epoch": 1793699254.1469424,
+    "active": {
+      "schema": "qawm-active-immutable-evaluation-family-control-v93",
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/resilient-transport-v147",
+      "package": {
+        "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-resilient-transport-v147",
+        "sha256": "7acd4be02dfeb95a45077ddfc33a7cec5fa3f68b85455ff87888cc67ca76780c"
+      },
+      "static_constraint": {
+        "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/public-stop-v126/CONSTRAINT_CONTRACT.json",
+        "sha256": "8b40625f447136f0c95bf1611a700d48a47475ace138adb32a1d69f52baa1327"
+      },
+      "development_job": "M0-resilient-transport-v147-development-H10",
+      "formal_job_names": {
+        "M0": "M0-resilient-transport-v147-H10",
+        "A1": "A1-resilient-transport-v147-H10",
+        "A2": "A2-resilient-transport-v147-H10",
+        "A3": "A3-resilient-transport-v147-H10"
+      },
+      "endpoint_metric_contract": {
+        "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/resilient-transport-v147/EVALUATION_ENDPOINT_CONTRACT.json",
+        "sha256": "2f5a09f980147638ae0d451aedefcb7063d9398f3c7a1129596701e29f498166"
+      },
+      "public_completion_contract": {
+        "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/resilient-transport-v147/PUBLIC_COMPLETION_CONTRACT.json",
+        "sha256": "d1f734d1d1a5a23d48e8b8616b3e7330ba3bc6449c8f5b326b4943c25d0a9247"
+      },
+      "primary_xy_tolerance_m": 1e-05,
+      "secondary_xy_tolerance_m": 5e-06,
+      "epoch": 1793693127.7570648
+    },
+    "publisher": {
+      "schema": "qawm-public-completion-xy10um-publisher-v126",
+      "pid": 48515,
+      "epoch": 1793699246.3764641,
+      "primary_xy_tolerance_m": 1e-05,
+      "secondary_xy_tolerance_m": 5e-06,
+      "development_complete": 1,
+      "development_required": 2,
+      "published": [],
+      "formal_SR": null,
+      "phase": "waiting_prespecified_full_development_trials"
+    },
+    "pressure_qualification": {
+      "pid": 52109,
+      "phase": "waiting_live_episode_exclusive_GPU",
+      "cases": [],
+      "formal_SR": null,
+      "actual_actions_executed": 0,
+      "epoch": 1793699241.9178257
+    },
+    "video": {
+      "phase": "verified_success_video_ready",
+      "job": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-development-H10",
+      "ready": [
+        {
+          "seed": 2026112101,
+          "receipt": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-development-H10/seed2026112101/visualization-v129/VIDEO_READY.json"
+        }
+      ],
+      "pending": [
+        {
+          "seed": 2026112102,
+          "phase": "initializing_native_scene",
+          "controls": 0
+        }
+      ],
+      "pid": 52855,
+      "epoch": 1793696613.291877
+    },
+    "CPU_helpers": {
+      "epoch": 1793695888.8935127,
+      "results": [
+        {
+          "name": "coordinate_verified_videos_v149.py",
+          "started_pid": 52855
+        },
+        {
+          "name": "watch_transport_resilient_v149.py",
+          "started_pid": 52856
+        }
+      ]
+    },
+    "episodes": [
+      {
+        "seed": 2026112101,
+        "status": {
+          "scope": "fixed10_paired_development",
+          "phase": "complete_diagnostic_attempt",
+          "PID": 48660,
+          "SDK_started": true,
+          "executed_controls": 104,
+          "formal_SR": null,
+          "formal_qualification": false,
+          "optimizer_updates": 0,
+          "plan_sha256": "91b0fa05cedc844a30ba007c1cf5dfb2aee02a9e7dd508fc53da0b9688553873",
+          "episode_seed": 2026112101,
+          "updated_epoch": 1793696539.7149882,
+          "SDK_start_requested": true,
+          "started_policy_call": 93,
+          "policy_call_started_epoch": 1793696477.3772893,
+          "started_control": 104,
+          "success": true,
+          "outcome": "success",
+          "termination_protocol": "public-completion-fixed1s-v126",
+          "task_controls": 94,
+          "observation_controls": 10,
+          "trigger_control": 94
+        },
+        "actual_policy_calls": 94,
+        "last_policy_calls": [
+          {
+            "index": 89,
+            "H": 5,
+            "planning_s": 17.925161614024546,
+            "first": false
+          },
+          {
+            "index": 90,
+            "H": 5,
+            "planning_s": 18.14788663899526,
+            "first": false
+          },
+          {
+            "index": 91,
+            "H": 5,
+            "planning_s": 17.85498497998924,
+            "first": false
+          },
+          {
+            "index": 92,
+            "H": 5,
+            "planning_s": 28.29913865501294,
+            "first": false
+          },
+          {
+            "index": 93,
+            "H": 5,
+            "planning_s": 17.671427312976448,
+            "first": false
+          }
+        ],
+        "steady_planning_by_H": {
+          "5": {
+            "calls": 70,
+            "mean_s": 31.650118263671175,
+            "min_s": 16.622893260006094,
+            "max_s": 127.50036885900772
+          },
+          "3": {
+            "calls": 23,
+            "mean_s": 19.07909638008847,
+            "min_s": 11.98072176601272,
+            "max_s": 40.76824795801076
+          }
+        },
+        "last_public_monitor": {
+          "control": 104,
+          "valid": true,
+          "eligible": true,
+          "trigger": true,
+          "input": "Same-frame dualRGB, optical calibration, declared support/CAD and robot telemetry only",
+          "private_diagnostics_or_policy_prediction_used": false,
+          "estimated_object_position_m": [
+            0.003983717985880745,
+            1.2628825916126632e-07,
+            0.00035602487669150106
+          ],
+          "RGB_target_position_m": [
+            0.003987485596196981,
+            -1.0100086740111863e-07,
+            0.0003552771074231714
+          ],
+          "estimated_xy_error_m": 3.774459940449872e-06,
+          "estimated_bottom_gap_m": -4.636759399681692e-06,
+          "conservative_tool_clearance_m": 8.820455030925324e-05,
+          "peak_observed_public_lift_m": 5.93704377933989e-05,
+          "consecutive_public_confirmations": 12,
+          "RGB_fit": {
+            "measured": true,
+            "box_RMS_px": 0.44064618390378946,
+            "triangulation": {
+              "ray_angle_deg": 54.800218582137205,
+              "ray_condition": 4.72176078761719
+            }
+          },
+          "monitor_ms": 36.16910899290815,
+          "phase": "fixed_observation_no_extension"
+        },
+        "any_public_completion_trigger": true,
+        "primary_endpoint": {
+          "success": true,
+          "complete": true,
+          "protocol": {
+            "control_hz": 10,
+            "decisions": 300,
+            "stable_steps": 10,
+            "xy_tolerance_m": 1e-05,
+            "max_window_drift_m": 2e-06,
+            "support_gap_tolerance_m": 5e-07,
+            "penetration_tolerance_m": 1e-07,
+            "speed_tolerance_m_s": 2e-06,
+            "angular_speed_tolerance_rad_s": 0.05,
+            "tool_clearance_m": 2e-05,
+            "lift_threshold_m": 2e-05,
+            "require_lift": true,
+            "metric_version": "cube-lift-place-v2-xy10um-primary-v124"
+          },
+          "scope": "Independent diagnostic scoring after public completion and exactly1s natural-physics observation",
+          "metric_version": "cube-lift-place-v2-xy10um-primary-v124",
+          "peak_lift_m": 6.504703196696937e-05,
+          "stages": {
+            "lifted": true,
+            "reached_target": true,
+            "tool_withdrawn": true,
+            "stable_placement": true
+          },
+          "final_xy_error_m": 4.3351475016966e-06,
+          "final_support_gap_m": -6.465266794763243e-11,
+          "last_window_drift_m": 3.751665644813329e-12,
+          "stable_window_seconds": 1.0,
+          "cube_half_side_m": 2.4999999999999998e-05,
+          "actual_controls": 104,
+          "task_controls": 94,
+          "observation_controls": 10,
+          "termination_protocol": "public-completion-fixed1s-v126"
+        },
+        "secondary_endpoint": {
+          "success": true,
+          "complete": true,
+          "protocol": {
+            "control_hz": 10,
+            "decisions": 300,
+            "stable_steps": 10,
+            "xy_tolerance_m": 5e-06,
+            "max_window_drift_m": 2e-06,
+            "support_gap_tolerance_m": 5e-07,
+            "penetration_tolerance_m": 1e-07,
+            "speed_tolerance_m_s": 2e-06,
+            "angular_speed_tolerance_rad_s": 0.05,
+            "tool_clearance_m": 2e-05,
+            "lift_threshold_m": 2e-05,
+            "require_lift": true,
+            "metric_version": "cube-lift-place-v2-xy5um-secondary-v124"
+          },
+          "scope": "Independent diagnostic scoring after public completion and exactly1s natural-physics observation",
+          "metric_version": "cube-lift-place-v2-xy5um-secondary-v124",
+          "peak_lift_m": 6.504703196696937e-05,
+          "stages": {
+            "lifted": true,
+            "reached_target": true,
+            "tool_withdrawn": true,
+            "stable_placement": true
+          },
+          "final_xy_error_m": 4.3351475016966e-06,
+          "final_support_gap_m": -6.465266794763243e-11,
+          "last_window_drift_m": 3.751665644813329e-12,
+          "stable_window_seconds": 1.0,
+          "cube_half_side_m": 2.4999999999999998e-05,
+          "actual_controls": 104,
+          "task_controls": 94,
+          "observation_controls": 10,
+          "termination_protocol": "public-completion-fixed1s-v126"
+        },
+        "isolated_private_release_diagnostics": [
+          {
+            "step": 63,
+            "support_gap_m": 5.341733148678284e-05,
+            "tool_minimum_surface_gap_m": -4.0480623901763374e-07,
+            "finger_contact_counts": [
+              86,
+              66
+            ],
+            "finger_adhesion_forces_n": [
+              2.4460811888785267e-09,
+              2.701927520650526e-09
+            ],
+            "commanded_aperture_m": 2.7026023391342366e-05,
+            "object_position_m": [
+              0.003983409609645605,
+              2.606857378850691e-06,
+              0.00041346842772327363
+            ]
+          },
+          {
+            "step": 64,
+            "support_gap_m": 5.247057505260748e-05,
+            "tool_minimum_surface_gap_m": -4.258588747535071e-07,
+            "finger_contact_counts": [
+              89,
+              66
+            ],
+            "finger_adhesion_forces_n": [
+              2.142566911964716e-09,
+              2.7365299493282316e-09
+            ],
+            "commanded_aperture_m": 3.513930869445824e-05,
+            "object_position_m": [
+              0.0039855968207120895,
+              -3.144769607388298e-06,
+              0.0004125942650716752
+            ]
+          },
+          {
+            "step": 65,
+            "support_gap_m": 5.3830743499343734e-05,
+            "tool_minimum_surface_gap_m": -4.100659743031566e-07,
+            "finger_contact_counts": [
+              86,
+              68
+            ],
+            "finger_adhesion_forces_n": [
+              2.455946380203442e-09,
+              2.6583628637200784e-09
+            ],
+            "commanded_aperture_m": 4.146939230308572e-05,
+            "object_position_m": [
+              0.00398213742300868,
+              -2.4849953206285136e-06,
+              0.0004139848751947284
+            ]
+          },
+          {
+            "step": 66,
+            "support_gap_m": 5.9652181744756686e-05,
+            "tool_minimum_surface_gap_m": -2.2808975552738027e-07,
+            "finger_contact_counts": [
+              74,
+              63
+            ],
+            "finger_adhesion_forces_n": [
+              2.539634332873459e-09,
+              2.3055186022407943e-09
+            ],
+            "commanded_aperture_m": 5.286008072242777e-05,
+            "object_position_m": [
+              0.003978509455919266,
+              -3.784606860790518e-06,
+              0.00042042412678711116
+            ]
+          },
+          {
+            "step": 67,
+            "support_gap_m": -7.338272992599626e-11,
+            "tool_minimum_surface_gap_m": 6.133518652220291e-05,
+            "finger_contact_counts": [
+              0,
+              0
+            ],
+            "finger_adhesion_forces_n": [
+              0.0,
+              0.0
+            ],
+            "commanded_aperture_m": 6.0116188052750026e-05,
+            "object_position_m": [
+              0.003971577156335115,
+              -6.768660568923224e-06,
+              0.0003552771231625229
+            ]
+          },
+          {
+            "step": 68,
+            "support_gap_m": -7.345087175471016e-11,
+            "tool_minimum_surface_gap_m": 6.371630524225499e-05,
+            "finger_contact_counts": [
+              0,
+              0
+            ],
+            "finger_adhesion_forces_n": [
+              0.0,
+              0.0
+            ],
+            "commanded_aperture_m": 6.718463850364736e-05,
+            "object_position_m": [
+              0.003971577156335115,
+              -6.7686578404391184e-06,
+              0.0003552771231625229
+            ]
+          }
+        ]
+      },
+      {
+        "seed": 2026112102,
+        "status": {
+          "scope": "fixed10_paired_development",
+          "phase": "full_learned_policy_running",
+          "PID": 53897,
+          "SDK_started": true,
+          "executed_controls": 54,
+          "formal_SR": null,
+          "formal_qualification": false,
+          "optimizer_updates": 0,
+          "plan_sha256": "91b0fa05cedc844a30ba007c1cf5dfb2aee02a9e7dd508fc53da0b9688553873",
+          "episode_seed": 2026112102,
+          "updated_epoch": 1793699251.280134,
+          "SDK_start_requested": true,
+          "started_policy_call": 54,
+          "policy_call_started_epoch": 1793699251.280127,
+          "started_control": 54
+        },
+        "actual_policy_calls": 54,
+        "last_policy_calls": [
+          {
+            "index": 49,
+            "H": 5,
+            "planning_s": 69.24465842402424,
+            "first": false
+          },
+          {
+            "index": 50,
+            "H": 5,
+            "planning_s": 76.3182246540091,
+            "first": false
+          },
+          {
+            "index": 51,
+            "H": 5,
+            "planning_s": 51.93798336098553,
+            "first": false
+          },
+          {
+            "index": 52,
+            "H": 5,
+            "planning_s": 61.10970562201692,
+            "first": false
+          },
+          {
+            "index": 53,
+            "H": 5,
+            "planning_s": 36.88019234902458,
+            "first": false
+          }
+        ],
+        "steady_planning_by_H": {
+          "5": {
+            "calls": 53,
+            "mean_s": 42.03913709545181,
+            "min_s": 17.855217806994915,
+            "max_s": 116.18789545199252
+          }
+        },
+        "last_public_monitor": {
+          "control": 54,
+          "valid": true,
+          "eligible": false,
+          "trigger": false,
+          "input": "Same-frame dualRGB, optical calibration, declared support/CAD and robot telemetry only",
+          "private_diagnostics_or_policy_prediction_used": false,
+          "estimated_object_position_m": [
+            0.0038107282762471334,
+            -9.226061093679397e-06,
+            0.0003537504459136531
+          ],
+          "RGB_target_position_m": [
+            0.003987862339638732,
+            8.17368711518616e-08,
+            0.0003552771074231714
+          ],
+          "estimated_xy_error_m": 0.0001773784415214346,
+          "estimated_bottom_gap_m": -5.508040120469967e-06,
+          "conservative_tool_clearance_m": -1.8967584065306885e-07,
+          "peak_observed_public_lift_m": 3.4117491528534487e-06,
+          "consecutive_public_confirmations": 0,
+          "RGB_fit": {
+            "measured": true,
+            "box_RMS_px": 0.3423760759464446,
+            "triangulation": {
+              "ray_angle_deg": 54.97173111362853,
+              "ray_condition": 4.694621050288044
+            }
+          },
+          "monitor_ms": 37.426352995680645
+        },
+        "any_public_completion_trigger": false,
+        "primary_endpoint": null,
+        "secondary_endpoint": null,
+        "isolated_private_release_diagnostics": []
+      }
+    ]
+  },
+  "QAT": {
+    "epoch": 1793699254.0494761,
+    "status": {
+      "phase": "full_task_or_candidate_backward",
+      "pid": 652997,
+      "actual_qat_optimizer_updates": {
+        "ordinary": 113,
+        "contact": 113
+      },
+      "profile_updates": {
+        "ordinary": {
+          "FP16": 113,
+          "W8A8": 113
+        },
+        "contact": {
+          "FP16": 113,
+          "W8A8": 113
+        }
+      },
+      "rank_support": {
+        "ordinary": {
+          "optimizer_updates_with_rank_pairs": 0,
+          "trained_pairs_seen": 0,
+          "optimizer_updates_with_nonzero_rank_gradient": 0
+        },
+        "contact": {
+          "optimizer_updates_with_rank_pairs": 113,
+          "trained_pairs_seen": 4418,
+          "optimizer_updates_with_nonzero_rank_gradient": 113
+        }
+      },
+      "complete": false,
+      "H": 10,
+      "elapsed_s": 6695.2843755707145,
+      "formal": false,
+      "registered_fixed10_study": true,
+      "qualification_promoted": false
+    },
+    "owner": {
+      "phase": "QAT_full_task_fit_running",
+      "stage": "fit",
+      "block": 4,
+      "gpu": 1,
+      "worker_pid": 652997
+    },
+    "precision_implementation": "floating fake quantization, not native INT8 engine"
+  },
+  "full_model_logical_parameters": 1098888,
+  "dataset_episodes": 10,
+  "architecture_simplified": false,
+  "formal_SR": null,
+  "confirmed_full_Task2_success": true,
+  "note": "Ongoing development trial, not a completed cohort or formal success-rate result",
+  "prior_v142_technical_terminations": [
+    {
+      "seed": 2026112101,
+      "controls": 45,
+      "error": "OSError(5, Input/output error)",
+      "physical_grip_loss_also_observed": true,
+      "raw_attempt_preserved": true
+    },
+    {
+      "seed": 2026112102,
+      "controls": 64,
+      "error": "OSError(5, Input/output error)",
+      "had_not_placed_and_withdrawn": true,
+      "raw_attempt_preserved": true
+    }
+  ],
+  "numerical_optimization": "v148 inference contraction candidate queued under exclusive GPU lease; not deployed",
+  "trained_budget_allocator": false
+}

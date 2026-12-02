@@ -1,0 +1,302 @@
+{
+  "schema": "qawm-active-three-part-goal-progress-v97",
+  "epoch": 1793656057.4255624,
+  "goal_status": "active",
+  "goal_complete": false,
+  "previous_goal_turn_classification": "Progress: completed matched exports, repaired collision feasibility and automatic evaluation ordering",
+  "this_turn_classification": "Progress: isolated compiler operational, full-output equivalent speedup measured, task-stage evidence obtained, precision score fixed and CPU-qualified, automatic native handoff queued",
+  "live": {
+    "native": {
+      "epoch": 1793656057.3233514,
+      "evaluation": {
+        "pid": 11147,
+        "phase": "learned_model_closed_loop_running",
+        "job": "M0-release-pruning-v42-development-H10",
+        "worker_pid": 41140,
+        "seed": 2026112101,
+        "error": null
+      },
+      "controls": 260,
+      "active_family": {
+        "schema": "qawm-active-immutable-evaluation-family-control-v93",
+        "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/static-clearance-v68",
+        "package": {
+          "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-static-clearance-v68",
+          "sha256": "0262e45a9c005aa093f340cb7cc2b412a4cb89cc4dd62817714e7f556c79afd2"
+        },
+        "static_constraint": {
+          "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/static-clearance-v68/CONSTRAINT_CONTRACT.json",
+          "sha256": "8b40625f447136f0c95bf1611a700d48a47475ace138adb32a1d69f52baa1327"
+        },
+        "development_job": "M0-static-clearance-v68-development-H10",
+        "formal_job_names": {
+          "M0": "M0-release-aligned-v39-H10",
+          "A1": "A1-release-aligned-v39-H10",
+          "A2": "A2-release-aligned-v39-H10",
+          "A3": "A3-release-aligned-v39-H10"
+        },
+        "epoch": 1793655043.1840634,
+        "pending_handoff": {
+          "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/fused-tiny-QP-native-v94",
+          "pid": 58886,
+          "status": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/fused-tiny-QP-native-v94/STATUS.json",
+          "source_sha256": "756516d2e3f8404237e9c6d1ca4bcee9ee4d5bee36e8bcacea592b9ec0f57f39",
+          "prototype_precision_package": {
+            "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-precision-score-v89",
+            "sha256": "a294e40f97532408f4db6a36c469467d044221ee2a1f7a93d7b358832c74d420"
+          },
+          "target_family": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/precision-executor-v90"
+        }
+      },
+      "handoff": {
+        "pid": 58886,
+        "formal_SR": null,
+        "actual_optimizer_updates": 0,
+        "engineering_only": true,
+        "publication_latency_claimed": false,
+        "inference_admitted_for_native": false,
+        "all_physical_equations_and_checks_retained": true,
+        "phase": "waiting_native_shared_GPU_lease_after_complete_A100_proof",
+        "A100_speedup": 1.5406010330317381,
+        "epoch": 1793655552.7807105
+      },
+      "prepared_precision": {
+        "package": {
+          "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-precision-score-v89",
+          "sha256": "a294e40f97532408f4db6a36c469467d044221ee2a1f7a93d7b358832c74d420"
+        },
+        "CPU_objective_validation": {
+          "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/precision-score-v89/CPU_VALIDATION.json",
+          "sha256": "fb3d8c3c0c6cb156f98e42bca75a4d3a43c10e5f17b553f9f767a329d71789e1"
+        },
+        "full_model_CPU_integration": {
+          "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/precision-score-v89/FULL_MODEL_CPU_INTEGRATION.json",
+          "sha256": "09dfc1f9654c866451ca7954df122857936a92c0320d336eac4dc908fc13b7b5"
+        },
+        "neural_training_repeated": false,
+        "GPUs_not_started": true,
+        "active_native_episode_unchanged": true,
+        "required_package_not_changed": true,
+        "formal_SR": null,
+        "epoch": 1793654722.7616289
+      },
+      "objective_CPU": {
+        "schema": "qawm-explicit-lateral-task-precision-CPU-v89",
+        "epoch": 1793654696.9011762,
+        "checks": {
+          "XY_alignment_monotonic_at_height_0.0": true,
+          "XY_alignment_monotonic_at_height_5e-06": true,
+          "XY_alignment_monotonic_at_height_2e-05": true,
+          "XY_alignment_monotonic_at_height_5e-05": true,
+          "XY_alignment_monotonic_at_height_0.0001": true,
+          "original_elevated_pose_prefers_lateral_offset": true,
+          "repaired_elevated_pose_prefers_lateral_alignment": true,
+          "far_target_still_rewards_lifting": true,
+          "aligned_supported_pose_still_rewards_release": true,
+          "all_declared_weights_and_scales_unchanged": true,
+          "reach_unchanged": true,
+          "lift_unchanged": true,
+          "release_unchanged": true,
+          "predicted_completed_region_membership_unchanged": true
+        },
+        "score_source_sha256": "1641d6a493e18bbf132b91d89770ba5dec476f680e1d18ce8f67a84ced33e17f",
+        "original_score_source_sha256": "d4bba4c8de4686142dbd2bc1c52245bca078ab903f7fe615545ec60a2324ea13",
+        "regression_values": {
+          "old": [
+            -0.6729444732424259,
+            -0.5716226674189323
+          ],
+          "repaired": [
+            -0.6729444732424259,
+            -1.7471959949789415
+          ],
+          "XY_m": [
+            0.0,
+            4e-06
+          ],
+          "height_m": 2e-05
+        },
+        "actual_optimizer_updates": 0,
+        "CUDA_started": false,
+        "NN_physics_and_success_endpoint_changed": false,
+        "formal_SR": null,
+        "test_scope": "Objective geometry, not task success. All later deployments must use the same frozen score before fresh independent tests."
+      },
+      "full_model_CPU": {
+        "schema": "qawm-full-model-task-precision-score-integration-CPU-v89",
+        "epoch": 1793654721.9501622,
+        "package": {
+          "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-precision-score-v89",
+          "sha256": "a294e40f97532408f4db6a36c469467d044221ee2a1f7a93d7b358832c74d420"
+        },
+        "logical_parameters": 1098888,
+        "NN_weights_sha256": "ac55def19595bc8aada4824a05e1c318d217bc2a1b75abb693d705526ce148c5",
+        "NN_weights_unchanged": true,
+        "actual_physical_transition_computed": true,
+        "static_flags_enter_actual_MPPI_scores": true,
+        "reward_values_unchanged": true,
+        "known_clearance_m": 4.5e-06,
+        "numerical_executor": "Original complete physical executor",
+        "actual_optimizer_updates": 0,
+        "CUDA_started": false,
+        "formal_SR": null,
+        "CPU_only_engineering_integration": true
+      },
+      "processes": {
+        "evaluation_owner": {
+          "pid": 11147,
+          "cmdline": "/opt/data/private/qawm_assembly/envs/isaac-glibc235/bin/python -u /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/fixed10_native_evaluation_owner_repaired_v5.py "
+        },
+        "task_worker": {
+          "pid": 41140,
+          "cmdline": "/opt/data/private/qawm_assembly/envs/isaac-glibc235/bin/python -u /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-release-pruning-v42/run_diagnostic_native.py --plan /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-release-pruning-v42-development-H10/plan.json --output /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-release-pruning-v42-development-H10/seed2026112101 --seed 2026112101 --execute "
+        },
+        "handoff_worker": {
+          "pid": 58886,
+          "cmdline": "/opt/data/private/qawm_assembly/envs/isaac-glibc235/bin/python -u /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/fused-tiny-QP-native-v94/qualify_native_precision_handoff_v91.py "
+        }
+      },
+      "new_formal_assignments": []
+    },
+    "A100": {
+      "epoch": 1793656057.2694957,
+      "owner": {
+        "pid": 581269,
+        "phase": "QAT_full_task_fit_running",
+        "worker_pid": 589023,
+        "gpu": 1,
+        "stage": "fit",
+        "error": null
+      },
+      "actual": {
+        "phase": "full_task_or_candidate_backward",
+        "actual_qat_optimizer_updates": {
+          "ordinary": 20,
+          "contact": 20
+        },
+        "profile_updates": {
+          "ordinary": {
+            "FP16": 20,
+            "W8A8": 20
+          },
+          "contact": {
+            "FP16": 20,
+            "W8A8": 20
+          }
+        },
+        "rank_support": {
+          "ordinary": {
+            "optimizer_updates_with_rank_pairs": 0,
+            "trained_pairs_seen": 0,
+            "optimizer_updates_with_nonzero_rank_gradient": 0
+          },
+          "contact": {
+            "optimizer_updates_with_rank_pairs": 20,
+            "trained_pairs_seen": 774,
+            "optimizer_updates_with_nonzero_rank_gradient": 20
+          }
+        },
+        "complete": false,
+        "error": null
+      },
+      "processes": {
+        "owner": {
+          "pid": 581269,
+          "cmdline": "/opt/qawm-contact/envs/train/bin/python /opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/fixed10_qat_owner_v56.py "
+        },
+        "worker": {
+          "pid": 589023,
+          "cmdline": "/opt/qawm-contact/envs/train/bin/python -u /opt/qawm-contact/round11/canonical-runtime-v44-multi-model/run_canonical_backend.py /opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/source-chain-contract-v56/train_task_qat.py --model-source /opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference/source --model-source-sha 7bd396b268362556aa4ee292730128de95715b1e2e9a8f60cf77ca8e1cc56021 --framework-source /opt/qawm-contact/source-v4-kernel5 --runtime /opt/qawm-contact/round11/integrated-release-v7-margin2 --runtime-sha 794f46c9485326fcd61e96a3075dbafc6ddafd028435dbef9316431001393624 --teacher /opt/qawm-contact/round11/fixed10-grasp-repaired-v2/exports/M0/H10/checkpoint.pt --teacher-sha 5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082 --teacher-training-source /opt/qawm-contact/round11/fixed10-grasp-repaired-v2/entry --teacher-training-source-sha 30bbd2311f4bbc3504435ac7707f68c5198ee948de11b02460b90a22e6d2a6b7 --campaign /opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/campaign --score-source /opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/source-chain-contract-v56/planning_score.py --score-sha 7ca0756a0988d3c4cc121d81f03652bb2e48b87e3eed57404ca9aab50bdd2a46 --seed 0 --device cuda --gpu 1 --max-seconds 6900 --microbatch 4 --recipes ordinary,contact --calibration-windows-per-H 4 --dataset /opt/qawm-contact/round11/full-task-fixed10-matched-v1/dataset/manifest.json --dataset-sha 709d58e5bc6ff041223facf1d8eeebd34ece815b47a8aa676f0f86044893e7e3 --labels /opt/qawm-contact/round11/full-task-fixed10-matched-v1/labels/manifest.json --labels-sha aede0f7f2876c3b4dc3cb0deeaacc4ed3a31745b9dd0f5f96dbc2f2b33f54582 --quality /opt/qawm-contact/round11/full-task-fixed10-matched-v1/dataset/transition-quality-mask.json --quality-sha 01cfcbe5aa92261adc211cf8142b1142a793d91acab75fcd94c6fe01057510ee --events /opt/qawm-contact/round11/full-task-fixed10-matched-v1/events/manifest.json --events-sha b9e695bb0dc5e8b5b7552fd31178a89c544cb87649acc2743fbf59f1032a7e53 --stage fit --output /opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/fit --initialization /opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/calibration/calibrated-initialization.pt --resume /opt/qawm-contact/round11/fixed10-grasp-repaired-v2/QAT-fixed10-v44/fit/paired-resume.pt "
+        }
+      }
+    }
+  },
+  "trajectory_prefix": {
+    "scope": "Current development prefix only; full300-step endpoint and final SR remain incomplete",
+    "epoch": 1793654494.681154,
+    "controls": 234,
+    "derived_nominal_goal_xy_m": [
+      0.003987744623328021,
+      -2.437817437880071e-13
+    ],
+    "goal_consistency_with_known_scene_support_midpoint": true,
+    "peak_lift_um": 37.00520028360188,
+    "lift_threshold20um_reached": true,
+    "ever_finger_contact": true,
+    "last_xy_error_um": 8.774776622838978,
+    "last10_xy_errors_um": [
+      8.77477649398312,
+      8.774776558411046,
+      8.77477649398312,
+      8.774776816122804,
+      8.774776944978717,
+      8.774776944978717,
+      8.774776558411046,
+      8.774776880550759,
+      8.774777138262625,
+      8.774776622838978
+    ],
+    "last10_support_ok": true,
+    "last10_tool_clear": true,
+    "last10_still": true,
+    "last10_position_criterion": false,
+    "private_state_used_for_policy": false,
+    "formal_success_rate": null
+  },
+  "qualified_A100_fusion": {
+    "all10_complete_predictions_bitwise_equal": true,
+    "logical_parameters": 1098888,
+    "NN_weights_unchanged": true,
+    "original_physical_equations_constraints_substeps_and_iterations_retained": true,
+    "baseline_steady_seconds": [
+      15.365293502807617,
+      15.24975460767746,
+      15.357033424079418
+    ],
+    "fused_steady_seconds": [
+      9.928937032818794,
+      9.915760576725006,
+      9.99565725773573
+    ],
+    "mean_speedup": 1.5406010330317381,
+    "scope": "B16H5 world-model prediction only; shared2CPU quota with QAT; engineering evidence, not standalone publication latency"
+  },
+  "declined_exact_fixed_point": {
+    "all10_predictions_bitwise_equal": true,
+    "mean_speedup": 0.5125718063557267,
+    "disposition": "Not deployed: host-loop exact-equality checks make inference slower",
+    "training_unchanged": true
+  },
+  "score_amendment": {
+    "added": "Explicit terminalXY precision at existing5um scale",
+    "existing3D_goal_and_four_weights_retained": true,
+    "no_neural_retraining_or_new_training_data": true,
+    "success_endpoint_unchanged": true,
+    "qualification": "Mathematical geometry checks plus actual full1098888-parameter CPU integration passed",
+    "deployed": false,
+    "source_package": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-precision-score-v89",
+      "sha256": "a294e40f97532408f4db6a36c469467d044221ee2a1f7a93d7b358832c74d420"
+    }
+  },
+  "pipeline": {
+    "continuation": "Native4090 qualification queues behind the active trial. While holding its lease after proof, freeze one common precision-score package, validate actual CPU restore, publish2development trials, then original32independent tests per float variant",
+    "mathematical_optimizer_failure": "Preserve the rejected optimization and retain the original complete executor; do not weaken task/physics thresholds",
+    "QAT_training": "Registered ordinary/contact task+ranking objectives continue unchanged; deployments share the new terminal cost and will evaluate ordering for that actual score",
+    "independent_tests": "Original32paired seeds retained, no new formal assignment",
+    "monitor": "paper_results_goal_monitor_dynamic_v96.py",
+    "quantized_export_relay": "relay_qat_deployments_dynamic_v93.py",
+    "native_handoff": "fused-tiny-QP-native-v94/qualify_native_precision_handoff_v91.py",
+    "target_family": "precision-executor-v90"
+  },
+  "unmet": [
+    "Full300step successful development under the new score",
+    "Frozen32full M0 independent results with at least26successes",
+    "Matched32each A1/A2/A3 independent results",
+    "Ordinary/contact QAT300real commits per recipe and matchedFP16/W8A8 deployment results",
+    "Independent contact/ranking metrics and standalone deployment timing/engine disclosure"
+  ],
+  "formal_main_SR": null,
+  "formal_ablation_SR": null,
+  "formal_QAT_SR": null
+}

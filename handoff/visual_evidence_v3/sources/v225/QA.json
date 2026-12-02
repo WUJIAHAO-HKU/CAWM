@@ -1,0 +1,91 @@
+{
+  "01_contact_graph.mp4": {
+    "sha256": "e85e6bda0952d36d69445177fad39d677f2df98bae8d50273df0930eb0604815",
+    "decoded": 2331,
+    "seconds": 77.7
+  },
+  "02_candidate_futures.mp4": {
+    "sha256": "dc490ef753f39d6e215417b4ecbf3f1d623b33da723f691039fb7a56a90e6634",
+    "decoded": 2331,
+    "seconds": 77.7
+  },
+  "03_QAT_precision_atlas.mp4": {
+    "sha256": "5cbcf207fe918569b7ebe0b5f83ed611e0279ca0d5280f65c6ae8564c3495125",
+    "decoded": 2331,
+    "seconds": 77.7
+  },
+  "native-r1/full_dual_rgb.mp4": {
+    "sha256": "a141b763ba154d4f09da9b2273e2e5bc9eef22c68a23a1711e3a9bbf5e7de57b",
+    "decoded": 2331,
+    "seconds": 38.85
+  },
+  "support": {
+    "all": {
+      "n": 388,
+      "known": 388,
+      "TP": 281,
+      "FN": 26,
+      "FP": 3,
+      "TN": 78
+    },
+    "initial": {
+      "n": 89,
+      "known": 89,
+      "TP": 89,
+      "FN": 0,
+      "FP": 0,
+      "TN": 0
+    },
+    "clear_lift": {
+      "n": 76,
+      "known": 76,
+      "TP": 0,
+      "FN": 0,
+      "FP": 0,
+      "TN": 76
+    },
+    "last": {
+      "n": 10,
+      "known": 10,
+      "TP": 10,
+      "FN": 0,
+      "FP": 0,
+      "TN": 0
+    },
+    "fit_accepted": 345
+  },
+  "anchors": {
+    "local": 69,
+    "M0": 6,
+    "QAT": 80
+  },
+  "edge_placement": {
+    "first_placement": {
+      "t": 23.608333333333334,
+      "xy_um": [
+        -22.989961954657712,
+        -6.900705488368249
+      ],
+      "inset_um": 9.010038045342288
+    },
+    "separation": {
+      "t": 32.55,
+      "xy_um": [
+        25.987083244634988,
+        12.324694404289932
+      ],
+      "inset_um": 6.012916755365012
+    },
+    "end": {
+      "t": 38.85,
+      "xy_um": [
+        25.987083244634988,
+        12.324694447263557
+      ],
+      "inset_um": 6.012916755365012
+    },
+    "min_inset_after_touch_um": 5.395539742272696,
+    "max_xy_motion_after_separation_um": 4.297362465877086e-08,
+    "passed": true
+  }
+}

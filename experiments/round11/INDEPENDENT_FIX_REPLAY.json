@@ -1,0 +1,393 @@
+{
+  "scope": "Exact recorded public belief and full original neural/physical model",
+  "cases": [
+    {
+      "label": "zero_alone",
+      "validity": [
+        [
+          true
+        ]
+      ],
+      "position_m": [
+        [
+          [
+            0.0038561455439776182,
+            -1.7890170056489296e-05,
+            0.00035527892760001123
+          ]
+        ]
+      ],
+      "wall_s": 2.668948276012088,
+      "adaptive_attempt": {
+        "coarse_feasible": [
+          true
+        ],
+        "coarse_microsteps": 10,
+        "retry": false,
+        "accepted_source": [
+          "coarse"
+        ],
+        "returned_feasible": [
+          true
+        ]
+      }
+    },
+    {
+      "label": "zero_with_recorded_neighbours",
+      "validity": [
+        [
+          true
+        ],
+        [
+          true
+        ],
+        [
+          true
+        ],
+        [
+          false
+        ],
+        [
+          false
+        ],
+        [
+          true
+        ],
+        [
+          false
+        ],
+        [
+          false
+        ],
+        [
+          false
+        ],
+        [
+          false
+        ],
+        [
+          false
+        ],
+        [
+          true
+        ],
+        [
+          true
+        ],
+        [
+          false
+        ],
+        [
+          false
+        ],
+        [
+          false
+        ]
+      ],
+      "position_m": [
+        [
+          [
+            0.0038561455439776182,
+            -1.7890170056489296e-05,
+            0.00035527892760001123
+          ]
+        ],
+        [
+          [
+            0.0038562749978154898,
+            -1.787896871974226e-05,
+            0.0003552782000042498
+          ]
+        ],
+        [
+          [
+            0.0038562153931707144,
+            -1.7910109818330966e-05,
+            0.0003552782000042498
+          ]
+        ],
+        [
+          [
+            0.0038135056383907795,
+            -2.6281883037881926e-05,
+            0.0003552771231625229
+          ]
+        ],
+        [
+          [
+            0.005694488529115915,
+            -0.010024700313806534,
+            5.277137915982166e-06
+          ]
+        ],
+        [
+          [
+            0.003855976043269038,
+            -1.7939461031346582e-05,
+            0.00035528320586308837
+          ]
+        ],
+        [
+          [
+            0.012333918362855911,
+            -0.04625646397471428,
+            5.2771329137613066e-06
+          ]
+        ],
+        [
+          [
+            0.003859009826555848,
+            -1.6422862245235592e-05,
+            0.00036275709862820804
+          ]
+        ],
+        [
+          [
+            0.003881806740537286,
+            -1.3464871699397918e-05,
+            0.0003552771231625229
+          ]
+        ],
+        [
+          [
+            0.003867652965709567,
+            -1.6020561815821566e-05,
+            0.0003552771231625229
+          ]
+        ],
+        [
+          [
+            0.0038706616032868624,
+            -1.535877527203411e-05,
+            0.0003552771231625229
+          ]
+        ],
+        [
+          [
+            0.00385582959279418,
+            -1.801786493160762e-05,
+            0.0003552782000042498
+          ]
+        ],
+        [
+          [
+            0.003856193507090211,
+            -1.791278918972239e-05,
+            0.0003552782000042498
+          ]
+        ],
+        [
+          [
+            0.003859009826555848,
+            -1.6422862245235592e-05,
+            0.00036275709862820804
+          ]
+        ],
+        [
+          [
+            0.003859009826555848,
+            -1.6422862245235592e-05,
+            0.00036275709862820804
+          ]
+        ],
+        [
+          [
+            0.018565773963928223,
+            -0.08299750089645386,
+            5.277144282445079e-06
+          ]
+        ]
+      ],
+      "wall_s": 104.93906617499306,
+      "adaptive_attempt": {
+        "coarse_feasible": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false,
+          false
+        ],
+        "coarse_microsteps": 10,
+        "retry": true,
+        "accepted_source": [
+          "coarse",
+          "coarse",
+          "coarse",
+          "fine",
+          "fine",
+          "coarse",
+          "fine",
+          "fine",
+          "fine",
+          "fine",
+          "fine",
+          "coarse",
+          "coarse",
+          "fine",
+          "fine",
+          "fine"
+        ],
+        "fine_microsteps": 200,
+        "fine_feasible": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false,
+          false
+        ],
+        "returned_feasible": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false,
+          false
+        ],
+        "unrelated_accepted_rows_retained": true
+      }
+    }
+  ],
+  "actions_executed": 0,
+  "adapter": {
+    "near_substep_s": 0.01,
+    "adaptive_integration": {
+      "schema": "qawm-independent-adaptive-candidate-results-v2",
+      "coarse_substep_s": 0.01,
+      "fine_substep_s": 0.0005,
+      "controls": 2,
+      "retries": 1,
+      "actual_microsteps_including_retries": 220,
+      "accepted_coarse_rows": 7,
+      "refined_rows": 10,
+      "attempts": [
+        {
+          "coarse_feasible": [
+            true
+          ],
+          "coarse_microsteps": 10,
+          "retry": false,
+          "accepted_source": [
+            "coarse"
+          ],
+          "returned_feasible": [
+            true
+          ]
+        },
+        {
+          "coarse_feasible": [
+            true,
+            true,
+            true,
+            false,
+            false,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            false,
+            false,
+            false
+          ],
+          "coarse_microsteps": 10,
+          "retry": true,
+          "accepted_source": [
+            "coarse",
+            "coarse",
+            "coarse",
+            "fine",
+            "fine",
+            "coarse",
+            "fine",
+            "fine",
+            "fine",
+            "fine",
+            "fine",
+            "coarse",
+            "coarse",
+            "fine",
+            "fine",
+            "fine"
+          ],
+          "fine_microsteps": 200,
+          "fine_feasible": [
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            false,
+            false,
+            false
+          ],
+          "returned_feasible": [
+            true,
+            true,
+            true,
+            false,
+            false,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            true,
+            false,
+            false,
+            false
+          ],
+          "unrelated_accepted_rows_retained": true
+        }
+      ],
+      "training_or_QAT_admitted": false,
+      "all_neural_layers_physical_laws_iterations_and_feasibility_thresholds_retained": true,
+      "source_sha256": "7046121597c5ec042cf28aa41c539044023f16e3725fa7ad025087ab5917829e"
+    },
+    "scope": "Independent per-candidate acceptance; current version retains whole-batch fine computation"
+  }
+}

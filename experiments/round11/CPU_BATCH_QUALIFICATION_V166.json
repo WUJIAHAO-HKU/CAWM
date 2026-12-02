@@ -1,0 +1,157 @@
+{
+  "pid": 63386,
+  "phase": "forecast_batch_checks_passed",
+  "device": "cpu",
+  "cases": [
+    {
+      "controls": [
+        55,
+        65
+      ],
+      "H": 1,
+      "candidates_per_history": 1,
+      "total_candidate_batch": 2,
+      "same_model_weights": true,
+      "distinct_camera_calibrations": true,
+      "serial_forecast_s": [
+        13.50025947400718,
+        9.312405158008914
+      ],
+      "batch_forecast_s": 10.713838663999923,
+      "cold_and_warm_not_separated": true,
+      "integration_throughput_speedup_not_claimed": true,
+      "groups": [
+        {
+          "history": 0,
+          "valid_count": 1,
+          "validity_equal": true,
+          "tensor_errors": {
+            "object_position_m": {
+              "error": 0.0,
+              "allowed": 1e-08,
+              "passed": true
+            },
+            "object_velocity_m_s": {
+              "error": 0.0,
+              "allowed": 1e-07,
+              "passed": true
+            },
+            "object_quaternion_wxyz": {
+              "error": 2.4556356947869062e-11,
+              "allowed": 1e-05,
+              "passed": true
+            },
+            "object_angular_velocity_rad_s": {
+              "error": 3.6638780898101686e-10,
+              "allowed": 0.0001,
+              "passed": true
+            },
+            "contact_probability": {
+              "error": 1.1920928955078125e-07,
+              "allowed": 1e-05,
+              "passed": true
+            },
+            "event_logits": {
+              "error": 1.9073486328125e-06,
+              "allowed": 1e-05,
+              "passed": true
+            },
+            "reward": {
+              "error": 5.960464477539063e-08,
+              "allowed": 1e-05,
+              "passed": true
+            },
+            "uncertainty": {
+              "error": 1.7763568394002505e-14,
+              "allowed": 1e-08,
+              "passed": true
+            },
+            "residual_impulse": {
+              "error": 0.0,
+              "allowed": 1e-18,
+              "passed": true
+            }
+          },
+          "score_error": 0.0,
+          "first_action_error": 0.0,
+          "passed": true
+        },
+        {
+          "history": 1,
+          "valid_count": 1,
+          "validity_equal": true,
+          "tensor_errors": {
+            "object_position_m": {
+              "error": 0.0,
+              "allowed": 1e-08,
+              "passed": true
+            },
+            "object_velocity_m_s": {
+              "error": 0.0,
+              "allowed": 1e-07,
+              "passed": true
+            },
+            "object_quaternion_wxyz": {
+              "error": 1.546140993013978e-11,
+              "allowed": 1e-05,
+              "passed": true
+            },
+            "object_angular_velocity_rad_s": {
+              "error": 2.6145308140712586e-10,
+              "allowed": 0.0001,
+              "passed": true
+            },
+            "contact_probability": {
+              "error": 4.547473508864641e-13,
+              "allowed": 1e-05,
+              "passed": true
+            },
+            "event_logits": {
+              "error": 9.5367431640625e-07,
+              "allowed": 1e-05,
+              "passed": true
+            },
+            "reward": {
+              "error": 5.960464477539063e-08,
+              "allowed": 1e-05,
+              "passed": true
+            },
+            "uncertainty": {
+              "error": 1.7763568394002505e-14,
+              "allowed": 1e-08,
+              "passed": true
+            },
+            "residual_impulse": {
+              "error": 0.0,
+              "allowed": 1e-18,
+              "passed": true
+            }
+          },
+          "score_error": 0.0,
+          "first_action_error": 0.0,
+          "passed": true
+        }
+      ],
+      "passed": true
+    }
+  ],
+  "new_optimizer_updates": 0,
+  "current_actor_or_package_modified": false,
+  "independent_test_data_read": false,
+  "task_success_or_SR_claim": false,
+  "standalone_policy_latency_claim": false,
+  "scope": "Forecast batch isolation only; does not implement multi-scene closed-loop evaluation",
+  "epoch": 1793704262.976245,
+  "controls": [
+    55,
+    65
+  ],
+  "K": 1,
+  "H": 1,
+  "NN_weights_unchanged": true,
+  "NN_weights_sha256": "ac55def19595bc8aada4824a05e1c318d217bc2a1b75abb693d705526ce148c5",
+  "sampler_state_unchanged": true,
+  "logical_parameters": 1098888,
+  "peak_allocated_bytes": null,
+  "full_multi_environment_driver_still_required": true
+}

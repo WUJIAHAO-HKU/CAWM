@@ -1,0 +1,106 @@
+{
+  "inputs": {
+    "checkpoint.pt": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/adaptive-predictor-H5-complete-v3-extended/checkpoint.pt",
+      "sha256": "58056e61b327ba4cab3ccd857dbd6d50a4ccfe1a296ada07d3ea717c163ec2a8",
+      "source": "fixed completed H5 milestone; actual world updates=200"
+    },
+    "dataset_manifest": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/adaptive-predictor-H5-complete-v3-extended/dataset-manifest.json",
+      "sha256": "46ff6b2e06fd291965866923117fd19b440e2ae9bab960a50f70387bdffd269c"
+    },
+    "data/2026112001/episode.pt": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/adaptive-predictor-H5-complete-v3-extended/data/2026112001/episode.pt",
+      "sha256": "3b7674743922ade233127168520811879999939790ac05a2349d17ad39831f87",
+      "source": "/opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference/phase-H10/data/dataset/episode-2026112001.pt"
+    },
+    "data/2026111902/episode.pt": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/adaptive-predictor-H5-complete-v3-extended/data/2026111902/episode.pt",
+      "sha256": "52c1dee55006f69c2d864e674e077f1ad442eab986fc15f99868dd24662f06e8",
+      "source": "/opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference/phase-H10/data/dataset/episode-2026111902.pt"
+    },
+    "labels_manifest": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/adaptive-predictor-H5-complete-v3-extended/labels-manifest.json",
+      "sha256": "a83ebc1880704df799c7688dd0443391863a9e65fc2e855c41122c47f0b1f2a3"
+    },
+    "data/2026112001/labels.pt": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/adaptive-predictor-H5-complete-v3-extended/data/2026112001/labels.pt",
+      "sha256": "b544e4907c5dffee3aa10a6d8786850a8c17673036a5e24b842edcc767db6ecb",
+      "source": "/opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference/phase-H10/data/labels/episode-2026112001-labels.pt"
+    },
+    "data/2026112001/report.json": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/adaptive-predictor-H5-complete-v3-extended/data/2026112001/report.json",
+      "sha256": "25a5fc77dac5aaf1025e77708cb799280d5b04d7a763d6c4b9672cff2d59c02c",
+      "source": "/opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference/phase-H10/data/labels/episode-2026112001-fit-report.json"
+    },
+    "data/2026111902/labels.pt": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/adaptive-predictor-H5-complete-v3-extended/data/2026111902/labels.pt",
+      "sha256": "82548f18d509d3f1cd80a7c82824a73593cb3248c3dca51673a963cffc443ebb",
+      "source": "/opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference/phase-H10/data/labels/episode-2026111902-labels.pt"
+    },
+    "data/2026111902/report.json": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/adaptive-predictor-H5-complete-v3-extended/data/2026111902/report.json",
+      "sha256": "86fcbb6cb6debf3726af5ea82a8aaaf2e9d520fa4248b7fc023d9d0f78b56ea7",
+      "source": "/opt/qawm-contact/round11/matched-contact-campaign-v5-visual-reference/phase-H10/data/labels/episode-2026111902-fit-report.json"
+    },
+    "plan": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-native-v19-exact-projection/plan.json",
+      "sha256": "224a78bc51812ed62cb7c0142d32f06dc0a1aa2745d7956ffe82c37424bace99"
+    },
+    "model_source": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-transfer-v18/source/source-manifest.json",
+      "sha256": "7bd396b268362556aa4ee292730128de95715b1e2e9a8f60cf77ca8e1cc56021"
+    },
+    "runtime": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/intermediate-M0-transfer-v18/runtime/source-manifest.json",
+      "sha256": "794f46c9485326fcd61e96a3075dbafc6ddafd028435dbef9316431001393624"
+    },
+    "framework": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/runtime/source-v4-kernel5/source-manifest.json",
+      "sha256": "04d27c930862ed2ba3d47913a73226f874794951131502cc0868b658c087bb78"
+    },
+    "normal_graph_source": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/normal-projection-graph-candidate-v6-import-context/source/SOURCE_MANIFEST.json",
+      "sha256": "7fb3d179a0834d7a7837950377868c0dbf6c2a4b569e568824b8f6c14ba050f5"
+    },
+    "own_source_manifest": {
+      "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/adaptive-predictor-H5-complete-v3-extended/SOURCE_MANIFEST.json",
+      "sha256": "d8cb930b0561db09d412d59a12695f8f8a2fbdf65142086be36771348048a40a"
+    }
+  },
+  "normal_graph_source": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/normal-projection-graph-candidate-v6-import-context/source",
+  "windows": [
+    {
+      "episode_id": "2026112001",
+      "start": 0
+    },
+    {
+      "episode_id": "2026112001",
+      "start": 10
+    },
+    {
+      "episode_id": "2026111902",
+      "start": 0
+    }
+  ],
+  "accuracy_criteria": {
+    "all_fifteen_predicted_steps_valid": true,
+    "mean_additional_RGB_error_um_max": 1.0,
+    "maximum_additional_RGB_error_um_max": 3.0,
+    "maximum_event_probability_deviation": 0.05
+  },
+  "integration_candidates_s": [
+    0.0005,
+    0.001,
+    0.002
+  ],
+  "native_simulation_hz": 4000,
+  "control_period_s": 0.1,
+  "architecture_or_solver_iterations_changed": false,
+  "training_budgets_or_data_changed": false,
+  "scope": "Same TRAIN windows and unchanged numerical accuracy criteria; failed coarse controls trigger original fine solve",
+  "previous_fixed_grid_results": {
+    "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/predictor-substep-sweep-v2/status.json",
+    "sha256": "018d7394750d82e0a3ad1aa8e9d3d50c5cbfbce4e645cd3b355e09fa7985a045"
+  }
+}

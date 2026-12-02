@@ -1,0 +1,65 @@
+{
+  "A100": {
+    "epoch": 1793651797.090368,
+    "fusion": {
+      "pid": 590064,
+      "formal_SR": null,
+      "actual_optimizer_updates": 0,
+      "engineering_only": true,
+      "publication_latency_claimed": false,
+      "inference_admitted_for_native": false,
+      "all_physical_equations_and_checks_retained": true,
+      "phase": "requires_repair",
+      "toolchain": {
+        "path": "/opt/qawm-contact/tools/private-native-compiler-v75/READY.json",
+        "sha256": "6e074a6792b6b9cb339e7b7dcef796e6e2b350ceb010ee2c46bf1d5b0bf742df"
+      },
+      "GPU": "NVIDIA A100-SXM4-80GB",
+      "other_GPU_work": "GPU-bd40624f-4248-fb1b-e9b1-000ca511251b, 3719636\n",
+      "CPU_quota_cores": 2,
+      "torch": "2.7.1+cu128",
+      "epoch": 1793651706.1537836,
+      "error": "AttributeError(\"'CapturedContactKernel' object has no attribute 'reference'\")",
+      "traceback": "Traceback (most recent call last):\n  File \"/opt/qawm-contact/round11/fused-tiny-QP-qualification-v80/qualify_fused_tiny_qp_v79.py\", line 49, in main\n    fused=FusedTinyQPContact(handle.reference)\n                             ^^^^^^^^^^^^^^^^\nAttributeError: 'CapturedContactKernel' object has no attribute 'reference'\n"
+    },
+    "live_cmdline": null,
+    "QAT": {
+      "phase": "full_task_or_candidate_backward",
+      "actual_qat_optimizer_updates": {
+        "ordinary": 14,
+        "contact": 14
+      },
+      "profile_updates": {
+        "ordinary": {
+          "FP16": 14,
+          "W8A8": 14
+        },
+        "contact": {
+          "FP16": 14,
+          "W8A8": 14
+        }
+      },
+      "error": null
+    },
+    "QAT_worker": 589023,
+    "log_tail": "Traceback (most recent call last):\n  File \"/opt/qawm-contact/round11/fused-tiny-QP-qualification-v80/qualify_fused_tiny_qp_v79.py\", line 127, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"/opt/qawm-contact/round11/fused-tiny-QP-qualification-v80/qualify_fused_tiny_qp_v79.py\", line 49, in main\n    fused=FusedTinyQPContact(handle.reference)\n                             ^^^^^^^^^^^^^^^^\nAttributeError: 'CapturedContactKernel' object has no attribute 'reference'\n"
+  },
+  "native": {
+    "epoch": 1793651797.135333,
+    "phase": "learned_model_closed_loop_running",
+    "job": "M0-release-pruning-v42-development-H10",
+    "controls": 167,
+    "worker_pid": 41140,
+    "publisher": {
+      "schema": "qawm-static-collision-test-publisher-v69",
+      "pid": 52868,
+      "epoch": 1793651774.680262,
+      "development_complete": 0,
+      "development_required": 2,
+      "published": [],
+      "formal_SR": null,
+      "phase": "waiting_prespecified_full_development_trials"
+    },
+    "worker_live": true
+  }
+}

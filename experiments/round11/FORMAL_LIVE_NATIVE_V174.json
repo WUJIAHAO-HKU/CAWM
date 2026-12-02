@@ -1,0 +1,2264 @@
+{
+  "epoch": 1793713592.1859288,
+  "owner": {
+    "phase": "waiting_shared_native_GPU",
+    "job": "A2-resilient-transport-v147-H10",
+    "variant": "M0",
+    "seed": 2026112501,
+    "worker_pid": 58819,
+    "current": {
+      "scope": "fixed10_paired_final_test",
+      "phase": "complete_diagnostic_attempt",
+      "PID": 58819,
+      "SDK_started": true,
+      "executed_controls": 300,
+      "formal_SR": null,
+      "formal_qualification": false,
+      "optimizer_updates": 0,
+      "plan_sha256": "4614061426b01b1af9b8805a61a95cb89d66a594cbba415f011bdc6c9dbae145",
+      "episode_seed": 2026112501,
+      "updated_epoch": 1793713008.1780474,
+      "SDK_start_requested": true,
+      "started_policy_call": 299,
+      "policy_call_started_epoch": 1793712950.9086533,
+      "started_control": 300,
+      "success": false,
+      "outcome": "task_timeout",
+      "termination_protocol": "public-completion-fixed1s-v126",
+      "task_controls": 300,
+      "observation_controls": 0,
+      "trigger_control": null
+    },
+    "error": null
+  },
+  "formal": [
+    {
+      "variant": "M0",
+      "job": "M0-resilient-transport-v147-H10",
+      "planned": 32,
+      "attempt_records": [
+        {
+          "seed": 2026112501,
+          "attempt": {
+            "episode_seed": 2026112501,
+            "success": false,
+            "outcome": "task_timeout",
+            "executed_controls": 300,
+            "actual_status": {
+              "scope": "fixed10_paired_final_test",
+              "phase": "complete_diagnostic_attempt",
+              "PID": 58819,
+              "SDK_started": true,
+              "executed_controls": 300,
+              "formal_SR": null,
+              "formal_qualification": false,
+              "optimizer_updates": 0,
+              "plan_sha256": "4614061426b01b1af9b8805a61a95cb89d66a594cbba415f011bdc6c9dbae145",
+              "episode_seed": 2026112501,
+              "updated_epoch": 1793713008.1780474,
+              "SDK_start_requested": true,
+              "started_policy_call": 299,
+              "policy_call_started_epoch": 1793712950.9086533,
+              "started_control": 300,
+              "success": false,
+              "outcome": "task_timeout",
+              "termination_protocol": "public-completion-fixed1s-v126",
+              "task_controls": 300,
+              "observation_controls": 0,
+              "trigger_control": null
+            },
+            "worker_pid": 58819,
+            "worker_exit_code": 0,
+            "started_epoch": 1793700673.380495,
+            "ended_epoch": 1793713016.022578,
+            "checkpoint_sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082",
+            "maximum_controls": 300,
+            "termination_protocol": "public-completion-fixed1s-v126",
+            "task_controls": 300,
+            "observation_controls": 0,
+            "trigger_control": null,
+            "hidden_truth_used_by_policy": false,
+            "teacher_actions_used": false
+          },
+          "endpoint": {
+            "schema": "qawm-public-completion-dual-xy-endpoint-v126",
+            "epoch": 1793713043.9028275,
+            "episode_seed": 2026112501,
+            "original_attempt": {
+              "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/PAIRED_ATTEMPT.json",
+              "sha256": "de1c23d757819ed5de2d515443f1a06ccfa67c5353832a677c87e5f8c9858679"
+            },
+            "original_plan": {
+              "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/plan.json",
+              "sha256": "4614061426b01b1af9b8805a61a95cb89d66a594cbba415f011bdc6c9dbae145"
+            },
+            "metric_contract": {
+              "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/resilient-transport-v147/EVALUATION_ENDPOINT_CONTRACT.json",
+              "sha256": "2f5a09f980147638ae0d451aedefcb7063d9398f3c7a1129596701e29f498166"
+            },
+            "original_success": false,
+            "original_xy_tolerance_m": 1e-05,
+            "original_outcome": "task_timeout",
+            "executed_controls": 300,
+            "primary_xy10um": {
+              "success": false,
+              "complete": false,
+              "reason": "task_timeout",
+              "observed": 300,
+              "maximum_controls": 300,
+              "observation_controls": 0,
+              "protocol": {
+                "control_hz": 10,
+                "decisions": 300,
+                "stable_steps": 10,
+                "xy_tolerance_m": 1e-05,
+                "max_window_drift_m": 2e-06,
+                "support_gap_tolerance_m": 5e-07,
+                "penetration_tolerance_m": 1e-07,
+                "speed_tolerance_m_s": 2e-06,
+                "angular_speed_tolerance_rad_s": 0.05,
+                "tool_clearance_m": 2e-05,
+                "lift_threshold_m": 2e-05,
+                "require_lift": true,
+                "metric_version": "cube-lift-place-v2-xy10um-primary-v124"
+              },
+              "termination_protocol": "public-completion-fixed1s-v126"
+            },
+            "secondary_xy5um": {
+              "success": false,
+              "complete": false,
+              "reason": "task_timeout",
+              "observed": 300,
+              "maximum_controls": 300,
+              "observation_controls": 0,
+              "protocol": {
+                "control_hz": 10,
+                "decisions": 300,
+                "stable_steps": 10,
+                "xy_tolerance_m": 5e-06,
+                "max_window_drift_m": 2e-06,
+                "support_gap_tolerance_m": 5e-07,
+                "penetration_tolerance_m": 1e-07,
+                "speed_tolerance_m_s": 2e-06,
+                "angular_speed_tolerance_rad_s": 0.05,
+                "tool_clearance_m": 2e-05,
+                "lift_threshold_m": 2e-05,
+                "require_lift": true,
+                "metric_version": "cube-lift-place-v2-xy5um-secondary-v124"
+              },
+              "termination_protocol": "public-completion-fixed1s-v126"
+            },
+            "same_trajectory_and_all_other_thresholds": true,
+            "original_files_or_outcomes_overwritten": false,
+            "reanalysis_after_user_authorized_tolerance_change": true,
+            "original_information_condition_and_checkpoint_retained": true,
+            "private_diagnostics_used_only_by_offline_evaluator": true,
+            "endpoint_implementation": {
+              "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-resilient-transport-v147/isolated_endpoint_public_stop_v126.py",
+              "sha256": "2c8f394aee7d29cd7c85e07c9e23b03f070b9acfefdd5ae5734af67a01972ebf"
+            },
+            "context": {
+              "goal_center_m": [
+                0.003987744649393527,
+                0.0,
+                0.00035537712038537895
+              ],
+              "source_center_m": [
+                0.0038354203570634127,
+                3.6726473808812443e-06,
+                0.0003553770948201418
+              ],
+              "cube_half_side_m": 2.4999999999999998e-05
+            },
+            "source_config": {
+              "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/full-task-60substep-data-v1/native-scene/scene-config.json",
+              "sha256": "cefc9466581de7fa536061ac58f83cb50b1cfc7dd147aedb9f1765f453689127"
+            },
+            "diagnostic_rows": [
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-001.json",
+                "sha256": "940d91a9030254176084715ca1249ef7cebb46beaa50741bab8825ce82e9eac2"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-002.json",
+                "sha256": "ab7942a472e9ad5f3b755815dbbb053ff258cb33a3a370c25646b9dcd3f63fe7"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-003.json",
+                "sha256": "32538e9b967900e099fbbe5a265220d663fe7cd5e5cb040d8fcd5f51fbb45cb5"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-004.json",
+                "sha256": "10d428393361d15e378fcb9556e37cdd5fa62b56fbd9c1938fed7062130835df"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-005.json",
+                "sha256": "43001801324d0c042216c5efba1777ece495f2b3030934e3dbe3f277916edd4d"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-006.json",
+                "sha256": "610bd422521ff8ebf978d7f13643b8ed4e41741e09ee3c8f596e52b868152bfa"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-007.json",
+                "sha256": "b2b6552acfb3dbb151ff7b0290282fc22617e0e39f9d1e65abee8b0f1df6fe32"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-008.json",
+                "sha256": "143c68fec40de0f81fc057aa4dca101bd7c3d9a812e897822034e9a525c247bf"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-009.json",
+                "sha256": "bf8fac9c41a997a4943517796c407954476fddc3067e2d81a99a50222b28a648"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-010.json",
+                "sha256": "5705215cf0e71b9c3113fbfbc64f1568c375b6205cd602b844876aef5d2b76e9"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-011.json",
+                "sha256": "20f5c9c2bfdba452f504379584b6771bd9f20291e4877801ec7b480ad5e17899"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-012.json",
+                "sha256": "cbc3316b913fdc7085c650f8c525df2d2fdc333f984fc34ead0a4ba3a082ca1f"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-013.json",
+                "sha256": "e0dab60d27ca391554be515a844f2f1fb097c2501f3ecb8e9fe72ad2d5de6859"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-014.json",
+                "sha256": "486e074a0411747e087e73e938458a4674ecd7a9ef7d3cbdbf7d0c4f68d776e9"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-015.json",
+                "sha256": "08d654505de195208eec4676b8322b058358aa82d2d8033a409ff79a56c367da"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-016.json",
+                "sha256": "538e3718423c688ada9c0d6a8420abc1fb2eee659d59ad6f7e46c5884d2e60ae"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-017.json",
+                "sha256": "e2fcb8b55e7a66d5dc9e8afcee2f06838458637555ad70c7495b9963343de906"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-018.json",
+                "sha256": "1d2de637ffd29ebd1325eb5bfdcef0367ac38a3caabbf62249fd376f679e0b73"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-019.json",
+                "sha256": "16e9bce840c7b90f9657169b3d3b92274bbd6ab6c8a5d655a0da2c0a823e4751"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-020.json",
+                "sha256": "29120aa55b9984bfbebc1fe20d283917e825cc722a7b9a6f8e7999fbe43ad1c2"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-021.json",
+                "sha256": "415665188620b7e769f0ee6a701350c8f3a5dcb8c9cbe90ce1724b8f6d033c9c"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-022.json",
+                "sha256": "dffec20f0e18beb9c673bbb1fe2b5a27804a14334c016c4e81db4b8e6110f1f6"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-023.json",
+                "sha256": "2a74d656d4740614ceab2c7d66370bb17339cd896e22d21eebdc3a958ce21ef4"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-024.json",
+                "sha256": "26e64a3afd5e927350638dd435b9b5f2135d2822b737895772b617dc1b1fe9db"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-025.json",
+                "sha256": "9cfb82855f5b18a401e859a80c9acac6711d86c61d073e22fd124d7f4c4ee60a"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-026.json",
+                "sha256": "8c23864549b25a64043c2618448bbd2e04e6b977aeceea6f4281a3668124585d"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-027.json",
+                "sha256": "73b03ac7585396c28da223b2595a0959802766b71924f69db224086780ce6552"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-028.json",
+                "sha256": "5d7b5b70420db17b6ea78fce8d0a609e22d0d5dce5936086057b3cddab5c2b62"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-029.json",
+                "sha256": "51f8faf7b2e06b8b99811ff1c46bfb91c4e780828c4987dd438642698b4e0e9d"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-030.json",
+                "sha256": "145a743c7080b21e200f15c88e1d14eb108b2aa6634f76dc2b6f5459c5d6ab14"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-031.json",
+                "sha256": "ac78e334ca03922885a7a7adf3aefde9cbb9e36f7379ba101f9d88ef878c3a64"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-032.json",
+                "sha256": "a2c986abd7ad5b9aab0346d9c3960752b93a40c8e48acbec49d0a09601ec1f37"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-033.json",
+                "sha256": "f810c7a8f5ee009189f9bfe396385cccf771ce092be394a63e0adc44694ac3c0"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-034.json",
+                "sha256": "fbe773f33716b74adb7ab1dd5b8a31fdd6edcbcae66f9351d30e2be204a7e55f"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-035.json",
+                "sha256": "259eb4f21af135c8958257c5cf0e5da21a8797dd2d07684936341bb923de1ea0"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-036.json",
+                "sha256": "3f6b1506dfd63292a9dbc9c8f9c508719e02a8ddf80d9a14aa7de635c59c40b3"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-037.json",
+                "sha256": "3536f635005fd2ab0d8ac9142e459ad4f268f6cc6030af98e2c77f5a58de403c"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-038.json",
+                "sha256": "d82dd2c2e4e2e2ab9af93802bf63b3dcbca1be82ebb8761380ab0d44af75c0f6"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-039.json",
+                "sha256": "ae84ea0072e50a97cba464dc5a69f71bc82b4353ee58fef420890333e7d2eb71"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-040.json",
+                "sha256": "46c31dd807f41cceff3f4f4bdca019b8e739b820290421d30e397657c9965ec6"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-041.json",
+                "sha256": "bfb9180677454f67d3592932b908c20b7b9c36e555ad611335a8717db1d1115e"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-042.json",
+                "sha256": "2f117e8bf79d6cb82271c08389cb0cc930c1514c39505330b23201508f171338"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-043.json",
+                "sha256": "e6ce0ced8ae5f859c6b4e46026e51fea45261b78d002dfc1241a2afd23552d5f"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-044.json",
+                "sha256": "193615105b38ef4ae88988f733ab54de7bfadb75b0ddddf72b782245727167ef"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-045.json",
+                "sha256": "8cef6e6dce03d011d830daa4044dd605bfc70f8192ebadb317a0c9111837abab"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-046.json",
+                "sha256": "2bcd5027692914656b3993f04a3ede65a0acaa623ecd65446392888fada6ecbd"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-047.json",
+                "sha256": "f910de0267e8b73e53a460698de321f02579cdbb0e61aacf10209eba2169ad0f"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-048.json",
+                "sha256": "3f75f59dd3bb34d7ba62c3abf1f8dbec4f19930f97cfad2eaad7d41012fdf3e9"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-049.json",
+                "sha256": "5ee13783e30dc5ebb43a59a232dc3ef2600eee82c020a4d4824bac0357d34130"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-050.json",
+                "sha256": "feeecbd44f1cdcec8b632cb5f8b8995fae23daee44b5e72c6d4ed15fec1a0266"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-051.json",
+                "sha256": "244400fdc6bc9959467fe28945bf0337e439cc0a546967c701a1d375298d24a3"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-052.json",
+                "sha256": "b81b297547a2db102577f549d1e6ffed94e894b94b967dbe0800bc3445e4786b"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-053.json",
+                "sha256": "986a3e0bbbdba8531a1c261fc6d58941b6214f142c9be02e48cc2ca8e64decd4"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-054.json",
+                "sha256": "8126cf8d2c99e594126a47f0932c336dc04e571683bcd0f57392e5055d93bc57"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-055.json",
+                "sha256": "7a74e533279d160bddd2bbce7c98a7910308de57e2d66e46a440cd4bd33dcbc1"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-056.json",
+                "sha256": "7d059ac8835c06fac48e057bff4e8dcc9973233e921e746a626d1caf45160e06"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-057.json",
+                "sha256": "07216b680d7454961fe12e0c95c1bda304c582fa9243e0880c0142b911fd9355"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-058.json",
+                "sha256": "68e5edb9a1482761fd17f6228ea0938d56d2f38c7e5e1b7b46ad2ac209466c5b"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-059.json",
+                "sha256": "db47c093dfebe33adfa70bcaf118a8aec884f587cb496d54d980f582f7284972"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-060.json",
+                "sha256": "bdce9fe2c939e229d4f09e3449f5c1b3f5a077096596d7266852709857aad371"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-061.json",
+                "sha256": "3c04f22d5a830ba1298df43065de460969a06ce752f0a34871e84d53ba5a5e00"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-062.json",
+                "sha256": "53877f4155899506d6f10f4ec24f981a946a56852fc85a31694740426965b50b"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-063.json",
+                "sha256": "802d742a11e2f48259a6e96809616f86dcf732ec021c437b2b536f28c6d06a7b"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-064.json",
+                "sha256": "10b235fc5d52d8936e36344518393e2912484bd48aafdfbe4668e3b104ba698c"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-065.json",
+                "sha256": "ef21209e0d8701f096726fa9aa5e98563b59bc23c7b29200d925c5a6e4c833d1"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-066.json",
+                "sha256": "627c2a94fe23f12eb79aa6eb728c8b0c7ac925da78f1315cf8643802ee99e729"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-067.json",
+                "sha256": "5b2ace47bebb83a31281fea30b8a484942eebae3d59ea6598702f885f1568c48"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-068.json",
+                "sha256": "ccdaf03042f8c03aeaa199e7b35da33a51c55e0286ea27d30081ed065e8f27b3"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-069.json",
+                "sha256": "36535e3a14a2167e32afec55e4614b060a07c38e24cfc6e6fc9288b4cbcdeaf6"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-070.json",
+                "sha256": "fefeb1747f4636de991c9aba0f10756573650d53b41e961e18a533e7c52331d2"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-071.json",
+                "sha256": "19245107f32b4487b1dcc4c5dd8d753c5a98edafdf954f4f73268798cc9f927d"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-072.json",
+                "sha256": "66de92006ab0cad97d5353d16d79633e4510f624a89fc1a27dbb539e8138cba6"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-073.json",
+                "sha256": "7be0b993b66364ce850188685a096d6d8ec0d049d300c2fc50759908e5959d52"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-074.json",
+                "sha256": "8a2688d3c536694fa33a33a23e112ac965f6bfa66cf235d9627721cd2e651ef8"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-075.json",
+                "sha256": "7177b3e689f2f54590ee2f4b172e4397954c8c70808c5497f2fa73ea7892eca5"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-076.json",
+                "sha256": "0fa5c912e00984e5c0ac7c437e127dc6d4c99650569e51703a4b4ad3956ec616"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-077.json",
+                "sha256": "26438f16fcb71882990306f21d68b64836614421a0529771e3539a699d98687a"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-078.json",
+                "sha256": "5fad64fb66aaa85b54d42e70bb4a745fc8be3aec9b3c07ed0454825d6547634c"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-079.json",
+                "sha256": "6b19fcc63d3e7eaadc305e1e7d07940d4b66de29450b67ecb3a9a1728945b86f"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-080.json",
+                "sha256": "db090c95505cc018734cda762e358187df765a4aee5ad9cda3989ff87d71a8c0"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-081.json",
+                "sha256": "5796a096e33da087e4c081364854d4bebfde283cf57818ba89a44d380e1e6491"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-082.json",
+                "sha256": "b9c7762a1ffb49d34bb0958ae46259436d8181d8a5791f866c5e9d4f92c8d659"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-083.json",
+                "sha256": "a6a928c005a81865393095daafc1764ea7b891585c1436c02bf4b91a1178378a"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-084.json",
+                "sha256": "00bf7abe337225c8a8401865f247ea0ed78f284949f9bc10cdffbc000fc752ea"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-085.json",
+                "sha256": "380e6b43211e16e0286c43f9f7c9c9a2f259c828c8721a972ab239ee83844975"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-086.json",
+                "sha256": "77c4690e36c8d5e6ffacf3d786681f94eb3a2666251c50d5cf0f87e569f1ba25"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-087.json",
+                "sha256": "78f8bcda0b6e856d94ef467debd9e1bfa4b8b102534a2d4b3ea6ee483a4a3717"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-088.json",
+                "sha256": "d402c5da703c5aff4d348dae2ae50400d85ef1328eab471955a6c54ee36a78a6"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-089.json",
+                "sha256": "c98dcb8951a8a7e0b69e4794ceaa8ab8b1072375e8ac9bf9771de9bd826a62c1"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-090.json",
+                "sha256": "497c6e3b512dd78adc7d1c0a94bb7c31b365e10496d41ed34c4f21b4515c0741"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-091.json",
+                "sha256": "0a8fa8fdcdc3c5225bab4b2f8700bfd716c3759b42a87f0b099cc37d12fc6a46"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-092.json",
+                "sha256": "d3dc61dfca52d001c3fe170e1b14c54b77f1557b72f2334c6825ccb5030b887d"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-093.json",
+                "sha256": "daad6a533109694514f728db30acd92f7bee23ca97f1d3b9c666f727531b83bd"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-094.json",
+                "sha256": "bc5d7641721fae76e802076cf0106122fe167609f75c4c23a6a307b522b1dad6"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-095.json",
+                "sha256": "d52bc0e473b07983ff5b3856847773966f0e8330fd7d5a96246e0ae5d7d39a7b"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-096.json",
+                "sha256": "c02a442d423709c3a06bcba576909ddccd9a6bae8c4456328aa204ab61f9a277"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-097.json",
+                "sha256": "617334a3ab39c6a2d300ccfd143e8e6bfa82b222e3e65e438568c63a7de89f3c"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-098.json",
+                "sha256": "b50c9b5c8325f105605d89cb21958d92eef69b37197f56b2cee81d7a40ce4c60"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-099.json",
+                "sha256": "323fc9bd745025baa251b475e6701e337e66cd9160894374400c3c36c5f33e59"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-100.json",
+                "sha256": "64421ea0e36c5f1c2e2bd01b2ebc1e273519b8dc0091195ef7130ad24733fff5"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-101.json",
+                "sha256": "26d4fc87c47df0a83a6619fa7e915c82ddf4847cca4031f74d58598aa6016eb2"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-102.json",
+                "sha256": "d6c6077dc9ae954ae13df05f1ab3c60dac9ec8fb0d720f2b4924d2e794db2e00"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-103.json",
+                "sha256": "e3f771eda03bc52ce2315a73be1011abadca2d55602cb8b42ea5ca2ab0825d49"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-104.json",
+                "sha256": "40bc5bcfa683063db830679942103e896c73f0165529d57fc9013ddce77cc8cf"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-105.json",
+                "sha256": "77ce43e77321ecc19a718650a92801358398aab80add0c4daf6d90b1ec1fa2c6"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-106.json",
+                "sha256": "c9d3ad80d237841940a0258762968aef9d9437adc500bd0e90161df4c7518cd8"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-107.json",
+                "sha256": "8ea2a046d0c0f7d101c87006bccda6605482f517753ab10d5258d3e4da2fe6e0"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-108.json",
+                "sha256": "12ff7c4476d13a09c7690219c814ce3493c895ba2c410b233d3e5e1e290a868b"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-109.json",
+                "sha256": "c0727355fc4fd498bc3a77801c6445b041988a97cd604be847d3fbf5570453f3"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-110.json",
+                "sha256": "cc73c7f4596937ae04b5e8f137bc9db7c297a40eaca3cb419f752ec839de7860"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-111.json",
+                "sha256": "21bf4fc4362c03080a9c2408df3d26bb138e2c5a530c6a324931d666dee35dd3"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-112.json",
+                "sha256": "5f01b441a1daff1c6a45d58635de9bc65f2a7379df4e2a18df25de9aa5a61fa2"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-113.json",
+                "sha256": "114b1ea6a2f6392b9c457cba35bd7bc176899aa6977a2e7e4e179ebd62009f62"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-114.json",
+                "sha256": "2ff00fd41559053c1688a55cb6fb07ab8f34cb2f190cec772fd5f7a6f552613d"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-115.json",
+                "sha256": "791ff4a6643676b08afb83aea3f834e5afe355b3d3766cb8f841e65156939ea9"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-116.json",
+                "sha256": "f4f179a7117e842f56f64163a8b042bf813de773bdbcc47fcf91ffcb922978c3"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-117.json",
+                "sha256": "b3fd87f008758a8978309b84714020614050b386b0aa39ca6d2d065980f0e298"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-118.json",
+                "sha256": "af143be5483329f74402ff5f6956efd45fa2863983f2be63908a0a4c1e97ebc7"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-119.json",
+                "sha256": "17d1b5cd595c4e5efa9f83c034a235753c59a0403b0f0959ffc8a7aff97e1f22"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-120.json",
+                "sha256": "b2803e0c7e420e15385ef628fac824417429806f62e85205beda0a47a85231f1"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-121.json",
+                "sha256": "5c32e4e16b3debb1d587b479c6a1ce762dfdd0711adecc8bf21c62ee23d2c9cb"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-122.json",
+                "sha256": "f4e1cac04606bca43d7c05f9b73a33122cd959a4301fe8f2764bf2569660886e"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-123.json",
+                "sha256": "303a39b2f717f3477e789da7d6b9ad456a565668b33424e13d4d0e05dc5287a2"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-124.json",
+                "sha256": "e1d7b738a4220f785dcd1ebef398d39147c6a7d11c8c6b868fe0e9ec270b2d65"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-125.json",
+                "sha256": "a9a6f16ca82d5f6012b71818131454caf340ff71b278ea9833b3930e1cf0f6af"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-126.json",
+                "sha256": "d8d278e5352dd8ac37117e11a5ca4cbbc7f431022fbcd7b61682bbcdb1578f97"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-127.json",
+                "sha256": "10518bf48da15ccce21669cafe13b5881fb963c64bed40ce968d6e7c1590faab"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-128.json",
+                "sha256": "a14b199a2da80436f721a4f72b731faa97eb0f7f6faaa18a59a47c5080909e09"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-129.json",
+                "sha256": "86e306546c5fa5d2e965c9666edb06a14351ef4275bad94055c9bcdbff895a34"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-130.json",
+                "sha256": "357aedd2178120616af0c2de8d118d04ec74942a2d0d0879256e7ed01b5a7d13"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-131.json",
+                "sha256": "38496137706eeb7e01e10f1a1197dd100ae7b9c2c00f4f57e3e8c456b15e0966"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-132.json",
+                "sha256": "80f4d8afcb76a289cc1baecfb63e82e60337e0e5e940ca9631f87eec1bbe840d"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-133.json",
+                "sha256": "7631ef6d49852cdc0633ac784ba8b2d85bcd39f82554970e6c7165fb72468103"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-134.json",
+                "sha256": "3df4bdcbb2b20b408413e41d04bfd5a838431d7cbd738c85ac909ca0142e9f72"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-135.json",
+                "sha256": "116d21473db132be9011f97702b48910013865c9316df24e21222c6fdd2f690e"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-136.json",
+                "sha256": "6cc0d2b72df45ce6a8cf8e04b8087beb93d3177cd1b98328ea7c2f9c81171909"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-137.json",
+                "sha256": "cd2df1f66b5155acbb49c3d8ac07b7608ee5285ebe2793940dd33c70716d0094"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-138.json",
+                "sha256": "13de09b0d728b0d9e1d969a181c80fd795c437da91678496b5e091d6f8d4c508"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-139.json",
+                "sha256": "36add2560d0dfaa2d3d0212fbc355e54262c2771791e888ab90e4df1f3c80156"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-140.json",
+                "sha256": "bf6e92d09afd7c723557e854a5dd3bf2c1011876767a49150108c4960c2a2be2"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-141.json",
+                "sha256": "195cadf1c485d1d542b303e41ec95effecd62d03c1d260876672e361f3d3cafb"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-142.json",
+                "sha256": "b18aeb227b7dab1e2d2d84f715a9e6276a9d39fb30c1e99931b60fb26a1249e0"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-143.json",
+                "sha256": "2e5ff9e15bb14acf052484a7ee627b428507a27280c5564ef057696b91fd5080"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-144.json",
+                "sha256": "626af679f9cafda2d01bd180f622364bf101fe6df34c8448ce382bce97dd25cc"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-145.json",
+                "sha256": "8ab90442d4912baf041a42dfe94db7c67bda747fef51094355e1d94b48b22927"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-146.json",
+                "sha256": "03ab5051de6812c07393a6d7c42b89bc4987fa5c43b7d72cf2264e5ff31d9b4e"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-147.json",
+                "sha256": "1bac55a13a0eb59a996fac4a86b308781c8bb04cba290cbd1557edc58dcc0225"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-148.json",
+                "sha256": "f0c63cc7df022e4e565433beb7275f379d4b37e1c452414270482fc48583fe5c"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-149.json",
+                "sha256": "e9a026b10d1351edf31520dd534ffaeaf4bbced452c07e513b40c8bd54082895"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-150.json",
+                "sha256": "bbe0970d2fb813f8bd713b7b0156d21fa9b25e750f053410360908bb4c7d1f33"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-151.json",
+                "sha256": "168fa56087a0586470e144b8d3bd2261e1bfba14cb75c08d28aa94e3b885f60e"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-152.json",
+                "sha256": "1d10d449939da951c42db035eff238c3a50db8401e8c0f5d0e589289445a8e6e"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-153.json",
+                "sha256": "e7366bf87e65ca1364a362080262bd0fe2d39151bbccd6e75b1fe4bb33f4abe0"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-154.json",
+                "sha256": "3329d7596a5b500addc3ec25f0fb7f205aedcf3364c19b4aa99a92321d8dfa6c"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-155.json",
+                "sha256": "e25f5b18bb398f1db955df9c35d4451466a43fe1311dee36a4ae85bb82e5e1ff"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-156.json",
+                "sha256": "49507301062e8f900e04eb58b3c30236899f90e4df28296c7e6d4971f1b6d06e"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-157.json",
+                "sha256": "f8d25743876b3bbb41cc8abac98b82829ac64d294bc9a57a7bdb225c39530fc6"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-158.json",
+                "sha256": "9d90ba80ed849d419fd8193d426b093ae8b1ff4c19d7e94bf465aa92503defeb"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-159.json",
+                "sha256": "c569314ba805348f3399333066e2d7d3dc799695a13e5be14e173b711f0db689"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-160.json",
+                "sha256": "585b856e07a838b2c34de29582f9696ca670e5c3cb3302ad81ad31ff7046356a"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-161.json",
+                "sha256": "81df52e2313400350ce7761232af4a57e1d5074f12abacd183adb64f04d795f8"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-162.json",
+                "sha256": "05ba0c88e91a425ecd621c428741008ac49c62123a8101c47f0b7eeccab41d9a"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-163.json",
+                "sha256": "68de3c4fd89dc0c47d0afc2f92f11240a0fee4d69bcd0d4db033745c49b48738"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-164.json",
+                "sha256": "879cdd52e9e1f54edcf246ec23b71076742dd282b568032a66a9731eb9bb2a56"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-165.json",
+                "sha256": "7f9b573761a4a44a71371f21f4b86a118b0d5839e6e1e778b45901c3182872cc"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-166.json",
+                "sha256": "3a3b84cc7e38d44e70e3a3b1777328d4ffbe3f9f9ec049c571f1f16191f27567"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-167.json",
+                "sha256": "4b3e938280a047bc9adf4aa5090327cae3edaca3029e56eddc836383dbdeda41"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-168.json",
+                "sha256": "f4dd3920064a472d45c716d338ffddad1d39bd11852388c01582400d2b841512"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-169.json",
+                "sha256": "55dd54f4749f3683aaa136b2d6994b3bbb275a2cd0386d68d6f2d6231102de85"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-170.json",
+                "sha256": "1bd8f5223ad81c9210bd54ce8b9f397bd10e36d3ac8f9f49ec2e1bf33357c9c2"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-171.json",
+                "sha256": "3be80a136dd6a8e29d59dd4f5d7959823056490c22eb374e9032f4602eec325d"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-172.json",
+                "sha256": "2086bacb576ce4ed764dfb64527f9b1e2b9d2a24de55db4bfc1fa0226e282d15"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-173.json",
+                "sha256": "6c9a6348ae00d22f51427dddf184df9a6b0d657b7f534d95f160ae3323c944d1"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-174.json",
+                "sha256": "8a0a1802970afc1efae63b7034c5377abcf87be7f950b52ff13ff3c58bb08ae6"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-175.json",
+                "sha256": "cf0eafb24d8316a5f7c5160f9a1808c22f742fbf2f7a8fd341e6ae750e1a3dd9"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-176.json",
+                "sha256": "67fb4ad46745352c400d7706d28dda312a0d718f475d33b977c340f527d30fcf"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-177.json",
+                "sha256": "64a704f3b3f703159869f3e98376c7102bdbde0f7fc94b4132fb3831195666e2"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-178.json",
+                "sha256": "911492a4b63538dd4dd3a4d9cc469a8d4f1e61220e466dbbf66aa5aa2302f177"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-179.json",
+                "sha256": "a4b07913deb1b7cc0b31c09c9d83af72fc058ea62ca59ad961c4bf590ea44a1b"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-180.json",
+                "sha256": "7c5ee902b848cdfb56efd8a989243a360b41353fd9b1e75bef486ac86fdee21c"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-181.json",
+                "sha256": "16362b9e8dc50cc6f792e2201095cb7a7d0437e78f0f119bfc42c8281e72477f"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-182.json",
+                "sha256": "06f3a235930f61c1afef033583300c3c2255a595f15760dae8db46a01e5e92f7"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-183.json",
+                "sha256": "dd57c7f5d22e6a7839a70add1604a76f5d62d1679561d24f16ced74a17d09c9b"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-184.json",
+                "sha256": "f8434fe5a34b4841713a917abb3daf33916912dd97ad5a00132492381ba7b7e8"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-185.json",
+                "sha256": "2542917a49fc05e42d68ce6d3b392449b444b7076c8173f88be6df68a4541f30"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-186.json",
+                "sha256": "4435f6b8f2df450a28c277387eb40701ac3039843b4308b584714f22ffd27354"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-187.json",
+                "sha256": "8e29d59eaec9f7a2b7683c6cfa939d7e885f060414b7240da616856144368d16"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-188.json",
+                "sha256": "097bb29677c3b8acb45e724cdc2188ada89fa5475b049320feb323bc40d624a7"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-189.json",
+                "sha256": "af9d6e06b4c184a0e41453fa635abec4ec858bc406660d6b1817fc87d951d658"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-190.json",
+                "sha256": "f792a258bc4b38d92477eff9ba4ceec7134af3f44bc296e5a899d0c154a0dcdd"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-191.json",
+                "sha256": "95f7939dc0fdd2c58d93ba1ce775e6f32f8ac70236a9ed0510c77268c45c821d"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-192.json",
+                "sha256": "0bd2147037815c5b3ec4cf468d4a89c5efd5f89126982750ced916ec38b4a705"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-193.json",
+                "sha256": "759e860005ade83fa336370960caeaa471fb176bf8453165cec7fa0657a7f603"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-194.json",
+                "sha256": "9c158a4a555653b618fee06edc7264ed7e186b28a34b5aa06624b07f03fb2115"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-195.json",
+                "sha256": "b1abfcf7f5ce3ef60e2d50027578e295e186f3720cdeaabd2511a128732333ad"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-196.json",
+                "sha256": "b58de21d7e568368567ad48a2f22449091d30cc0fb5262f1158747f144d5b56f"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-197.json",
+                "sha256": "843b36a68c208f744dfe89cedb1d720f210b85c493aaf514afaefa2c82758555"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-198.json",
+                "sha256": "03d3f758468f08de64b57cd7a8e76d67179f12d81909560b6045d83da1155124"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-199.json",
+                "sha256": "87b8efaa2ce0a2fecad58c872978efc5969c30006c8063eb7e82dd2badd88ed7"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-200.json",
+                "sha256": "e07bd44eacd0e1fe354f53b6207eff003b16d3e09e07141eb0c4dfc58995f104"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-201.json",
+                "sha256": "86aa630a3c39d5c3999c78a0000855d329bb0efb2c7c01d0ef759724571ef842"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-202.json",
+                "sha256": "7da15167a3d5d9916daf7e584b5a35fd48852cb5feb27d9036839b7c7b4a26d6"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-203.json",
+                "sha256": "b70266c8a71d7d3c8881daceb5cfbbdd78bf880aeb87bdb63ea0d72996e53567"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-204.json",
+                "sha256": "6583bfd7c791b723b33858b4d59f41d0483fc6d932a2f1ea97e68f50645a0adf"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-205.json",
+                "sha256": "52e7573f0a5360ec2808ba9db27374688b0a3cfdf89b1dd1ab46e9ef8244da17"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-206.json",
+                "sha256": "362da14ebd3763dcff9b6b0104125f42c606c0b408d83fbef54d9d9886ad5426"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-207.json",
+                "sha256": "2e801fbadfa6b4947e15429a0753d07e621c67251500322e29970a322b1c4a00"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-208.json",
+                "sha256": "06b87707e29b4454a8cb6776b3f4ad71d6cae1e3014fcd3f276e47174af905a8"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-209.json",
+                "sha256": "b5651cc7b383f203fecc484e6f8a8e1945206f1119c1006831a2f8d5e531de0b"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-210.json",
+                "sha256": "b6340341e81464092f31635e18d5423b7b30e18ec43fb9c836a4c4e4bea1f4a5"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-211.json",
+                "sha256": "a8ead9ecb118258183969bf566293083f6de9b3689f50ca02839447cbcde031c"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-212.json",
+                "sha256": "af65302705fbf3f1d0f960b34ffc12bccac05c986dd0a183a9f33b222876add8"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-213.json",
+                "sha256": "f2caaf0f7d9c52bf3f7315d50171bf5d9108e7871ae31bc7a35adc2db003fe0d"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-214.json",
+                "sha256": "b08a2e34a061e9e810de27ef8dd67e05177ae3c61db6cc57cb21463d8192d133"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-215.json",
+                "sha256": "94f40de0b57d839aa58e092e96aec1fe43c3ea1e64d28ec7f077dc4e0aca872e"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-216.json",
+                "sha256": "099657236a1665ac3bca279b14c060080e1963ca52bb38ff70601c9c0d87d307"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-217.json",
+                "sha256": "c04bfe31eb3c27a6f0a581e409df70cd7c1a10b81570061f9bda2f509ac750d3"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-218.json",
+                "sha256": "07ccc0e018ef85fb312a1ad698514ed9afe4a111534c74c783b548b0c4a1682e"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-219.json",
+                "sha256": "88d44bb4c5526386e8945df6cd7a3b5e9b5efc90a6efde0c3408fa832051dab9"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-220.json",
+                "sha256": "36f492ff28bb856f2e92de711bd04b0ca7983cda1e40d8f528b13651a69782d2"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-221.json",
+                "sha256": "cfa9234b3010bffabe3ee0d6d2afc65c52a198312633350ecd76e4b661e178af"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-222.json",
+                "sha256": "74120f0a1a26d9739d1193c99af8b7dcbea15569a844e37c4a5ea11f7a50d490"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-223.json",
+                "sha256": "286cf1a7a3b9b4878277be110b1e59b1996beb5b8fff2aa12d705af07a9abc3e"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-224.json",
+                "sha256": "c3fdcd206e141b30e2e33341dedafea1100632270ea0a1d48f3180afe6d1613e"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-225.json",
+                "sha256": "c80d770466b3229ae0e9805e601856918575899ccb8ff2e33aeaa446bc40e20c"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-226.json",
+                "sha256": "7595528a4ae2aebc46dc7efb05b5a9c6c7d12a5b80682a9c178762a7c98981f3"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-227.json",
+                "sha256": "399ad48107b3f7418076a5392a486d270f7c498f102309272a4e0f7af781e052"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-228.json",
+                "sha256": "da4d951cd46e939c89d8a159022c638f841b3ff4a034a4cdc558788fdcb06e30"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-229.json",
+                "sha256": "88e7c30f343fbda6968811f029aa5db4605d46b6fac1c905744171d23095e597"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-230.json",
+                "sha256": "23e23775370764443dd0e98414de5f5f2d68280a1a67d523179d244a36d9ebd9"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-231.json",
+                "sha256": "fad83f7f9ca89730f2fc614912df8797be2ae790d049742f9a98e82dd89efacd"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-232.json",
+                "sha256": "fdce58e3f5f0ad4d4d5bdaed57f7de38b0b2adaabdb9b6ace28e3fdf0e20fcbe"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-233.json",
+                "sha256": "0d5d9aa867bb037af0548416cfce6fbcc85ce4d8e9d567d3d728e2814df33a0a"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-234.json",
+                "sha256": "69cef8af31aaee4555392c344fdc323968cbbc9268d4a05b66982569922fdb8c"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-235.json",
+                "sha256": "6b07be2ecb78f3c4dded4703b4e63e1888c0b160dbf87b5cc339973862480a14"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-236.json",
+                "sha256": "9cd1be3fe61d065abca19b44f94c5efc16ac8dbc193b64780da37c300236df46"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-237.json",
+                "sha256": "ade864598ee15cb98b8a244d3e7f2ba93a5d5272fc31dd9022ca90d127078c57"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-238.json",
+                "sha256": "70888ecd21b55aa2005866f8415f4c7eeb0981ebb8104aae5166bb486010d38c"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-239.json",
+                "sha256": "3a893f612bec896588a0fa5ce004338f7b54f27d88793359b9a71132eb644705"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-240.json",
+                "sha256": "4af20c6a0465d236811aa36c4b6bf8b88a7a1e73480bbf39aa9fac41640f524b"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-241.json",
+                "sha256": "f47ec0a3d2dde49f47a786c9b22f0e2d41e3343c1a73caa5f0217b48d4f04d93"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-242.json",
+                "sha256": "3e932237a2fa90f93833834ecf0a308fdc4d5509eee27217c76ee06c114df9df"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-243.json",
+                "sha256": "2532f132bd88601d7b8754ebeeea4375c4a0325a7e44e929eb9ee9ef7512fbe3"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-244.json",
+                "sha256": "33eca55c58c01ab0ad15b096bd5f5e395c15ec5aeb5f956a11f6371314277603"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-245.json",
+                "sha256": "931e8426e5246c41e78c0366c3723df70f0f54c1a984861781f9e46f9cc7f8a2"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-246.json",
+                "sha256": "afbb316b55b2a0790956b8804c20ce5d57627d4bd174a491b65db2fe5509d32a"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-247.json",
+                "sha256": "f942cbd763975977863013e1d70d38b4b31a782115014c910c94a5f610619b57"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-248.json",
+                "sha256": "a0e8c59ad92711dcdf659b10dde6ae9a2e08e100cd69b890e0737ef47d74da54"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-249.json",
+                "sha256": "54299aace56f59a8e159f740189dc748e52c0d4540d9d7e200102dd0c641c2b6"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-250.json",
+                "sha256": "bc73dc01a3b71698226b22a1e3f1ebf1527b7839fe5018536155c0e48fcc0853"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-251.json",
+                "sha256": "53f9cf39389a4a5250df1ddcc4fe75cb4f5603fdf8bbda782d6a33041f458f63"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-252.json",
+                "sha256": "2d27095f7ad4f48e97f9992aeca29958ea1ed527d5e57a41d1a5b17973dd7a7e"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-253.json",
+                "sha256": "48de4f428825c411514aa4f5fc32da3e9476763f67b8ef54fe226bc2231b6d51"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-254.json",
+                "sha256": "c538680f34197cfb3ccba6d59d478a517f658fcc565a8f11b1fd5b974affd507"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-255.json",
+                "sha256": "242e28853220389a6b95713bbebddd2c546286bad43b10d3ab37f10b3f3f9f76"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-256.json",
+                "sha256": "b22ff8d6704c090c5b0d7f9f2701786c8f400d1a7808844788309e8d5313726d"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-257.json",
+                "sha256": "9f4a5d7acbd73c3c632ac7d70ad8d87474e7e38c98eb1883f4a4fce36145bc26"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-258.json",
+                "sha256": "468baa9e98edd4b1c355941311f287f970bbfb9a36ccbba7e3fd043fb2e10754"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-259.json",
+                "sha256": "94f42038e1490238c17b09e617c9bf2a6a90a653103b2997ba67a9e2a6cfa9fd"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-260.json",
+                "sha256": "315f93e7f6452f9202b5f700adcedcb0c3f3c7e739523bfe84fed26413774efe"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-261.json",
+                "sha256": "a33a17ae6e2d206bf4a38e5560fd16eb564aa25d0c4fc3c7b3252def8400f6f0"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-262.json",
+                "sha256": "2dc2557bb8ff5a4a85b46036f6d0439fc0942861c4c157eba2feb576767d6576"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-263.json",
+                "sha256": "e6e69b5f462b214944ad3ae220bfe5f11cc9fd109186fecdbdff9e8f766fb929"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-264.json",
+                "sha256": "8366b8f5e5aa7088078c59737330cc548e5a74ac119d53a693cd500acb78e631"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-265.json",
+                "sha256": "da4c3e1d71f9b1149b30d899c9de8079d1716e2e03d50581cd66808e0299defd"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-266.json",
+                "sha256": "7afb6e08c17c96d8833f871f44994ce0e8358078147a46db04e4c45dfdf77fce"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-267.json",
+                "sha256": "0c0051bb3979b6c290870d1d4861891fdd23f80b413531da77cb50c83c798827"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-268.json",
+                "sha256": "3c07c70e8f0e1873c01f93c3977e700ba474f9d65d803aecd1dbf3ec4469f510"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-269.json",
+                "sha256": "c1aebdf1eaf202a92467a99320a6940eee87627b851c2069e8eb90f312afdafd"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-270.json",
+                "sha256": "1adf1d4d4604ee7c302b885f74b52279ada37590c2464b5e7114e14074365cdb"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-271.json",
+                "sha256": "0102d12af56ebbccc932fad5349b97506ea48af052ae7de48940815d6ec38eff"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-272.json",
+                "sha256": "aa43663311667ae67d743cb85f830b4b0858cd6070c40cb8cf242105653588a2"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-273.json",
+                "sha256": "e0b06e8a57710cd615f780d1cce71429ea308822e8f678bcb286e0f209bb319d"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-274.json",
+                "sha256": "7467d9a997af7e0adbc74d6967a299e8efaa9db7875f3e218a86ed00e843f216"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-275.json",
+                "sha256": "97d35776e2c1dec2c15fcf16ebc2e0bd7cf1f584b723b4e357dbb98df0b7fb0f"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-276.json",
+                "sha256": "fce9c40e6fb5a8947b88868920aaf879c551eabd5d71e41d4f89d10241a69e92"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-277.json",
+                "sha256": "86642adc583f77e568344891d28b8f3a4bff982c76228f60a56006fe9f249fc8"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-278.json",
+                "sha256": "632b0b505238124e8494443ebefac028bcccdfa546ae6cdfc54b750deb4b1585"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-279.json",
+                "sha256": "27b2462f63c8558df747e1771d3f733b47a5b2052de4356b366c377a1feeb0ec"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-280.json",
+                "sha256": "af4faea8d70a0bb0dbc82fcedba6d2a9d591caf238054aa0c81612b83ccfc377"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-281.json",
+                "sha256": "31d8288ea33d720fb57b26ef7bb94abb215b61697e2afaac07aff7df5af5daf6"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-282.json",
+                "sha256": "c71d9f8036d764ea59baf14b5fdd760a12fab1f257ba83b9931deeec95abdfed"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-283.json",
+                "sha256": "6cb61ba082f3be84f7f7a180cf330d5bad32fc78cf4e7382fcaf5a51b0883e4c"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-284.json",
+                "sha256": "fbb5f4ca5365cca582e0b0a192df774637d334c90e7f7fb9e55474179ff0fc7b"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-285.json",
+                "sha256": "305adbf0ce366a1cc57cb656f058ba1a1e96ed55c0272d945ace3155e3909ea7"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-286.json",
+                "sha256": "d04c888fb95b8ff43e219d2d09edb5e02530db4d78fb703934c0e0f7620cd743"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-287.json",
+                "sha256": "bc8cbf4d3a2833767def31b888de2d84103cbccc621482f41f5cae81ba0d0696"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-288.json",
+                "sha256": "851220d33e49d929986d5eed395c99cd7a1870f889cb0713b1464297f4568eaf"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-289.json",
+                "sha256": "c965ab4f8690a44c54d7fd0819b0c82aa0bc044d1bc83e2be36f22c2812f3c70"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-290.json",
+                "sha256": "1dbbcd53385850bfeb914ae24abe2e907f6455d02de6f7fde11bcd38ce0a78f7"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-291.json",
+                "sha256": "31e6080405d837bcb2feca3225ee77a59e7240fb2d218c7246e2b55359da1747"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-292.json",
+                "sha256": "f569e0b676e76c5917ba8a8a818fd7cf2c3479f3bcd55248534a01dfbf6ce741"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-293.json",
+                "sha256": "7928657e378e17b89110369ba84adf673acf5864b1d151ec4253fbe5f9264261"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-294.json",
+                "sha256": "d7a21b9d8c6f92e88ab34f4590b0986a6199bed267e0f554a580a97ab48ffc71"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-295.json",
+                "sha256": "33ff72c4cb87789f5f6080e4aaabc961cc5032361bc9894a8cee888cdcd56821"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-296.json",
+                "sha256": "f6be5726f41f91c170c57d93b2e77deec02ce93af777fb5b996b306a2c21510f"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-297.json",
+                "sha256": "2ac608f05e00d1fccd71e4fb8099bdb8db7e01a706ec10e1d08eae39abb23323"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-298.json",
+                "sha256": "277c3c5ad2fb48ed05ab6c1e54b1c261e1e798d6a1a25690d97900d8c68fe50c"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-299.json",
+                "sha256": "440f7108b01ad5610520141f9814f6db478af661604f0a39a793a84704164286"
+              },
+              {
+                "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/seed2026112501/native/2026112501/private-control-300.json",
+                "sha256": "51b9d4346b28d254cdcd104d59be099ae32bb886cbdaf2f4467f30917cd359e2"
+              }
+            ],
+            "scientific_execution_package": {
+              "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-resilient-transport-v147",
+              "sha256": "7acd4be02dfeb95a45077ddfc33a7cec5fa3f68b85455ff87888cc67ca76780c"
+            },
+            "checkpoint": {
+              "path": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-resilient-transport-v147-H10/checkpoint.pt",
+              "sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082"
+            },
+            "split": "final_test"
+          }
+        }
+      ],
+      "statuses": [
+        {
+          "seed": 2026112501,
+          "phase": "complete_diagnostic_attempt",
+          "executed_controls": 300,
+          "started_policy_call": 299,
+          "error": null
+        }
+      ],
+      "engineering_repair": null
+    },
+    {
+      "variant": "A1",
+      "job": "A1-resilient-transport-v147-H10",
+      "planned": 32,
+      "attempt_records": [],
+      "statuses": [],
+      "engineering_repair": null
+    },
+    {
+      "variant": "A2",
+      "job": "A2-resilient-transport-v147-H10",
+      "planned": 32,
+      "attempt_records": [],
+      "statuses": [],
+      "engineering_repair": null
+    },
+    {
+      "variant": "A3",
+      "job": "A3-resilient-transport-v147-H10",
+      "planned": 32,
+      "attempt_records": [],
+      "statuses": [],
+      "engineering_repair": null
+    }
+  ],
+  "pressure-contractions-v155": {
+    "files": [
+      "PRESSURE_QUALIFICATION_RUNNER_LINEAGE_V155.json",
+      "COMPILER_CLONE_CPU_CHECKS.json",
+      "PRESSURE_QUALIFICATION.json",
+      "REAL_PRESSURE_COMPILER_CPU_CHECKS_V160.json"
+    ],
+    "PRESSURE_QUALIFICATION_RUNNER_LINEAGE_V155.json": {
+      "parent_sha256": "2cf4977a8ddff8303ea65f4c93662e7708ed5876616ebf9846e938e030fbf9df",
+      "runner_sha256": "7821eed2aaa3cad8fe9486c30aec3f4e0137194c4846fb81f37ca62580f0c0b7",
+      "changes": [
+        "Independent compiler namespaces",
+        "Blocking lease queued after the current trial"
+      ],
+      "numerical_matrix_and_tolerances_changed": false
+    },
+    "PRESSURE_QUALIFICATION.json": {
+      "pid": 59788,
+      "phase": "paired_full_world_forecast",
+      "cases": [
+        {
+          "frame": 0,
+          "horizon": 1,
+          "final_candidate_validity_equal": true,
+          "valid_count": 16,
+          "valid_score_max_abs_error": 0.0,
+          "MPPI_first_action_max_abs_error": 0.0,
+          "errors": {
+            "object_position_m": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-08,
+              "passed": true
+            },
+            "object_velocity_m_s": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-07,
+              "passed": true
+            },
+            "object_quaternion_wxyz": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-05,
+              "passed": true
+            },
+            "contact_probability": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-05,
+              "passed": true
+            },
+            "event_logits": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-05,
+              "passed": true
+            },
+            "reward": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-05,
+              "passed": true
+            },
+            "residual_impulse": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-18,
+              "passed": true
+            }
+          },
+          "accepted": true,
+          "original_cold_s": 7.938157085009152,
+          "candidate_cold_s": 14.456086011981824,
+          "invalid_future_states_not_used_for_decisions": true,
+          "reference_warm_s": 1.5807441999786533,
+          "candidate_warm_s": 1.6074070150207262,
+          "warm_speedup": 0.9834125303716377
+        },
+        {
+          "frame": 23,
+          "horizon": 1,
+          "final_candidate_validity_equal": true,
+          "valid_count": 16,
+          "valid_score_max_abs_error": 0.0,
+          "MPPI_first_action_max_abs_error": 0.0,
+          "errors": {
+            "object_position_m": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-08,
+              "passed": true
+            },
+            "object_velocity_m_s": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-07,
+              "passed": true
+            },
+            "object_quaternion_wxyz": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-05,
+              "passed": true
+            },
+            "contact_probability": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-05,
+              "passed": true
+            },
+            "event_logits": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-05,
+              "passed": true
+            },
+            "reward": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-05,
+              "passed": true
+            },
+            "residual_impulse": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-18,
+              "passed": true
+            }
+          },
+          "accepted": true,
+          "original_cold_s": 1.7548114789824467,
+          "candidate_cold_s": 1.853661938017467,
+          "invalid_future_states_not_used_for_decisions": true,
+          "reference_warm_s": 1.7564988989906851,
+          "candidate_warm_s": 1.7678676359937526,
+          "warm_speedup": 0.993569237440858
+        },
+        {
+          "frame": 28,
+          "horizon": 1,
+          "final_candidate_validity_equal": true,
+          "valid_count": 16,
+          "valid_score_max_abs_error": 0.0,
+          "MPPI_first_action_max_abs_error": 0.0,
+          "errors": {
+            "object_position_m": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-08,
+              "passed": true
+            },
+            "object_velocity_m_s": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-07,
+              "passed": true
+            },
+            "object_quaternion_wxyz": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-05,
+              "passed": true
+            },
+            "contact_probability": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-05,
+              "passed": true
+            },
+            "event_logits": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-05,
+              "passed": true
+            },
+            "reward": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-05,
+              "passed": true
+            },
+            "residual_impulse": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-18,
+              "passed": true
+            }
+          },
+          "accepted": true,
+          "original_cold_s": 1.46930123900529,
+          "candidate_cold_s": 1.651807218004251,
+          "invalid_future_states_not_used_for_decisions": true,
+          "reference_warm_s": 1.5388305890082847,
+          "candidate_warm_s": 1.8958132720144931,
+          "warm_speedup": 0.8116994493730502
+        },
+        {
+          "frame": 48,
+          "horizon": 1,
+          "final_candidate_validity_equal": true,
+          "valid_count": 15,
+          "valid_score_max_abs_error": 0.0,
+          "MPPI_first_action_max_abs_error": 0.0,
+          "errors": {
+            "object_position_m": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-08,
+              "passed": true
+            },
+            "object_velocity_m_s": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-07,
+              "passed": true
+            },
+            "object_quaternion_wxyz": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-05,
+              "passed": true
+            },
+            "contact_probability": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-05,
+              "passed": true
+            },
+            "event_logits": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-05,
+              "passed": true
+            },
+            "reward": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-05,
+              "passed": true
+            },
+            "residual_impulse": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-18,
+              "passed": true
+            }
+          },
+          "accepted": true,
+          "original_cold_s": 15.151945824996801,
+          "candidate_cold_s": 7.9727854460070375,
+          "invalid_future_states_not_used_for_decisions": true,
+          "reference_warm_s": 7.643738310987828,
+          "candidate_warm_s": 7.832780670985812,
+          "warm_speedup": 0.9758652299944724
+        },
+        {
+          "frame": 0,
+          "horizon": 3,
+          "final_candidate_validity_equal": true,
+          "valid_count": 16,
+          "valid_score_max_abs_error": 0.0,
+          "MPPI_first_action_max_abs_error": 0.0,
+          "errors": {
+            "object_position_m": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-08,
+              "passed": true
+            },
+            "object_velocity_m_s": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-07,
+              "passed": true
+            },
+            "object_quaternion_wxyz": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-05,
+              "passed": true
+            },
+            "contact_probability": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-05,
+              "passed": true
+            },
+            "event_logits": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-05,
+              "passed": true
+            },
+            "reward": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-05,
+              "passed": true
+            },
+            "residual_impulse": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-18,
+              "passed": true
+            }
+          },
+          "accepted": true,
+          "original_cold_s": 4.439559498016024,
+          "candidate_cold_s": 4.6465509819972795,
+          "invalid_future_states_not_used_for_decisions": true,
+          "reference_warm_s": 4.532706983998651,
+          "candidate_warm_s": 4.89378438401036,
+          "warm_speedup": 0.9262171416477869
+        },
+        {
+          "frame": 23,
+          "horizon": 3,
+          "final_candidate_validity_equal": true,
+          "valid_count": 14,
+          "valid_score_max_abs_error": 0.0,
+          "MPPI_first_action_max_abs_error": 0.0,
+          "errors": {
+            "object_position_m": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-08,
+              "passed": true
+            },
+            "object_velocity_m_s": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-07,
+              "passed": true
+            },
+            "object_quaternion_wxyz": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-05,
+              "passed": true
+            },
+            "contact_probability": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-05,
+              "passed": true
+            },
+            "event_logits": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-05,
+              "passed": true
+            },
+            "reward": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-05,
+              "passed": true
+            },
+            "residual_impulse": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-18,
+              "passed": true
+            }
+          },
+          "accepted": true,
+          "original_cold_s": 13.105160004022764,
+          "candidate_cold_s": 12.724601046997122,
+          "invalid_future_states_not_used_for_decisions": true,
+          "reference_warm_s": 12.678127644991037,
+          "candidate_warm_s": 12.790690986992558,
+          "warm_speedup": 0.991199588660535
+        },
+        {
+          "frame": 28,
+          "horizon": 3,
+          "final_candidate_validity_equal": true,
+          "valid_count": 15,
+          "valid_score_max_abs_error": 0.0,
+          "MPPI_first_action_max_abs_error": 0.0,
+          "errors": {
+            "object_position_m": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-08,
+              "passed": true
+            },
+            "object_velocity_m_s": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-07,
+              "passed": true
+            },
+            "object_quaternion_wxyz": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-05,
+              "passed": true
+            },
+            "contact_probability": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-05,
+              "passed": true
+            },
+            "event_logits": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-05,
+              "passed": true
+            },
+            "reward": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-05,
+              "passed": true
+            },
+            "residual_impulse": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-18,
+              "passed": true
+            }
+          },
+          "accepted": true,
+          "original_cold_s": 4.8166324920021,
+          "candidate_cold_s": 4.4012240119918715,
+          "invalid_future_states_not_used_for_decisions": true,
+          "reference_warm_s": 4.474643024994293,
+          "candidate_warm_s": 4.549236881983234,
+          "warm_speedup": 0.9836029956399146
+        },
+        {
+          "frame": 23,
+          "horizon": 5,
+          "final_candidate_validity_equal": true,
+          "valid_count": 11,
+          "valid_score_max_abs_error": 0.0,
+          "MPPI_first_action_max_abs_error": 0.0,
+          "errors": {
+            "object_position_m": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-08,
+              "passed": true
+            },
+            "object_velocity_m_s": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-07,
+              "passed": true
+            },
+            "object_quaternion_wxyz": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-05,
+              "passed": true
+            },
+            "contact_probability": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-05,
+              "passed": true
+            },
+            "event_logits": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-05,
+              "passed": true
+            },
+            "reward": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-05,
+              "passed": true
+            },
+            "residual_impulse": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-18,
+              "passed": true
+            }
+          },
+          "accepted": true,
+          "original_cold_s": 41.51427585101919,
+          "candidate_cold_s": 41.495903656003065,
+          "invalid_future_states_not_used_for_decisions": true,
+          "reference_warm_s": 42.09371893000207,
+          "candidate_warm_s": 41.439558037993265,
+          "warm_speedup": 1.01578590416937
+        },
+        {
+          "frame": 28,
+          "horizon": 5,
+          "final_candidate_validity_equal": true,
+          "valid_count": 14,
+          "valid_score_max_abs_error": 0.0,
+          "MPPI_first_action_max_abs_error": 0.0,
+          "errors": {
+            "object_position_m": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-08,
+              "passed": true
+            },
+            "object_velocity_m_s": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-07,
+              "passed": true
+            },
+            "object_quaternion_wxyz": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-05,
+              "passed": true
+            },
+            "contact_probability": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-05,
+              "passed": true
+            },
+            "event_logits": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-05,
+              "passed": true
+            },
+            "reward": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-05,
+              "passed": true
+            },
+            "residual_impulse": {
+              "max_abs_error_on_finally_valid_trajectories": 0.0,
+              "allowed": 1e-18,
+              "passed": true
+            }
+          },
+          "accepted": true,
+          "original_cold_s": 8.460867146000965,
+          "candidate_cold_s": 8.178564103989629,
+          "invalid_future_states_not_used_for_decisions": true,
+          "reference_warm_s": 8.354952131019672,
+          "candidate_warm_s": 8.451789102022303,
+          "warm_speedup": 0.9885424293207387
+        }
+      ],
+      "formal_SR": null,
+      "actual_actions_executed": 0,
+      "queue_deadline_epoch": 1793726309.7257655,
+      "does_not_interrupt_current_trial": true,
+      "NN_weights_frozen": true,
+      "epoch": 1793713430.068986,
+      "frame": 48,
+      "horizon": 5,
+      "receipt": {
+        "schema": "qawm-pressure-length3-contractions-v148",
+        "source_sha256": "bed400da77eec946a2f607bf76f20629432351a0f44ccc694819df5868c31678",
+        "pressure_reference_source_sha256": "654fb2673f42c63bbc9ff0045cc0591c8d60f9c2d7023082672f35112b00a8f4",
+        "physical_pressure_supports": 256,
+        "friction_iterations": 16,
+        "normal_iterations": 24,
+        "physical_constraints_removed": 0,
+        "NN_modules_removed": 0,
+        "precision_of_physical_math_unchanged": true,
+        "transformation": "Two length3einsum contractions become explicit elementwise sums; same remaining pressure solve",
+        "compiler_namespace_revision": "v155-independent-code-objects",
+        "compiler_adapter_sha256": "3e2684f90fe4b46b3242cd937cb62e21257f5a425ec2015547a563645890bd97",
+        "original_pressure_math_and_candidate_tests_retained": true,
+        "NN_weights_or_physical_equations_changed": false
+      }
+    }
+  },
+  "candidate-partition-qualification-v167": {
+    "files": [
+      "GPU_PARTITION_QUALIFICATION_V167.json",
+      "CPU_PARTITION_QUALIFICATION_V167.json"
+    ],
+    "GPU_PARTITION_QUALIFICATION_V167.json": {
+      "pid": 64198,
+      "phase": "partition_candidate_not_admitted",
+      "device": "cuda:0",
+      "cases": [
+        {
+          "controls": [
+            55,
+            55
+          ],
+          "H": 1,
+          "candidates_per_history": 8,
+          "total_candidate_batch": 16,
+          "same_model_weights": true,
+          "same_episode_camera_calibration": true,
+          "total_candidates_unchanged": true,
+          "serial_forecast_s": [
+            25.046107798989397,
+            1.4637401899963152
+          ],
+          "batch_forecast_s": 4.115054065012373,
+          "cold_and_warm_not_separated": true,
+          "integration_throughput_speedup_not_claimed": true,
+          "groups": [
+            {
+              "history": 0,
+              "valid_count": 8,
+              "validity_equal": true,
+              "tensor_errors": {
+                "object_position_m": {
+                  "error": 0.0,
+                  "allowed": 1e-08,
+                  "passed": true
+                },
+                "object_velocity_m_s": {
+                  "error": 1.1368683772161603e-13,
+                  "allowed": 1e-07,
+                  "passed": true
+                },
+                "object_quaternion_wxyz": {
+                  "error": 5.094079824630171e-09,
+                  "allowed": 1e-05,
+                  "passed": true
+                },
+                "object_angular_velocity_rad_s": {
+                  "error": 3.725290298461914e-09,
+                  "allowed": 0.0001,
+                  "passed": true
+                },
+                "contact_probability": {
+                  "error": 1.055002212524414e-05,
+                  "allowed": 1e-05,
+                  "passed": false
+                },
+                "event_logits": {
+                  "error": 5.7220458984375e-06,
+                  "allowed": 1e-05,
+                  "passed": true
+                },
+                "reward": {
+                  "error": 4.76837158203125e-07,
+                  "allowed": 1e-05,
+                  "passed": true
+                },
+                "uncertainty": {
+                  "error": 4.831690603168681e-13,
+                  "allowed": 1e-08,
+                  "passed": true
+                },
+                "residual_impulse": {
+                  "error": 2.0498197323554068e-19,
+                  "allowed": 1e-18,
+                  "passed": true
+                }
+              },
+              "score_error": 1.9073486328125e-06,
+              "first_action_error": 3.129243850708008e-07,
+              "passed": false
+            },
+            {
+              "history": 1,
+              "valid_count": 8,
+              "validity_equal": true,
+              "tensor_errors": {
+                "object_position_m": {
+                  "error": 2.9103830456733704e-11,
+                  "allowed": 1e-08,
+                  "passed": true
+                },
+                "object_velocity_m_s": {
+                  "error": 1.4551460481015965e-08,
+                  "allowed": 1e-07,
+                  "passed": true
+                },
+                "object_quaternion_wxyz": {
+                  "error": 2.763845259323716e-07,
+                  "allowed": 1e-05,
+                  "passed": true
+                },
+                "object_angular_velocity_rad_s": {
+                  "error": 0.00029212143272161484,
+                  "allowed": 0.0001,
+                  "passed": false
+                },
+                "contact_probability": {
+                  "error": 3.5762786865234375e-07,
+                  "allowed": 1e-05,
+                  "passed": true
+                },
+                "event_logits": {
+                  "error": 4.76837158203125e-06,
+                  "allowed": 1e-05,
+                  "passed": true
+                },
+                "reward": {
+                  "error": 4.76837158203125e-07,
+                  "allowed": 1e-05,
+                  "passed": true
+                },
+                "uncertainty": {
+                  "error": 7.673861546209082e-13,
+                  "allowed": 1e-08,
+                  "passed": true
+                },
+                "residual_impulse": {
+                  "error": 2.558039500707987e-19,
+                  "allowed": 1e-18,
+                  "passed": true
+                }
+              },
+              "score_error": 9.5367431640625e-07,
+              "first_action_error": 2.0116567611694336e-07,
+              "passed": false
+            }
+          ],
+          "joint_first_action_error": 3.5390257835388184e-07,
+          "all_candidates_share_one_MPC_normalization": true,
+          "CPU_or_GPU_kernels_not_yet_run_in_parallel": true,
+          "passed": false
+        }
+      ],
+      "new_optimizer_updates": 0,
+      "current_actor_or_package_modified": false,
+      "independent_test_data_read": false,
+      "task_success_or_SR_claim": false,
+      "standalone_policy_latency_claim": false,
+      "scope": "Same-episode candidate partition isolation; prepares lightweight rollout workers without another Isaac instance",
+      "epoch": 1793713056.440294,
+      "controls": [
+        55,
+        55
+      ],
+      "K": 8,
+      "H": 1
+    },
+    "CPU_PARTITION_QUALIFICATION_V167.json": {
+      "pid": 63907,
+      "phase": "candidate_partition_checks_passed",
+      "device": "cpu",
+      "cases": [
+        {
+          "controls": [
+            55,
+            55
+          ],
+          "H": 1,
+          "candidates_per_history": 1,
+          "total_candidate_batch": 2,
+          "same_model_weights": true,
+          "same_episode_camera_calibration": true,
+          "total_candidates_unchanged": true,
+          "serial_forecast_s": [
+            11.23363858598168,
+            8.763902039005188
+          ],
+          "batch_forecast_s": 9.21027206198778,
+          "cold_and_warm_not_separated": true,
+          "integration_throughput_speedup_not_claimed": true,
+          "groups": [
+            {
+              "history": 0,
+              "valid_count": 1,
+              "validity_equal": true,
+              "tensor_errors": {
+                "object_position_m": {
+                  "error": 0.0,
+                  "allowed": 1e-08,
+                  "passed": true
+                },
+                "object_velocity_m_s": {
+                  "error": 0.0,
+                  "allowed": 1e-07,
+                  "passed": true
+                },
+                "object_quaternion_wxyz": {
+                  "error": 2.4556356947869062e-11,
+                  "allowed": 1e-05,
+                  "passed": true
+                },
+                "object_angular_velocity_rad_s": {
+                  "error": 3.6638780898101686e-10,
+                  "allowed": 0.0001,
+                  "passed": true
+                },
+                "contact_probability": {
+                  "error": 1.1920928955078125e-07,
+                  "allowed": 1e-05,
+                  "passed": true
+                },
+                "event_logits": {
+                  "error": 1.9073486328125e-06,
+                  "allowed": 1e-05,
+                  "passed": true
+                },
+                "reward": {
+                  "error": 5.960464477539063e-08,
+                  "allowed": 1e-05,
+                  "passed": true
+                },
+                "uncertainty": {
+                  "error": 1.7763568394002505e-14,
+                  "allowed": 1e-08,
+                  "passed": true
+                },
+                "residual_impulse": {
+                  "error": 0.0,
+                  "allowed": 1e-18,
+                  "passed": true
+                }
+              },
+              "score_error": 0.0,
+              "first_action_error": 0.0,
+              "passed": true
+            },
+            {
+              "history": 1,
+              "valid_count": 1,
+              "validity_equal": true,
+              "tensor_errors": {
+                "object_position_m": {
+                  "error": 0.0,
+                  "allowed": 1e-08,
+                  "passed": true
+                },
+                "object_velocity_m_s": {
+                  "error": 0.0,
+                  "allowed": 1e-07,
+                  "passed": true
+                },
+                "object_quaternion_wxyz": {
+                  "error": 1.1641532182693481e-10,
+                  "allowed": 1e-05,
+                  "passed": true
+                },
+                "object_angular_velocity_rad_s": {
+                  "error": 5.3290705182007514e-11,
+                  "allowed": 0.0001,
+                  "passed": true
+                },
+                "contact_probability": {
+                  "error": 1.1920928955078125e-07,
+                  "allowed": 1e-05,
+                  "passed": true
+                },
+                "event_logits": {
+                  "error": 9.5367431640625e-07,
+                  "allowed": 1e-05,
+                  "passed": true
+                },
+                "reward": {
+                  "error": 5.960464477539063e-08,
+                  "allowed": 1e-05,
+                  "passed": true
+                },
+                "uncertainty": {
+                  "error": 2.8421709430404007e-13,
+                  "allowed": 1e-08,
+                  "passed": true
+                },
+                "residual_impulse": {
+                  "error": 0.0,
+                  "allowed": 1e-18,
+                  "passed": true
+                }
+              },
+              "score_error": 0.0,
+              "first_action_error": 0.0,
+              "passed": true
+            }
+          ],
+          "joint_first_action_error": 0.0,
+          "all_candidates_share_one_MPC_normalization": true,
+          "CPU_or_GPU_kernels_not_yet_run_in_parallel": true,
+          "passed": true
+        }
+      ],
+      "new_optimizer_updates": 0,
+      "current_actor_or_package_modified": false,
+      "independent_test_data_read": false,
+      "task_success_or_SR_claim": false,
+      "standalone_policy_latency_claim": false,
+      "scope": "Same-episode candidate partition isolation; prepares lightweight rollout workers without another Isaac instance",
+      "epoch": 1793704738.9808238,
+      "controls": [
+        55,
+        55
+      ],
+      "K": 1,
+      "H": 1,
+      "NN_weights_unchanged": true,
+      "NN_weights_sha256": "ac55def19595bc8aada4824a05e1c318d217bc2a1b75abb693d705526ce148c5",
+      "sampler_state_unchanged": true,
+      "logical_parameters": 1098888,
+      "peak_allocated_bytes": null,
+      "parallel_worker_transport_and_throughput_qualification_still_required": true
+    }
+  }
+}

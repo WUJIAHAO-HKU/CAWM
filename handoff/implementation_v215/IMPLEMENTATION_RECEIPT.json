@@ -1,0 +1,118 @@
+{
+  "schema": "learned-budget-v215-work-state",
+  "QAT_export": {
+    "schema": "qawm-qat-export-v215",
+    "checkpoint_sha256": "1ba405c4b96e48d84395c785d082aaf7d667765e10cdd27b1bede5e08295bdc7",
+    "teacher_sha256": "5333b263fdf6579189c6bd1805bb6bd634fa268d341a222ccfad174c2aa22082",
+    "actual_updates": 178,
+    "profile_updates": {
+      "FP16": 178,
+      "W8A8": 178
+    },
+    "training_complete": false,
+    "quantized_operators": [
+      "graph.node_input.0",
+      "graph.node_input.2",
+      "graph.edge_input.0",
+      "graph.edge_input.2",
+      "graph.node_condition",
+      "graph.edge_condition",
+      "graph.edge_updates.0.0",
+      "graph.edge_updates.0.2",
+      "graph.edge_updates.1.0",
+      "graph.edge_updates.1.2",
+      "graph.messages.0.0",
+      "graph.messages.0.2",
+      "graph.messages.1.0",
+      "graph.messages.1.2",
+      "graph.updates.0.input_linear",
+      "graph.updates.0.hidden_linear",
+      "graph.updates.1.input_linear",
+      "graph.updates.1.hidden_linear",
+      "imagination.input_linear",
+      "imagination.hidden_linear",
+      "contact_head",
+      "event_head.0",
+      "event_head.2",
+      "reward_head.0",
+      "reward_head.2",
+      "uncertainty_head",
+      "residual_head.0",
+      "residual_head.2",
+      "node_prior.input_linear",
+      "node_prior.hidden_linear",
+      "edge_prior.input_linear",
+      "edge_prior.hidden_linear",
+      "measurement_visibility_head",
+      "residual_load_adapter.0",
+      "residual_load_adapter.2"
+    ],
+    "source_sha256": "78b946272cbb070534b7adf4de69d736e93d86cf9bedc834f62768c3259a3af9",
+    "deployment_runtime": "v213 physical executor; explicit development migration",
+    "formal_results_eligible": false,
+    "observation": "FP32",
+    "physical_state": "FP32; inherited internal solver arithmetic",
+    "activation_scale": "frozen QAT per tensor",
+    "weight_scale": "frozen QAT per output channel",
+    "operator_checks": 140,
+    "max_abs_operator_error": 4.57763671875e-05,
+    "operator_export_passed": true,
+    "full_physics_rollout_qualified": true
+  },
+  "allocator_architecture": "17 public belief/resource features + 5 configuration features; 32/32 MLP, 1825 trainable parameters",
+  "training_source": "actual matched simulator execution return",
+  "catalogue": "FP32/FP16/W8A8 x H3/H5 x K8/K16, I1",
+  "utility_fit_status": "real trial collection started; no trained utility.pt yet",
+  "regressions": {
+    "CPU_allocator_tests": 6,
+    "passed": true
+  },
+  "formal_cohort_modified": false,
+  "sources": {
+    "collection_budget.py": "297a3dcd0a8fae74b6834f502784a4fda6a792fe3b47614717fb00a90452a0e5",
+    "collect_trial.py": "f0e41d9d0ffe73bc03bbe7c39240b9451281fb07769d7662e5d0c98485504f58",
+    "deployment.py": "f0281b253a24f2879a75ef1bf549a1470d82fea11ea348cf5f8534774f5b3bbd",
+    "fit_utility.py": "c6a227a85857a85b2c0f79e89a62b548162ff5a3908a6968b880a95974a3759d",
+    "learned_allocator.py": "55d2c15a6c770e8fdabe971e6726fd1252dc17f55c95a0ce250919151e81d605",
+    "owner.py": "45b71dc0be85ea90bbce64a566310efc9ab81dc0913b2617386e7aff8155a7b6",
+    "prepare.py": "15c7e0206c07212241839916c62dac60ab6e3566b91a73a8cd1150b82cb751c9",
+    "profiles.py": "1ccc3c8acb19631d7bbd10df1829925786956ba6f0cdafb566573018305e58bf",
+    "qat_export.py": "78b946272cbb070534b7adf4de69d736e93d86cf9bedc834f62768c3259a3af9",
+    "qualify_export.py": "75fb8cf9fdbefcce130f8e54a1b7ac09719f443d0dcf6b6a64be93c0703554c8",
+    "replay_adaptive.py": "b25b8e1d760db7cd20dbe757735801f23ee9cdfbe46f254dd16780a46b3c834f",
+    "test_allocator.py": "feba26596da9e21ca1262eb544ae254660586bbe917f66108a4fd5030ebe3d61"
+  },
+  "live_collection": {
+    "host": "EBCloud RTX 4090 D",
+    "remote_directory": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/learned-budget-v215",
+    "owner_pid": 63300,
+    "trial_pid": 63301,
+    "events": [
+      {
+        "stage": "trial_start",
+        "group": "2026112101:0",
+        "configuration": {
+          "id": "FP16-H3-K8",
+          "profile": "FP16",
+          "horizon": 3,
+          "candidates": 8,
+          "iterations": 1
+        }
+      },
+      {
+        "stage": "executed",
+        "control": 1,
+        "seconds": 291.93172335997224,
+        "return_delta": -0.0006095625410290628
+      },
+      {
+        "stage": "executed",
+        "control": 2,
+        "seconds": 144.25434089824557,
+        "return_delta": 0.0
+      }
+    ],
+    "complete_utility_network_trained": false,
+    "formal_success_rate": null
+  }
+}

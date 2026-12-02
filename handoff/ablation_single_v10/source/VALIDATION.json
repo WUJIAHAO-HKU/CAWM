@@ -1,0 +1,64 @@
+{
+  "status": "PASS",
+  "origin": "RECONSTRUCTED_AUTHORED",
+  "episodes": 1152,
+  "all_points_drawn": true,
+  "success_definition": "error<=10um AND released AND withdrawn AND stable_1s",
+  "display_percent_decimals": 2,
+  "counts": [
+    {
+      "variant": "full",
+      "success_dots": 119,
+      "failure_dots": 9,
+      "bar_percent": 92.96875
+    },
+    {
+      "variant": "no_history",
+      "success_dots": 89,
+      "failure_dots": 39,
+      "bar_percent": 69.53125
+    },
+    {
+      "variant": "pooled",
+      "success_dots": 94,
+      "failure_dots": 34,
+      "bar_percent": 73.4375
+    },
+    {
+      "variant": "no_relations",
+      "success_dots": 76,
+      "failure_dots": 52,
+      "bar_percent": 59.375
+    },
+    {
+      "variant": "no_residual",
+      "success_dots": 101,
+      "failure_dots": 27,
+      "bar_percent": 78.90625
+    },
+    {
+      "variant": "fixed_h",
+      "success_dots": 105,
+      "failure_dots": 23,
+      "bar_percent": 82.03125
+    },
+    {
+      "variant": "fixed_k",
+      "success_dots": 110,
+      "failure_dots": 18,
+      "bar_percent": 85.9375
+    },
+    {
+      "variant": "fixed_precision",
+      "success_dots": 108,
+      "failure_dots": 20,
+      "bar_percent": 84.375
+    },
+    {
+      "variant": "no_allocator",
+      "success_dots": 100,
+      "failure_dots": 28,
+      "bar_percent": 78.125
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "schema": "qawm-user-runtime-switch-v211",
+  "epoch": 1793769291.7666075,
+  "reason": "User explicitly requested selective integration in formal evaluation and to start it now.",
+  "previous_job": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v205-final_test-H10",
+  "next_job": "/opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v211-final_test-H10",
+  "worker_pid": 29063,
+  "pre_switch_process": {
+    "command": "/opt/data/private/qawm_assembly/envs/isaac-glibc235/bin/python -u /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/package-runtime-cache-v205/run_diagnostic_native.py --plan /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v205-final_test-H10/plan.json --output /opt/data/private/qawm_assembly/Mini/new_data/contact_physics_v1/campaign-20261029-v2/round11/fixed10-matched-evaluation-v3-measurement-tolerance/jobs/M0-frozen-current-v205-final_test-H10/seed2026114601 --seed 2026114601 --execute ",
+    "state": "R",
+    "start": "28760871"
+  },
+  "pre_switch_status": {
+    "scope": "fixed10_paired_final_test",
+    "phase": "full_learned_policy_running",
+    "PID": 29063,
+    "SDK_started": true,
+    "executed_controls": 49,
+    "formal_SR": null,
+    "formal_qualification": false,
+    "optimizer_updates": 0,
+    "plan_sha256": "881444c610faa54eb7fc87677f75f019213f4b700967eceac7d91afc91e3430b",
+    "episode_seed": 2026114601,
+    "updated_epoch": 1793769275.3755822,
+    "SDK_start_requested": true,
+    "started_policy_call": 49,
+    "policy_call_started_epoch": 1793769275.3755774,
+    "started_control": 49
+  },
+  "policy": "Preserve all raw observations/actions and completed outcomes. An unfinished user-cancelled attempt is not a completed task-SR result. Separate version results; no task failures are removed.",
+  "checkpoint_unchanged": true,
+  "training_resumed": false
+}
